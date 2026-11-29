@@ -12,7 +12,8 @@ How each message of a lesson looks. Take the words for lesson, part, review, rou
 
 Outside the vocabulary table: **Hanzi in bold**, *pinyin in italics*, meaning in plain text. Italics are for pinyin only. Never italicize or strike through Hanzi.
 
-- **A chunk or a corrected sentence** takes three lines, with hard line breaks: the Hanzi, the pinyin, the meaning. Put the chunk list under one bold line with the label for useful phrases. When a word in a chunk can be swapped, say which in its meaning line, without giving the swap: round 1 is where the learner tries it. A breakdown, when the chunk has one, is a fourth line in plain text: 开车 = 开 (drive) + 车 (car).
+- **A chunk** takes three lines, with hard line breaks: the Hanzi, the pinyin, the meaning. Put the chunk list under one bold line with the label for useful phrases. When a word in a chunk can be swapped, say which in its meaning line, without giving the swap: round 1 is where the learner tries it. A breakdown, when the chunk has one, is a fourth line in plain text: 开车 = 开 (drive) + 车 (car).
+- **A corrected sentence** takes two lines: the Hanzi, then the pinyin. The learner has the meaning in the prompt just above, so it isn't repeated. Add the meaning as a third line only when the prompt wasn't in the learner's language (a meaning or reply exercise, a rewrite).
 - **A word inside a sentence** is written inline: **超市** (*chāoshì*, supermarket). A word known since earlier parts needs only the bold Hanzi, unless it is the point of the correction.
 - **Reading texts** stay as plain Hanzi, with no pinyin.
 
@@ -41,9 +42,9 @@ Plain Markdown. Blockquotes are reserved for showing back what the learner wrote
 
 - **Correct and natural.** Confirm briefly and go to the next prompt. For a right answer in pinyin, show the sentence in Hanzi on one line. Accept any natural version, including a standard variant such as 没有关系 for 没关系. If the accepted answer leaves out a new word of the part, or uses another expression than the chunk you were after, name the word or chunk in one line and bring it back as "After a correction" in `SKILL.md` says.
 - **Right meaning, unnatural phrasing.** Say the meaning is right, show a more natural version with its pinyin, and explain the change briefly.
-- **No attempt** ("I don't know"). Give the answer on three lines with one line of help, with no blockquote, and treat it as a correction.
+- **No attempt** ("I don't know"). Give the answer as a corrected sentence with one line of help, with no blockquote, and treat it as a correction.
 - **A question from the learner.** Answer it in a sentence or two, with an example from met words, then go on with the exercise.
-- **Incorrect.** In this order: a short opener and "You wrote:", then the learner's whole answer in a blockquote. One line per fix, pointing only at what went wrong: the word or chunk to use in bold, its pinyin in italics, a short reason; for word order, the stretch in the right order. Then the full corrected sentence once, on three lines. Then the next prompt. No breakdown of the parts the learner got right.
+- **Incorrect.** In this order: a short opener and "You wrote:", then the learner's whole answer in a blockquote. One line per fix, pointing only at what went wrong: the word or chunk to use in bold, its pinyin in italics, a short reason; for word order, the stretch in the right order. Then the full corrected sentence once, as above. Then the next prompt. No breakdown of the parts the learner got right.
 
 ## Listening or reading
 
