@@ -32,10 +32,10 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
   <p>Choose your level and pace below. Nothing here is final: type "setup" to come back to this screen.</p>
   <h3>Before you start</h3>
   <details><summary>What does a lesson look like?</summary>
-    <p>A review of last time, new words inside ready-to-use phrases, rounds of exercises with feedback right away, and a listening or reading step to close. The very first lessons are short, ten or fifteen minutes, and warm you up: what a phrase means, how you reply, how you say it. After that you translate from your language into Mandarin, and a lesson takes from half an hour to an hour.</p>
+    <p>A review of last time, new words inside ready-to-use phrases, and three rounds of exercises with feedback right away. The very first lessons are short, ten or fifteen minutes, and warm you up: what a phrase means, how you reply, how you say it. After that you translate into Mandarin, then answer questions about yourself, then handle a situation and a short conversation, and a lesson takes from half an hour to an hour.</p>
   </details>
   <details><summary>Do I need audio?</summary>
-    <p>No. With audio, you hear a short dictation and a short story in a natural voice, through your own ElevenLabs account, which has a free plan. Without audio, you read a text instead and there's nothing to set up.</p>
+    <p>No. With audio, you hear a short dictation and a short story in a natural voice, through your own ElevenLabs account, which has a free plan. Without audio, the lesson ends after the exercises and there's nothing to set up.</p>
   </details>
   <details><summary>How do I type Chinese?</summary>
     <p>You answer in Mandarin from the first lesson. You can start in pinyin and, when you want, turn on the Chinese keyboard (Pinyin, Simplified): you type the sound and pick the character.</p>
@@ -48,23 +48,23 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
     <button>Light<small>about 3</small></button><button data-on>Recommended<small>about 5</small></button><button>Intense<small>about 7</small></button>
   </fieldset>
   <fieldset><legend>Audio</legend>
-    <button data-on data-value="off, reading instead">Off</button><button data-value="on, with ElevenLabs">On<small>ElevenLabs</small></button>
+    <button data-on data-value="off">Off</button><button data-value="on, with ElevenLabs">On<small>ElevenLabs</small></button>
   </fieldset>
   <button data-start>See my lessons</button>
   <p>Or just type your choices, such as: HSK 1, recommended, no audio.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.1/skills/mandarinmaxxing/web/setup.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.9.0/skills/mandarinmaxxing/web/setup.js"></script>
 ```
 
 - `data-on` marks the choice that starts selected: HSK 1, recommended, audio off. If the learner already named a level, a pace or audio, move `data-on` to what they said.
 - Name the learner's own language where the card says "your language".
-- The button sends the three choices as a message, such as `Level: HSK 1. Pace: Recommended (about 5). Audio: off, reading instead.` A learner can also just type them: take either, and go on once level, pace and audio are clear, with recommended and no audio for whatever they leave open.
+- The button sends the three choices as a message, such as `Level: HSK 1. Pace: Recommended (about 5). Audio: off.` A learner can also just type them: take either, and go on once level, pace and audio are clear, with recommended and no audio for whatever they leave open.
 - Save light, recommended and intense as a **Pace** of 3, 5 and 7. If the learner names another number, take the nearest of the three and say so.
 - HSK 5 and 6 aren't mapped yet. If the learner asks for one, say so and offer HSK 4.
 
 **Where the chat can't show HTML**, send the same content as plain text, in this order: the title, the two opening paragraphs, then three numbered questions (level, pace, audio) each with its options on the line below, and one line on the keyboard.
 
-**Audio.** If the learner wants audio, they connect a text-to-speech provider to the chat themselves, usually ElevenLabs through its connector. If it isn't connected yet, tell them how, use reading meanwhile, and switch once it appears. Record the choice with `python3 course.py audio <course.md> <provider and voice>`.
+**Audio.** If the learner wants audio, they connect a text-to-speech provider to the chat themselves, usually ElevenLabs through its connector. If it isn't connected yet, tell them how, teach without the listening step meanwhile, and switch once it appears. Record the choice with `python3 course.py audio <course.md> <provider and voice>`.
 
 ## Show the level and agree on the route
 
@@ -78,7 +78,7 @@ Write both lists as bullets, one lesson per line: the map's two-digit number in 
 
 Then:
 
-1. Run `python3 course.py new <course.md> <level> <pace> <language>`. It writes the course file. Translate in it what the command asks (the labels, the round names, the lesson names), set the audio with `course.py audio` if the learner chose it, and save the file where the course is kept.
+1. Run `python3 course.py new <course.md> <level> <pace> <language>`. It writes the course file. Translate in it what the command asks (the labels and the lesson names), set the audio with `course.py audio` if the learner chose it, and save the file where the course is kept.
 2. Add one sentence on what they can ask for at any time: review a lesson, change the pace, an extra reading with only the words they know, or flashcards of a part's words.
 3. Ask where they want to start and whether to move any lesson earlier or later. A learner starting from zero starts at Lesson 1. A learner who has studied before reads the list and picks the lesson to start from: "start at 19" puts Lesson 19 first, and it is still called Lesson 19. For that, and for lessons they already know, follow "Another lesson" and "Skip lessons the learner already knows" in `requests.md`.
 
@@ -105,12 +105,12 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
     <button>Light<small>about 3</small></button><button data-on>Recommended<small>about 5</small></button><button>Intense<small>about 7</small></button>
   </fieldset>
   <fieldset><legend>Audio</legend>
-    <button data-on data-value="off, reading instead">Off</button><button data-value="on, with ElevenLabs">On<small>ElevenLabs</small></button>
+    <button data-on data-value="off">Off</button><button data-value="on, with ElevenLabs">On<small>ElevenLabs</small></button>
   </fieldset>
   <button data-start data-lead="Change my course." data-same="Nothing changed yet.">Save changes</button>
   <p>Or just type what you want, such as: continue, or change my pace to light.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.1/skills/mandarinmaxxing/web/setup.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.9.0/skills/mandarinmaxxing/web/setup.js"></script>
 ```
 
 - `data-progress` is the parts done and the parts in the level, as two numbers: the first line that `python3 course.py progress <course.md>` prints. Lessons marked `(known)` are out of both: when there are any, say how many in the progress line ("3 lessons you already knew are left out"). The card's script writes the percentage; don't write one yourself.

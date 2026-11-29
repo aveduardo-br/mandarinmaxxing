@@ -1,5 +1,19 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.9.0**
+
+The exercises change so that you decide more of what you say as a part goes on. The design was compared with research on how languages are taught before it was written.
+
+- **Round 1 is translation with longer sentences.** They start at a middling length and grow, joining the new words to the ones you already know.
+- **Round 2 is yours.** The tutor asks you questions about yourself in Mandarin, and gives you situations with a goal instead of a sentence to translate.
+- **Round 3 puts it together.** Situations with two or three things to tell, and a short conversation where the tutor plays the other person and answers what you wrote.
+- **The tutor's own lines come without translation**, in Hanzi and pinyin, built only from words you have met. Ask for the meaning whenever you want it.
+- **No multiple choice, anywhere.** You always write the Mandarin yourself. Help is a bit of context, a one-line explanation, or the start of the sentence.
+- **The reading step is gone.** With audio, a part still closes with the dictation and the story. Without audio, it ends after the exercises. You can still ask for an extra reading at any time.
+- **New structures are shown two ways** in the useful phrases: the statement and its negative, or the question and its answer.
+
+Your `course.md` keeps working as it is.
+
 **What's new in 0.8.1**
 
 Two small changes found in real lessons:

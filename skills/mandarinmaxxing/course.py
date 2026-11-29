@@ -134,7 +134,7 @@ def read_labels(text, notes):
 
 
 def read_course(path):
-    c = {'format': 1, 'level': 1, 'pace': 5, 'language': '', 'labels': {}, 'rounds': '', 'audio': 'none',
+    c = {'format': 1, 'level': 1, 'pace': 5, 'language': '', 'labels': {}, 'audio': 'none',
          'next': None, 'route': '', 'reinforce': [], 'lessons': {}, 'order': [], 'done': [], 'extra': [],
          'old_known': False, 'notes': []}
     section = None
@@ -164,7 +164,7 @@ def read_course(path):
             elif key == 'labels':
                 c['labels'] = read_labels(value, c['notes'])
             elif key == 'rounds':
-                c['rounds'] = value
+                pass  # files written before 0.9 named the three rounds; the rounds have numbers now
             elif key == 'audio':
                 c['audio'] = value or 'none'
             elif key == 'route':
@@ -371,15 +371,12 @@ class Course:
         added = [k for k in LABELS if not c['labels'].get(k)]
         if added and c['labels']:
             c['notes'].append('Labels had no word for: ' + ', '.join(added) + '. They are in English now: translate them in the file.')
-        if not c['rounds'] and c['labels']:
-            c['notes'].append('The file had no Rounds line. It is in English now: translate the three names in the file.')
         lines = ['# mandarinmaxxing course',
                  f'- Format: {FORMAT}',
                  f'- Syllabus: HSK 3.0 (2025-11), level {self.level}',
                  f"- Pace: about {c['pace']} words per part",
                  f"- Language: {c['language'] or 'English'}",
                  '- Labels: ' + ', '.join(f'{k}={labels[k]}' for k in LABELS),
-                 f"- Rounds: {c['rounds'] or 'Chunks, Full actions, Sequences'}",
                  f"- Audio: {c['audio']}",
                  f'- Route: {route_text(self.route)}',
                  f'- Next: {next_line}',
@@ -457,10 +454,10 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     if early:
         print('ROUNDS AND LAST STEP: as first-parts.md says')
     else:
-        per = min(5, n)
-        more = '' if per == 5 else ' (up to 5 when the words have that many different contexts)'
-        print(f'ROUNDS: three rounds of {per} prompt{"s" if per != 1 else ""}{more}; every new word in at least three prompts')
-        print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without, one reading')
+        per, last = min(5, n), min(3, n)
+        more = '' if per == 5 else ' (up to 5 in rounds 1 and 2 when the words have that many different contexts)'
+        print(f'ROUNDS: round 1, {per} translation{"s" if per != 1 else ""}; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} situation{"s" if last != 1 else ""}, one of them a conversation{more}; every new word in at least three round lines of the plan')
+        print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without audio, the part ends after round 3')
     if practice:
         print('AT THE CLOSE: nothing to save')
     else:
@@ -503,10 +500,6 @@ def check(course_path):
             problems.append(f'Labels has no word for "{key}".')
         elif not english and c['labels'][key] == ENGLISH[key] and key != 'audio':
             problems.append(f'The label for "{key}" is still in English ({ENGLISH[key]}): translate it into {c["language"]}.')
-    if not c['rounds']:
-        problems.append('No Rounds line.')
-    elif not english and c['rounds'].strip() == 'Chunks, Full actions, Sequences':
-        problems.append(f'The Rounds line is still in English: translate the three names into {c["language"]}.')
     for n in course.by_num:
         if n not in c['lessons']:
             problems.append(f'The Lessons list has no line for lesson {n}.')
@@ -550,13 +543,13 @@ def new(path, level, pace, language):
     lines = ['# mandarinmaxxing course', f'- Format: {FORMAT}', f'- Syllabus: HSK 3.0 (2025-11), level {level}',
              f'- Pace: about {pace} words per part', f'- Language: {language}',
              '- Labels: ' + ', '.join(f'{k}={ENGLISH[k]}' for k in LABELS),
-             '- Rounds: Chunks, Full actions, Sequences', '- Audio: none',
+             '- Audio: none',
              f"- Route: {route_text([l['num'] for l in lessons])}", f'- Next: Lesson 01, part 1 of {first}',
              '- To reinforce: none', '', '## Lessons']
     lines += [f"{l['num']} {l['name']}" for l in lessons] + ['', '## Done']
     open(path, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print(f'SAVED to {path}: a new HSK {level} course at pace {pace}.')
-    print(f'Now translate into {language}, in the file: the word after each `=` on the Labels line, the three names on the Rounds line, and every lesson name. Keep the numbers and everything else as they are. Then save the file where the course is kept.')
+    print(f'Now translate into {language}, in the file: the word after each `=` on the Labels line and every lesson name. Keep the numbers and everything else as they are. Then save the file where the course is kept.')
 
 
 def items(text):

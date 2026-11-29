@@ -12,10 +12,10 @@ I built this skill for myself. The textbook order felt slow to me, with words th
 
 Each lesson is one situation, such as **Shopping and paying**. You study it in parts, a few new words at a time. The very first parts take ten or fifteen minutes, because you know almost no words yet. After that a part takes from half an hour to about an hour: the practice follows the number of new words. If you have less time, ask for a shorter session.
 
-1. **Review.** One sentence to translate for each word of your last part. Older words come back inside these sentences, so you don't forget them, and so does anything you got wrong last time.
+1. **Review.** One sentence to translate for each word of your last part, and anything you got wrong last time. Older words turn up again inside the exercises now and then. That keeps them in view; to memorize them, use flashcards alongside.
 2. **New words.** A table with Hanzi, pinyin, and the meaning in your language, plus a few ready-to-use phrases.
-3. **Three rounds of exercises.** Up to five sentences each, from your language into Mandarin. The first round practices the phrases, the second asks for complete sentences, and the third for short sequences, like telling your day or writing a message. If something is off, you see what to change and the corrected sentence.
-4. **Listening.** With audio turned on, a short dictation and a short story in a natural voice. Without audio, you read a short text and rewrite it with a few changes.
+3. **Three rounds of exercises**, all answered in Mandarin. First you translate sentences that grow longer. Then you decide what to say: the tutor asks you questions about yourself, in Mandarin, and gives you situations with a goal, such as helping a friend pick a restaurant. Last, you put it together in situations with more to tell and a short conversation where the tutor plays the other person. There is no multiple choice anywhere: you always write the Mandarin yourself. If something is off, you see what to change and the corrected sentence.
+4. **Listening**, if you turn audio on: a short dictation and a short story in a natural voice. Without audio, the part ends after the exercises.
 5. **Wrap-up.** When you finish a lesson, you can play out its situation in a short role-play.
 
 Your progress is saved, so you can open a new chat on any device and say "next lesson".
@@ -60,7 +60,7 @@ The skill writes in the language you write in. Ask if you want another one.
 
 ## Audio (optional)
 
-Every part closes with listening practice. With audio, you hear a short dictation and write it down, then a short story in a natural voice and answer questions about it.
+With audio, every part closes with listening practice: you hear a short dictation and write it down, then a short story in a natural voice and answer questions about it.
 
 Most people use ElevenLabs, which has a free account:
 
@@ -70,7 +70,7 @@ Most people use ElevenLabs, which has a free account:
 
 Each part generates up to two short clips in one voice. The skill uses a native Mandarin voice called Yun by default, the same one you hear when you click a word in the table, and you can ask for another. You can also bring a different voice provider.
 
-Without audio there is nothing to set up. You read the text instead.
+Without audio there is nothing to set up, and the part ends after the exercises.
 
 ## What it covers
 

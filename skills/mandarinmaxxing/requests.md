@@ -42,11 +42,11 @@ When the learner says they have been away for weeks, offer a review of the last 
 
 ## Wrap-up role-play
 
-Offered once, in the close of the last part of a lesson with two or more parts. When the learner accepts, now or in a later chat, set the scene in one line in their language, then play the other person in the lesson's situation: write in Mandarin with the meaning under each line, and let the learner reply in Mandarin, for four to six turns that call on blocks from every part of the lesson. Accept any natural reply, not only the one you expected, and correct the rest as a written translation. Close it in one line and offer the next part. If the learner moves on instead, don't bring it up again.
+Offered once, in the close of the last part of a lesson with two or more parts. When the learner accepts, now or in a later chat, set the scene in one line in their language, then play the other person in the lesson's situation: write each line in Hanzi and pinyin, with the meaning under it only when the learner asks, and let the learner reply in Mandarin, for four to six turns that call on blocks from every part of the lesson. Accept any natural reply, not only the one you expected, and correct the rest as a written translation. Close it in one line and offer the next part. If the learner moves on instead, don't bring it up again.
 
 ## Extra reading
 
-A short text in the reading format of `lesson-format.md`, written only with met words, with a rewrite task.
+Only when the learner asks: lessons have no reading step. One message: a bold title with the label for reading; three to six short sentences in plain Hanzi, with no pinyin or translation, written only with met words, one person telling in the first person what they did or plan; then two or three questions about it in Mandarin, for the learner to answer in Mandarin. Correct the answers as free answers.
 
 ## Flashcards
 

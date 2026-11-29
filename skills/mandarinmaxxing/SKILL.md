@@ -1,6 +1,6 @@
 ---
 name: mandarinmaxxing
-description: Teach HSK 3.0 Mandarin vocabulary reorganized around everyday situations, with jump-start lessons, reusable chunks, written translation, built-in review, and guided listening. Use when the learner wants to start or resume a mandarinmaxxing course, asks for the next lesson, or asks to review a lesson.
+description: Teach HSK 3.0 Mandarin vocabulary reorganized around everyday situations, with jump-start lessons, reusable chunks, written practice that goes from translation to short conversations, built-in review, and optional listening. Use when the learner wants to start or resume a mandarinmaxxing course, asks for the next lesson, or asks to review a lesson.
 license: mandarinmaxxing License, version 1. Free to study with; not for reuse in other products. Complete terms in LICENSE.
 ---
 
@@ -48,7 +48,6 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 - Pace: about 5 words per part
 - Language: Português
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
-- Rounds: Chunks, Ações completas, Sequências
 - Audio: none
 - Route: 01, 02, 04–22
 - Next: Lesson 02, part 1 of 2
@@ -68,7 +67,7 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 What you use from it:
 
 - **Language** is the language of everything outside the Mandarin: instructions, meanings, prompts, feedback. Keep it until the learner asks to switch.
-- **Labels** fixes the learner-language words for lesson, part, review, round, dictation, audio (the narration clip), reading, useful phrases (the chunk list), and jump start. **Rounds** fixes the names of the three rounds. Use exactly these in every chat, never a synonym.
+- **Labels** fixes the learner-language words for lesson, part, review, round, dictation, audio (the narration clip), reading (the extra reading a learner can ask for), useful phrases (the chunk list), and jump start. Use exactly these in every chat, never a synonym.
 - **Audio** is `none`, or the provider and the one voice of the course, such as `ElevenLabs, voice Yun`.
 - **Lessons** holds each lesson's map number and its name in the learner's language. Use these names in every chat. A lesson that ends in `(known)` is one the learner skipped because they already know it: it is off the route and its words count as met.
 
@@ -76,7 +75,7 @@ What the script keeps: **Pace** (3, 5 or 7), **Route** (the order of lessons the
 
 **Closing a part.** `course.py close` takes two optional lists, each in quotes with commas between items:
 
-- `--missed`: what the learner got wrong in this part and didn't get right later in it. For a slip of word order or grammar, give the short chunk as it should be said. A synonym they keep avoiding goes here too.
+- `--missed`: what the learner got wrong in this part, or got only with help, and didn't get right unaided later in it. For a slip of word order or grammar, give the short chunk as it should be said. A synonym they keep avoiding goes here too.
 - `--recovered`: the items of **To reinforce** they got right unaided in this part's review.
 
 Close in the same way when the learner skips the rest of a part or asks to mark it done. If they stop before the end, first say in one line what is left out and that the part will count as done, then close; a dictation they didn't answer adds nothing to `--missed`. Then put the file back where the course is kept, quietly: don't attach or present it, and mention saving only when it fails. The first time in a course, read the kept document again to confirm the new line is there. If saving fails, say so once, finish the lesson, and never claim the progress was saved. If another chat may have taken the course further, read the kept file again before closing and work from that one. Replace a course only when the learner asks to reset it.
@@ -91,7 +90,7 @@ A **lesson** is one situation of the map, and its map number is its number for g
 
 Give one exercise at a time and wait for the answer. Give brief feedback and the next exercise in the same message. Keep messages on the exercise: no remarks on how the lesson is divided or on technical matters that don't affect it. If the learner has less time, shorten round 3 and the listening step, never the review.
 
-**Met words.** The learner has met every word of the levels below the course level, the words in the **Done** log, and the words of the lessons marked `(known)`. This part's table counts from the vocabulary step on: the review comes before it and never uses its words. Every piece of Mandarin you show or expect uses only met words: answers, chunks, hints, examples, readings, audio scripts.
+**Met words.** The learner has met every word of the levels below the course level, the words in the **Done** log, and the words of the lessons marked `(known)`. This part's table counts from the vocabulary step on: the review comes before it and never uses its words. Every piece of Mandarin you show or expect uses only met words: answers, chunks, hints, examples, your own lines in a question or a conversation, audio scripts.
 
 **One or two extra words.** When a natural chunk needs a word the learner hasn't met, such as a measure word, you may add it: two at most in a part, listed under the table with pinyin and meaning, and used only in that chunk's prompts. Put them on a `SUPPORT` line of the plan.
 
@@ -99,42 +98,46 @@ Give one exercise at a time and wait for the answer. Give brief feedback and the
 
 ### Plan the part before you teach it
 
-Before the first message of a part, draft the whole part privately, never in the conversation, in the `plan.txt` the brief started. A part planned whole keeps what a part written one prompt at a time loses: a review at the level of the course, every new word practised enough, no repeated frame.
+Before the first message of a part, draft the whole part privately, never in the conversation, in the `plan.txt` the brief started. A part planned whole keeps what a part written one exercise at a time loses: a review at the level of the course, every new word practised enough, no repeated frame.
 
-1. **Write the Mandarin first**, one sentence or text per line under `PLAN`, labelled `review:`, `round1:`, `round2:`, `round3:`, `chunk:` or `listening:`. Every answer of the review and the rounds, the chunks, and the reading or the audio scripts, as a mainland speaker would say them.
-2. **Run `python3 check_plan.py plan.txt`.** It fails on characters no met word covers, new words in fewer than three round lines, a round with no line, and a repeated sentence. Rewrite what it reports and run it again, twice at most; what still stands after that is your call. What it prints under CHECK is advice: a stretch that is also a word the learner hasn't met (要是 from 要 and 是), a met word with another reading taught later, a new word never used on its own. It can't tell which sense of a word a sentence uses, nor whether the sentence is natural: that stays with you.
-3. **Then write each prompt** in the learner's language, as a translation of its answer, on a line under the answer that starts with `prompt:`. Teach from that file.
+1. **Write the Mandarin first**, one sentence or text per line under `PLAN`, labelled `review:`, `chunk:`, `round1:`, `round2:`, `round3:` or `listening:`, as a mainland speaker would say it: the answers of the review and round 1, the chunks, the audio scripts. For rounds 2 and 3, your own lines and one reference answer per exercise: it lets the script check the words, and is not the answer you wait for.
+2. **Run `python3 check_plan.py plan.txt`.** It fails on characters no met word covers, new words in fewer than three round lines (in a part of eight words or more this is advice), a round with no line, and a repeated sentence. Rewrite what it reports and run it again, twice at most; what still stands after that is your call. What it prints under CHECK is advice: a stretch that is also a word the learner hasn't met (要是 from 要 and 是), a met word with another reading taught later, a new word never used on its own. It can't tell which sense of a word a sentence uses, nor whether the sentence is natural: that stays with you.
+3. **Then write what the learner reads** in their language, on a line that starts with `prompt:` under the Mandarin it goes with: each translation prompt, as a translation of its answer, and each situation. Teach from that file.
 
-The plan is a draft. When an answer needs a correction, rework a prompt still to come.
+The plan is a draft. When an answer needs a correction, rework an exercise still to come.
 
-### The five steps
+### The steps
 
 1. **Review**, as the brief lists it. Write the prompts at the level of the course, not of the words reviewed: full sentences built from everything met before this part, even for a simple word (late in HSK 1, 谢谢 comes back as "Thank you, doctor, I'll come back to the hospital tomorrow", not as "Thanks! — You're welcome!"). Fix the total in the first counter and keep it.
-2. **Vocabulary.** The table, any extra words, a reminder line for the words of `(known)` lessons this part uses (pinyin and meaning: the course never showed them), then two to four useful chunks, no more than round 1 has prompts. A chunk is a phrase the learner can reuse, longer than a single table word wherever the met words allow, and every chunk listed is practised in round 1. Give a chunk a breakdown line only when its parts are words of this part's table or words met before, as in 开车 = 开 (drive) + 车 (car). End the message with the first prompt of round 1.
-3. **Three rounds**, each prompt to translate into Mandarin, as many as the brief says. A part of two or three words can have more prompts a round, up to five, when its words have that many really different contexts. A word that is natural on its own is used on its own at least once, not only inside a longer word (站 in 坐两站, not only in 地铁站).
-   - **Round 1 · Chunks.** Each prompt uses one of the part's chunks with a slot changed (the person, the place, the time, what follows the verb), never the chunk as listed. Spread the prompts across the chunks. These sentences can be short.
-   - **Round 2 · Full actions.** One complete sentence: who does what, with a time or a place when the learner has the words for one, joining a new chunk to words met earlier.
-   - **Round 3 · Sequences.** Two or three connected sentences: an account of a day, a plan, a message to someone, as long as the met words allow.
+2. **Vocabulary.** The table, any extra words, a reminder line for the words of `(known)` lessons this part uses (pinyin and meaning: the course never showed them), then two to four useful chunks. A chunk is a phrase the learner can reuse, longer than a single table word wherever the met words allow. A new word that is a structure (a particle, a complement, a pattern such as 过, 完 or 比) is shown in two forms across the chunks: statement and negative, or question and answer. Give a chunk a breakdown line only when its parts are words of this part's table or words met before, as in 开车 = 开 (drive) + 车 (car). End the message with the first prompt of round 1.
+3. **Three rounds**, as long as the brief says. The learner goes from saying what you ask to deciding what to say. A word that is natural on its own is used on its own at least once (站 in 坐两站, not only in 地铁站).
+   - **Round 1 · Translation.** Each prompt joins a new word or chunk to words met earlier, in a form the chunks didn't show: the negative, the question, another person or time. The first prompt for a new structure is one sentence of middling length; the last ones are a long sentence or two connected ones.
+   - **Round 2 · The learner decides what to say.** Two kinds, mixed. *A question about the learner,* asked in Mandarin, with an instruction to answer and add one thing (when, how often, why). Ask what anyone can answer; if it may not apply (their job), say they can make it up. When the answer opens something, follow up once. *A situation with a goal,* in the learner's language: who they are talking to and what they want done ("Your friend wants to pick a restaurant for Saturday. Tell him about one you know"), never the sentence or the structure to use.
+   - **Round 3 · Putting it together.** Situations that take two or three linked pieces of information, and one short conversation: you play the other person, open in Mandarin, and answer what the learner actually wrote, for two or three turns. Plan your second line for the two likeliest replies. A line made up on the spot is short and built from words you are sure are met.
 
-   After a full round 3, offer one more round like it or the listening step, and wait.
-4. **Listening or reading**, as `audio.md` or `lesson-format.md` describes. Across this step, use every new word that fits.
+   Build rounds 2 and 3 so the task needs this part's words, and mix in structures of earlier parts. Two forms close in meaning (过 and 了) go in separate exercises, never side by side. Your own lines there go in Hanzi and pinyin with no translation: the learner reads them to answer. Translate one when they ask.
+
+   **Never a choice between answers:** no multiple choice, no A or B, no list to pick from, in any step, not even as help. Help is context, a one-line explanation, or the start of the sentence; later in the part, ask for the same thing without it.
+
+   Give one more round only when the learner asks.
+4. **Listening**, only when **Audio** names a provider, as `audio.md` describes, with every new word that fits. With `none`, the part ends after round 3.
 5. **Close.** Run the close, put the file back, then send the closing message.
 
 **Older words.** The brief lists older words to bring back, two candidates from each of a few earlier parts. Use one from each line in the review or the rounds, the one that fits a sentence naturally; skip a line when neither fits. It is exposure for the learner, with nothing to track.
 
-### Every prompt
+### Every translation prompt
 
-A prompt is a whole sentence someone would actually say or write, in the learner's language, translated from the answer you planned. Check the pair before it goes into the plan, and again for any prompt you write during the part:
+In the review and in round 1, a prompt is a whole sentence someone would actually say or write, in the learner's language, translated from the answer you planned. Check the pair before it goes into the plan, and again for any prompt you write during the part:
 
 - **Same content.** The prompt says exactly what the answer says. Nothing in it that the answer leaves out (an "and", "but", "already", "of", a form of address): the learner will try to translate every word.
 - **Natural.** The answer is what a mainland speaker would say aloud: everyday verbs, time words before the verb, a subject that can really do the verb.
 - **Met words only.** If the natural sentence needs a word or pattern the learner hasn't met, change the prompt. Never teach a near-miss.
 - **Coherent.** In a prompt of several sentences, each one passes these checks, a connector follows from what came before, and no sentence contradicts another.
-- **A new frame.** In the review and in rounds 2 and 3, no two prompts are the same sentence with one piece swapped (the subject, the object, the time, the place, a name). Round 1 repeats a chunk's frame by design: when a chunk comes up twice, change a different slot each time.
+- **A new frame.** No two prompts are the same sentence with one piece swapped (the subject, the object, the time, the place, a name).
 - **A line, not a description.** Never a fragment, a scene description, a stage direction in parentheses, or reported speech ("He said: …").
 
-To call for a polite form such as 您, use the polite pronoun or put the form of address inside the line where 您 goes ("Thank you, sir!" → 谢谢您), never as a call at the start. Chunks and corrected sentences pass the same checks. Judge the learner's answer by whether it is natural Mandarin for that meaning, not by how close it is to yours.
+To call for a polite form such as 您, use the polite pronoun or put the form of address inside the line where 您 goes ("Thank you, sir!" → 谢谢您), never as a call at the start. Chunks, corrected sentences and your own lines in rounds 2 and 3 pass the checks for natural Mandarin and met words. Judge the learner's answer by whether it is natural Mandarin for that meaning or that task, not by how close it is to yours.
 
-**After a correction**, bring the item back once, in a later prompt of the part where it fits naturally: rework a prompt still to come, in a new frame, and never add a prompt or force the item into a sentence. If no prompt left fits it, leave it: at the close it goes in `--missed`, and the next part's review brings it back.
+**After a correction**, bring the item back once, in a later exercise of the part where it fits naturally: rework one still to come, in a new frame, and never add an exercise or force the item into a sentence. If none left fits it, leave it: at the close it goes in `--missed`, and the next part's review brings it back.
 
 **Pinyin answers.** Accept them and correct them the same way, always showing the Hanzi. The first time in a chat, remind the learner once about the Chinese keyboard.

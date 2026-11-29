@@ -69,6 +69,10 @@ COURSE = [
     ('check flags labels left in English in another language',
      course().replace('- Route', '- Language: Português\n- Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Dictation, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada\n- Route'), ['check'], 1, 'still in English (Dictation)'),
     ('check finds a Next that disagrees with Done', course('Lesson 01, part 1 of 2', L1P1), ['check'], 1, 'Done says `Lesson 01, part 2 of 2`'),
+    ('the brief gives the three rounds their sizes', course('Lesson 04, part 1 of 3', lessons='01 Say hello (known)\n02 Say what you want (known)\n03 Say who you are (known)\n', route='04–22'), ['part'], 0, 'round 1, 3 translations; round 2, 3 questions and situations; round 3, 3 situations'),
+    ('without audio the part ends after round 3', course('Lesson 04, part 1 of 3', lessons='01 Say hello (known)\n02 Say what you want (known)\n03 Say who you are (known)\n', route='04–22'), ['part'], 0, 'without audio, the part ends after round 3'),
+    ('the Rounds line of a file written before 0.9 is read and dropped',
+     course().replace('- Route', '- Rounds: Chunks, Ações completas, Sequências\n- Route'), ['migrate'], 0, 'SAVED'),
 ]
 
 PLAN = [
@@ -91,6 +95,10 @@ PLAN = [
     ('没 alone and a missing final 儿 are met', plan('round1: 我没吃面条\nround2: 面条儿，我没吃\nround3: 我吃面条儿。我没吃', 'LEVEL 1\nNEW 面条儿\nDONE\n1-02.1 | 我 吃\nPLAN\n'), 0, 'OK'),
     ('a prompt that starts with a keyword is not a command', plan('round1: 你好\nprompt: Level 3 is hard.\nround2: 因为\nround3: 你好。你好'), 1, 'NOT MET'),
     ('a met word this level teaches again later', plan('round1: 丢了，我还书\nround2: 丢了吗\nround3: 我丢了。你丢了', 'LEVEL 3\nNEW 丢\nDONE\nPLAN\n'), 0, 'another reading or sense'),
+    ('a part of eight words gets advice, not a failure, for a word in fewer than three lines',
+     plan('round1: 你好，谢谢，不客气\nround2: 对不起，没关系，您好\nround3: 好。再见', 'LEVEL 1\nNEW 你好 再见 谢谢 不客气 对不起 没关系 您 好\nDONE\nPLAN\n'), 0, 'advice: this part has eight new words or more'),
+    ('a part of seven words still fails on it',
+     plan('round1: 你好，谢谢，不客气\nround2: 对不起，没关系，您好\nround3: 再见', 'LEVEL 1\nNEW 你好 再见 谢谢 不客气 对不起 没关系 您\nDONE\nPLAN\n'), 1, 'NEW WORDS IN FEWER THAN THREE ROUND LINES:'),
 ]
 
 

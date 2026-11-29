@@ -23,15 +23,18 @@ its header; the tutor adds the lines under PLAN:
     listening: ...
 
 Every line under PLAN is one Mandarin sentence or text with its label (review, chunk,
-round1, round2, round3, listening or reading), or the prompt in the learner's language
-on a line that starts with `prompt:`. A line with no Hanzi needs no label and is skipped.
+round1, round2, round3, listening or reading), or what the learner reads in their language
+on a line that starts with `prompt:`. Under round1 the lines are the answers. Under round2
+and round3 they are the tutor's own lines and one reference answer for each exercise. A line with no Hanzi needs no label and is skipped.
 
 It fails, with exit code 1, on:
 - NOT MET: characters that no met word covers. Met: the levels below LEVEL, DONE, NEW,
   SUPPORT, and the lessons KNOWN lists; NAMES are allowed. A review line is checked
   without NEW and SUPPORT: the review comes before the table. A word said apart after
   its first character (洗了澡 for 洗澡, 打两次电话 for 打电话) is met.
-- new words in fewer than three round lines, alone or inside a longer word (not with EARLY)
+- new words in fewer than three round lines, alone or inside a longer word (not with EARLY,
+  and only as advice in a part of eight new words or more: fifteen exercises can't carry
+  that many words three times each and stay natural)
 - a round with no line (round 3 may be missing with EARLY), the same sentence twice in
   the review and rounds (not with EARLY), a line with Hanzi and no label or an unknown one, more than two
   SUPPORT words, a KNOWN line with no numbers
@@ -245,6 +248,7 @@ def main(path):
                 seen_text.add(key)
 
     under = [] if early else sorted((c, w) for w, c in counts.items() if c < 3)
+    large = len(new) >= 8  # too many words for three natural lines each: advice, not a failure
     never_alone = sorted(w for w in new if counts[w] and w not in alone)
     if problems:
         print('PLAN (fix these):')
@@ -255,7 +259,7 @@ def main(path):
         for chars, label, text in unmet:
             print(f'  {chars}  in {label}: {text}')
     if under:
-        print('NEW WORDS IN FEWER THAN THREE ROUND LINES:')
+        print('NEW WORDS IN FEWER THAN THREE ROUND LINES' + (' (advice: this part has eight new words or more; use each at least twice):' if large else ':'))
         for c, w in under:
             print(f'  {w}: {c}')
     if check or never_alone:
@@ -265,9 +269,9 @@ def main(path):
             print(f'  {w}: met words cover it, but it is also a word not met yet. Keep it only if you mean the parts. In: {texts[0]}{more}' if '(' not in w else f'  {w}. In: {texts[0]}{more}')
         for w in never_alone:
             print(f'  {w} never stands on its own in the rounds, only inside longer words: use it alone once if it is natural alone.')
-    failed = bool(problems or unmet or under)
+    failed = bool(problems or unmet or (under and not large))
     if not failed:
-        print(f'OK: {len(plan)} lines, every character met' + ('.' if early else ', every new word in three round lines or more.'))
+        print(f'OK: {len(plan)} lines, every character met' + ('.' if early or under else ', every new word in three round lines or more.'))
     return 1 if failed else 0
 
 
