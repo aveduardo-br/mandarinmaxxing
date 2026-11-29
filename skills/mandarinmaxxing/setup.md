@@ -53,7 +53,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
   <button data-start>See my lessons</button>
   <p>Or just type your choices, such as: HSK 1, recommended, no audio.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.0/skills/mandarinmaxxing/web/setup.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.1/skills/mandarinmaxxing/web/setup.js"></script>
 ```
 
 - `data-on` marks the choice that starts selected: HSK 1, recommended, audio off. If the learner already named a level, a pace or audio, move `data-on` to what they said.
@@ -110,7 +110,7 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
   <button data-start data-lead="Change my course." data-same="Nothing changed yet.">Save changes</button>
   <p>Or just type what you want, such as: continue, or change my pace to light.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.0/skills/mandarinmaxxing/web/setup.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.8.1/skills/mandarinmaxxing/web/setup.js"></script>
 ```
 
 - `data-progress` is the parts done and the parts in the level, as two numbers: the first line that `python3 course.py progress <course.md>` prints. Lessons marked `(known)` are out of both: when there are any, say how many in the progress line ("3 lessons you already knew are left out"). The card's script writes the percentage; don't write one yourself.

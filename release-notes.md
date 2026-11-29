@@ -1,5 +1,12 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.8.1**
+
+Two small changes found in real lessons:
+
+- **Lighter corrections.** A corrected sentence shows the Hanzi and the pinyin, without repeating the meaning you just read in the exercise. The meaning stays when the exercise wasn't in your language.
+- **Stopping halfway is clear.** If you end a part before the last step, the tutor first says what is left out and that the part will count as done, then saves it.
+
 **What's new in 0.8.0**
 
 This version comes from a full review of the skill: every file read, the maps and recordings checked by script, and simulated lessons run before and after the changes.
