@@ -4,10 +4,8 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
-- **`main` e a release publicada: 0.8.1** (29/11/2026).
-- **Branch `v0.9-exercises`: a 0.9.0, sem publicar.** Muda os exercícios (seção "Uma parte" abaixo), tira a leitura da aula e traz três ajustes pequenos da análise da 0.8.1. O `plugin.json` e os endereços dos scripts nos modelos já dizem 0.9.0; a tag só existe depois da publicação, então para testar use `sh tools/build.sh test`, que aponta para o commit.
-- **Falta para publicar a 0.9.0:** o Eduardo fazer uma parte de verdade com o ZIP de teste. Publicar é decisão dele.
-- **Site:** repositório `aveduardo-br/mandarinmaxxing-site`, no ar em mandarinmaxxing.vercel.app. Ainda descreve a 0.8.0: a seção 04, os cards da aula e o FAQ falam em leitura e em três baterias de tradução. Atualizar junto com a publicação da 0.9.0.
+- **`main` e a release publicada: 0.9.0** (30/11/2026). Muda os exercícios (seção "Uma parte" abaixo) e tira a leitura da aula. O Eduardo mandou publicar depois das rodadas 10 a 12 de simulação, antes de fazer uma parte de verdade: o teste dele no app é a primeira coisa a fazer. A branch `v0.9-exercises` foi juntada na `main`.
+- **Site:** repositório `aveduardo-br/mandarinmaxxing-site`, no ar em mandarinmaxxing.vercel.app. Ainda descreve a 0.8.0: a seção 04, os cards da aula e o FAQ falam em leitura e em três baterias de tradução. Falta atualizar para a 0.9.0.
 - **Gravações das palavras:** repositório `aveduardo-br/mandarinmaxxing-audio` (seção "Som das palavras na tabela").
 
 ## Como trabalhar com o Eduardo
@@ -117,7 +115,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 ## O que falta
 
-**1. O Eduardo testar a 0.9 numa parte de verdade.** O que só o app mostra:
+**1. O Eduardo testar a 0.9.0 publicada numa parte de verdade.** O que só o app mostra:
 - Quanto o planejamento maior (falas do tutor e referências) atrasa a primeira mensagem.
 - Se a correção das respostas livres fica boa: aceitar o que está certo e é diferente, pedir a palavra que faltou sem ficar chato.
 - Se a fala do tutor sem tradução funciona para quem ainda lê pouco hanzi.

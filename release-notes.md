@@ -6,11 +6,12 @@ The exercises change so that you decide more of what you say as a part goes on. 
 
 - **Round 1 is translation with longer sentences.** They start at a middling length and grow, joining the new words to the ones you already know.
 - **Round 2 is yours.** The tutor asks you questions about yourself in Mandarin, and gives you situations with a goal instead of a sentence to translate.
-- **Round 3 puts it together.** Situations with two or three things to tell, and a short conversation where the tutor plays the other person and answers what you wrote.
+- **Round 3 puts it together.** Situations with two or three things to tell, and one or two short conversations where the tutor plays the other person and answers what you wrote. Without audio, a longer conversation closes the part.
 - **The tutor's own lines come without translation**, in Hanzi and pinyin, built only from words you have met. Ask for the meaning whenever you want it.
 - **No multiple choice, anywhere.** You always write the Mandarin yourself. Help is a bit of context, a one-line explanation, or the start of the sentence.
 - **The reading step is gone.** With audio, a part still closes with the dictation and the story. Without audio, it ends after the exercises. You can still ask for an extra reading at any time.
 - **New structures are shown two ways** in the useful phrases: the statement and its negative, or the question and its answer.
+- **You write every new word at least once**, and no exercise repeats another: when the words of a part don't make more different exercises, the part is shorter. A part aims at about an hour and often ends sooner.
 
 Your `course.md` keeps working as it is.
 
