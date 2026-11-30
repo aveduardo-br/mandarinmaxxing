@@ -4,12 +4,12 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
-- **`main` e a release publicada: 0.9.1** (30/11/2026). Um ajuste vindo da primeira aula de verdade do Eduardo na 0.9.0: palavra em mandarim citada numa nota embaixo da tabela ou numa correção vem com o significado entre parênteses, também quando é palavra antiga. As falas do tutor nas baterias 2 e 3 continuam sem tradução.
-- **Branch `v0.9.2`, pronta, esperando o Eduardo mandar publicar** (30/11/2026). Saiu da avaliação dos mapas do HSK 1 a 4 (doc: https://claude.ai/artifact/U6xZMAZTfQLwLmEapuwuYA). O que muda:
+- **`main` e a release publicada: 0.9.2** (30/11/2026). Saiu da avaliação dos mapas do HSK 1 a 4 (doc: https://claude.ai/artifact/U6xZMAZTfQLwLmEapuwuYA). O que muda:
   - O resumo da parte traz o pinyin oficial de cada palavra nova, e avisa quando o hanzi tem outra leitura no curso (`干 gàn`, `着 zháo (here, not zhe)`). Palavra que a lista oficial traz duas vezes no mesmo nível (过, 得, 空, 重) leva uma linha `Reading:` na aula, no mapa; o `check_map.py` cobra essa linha.
   - HSK 3, largada: blocos das aulas 02 e 03 reordenados para 把 e 被, e 只要 e 只有, caírem em partes diferentes em todo ritmo. O total de partes não mudou. O `check_themes.py` avisa se voltarem a se juntar.
   - Quatro âncoras reescritas (HSK 1 aulas 07 e 11, HSK 2 aula 17, HSK 4 aula 13).
-  - Não passou por simulação de aula.
+  - Não passou por simulação de aula: o ZIP foi percorrido por script do HSK 1 ao 4 nos três ritmos, mas nenhum tutor deu aula com ela. O site ainda mostra v0.9.1 no rodapé.
+- **0.9.1** (30/11/2026). Um ajuste vindo da primeira aula de verdade do Eduardo na 0.9.0: palavra em mandarim citada numa nota embaixo da tabela ou numa correção vem com o significado entre parênteses, também quando é palavra antiga. As falas do tutor nas baterias 2 e 3 continuam sem tradução.
 - **Branch `map-review-fixes`, parada.** Tem o mesmo que a `v0.9.2` e mais uma mudança nas palavras antigas (cada palavra da parte com a sua distância, parte maior devolve mais palavras). Ficou de fora de propósito: é mecanismo novo sem evidência de aula real. Só retomar se os testes mostrarem que palavra antiga some.
 - **Depois da 0.9.2: congelar.** O Eduardo e os testadores fazem aulas de verdade e anotam o que incomodou; a versão seguinte só tira coisa. Sem decisão dele ainda: a largada longa do HSK 4 e os verbos centrais tardios do HSK 1 (itens 4 e 5 do doc).
 - **0.9.0** (30/11/2026). Muda os exercícios (seção "Uma parte" abaixo) e tira a leitura da aula. O Eduardo mandou publicar depois das rodadas 10 a 12 de simulação, antes de fazer uma parte de verdade: o teste dele no app é a primeira coisa a fazer. A branch `v0.9-exercises` foi juntada na `main`.
