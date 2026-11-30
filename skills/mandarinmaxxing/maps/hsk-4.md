@@ -1,6 +1,6 @@
 # HSK 4 map
 
-Source: HSK syllabus released 2025-11 (1000 words). Each situation is one lesson, numbered as below: 56 lessons. Parts at paces 3 / 5 / 7: 319 / 173 / 130. Lessons 01–05 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 生1. The list has 重 twice (zhòng, heavy, in lesson 25, and chóng, again, in lesson 27) and 空 twice (kòng, free time, in lesson 11, and kōng, empty, in lesson 31).
+Source: HSK syllabus released 2025-11 (1000 words). Each situation is one lesson, numbered as below: 56 lessons. Parts at paces 3 / 5 / 7: 319 / 173 / 130. Lessons 01–05 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 生1. The list has 重 twice (zhòng, heavy, in lesson 25, and chóng, again, in lesson 27) and 空 twice (kòng, free time, in lesson 11, and kōng, empty, in lesson 31). A `Reading` line under a lesson says which of the two it teaches.
 
 ## 01 | jump-start | Say how sure you are
 Split: 1-1-1-1-1-1 / 2-2-2 / 2-2-2
@@ -101,6 +101,7 @@ Split: 1-1-1-1-1-1-1-1 / 2-2-2-2 / 2-3-3
 
 ## 11 | situation | Friends and dates
 Split: 1-1-1-1-1-1-1 / 2-2-1-2 / 2-2-3
+Reading: 空 kòng
 - 友谊 尊重 理解
 - 约 答应 空 打招呼
 - 约会 浪漫 爱情
@@ -217,6 +218,7 @@ Split: 1-1-1-1-1-1 / 2-2-2 / 3-3
 
 ## 25 | situation | Comparing two things
 Split: 1-1-1-1-1 / 1-2-2 / 2-3
+Reading: 重 zhòng
 - 不如 区别 特点 真正
 - 相同 巧 普通
 - 粗 轻 少见
@@ -234,6 +236,7 @@ Split: 1-1-1-1-1-1 / 2-2-2 / 3-3
 
 ## 27 | situation | Following instructions
 Split: 1-1-1-1-1-1 / 2-2-2 / 3-3
+Reading: 重 chóng
 - 使用 说明书 仔细 留
 - 按 推 顺序
 - 压 装 详细
@@ -270,6 +273,7 @@ Split: 1-1-1-1-1-1-1-1 / 2-2-2-2 / 2-3-3
 
 ## 31 | situation | Driving and traffic
 Split: 1-1-1-1-1-1-1-1 / 2-2-2-2 / 2-3-3
+Reading: 空 kōng
 - 交通 堵车 赶
 - 停 车位 满
 - 停车 警察 喊

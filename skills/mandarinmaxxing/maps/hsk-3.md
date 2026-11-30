@@ -1,6 +1,6 @@
 # HSK 3 map
 
-Source: HSK syllabus released 2025-11 (500 words). Each situation is one lesson, numbered as below: 37 lessons. Parts at paces 3 / 5 / 7: 168 / 94 / 68. Lessons 01–04 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 才1. The list has 得 twice: the verb děi (have to) in lesson 03 and the verb dé (get) in lesson 35.
+Source: HSK syllabus released 2025-11 (500 words). Each situation is one lesson, numbered as below: 37 lessons. Parts at paces 3 / 5 / 7: 168 / 94 / 68. Lessons 01–04 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 才1. The list has 得 twice: the verb děi (have to) in lesson 03 and the verb dé (get) in lesson 35. A `Reading` line under a lesson says which of the two it teaches.
 
 ## 01 | jump-start | Give your opinion
 Split: 1-1-1-1-1 / 1-2-2 / 2-3
@@ -13,17 +13,18 @@ Split: 1-1-1-1-1 / 1-2-2 / 2-3
 ## 02 | jump-start | Tell what happened
 Split: 1-1-1-1 / 1-1-2 / 2-2
 - 先 然后 最后 把
-- 刚才 突然 发生 被
 - 以前 后来 终于
+- 刚才 突然 发生 被
 - 以后 一直 才1
 
 ## 03 | jump-start | Make a plan
 Split: 1-1-1-1-1-1 / 2-2-2 / 3-3
+Reading: 得 děi
 - 打算 如果 的话
 - 决定 或者 最好
+- 只有 需要 或
 - 得 为了 用 只能
 - 只要 愿意 不行
-- 只有 需要 或
 - 不用 该1
 
 ## 04 | jump-start | Talk about your habits
@@ -267,6 +268,7 @@ Split: 1-1-1-1-1 / 1-2-2 / 2-3
 
 ## 35 | situation | Sports and matches
 Split: 1-1-1-1 / 2-2 / 2-2
+Reading: 得 dé
 - 比赛 运动员 得
 - 网球 球场 得分
 - 羽毛球 体育馆 跳

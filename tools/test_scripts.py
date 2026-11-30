@@ -28,6 +28,12 @@ COURSE = [
     # name, file, command and arguments (the file's path is added after the command), exit code, text the output must hold
     ('first part', course(), ['part'], 0, 'NEW WORDS, in blocks that work together: 你好 再见 谢谢 | 不客气 对不起 没关系'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
+    ('the brief gives each new word its pinyin', course(), ['part'], 0, 'their pinyin in the official list: 你好 nǐ hǎo'),
+    ('a word the list holds with two readings says which one the lesson teaches',
+     course('Lesson 35, part 1 of 2', level=3, route='01–37'), ['part'], 0, '得 dé (here, not de or děi)'),
+    ('a reading met in a lower level is named apart', course('Lesson 15, part 2 of 3', '4-15.1 | 早晨 醒 困', level=4, route='01–56'), ['part'], 0, '着 zháo (here, not zhe)'),
+    ('older words: every fifth word of a part shares a distance',
+     course('Lesson 02, part 2 of 2', L1P1 + '\n1-01.2 | 您 好 没事\n1-02.1 | 我 要 水 茶 你 吗 不', route='01,02'), ['part'], 0, '3 back (1-01.1): 你好 没关系'),
     ('a lesson begun at pace 3 keeps its split after the pace changes',
      course('Lesson 02, part 2 of 2', '1-02.1 | 我 要 水 茶\n' + L1P1 + '\n1-01.2 | 您 好 没事', route='01,02'), ['part'], 0, 'NEW WORDS, in blocks that work together: 你 吗 不'),
     ('the close points at the next part of a lesson begun at another pace',

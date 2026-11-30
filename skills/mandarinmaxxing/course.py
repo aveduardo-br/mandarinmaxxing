@@ -71,9 +71,12 @@ def read_map(level):
         line = line.rstrip('\n')
         if line.startswith('## '):
             num, kind, name = [x.strip() for x in line[3:].split('|')]
-            lessons.append({'num': num, 'jump': kind == 'jump-start', 'name': name, 'blocks': [], 'split': None})
+            lessons.append({'num': num, 'jump': kind == 'jump-start', 'name': name, 'blocks': [], 'split': None, 'reading': {}})
         elif line.startswith('Split:') and lessons:
             lessons[-1]['split'] = [[int(n) for n in seg.strip().split('-')] for seg in line[6:].split('/')]
+        elif line.startswith('Reading:') and lessons:
+            pairs = line[8:].split()
+            lessons[-1]['reading'].update(zip(pairs[::2], pairs[1::2]))
         elif line.startswith('- ') and lessons:
             lessons[-1]['blocks'].append(line[2:].split())
     return lessons
@@ -96,6 +99,38 @@ def level_words(level):
             cols = line.split(',')
             if len(cols) > 1:
                 out.add(bare(cols[1]))
+    return out
+
+
+def level_pinyin(level):
+    """The official list of a level: each entry (as spelled there, 会2) with its readings."""
+    path = os.path.join(HERE, 'syllabus', f'hsk-{level}.csv')
+    out = {}
+    if os.path.exists(path):
+        for line in list(open(path, encoding='utf-8-sig'))[1:]:
+            cols = line.split(',')
+            if len(cols) > 2:
+                out.setdefault(cols[1], []).append(cols[2])
+    return out
+
+
+def readings(level, lesson, words):
+    """Each new word with its pinyin from the official list. A Hanzi the list holds with more
+    than one reading, in this level or a lower one, also names the readings it is not here:
+    the lesson's `Reading` line in the map picks among two entries of the same level."""
+    here = level_pinyin(level)
+    others = {}
+    for n in range(1, level + 1):
+        for word, pins in (here if n == level else level_pinyin(n)).items():
+            others.setdefault(bare(word), set()).update(pins)
+    out = []
+    for word in words:
+        pins = here.get(word, [])
+        pin = lesson['reading'].get(bare(word)) or ' / '.join(pins)
+        if not pin:
+            continue
+        rest = sorted(others.get(bare(word), set()) - {pin}) if pin in pins else []
+        out.append(f'{bare(word)} {pin}' + (f" (here, not {' or '.join(rest)})" if rest else ''))
     return out
 
 
@@ -274,18 +309,17 @@ def lesson_state(lesson, done_lines, pace, total=None):
 
 def older_candidates(done):
     """Older words to bring back: for each distance in BACK that the log reaches, the Done
-    line that many parts back and two of its words, taken by turn (every word from the
-    fifth on for the farthest line). tools/review_coverage.py measures this same choice."""
+    line that many parts back and the words of it whose turn this is. Every fifth word of a
+    part shares a distance, so each word has one distance of its own and a longer part gives
+    more words back; a part shorter than five words goes round again.
+    tools/review_coverage.py measures this same choice."""
     out = []
     for turn, back in enumerate(BACK):
         if len(done) < back:
             continue
         line = done[-back]
         words = line['words']
-        if turn == len(BACK) - 1 and len(words) > turn + 1:
-            pick = words[turn:]
-        else:
-            pick = list(dict.fromkeys(words[(turn + j) % len(words)] for j in range(2)))
+        pick = words[turn::len(BACK)] or words[turn % len(words):][:1]
         out.append((back, line, pick))
     return out
 
@@ -433,6 +467,9 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     if practice:
         print('PRACTICE: this part is already in Done. Teach it as practice; there is nothing to close.')
     print('NEW WORDS, in blocks that work together: ' + ' | '.join(' '.join(b) for b in blocks))
+    said = readings(level, course.by_num[num], new)
+    if said:
+        print('  their pinyin in the official list: ' + ', '.join(said))
     last = done[-1] if done else None
     if last:
         how = 'the lines of' if early else 'one prompt per word of'
@@ -443,10 +480,10 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         print('REVIEW: none, nothing studied yet. Start at the vocabulary.')
     older = older_candidates(done)
     if older:
-        print('OLDER WORDS: use one from each line, the one that fits a sentence best:')
+        print('OLDER WORDS: bring each back once, in a sentence where it fits:')
         for back, line, pick in older:
             key = line['raw'].split('|')[0].strip()
-            print(f'  {back} back ({key}): ' + (' or '.join(pick) if len(pick) <= 2 else 'any of ' + ' '.join(pick)))
+            print(f'  {back} back ({key}): ' + ' '.join(pick))
     if course.known:
         print('KNOWN LESSONS (never shown by the course): ' + ' '.join(course.known))
         print('  their words: ' + ' '.join(known_words))

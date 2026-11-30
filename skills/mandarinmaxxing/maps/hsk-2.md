@@ -1,6 +1,6 @@
 # HSK 2 map
 
-Source: HSK syllabus released 2025-11 (200 words). Each situation is one lesson, numbered as below: 19 lessons. Parts at paces 3 / 5 / 7: 66 / 38 / 29. Lessons 01–04 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 别1. The list has 过 twice: the particle guo in lesson 03 and the verb guò in lesson 09.
+Source: HSK syllabus released 2025-11 (200 words). Each situation is one lesson, numbered as below: 19 lessons. Parts at paces 3 / 5 / 7: 66 / 38 / 29. Lessons 01–04 are the jump start. Under each lesson, the `Split` line gives the number of blocks in each part at paces 3 / 5 / 7, and each `- ` line is one block, in teaching order. Entries keep the official spelling, including sense numbers such as 别1. The list has 过 twice: the particle guo in lesson 03 and the verb guò in lesson 09. A `Reading` line under a lesson says which of the two it teaches.
 
 ## 01 | jump-start | Ask for help and say why
 Split: 1-1-1-1 / 2-2 / 2-2
@@ -18,6 +18,7 @@ Split: 1-1-1-1 / 2-2 / 2-2
 
 ## 03 | jump-start | Say what you've done and how well
 Split: 1-1-1-2 / 2-3 / 2-3
+Reading: 过 guo
 - 过 次 已经
 - 开始 完 时
 - 每 周 有时
@@ -61,6 +62,7 @@ Split: 1-1-1-1-1 / 1-2-2 / 2-3
 
 ## 09 | situation | Asking the way
 Split: 1-1-1-1-1 / 1-2-2 / 2-3
+Reading: 过 guò
 - 走 往 左
 - 路 过 右
 - 走路 前面 旁边

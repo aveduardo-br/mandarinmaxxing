@@ -30,4 +30,13 @@ for line in open(mapfile, encoding='utf-8'):
     if line.startswith('Split:'):
         for i, seg in enumerate(line[6:].split('/')): parts[i] += len(seg.strip().split('-'))
 print('parts at paces 3 / 5 / 7:', ' / '.join(map(str, parts)))
+# a word the list holds twice needs a `Reading` line in each lesson that teaches it, with one of its readings
+pins = collections.defaultdict(set)
+for r in rows: pins[r['word']].add(r['pinyin'])
+said, cur = {}, None
+for line in open(mapfile, encoding='utf-8'):
+    if line.startswith('## '): cur = line[3:5]
+    elif line.startswith('Reading:'): p = line[8:].split(); said.update({(cur, w): x for w, x in zip(p[::2], p[1::2])})
+unread = [(t[:2], w) for t, bs in sits for b in bs for w in b if official[w] > 1 and said.get((t[:2], w)) not in pins[w]]
+print('listed twice, no Reading line:', unread if unread else 'none'); ok &= not unread
 sys.exit(0 if ok else 1)

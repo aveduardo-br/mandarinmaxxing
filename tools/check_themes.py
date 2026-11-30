@@ -1,5 +1,5 @@
-"""Editorial warnings about the maps: words a situation leans on that come later, and
-pairs of words that are taught in different parts.
+"""Editorial warnings about the maps: words a situation leans on that come later, pairs of
+words that are taught in different parts, and pairs that are easy to confuse in the same part.
 
 Usage: python3 tools/check_themes.py
 
@@ -20,6 +20,8 @@ spec.loader.exec_module(course)
 WANTS = {3: {'18': ['张', '银行']}}
 # level -> pairs that are easier to teach side by side
 PAIRS = {2: [('进来', '进去'), ('上来', '上去'), ('下来', '下去')]}
+# level -> pairs a learner mixes up when they meet both in one sitting
+APART = {3: [('把', '被'), ('只要', '只有')]}
 
 
 def main():
@@ -44,6 +46,11 @@ def main():
                 fa, fb = where(a), where(b)
                 if fa and fb and fa[0][0] != fb[0][0]:
                     print(f'HSK {level} pace {pace}: {a} ({fa[0][1]}.{fa[0][2]}) and {b} ({fb[0][1]}.{fb[0][2]}) are in different parts')
+                    count += 1
+            for a, b in APART.get(level, []):
+                fa, fb = where(a), where(b)
+                if fa and fb and fa[0][0] == fb[0][0]:
+                    print(f'HSK {level} pace {pace}: {a} and {b} are in the same part ({fa[0][1]}.{fa[0][2]})')
                     count += 1
     print(f'{count} warning(s) for a person to judge')
 
