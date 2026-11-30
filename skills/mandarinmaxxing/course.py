@@ -456,7 +456,7 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     else:
         per, last = min(5, n), min(3, n)
         more = '' if per == 5 else ' (up to 5 in rounds 1 and 2 when the words have that many different contexts)'
-        print(f'ROUNDS: round 1, {per} translation{"s" if per != 1 else ""}; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} situation{"s" if last != 1 else ""}, one of them a conversation{more}; every new word in at least three round lines of the plan')
+        print(f'ROUNDS: round 1, {per} translation{"s" if per != 1 else ""}; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} situation{"s" if last != 1 else ""}, one of them a conversation{more}; every new word in at least ' + ('two round lines of the plan, three where it stays natural' if n >= 8 else 'three round lines of the plan'))
         print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without audio, the part ends after round 3')
     if practice:
         print('AT THE CLOSE: nothing to save')
