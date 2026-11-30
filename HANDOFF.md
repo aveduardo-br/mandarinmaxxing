@@ -28,7 +28,7 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 - Nenhum método está errado. É uma opção para quem prefere estudar assim.
 - O foco é conversa. O aluno escreve mandarim desde a primeira aula.
 - Skill enxuta: instalar e usar tem que ser o mais simples possível. Nada de pasta no computador, script ou chave colada no chat.
-- **Cuidado com o ciclo do remendo.** Toda análise acha alguma coisa e todo achado quer virar regra. Antes de acrescentar uma regra, veja se dá para resolver tirando ou reescrevendo outra. O texto que toda aula lê (`SKILL.md` e `lesson-format.md`) está em cerca de 4.400 palavras; a meta era 3.500 e a 0.9 subiu de 3.950. Um enxugamento sem mexer no método é o próximo trabalho de texto.
+- **Cuidado com o ciclo do remendo.** Toda análise acha alguma coisa e todo achado quer virar regra. Antes de acrescentar uma regra, veja se dá para resolver tirando ou reescrevendo outra. O texto que toda aula lê (`SKILL.md` e `lesson-format.md`) está em cerca de 4.600 palavras; a meta era 3.500 e a 0.9 subiu de 3.950, com uma regra nova a cada achado das rodadas 11 e 12. O próximo trabalho de texto é enxugar, sem mexer no método, e não acrescentar.
 
 ## Como a skill funciona
 
@@ -55,10 +55,12 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 1. **Revisão:** tradução, uma frase por palavra da parte anterior, mais os itens de reforço.
 2. **Tabela e frases úteis:** de dois a quatro chunks. Palavra que é estrutura (过, 完, 比) aparece em duas formas.
-3. **Bateria 1:** traduções que crescem, juntando a palavra nova a palavras antigas.
+3. **Bateria 1:** traduções que crescem, juntando a palavra nova a palavras antigas (cinco, até sete). O aluno escreve cada palavra nova ao menos uma vez aqui.
 4. **Bateria 2:** o aluno decide o que dizer. Perguntas sobre ele, feitas em mandarim (resposta mais uma informação), e situações com objetivo em vez de frase pronta.
-5. **Bateria 3:** três exercícios. Situações com duas ou três informações ligadas e uma conversa curta em que o tutor faz a outra pessoa.
-6. **Escuta:** só com áudio (ditado e narração de uma voz). Sem áudio, a parte termina na bateria 3.
+5. **Bateria 3:** até cinco exercícios. Situações com duas ou três informações ligadas e uma ou duas conversas em que o tutor faz a outra pessoa.
+6. **Escuta:** só com áudio (ditado e narração de uma voz). Sem áudio, a parte termina na bateria 3, com uma conversa mais longa.
+
+Os números de exercícios são um teto: tarefa que repetiria outra é cortada. A parte mira cerca de uma hora e termina antes quando as palavras não dão mais tarefas diferentes (decisão do Eduardo em 30/11/2026: sem barra dura na duração).
 7. **Fechamento:** `course.py close`, o que vem depois e uma oferta.
 
 Com menos de vinte palavras vistas valem as regras de `first-parts.md`: partes de dez a vinte minutos, com exercícios de significado e de resposta.
@@ -98,13 +100,13 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 ## Como testar
 
-1. `python3 tools/test_scripts.py`: 60 testes do `course.py` e do `check_plan.py`. Roda na release.
+1. `python3 tools/test_scripts.py`: 62 testes do `course.py` e do `check_plan.py`. Roda na release.
 2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas.
 3. `sh tools/build.sh test` gera `download/mandarinmaxxing-claude-test.zip`, que carrega os scripts do commit atual (precisa estar no GitHub). `sh tools/build.sh` gera o ZIP de release.
 4. No Claude: **Customize → Skills → + → Create skill → Upload a skill**. Num projeto com a linha de instruções do README, escrever "start mandarinmaxxing".
 5. Fazer uma parte inteira, abrir um segundo chat no mesmo projeto e pedir a próxima.
 
-**Simulações.** `qa/benchmark/` tem os cenários, o roteiro (`runner-fixed.md`), o aluno fixo (`student.py`) e o roteiro do juiz (`judge.md`), os dois já no formato da 0.9. As respostas livres das baterias 2 e 3 não têm resposta única, então o roteiro fixa quatro respostas do aluno por posição. A 0.9 tem duas rodadas: a 10 (`results/round-10/`, o tutor foi quem escreveu as regras) e a 11 (`results/round-11/`, cinco tutores independentes e um juiz: notas de 35 a 38 em 40). Os resumos estão no `README.md` de cada pasta.
+**Simulações.** `qa/benchmark/` tem os cenários, o roteiro (`runner-fixed.md`), o aluno fixo (`student.py`) e o roteiro do juiz (`judge.md`), os dois já no formato da 0.9. As respostas livres das baterias 2 e 3 não têm resposta única, então o roteiro fixa quatro respostas do aluno por posição. A 0.9 tem três rodadas: a 10 (`results/round-10/`, o tutor foi quem escreveu as regras), a 11 (`results/round-11/`, cinco tutores independentes e um juiz: notas de 35 a 38 em 40) e a 12 (`results/round-12/`, a parte mais longa: 34 em 40 nas duas, com tarefas repetidas). Os resumos estão no `README.md` de cada pasta.
 
 ## Ao publicar
 
@@ -121,7 +123,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 - Se a fala do tutor sem tradução funciona para quem ainda lê pouco hanzi.
 - Se o fechamento (`course.py close`) roda sem o aluno pedir. Pedir aos primeiros testadores para abrir um chat novo no dia seguinte e escrever "continuar".
 
-**2. O que as simulações da 0.9 não cobrem.** As correções vindas da rodada 11 (seção "O que foi mudado" do README de lá) não passaram por uma rodada nova. Falta também: as primeiras partes do curso (menos de vinte palavras), o curso novo desde o setup, e um aluno que erre de jeitos mais reais que o `student.py`, cujos "erros" de ordem muitas vezes saem como mandarim certo.
+**2. O que as simulações da 0.9 não cobrem.** As correções vindas da rodada 12 (os números do resumo como teto, corte de tarefa repetida, uma ou duas conversas) não passaram por uma rodada nova. Falta também: as primeiras partes do curso (menos de vinte palavras), o curso novo desde o setup, e um aluno que erre de jeitos mais reais que o `student.py`, cujos "erros" de ordem muitas vezes saem como mandarim certo.
 
 **3. Gramática.** As estruturas (过, 得, 着, 把, 被) estão nos mapas como palavras comuns. A 0.9 só pede que apareçam em duas formas nos chunks; quem decide o que é estrutura é o tutor. Próximo passo possível: marcar as estruturas no mapa, com o uso que a aula ensina, para o `course.py` avisar.
 

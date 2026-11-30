@@ -1,0 +1,160 @@
+LEVEL 4
+NEW 健身 教练 力气 健身房 汗 流 身
+DONE
+4-01.1 | 肯定 确实 也许 估计 恐怕 大约
+4-01.2 | 不过 实在 十分 完全 基本 却
+4-01.3 | 然而 尤其 基本上 嗯 啊 就是
+4-02.1 | 原因 由于 因此 结果 于是 既然
+4-02.2 | 要是 否则 只好 即使 仍然 不管
+4-02.3 | 无论 任何 是否 尽管 不论 仍
+4-03.1 | 首先 其次 此外 不仅 并且 甚至
+4-03.2 | 另外 同时 加上 例如 例子 等2
+4-03.3 | 不光 而 并 再说 接着 另 举例
+4-04.1 | 许多 所有 各种
+4-04.2 | 全部 至少 左右 全 往往 从来
+4-04.3 | 老是 暂时 稍微 永远 更加 多么
+4-04.4 | 全都 一切 各 各个 偶尔 稍
+4-05.1 | 不得不 来不及 赶紧 能够 来得及 赶快
+4-05.2 | 无法 差点儿 竟然 连 不必 千万 到底
+4-05.3 | 难道 能否 允许 究竟 敢 禁止
+4-06.1 | 父母 家庭 幸福 父亲 严格 批评
+4-06.2 | 母亲 耐心 鼓励 兄弟 俩 互相
+4-06.3 | 孙子 陪 抱 亲戚 聚 热闹 孙女
+4-06.4 | 父子 母女 相比 父女 母子 家长
+4-07.1 | 童年 回忆 难忘 儿童 生1 生命
+4-07.2 | 少年 成为 当 青年 小伙子 帅
+4-07.3 | 姑娘 年龄 人生 中年 经历 日子
+4-07.4 | 老年 活 一生 美好
+4-08.1 | 性格 活泼 害羞 脾气 冷静 讨厌
+4-08.2 | 优点 诚实 勇敢 缺点 懒 粗心
+4-08.3 | 幽默 开玩笑 积极 细心 礼貌 友好
+4-08.4 | 骄傲 自信 优秀 笨 好笑 客气
+4-09.1 | 心情 愉快 轻松
+4-09.2 | 激动 羡慕 感觉 感动 得意 祝贺
+4-09.3 | 感谢 支持 内心 吃惊 兴奋 棒
+4-10.1 | 伤心 失望 心 后悔 可惜 错过
+4-10.2 | 烦 紧张 压力 烦恼 无聊 放松
+4-10.3 | 难受 失去 感情 受不了 气 面对
+4-10.4 | 抱歉 原谅 感受 误会 解释 道歉
+4-11.1 | 友谊 尊重 理解 约 答应 空 打招呼
+4-11.2 | 约会 浪漫 爱情 拒绝 怀疑 对方
+4-11.3 | 联系 网友 友情 回信
+4-11.4 | 邀请 接受 同样 商量 意见 打扰
+4-12.1 | 聚会 祝 干杯 聚餐 庆祝 成功
+4-12.2 | 红包 月饼 假日 鲜花 节假日 香
+4-13.1 | 家乡 省1 北部
+4-13.2 | 首都 东部 国际 老家 南部 各地
+4-13.3 | 亚洲 西部 全球 民族 多样
+4-14.1 | 当时 原来 忽然 之前 本来 已
+4-14.2 | 之后 将要 目前 年底 月份 日期
+4-14.3 | 世纪 末 整 之间 其中 期
+4-14.4 | 之中 前后 以内 此 从此 此次
+4-15.1 | 早晨 醒 困
+4-15.2 | 夜 躺 梦 着 夜晚 做梦 晚安
+4-15.3 | 牙膏 毛巾 擦 日常 平常 散步 外出
+4-16.1 | 收拾 乱 垃圾 整个
+4-16.2 | 整理 扔 桶 底 干活儿 卫生 辛苦
+4-16.3 | 环保 塑料 节约 浪费 纸巾 干
+4-17.1 | 外套 厚 暖和 毛衣 脱 挂
+4-17.2 | 帽子 戴 眼镜 皮鞋 袜子 破
+4-17.3 | 镜子 理发 样子 美
+4-18.1 | 味道 辣 咸 汤 盐 酸
+4-18.2 | 苦 闻 味 鲜 美食 小吃
+4-19.1 | 厨房 烤 熟 刀 西红柿 生2 片
+4-19.2 | 油 馒头 食物 厨师 中餐 厉害
+4-20.1 | 餐厅 晚餐 顿
+4-20.2 | 食堂 午餐 份 早餐 结账 付
+4-20.3 | 快餐 现金 支付 白酒 倒
+4-21.1 | 零食 饼干 盒子 巧克力 袋子 克
+4-21.2 | 果汁 葡萄 千克 汽水 酸奶 剩 光
+4-21.3 | 茶叶 食品 两2 葡萄酒
+4-22.1 | 逛 市场 顾客
+4-22.2 | 价格 打折 值 降价 商品 购买
+4-22.3 | 货 牌 价钱 牌子 质量 值得
+4-22.4 | 购物 低价 零钱 够 高价 零花钱 不够
+4-23.1 | 网购 快递 寄 扫码 会员 免费
+4-23.2 | 取 上门 密码 地址 收费 存
+4-24.1 | 态度 不满 麻烦 提醒 顺便 等到
+4-24.2 | 不便 待 专门 表扬 爱心 好好
+4-24.3 | 故意 随便 表现 熟悉 适合 相互
+4-25.1 | 不如 区别 特点 真正
+4-25.2 | 相同 巧 普通 粗 轻 少见
+4-25.3 | 细 重 共同 假 准 正好
+4-26.1 | 租 房东 房租 出租 客厅 家具 费
+4-26.2 | 窗 亮 院子 钥匙 掉 敲
+4-26.3 | 修 弄 厕所 修理 师傅 窗户
+4-27.1 | 使用 说明书 仔细 留 按 推 顺序
+4-27.2 | 压 装 详细 重 直接
+4-27.3 | 重新 定 停止 吸 烟 响 发出
+PLAN
+review: 这个快递的地址写错了，我只好重新寄一次。
+prompt: O endereço dessa encomenda foi escrito errado, só me resta enviar de novo.
+review: 聚会的时间还没定，等定了我再联系你。
+prompt: O horário da festa ainda não foi definido; quando estiver definido, eu entro em contato com você.
+review: 由于下大雨，比赛不得不暂时停止。
+prompt: Por causa da chuva forte, o jogo teve que parar temporariamente.
+review: 餐厅里禁止吸烟，想吸的话请到外面去。
+prompt: É proibido fumar no restaurante; se quiser fumar, por favor vá lá para fora.
+review: 厨房里都是烟，赶紧把窗户打开吧。
+prompt: A cozinha está cheia de fumaça, abre logo a janela.
+review: 我正在洗澡，手机忽然响了，结果没来得及接。
+prompt: Eu estava tomando banho, o celular tocou de repente e acabei não conseguindo atender a tempo.
+review: 这个洗衣机一开就发出很奇怪的声音，你最好仔细看看说明书。
+prompt: Essa máquina de lavar faz um barulho muito estranho assim que é ligada; é melhor você ler o manual com atenção.
+chunk: 去健身房健身
+chunk: 出了一身汗
+chunk: 没力气走了
+chunk: 请一个教练
+round1: 我家附近新开了一家健身房，你想不想一起去看看？
+prompt: Abriu uma academia nova perto da minha casa; você quer ir dar uma olhada junto?
+round1: 这个教练教了十年了，很多人专门来上他的课。
+prompt: Esse treinador dá aula há dez anos; muita gente vem especialmente para ter aula com ele.
+round1: 我今天太累了，连说话的力气都没有，等我休息好了再联系你。
+prompt: Hoje estou cansado demais, não tenho força nem para falar; quando eu tiver descansado, entro em contato com você.
+(the round1 line above was reworked during the part, after the correction of Review 2, to bring the corrected pattern back; the planned line stopped at the second clause)
+round1: 外面太热了，我才走了十分钟就开始流汗，身上很难受。
+prompt: Lá fora está quente demais; andei só dez minutos e já comecei a suar, estou com o corpo muito desconfortável.
+round1: 我弟弟很懒，可是为了女朋友，他竟然开始健身了。
+prompt: Meu irmão mais novo é bem preguiçoso, mas, pela namorada, ele, quem diria, começou a malhar.
+round1: 夏天坐地铁上班，还没到公司就出了一身汗，我真受不了。
+prompt: No verão, indo de metrô para o trabalho, antes mesmo de chegar à empresa já estou encharcado de suor; eu realmente não aguento.
+round2: 你平常健身吗？
+prompt: (pergunta) Responda e diga com que frequência e onde.
+round2: 我平常健身，每个星期去三次健身房。
+round2: 我觉得你应该请一个教练，刚开始一个人健身很难坚持。
+prompt: (situação) Seu amigo quer começar a malhar, mas não sabe se vale a pena pagar alguém para acompanhá-lo nos treinos. Diga a ele o que você acha.
+round2: 你做什么运动的时候流汗流得最多？
+prompt: (pergunta) Responda e diga como você se sente depois.
+round2: 我跑步的时候流汗流得最多，跑完以后觉得特别轻松。
+round2: 奶奶，这个箱子太重了，您别拿，我力气大，我来拿吧。
+prompt: (situação) Sua avó quer carregar sozinha uma mala pesada até o carro. Não deixe: convença-a a deixar com você.
+round2: 你觉得一个好教练最重要的是什么？
+prompt: (pergunta) Responda com duas qualidades.
+round2: 我觉得好教练最重要的是有耐心，也要严格一点儿。
+round3: 你好，我想办你们健身房的会员，还想请一个教练，一个月多少钱？
+prompt: (situação) Você está na recepção de uma academia. Você quer virar sócio e ter alguém que acompanhe seus treinos, e precisa saber o preço por mês.
+(the round3 line above was reworked during the part, after the help given in Round 2 - 2, to bring the chunk back; the planned line asked whether there is a trainer)
+round3: 我今天晚上去健身房，你要不要一起去？
+prompt: (conversa 1) Um amigo encontra você na saída do trabalho.
+round3: 好啊，我很久没健身了，几点去？
+round3: 七点吧。你想自己跑步，还是让教练教你？
+round3: 今天不行，我太累了，没力气健身。
+round3: 你怎么了？是不是工作太忙了？去出出汗，心情会好很多。
+round3: 我今天第一次去健身房，跑了半个小时，出了一身汗，累得一点儿力气都没有了，不过我明天还想去。
+prompt: (situação) Hoje foi seu primeiro dia de academia. Escreva uma mensagem a um amigo contando o que você fez lá, como ficou depois e se pretende voltar.
+round3: 我刚从健身房回来，一点儿力气都没有了，明天早上再帮你搬，好吗？
+prompt: (situação) Seu vizinho pede ajuda para subir um sofá até o quinto andar agora. Você acabou de chegar do treino. Diga que agora não dá, explique por quê e proponha outro horário.
+round3: 你好，我是这儿的教练。你以前健过身吗？
+prompt: (conversa 2) É seu primeiro dia numa academia e alguém da equipe vem falar com você.
+round3: 没有，这是我第一次来健身房。
+round3: 没关系。你为什么想开始健身？
+round3: 我工作太忙，老是坐着，身体越来越差，所以想锻炼一下。
+round3: 好，那我们慢慢来。你一个星期能来几次？
+round3: 我一个星期能来两三次，都是晚上。
+round3: 很好！今天先跑二十分钟，流流汗。
+listening: 我姐姐每天下班以后都去健身。
+listening: 这家健身房的教练都很年轻。
+listening: 你力气真大！
+listening: 汗从他脸上流下来了。
+listening: 我爸爸今年六十岁，以前他最不喜欢运动。去年医生说他身体不太好，他才开始去健身房。一开始他什么都不会，只好请了一个教练。教练很年轻，可是特别有耐心，每次都陪他慢慢练。现在他每个星期去四次，每次都流很多汗。上个周末我们一起搬家具，他的力气竟然比我还大。我打算下个月也跟他一起去健身。
+prompt: (áudio) 1. Por que o pai começou a ir à academia? 2. Como é o treinador dele? 3. O que aconteceu no fim de semana passado? 4. No áudio, o que quer dizer 每次都流很多汗? 5. O que a pessoa que fala planeja fazer?

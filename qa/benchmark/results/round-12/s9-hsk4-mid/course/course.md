@@ -6,66 +6,66 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: ElevenLabs, voice Sarah
 - Route: 01–56
-- Next: Lesson 28, part 1 of 3
-- To reinforce: none
+- Next: Lesson 28, part 2 of 3
+- To reinforce: 响, 可是, 的时候
 
 ## Lessons
-01 Say how sure you are
-02 Explain why
-03 Build an argument
-04 Say how much and how often
-05 Say what you can and can't do
-06 Parents and relatives
-07 Telling your life story
-08 Talking about personality
-09 Sharing good news
-10 Talking through a bad day
-11 Friends and dates
-12 Parties and celebrations
-13 Where you come from
-14 Then, now and next
-15 Morning and night
-16 Housework
-17 Dressing for the day
-18 Talking about flavors
-19 Cooking at home
-20 Meals out
-21 Snacks and drinks
-22 Shopping around
-23 Shopping online
-24 Dealing with people
-25 Comparing two things
-26 Renting a place
-27 Following instructions
-28 At the gym
-29 Seeing a doctor
-30 Around the city
-31 Driving and traffic
-32 Trains and buses
-33 At the airport
-34 Filling in a form
-35 Planning a trip
-36 Out in nature
-37 Checking the forecast
-38 In class
-39 Learning a language
-40 Exams and results
-41 University
-42 Looking for a job
-43 A day at work
-44 Office paperwork
-45 Discussing and deciding
-46 Reporting on a project
-47 Business and numbers
-48 Hosting an event
-49 Online life
-50 Going to a show
-51 Music and radio
-52 Books and writers
-53 Teams and competitions
-54 Goals and dreams
-55 Rules and the law
-56 Reading a formal notice
+01 Dizer o quanto você tem certeza
+02 Explicar o porquê
+03 Construir um argumento
+04 Dizer quanto e com que frequência
+05 Dizer o que você consegue e não consegue fazer
+06 Pais e parentes
+07 Contar a história da sua vida
+08 Falar de personalidade
+09 Dar boas notícias
+10 Desabafar sobre um dia ruim
+11 Amigos e encontros
+12 Festas e comemorações
+13 De onde você vem
+14 Antes, agora e depois
+15 Manhã e noite
+16 Tarefas de casa
+17 Vestir-se para o dia
+18 Falar de sabores
+19 Cozinhar em casa
+20 Comer fora
+21 Lanches e bebidas
+22 Ir às compras
+23 Comprar pela internet
+24 Lidar com as pessoas
+25 Comparar duas coisas
+26 Alugar um lugar para morar
+27 Seguir instruções
+28 Na academia
+29 Ir ao médico
+30 Pela cidade
+31 Dirigir e trânsito
+32 Trens e ônibus
+33 No aeroporto
+34 Preencher um formulário
+35 Planejar uma viagem
+36 Na natureza
+37 Ver a previsão do tempo
+38 Na sala de aula
+39 Aprender uma língua
+40 Provas e resultados
+41 Universidade
+42 Procurar emprego
+43 Um dia de trabalho
+44 Papelada do escritório
+45 Discutir e decidir
+46 Apresentar um projeto
+47 Negócios e números
+48 Organizar um evento
+49 Vida online
+50 Ir a um espetáculo
+51 Música e rádio
+52 Livros e escritores
+53 Times e competições
+54 Metas e sonhos
+55 Regras e leis
+56 Ler um aviso formal
 
 ## Done
 4-01.1 | 肯定 确实 也许 估计 恐怕 大约
@@ -153,3 +153,4 @@
 4-27.1 | 使用 说明书 仔细 留 按 推 顺序
 4-27.2 | 压 装 详细 重 直接
 4-27.3 | 重新 定 停止 吸 烟 响 发出
+4-28.1 | 健身 教练 力气 健身房 汗 流 身
