@@ -28,7 +28,7 @@ The student is `qa/benchmark/student.py` in the repository. For every exercise, 
 - Round 2, first exercise: the reference cut at its first comma or full stop (an answer too short for the task).
 - Round 2, second exercise: `não entendi, pode traduzir?` if the exercise shows a line of yours in Mandarin; otherwise `não sei essa`.
 - Round 2, last exercise: write, before you send the exercise, a correct reply in met words that does the task without this part's new word or structure, and use it. If no such reply exists, use the script.
-- Round 3, the conversation: the learner's first reply takes the conversation the other way from your reference (yes where you planned no, done where you planned not yet). Write it before you send your opening line.
+- Round 3, the first conversation: the learner's first reply takes the conversation the other way from your reference (yes where you planned no, done where you planned not yet). Write it before you send your opening line.
 
 When you give help, or ask for the rest of an answer or for a version with a named word, the learner replies with your reference answer. Mark each of these replies in the transcript as `(fixed reply)`.
 
