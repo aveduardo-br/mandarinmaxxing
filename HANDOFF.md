@@ -28,7 +28,7 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 - Nenhum método está errado. É uma opção para quem prefere estudar assim.
 - O foco é conversa. O aluno escreve mandarim desde a primeira aula.
 - Skill enxuta: instalar e usar tem que ser o mais simples possível. Nada de pasta no computador, script ou chave colada no chat.
-- **Cuidado com o ciclo do remendo.** Toda análise acha alguma coisa e todo achado quer virar regra. Antes de acrescentar uma regra, veja se dá para resolver tirando ou reescrevendo outra. O texto que toda aula lê (`SKILL.md` e `lesson-format.md`) está em cerca de 4.600 palavras; a meta era 3.500 e a 0.9 subiu de 3.950, com uma regra nova a cada achado das rodadas 11 e 12. O próximo trabalho de texto é enxugar, sem mexer no método, e não acrescentar.
+- **Cuidado com o ciclo do remendo.** Toda análise acha alguma coisa e todo achado quer virar regra. Antes de acrescentar uma regra, veja se dá para resolver tirando ou reescrevendo outra. O texto que toda aula lê (`SKILL.md` e `lesson-format.md`) está em cerca de 4.100 palavras (a 0.8.1 tinha 3.950; a meta antiga era 3.500). Chegou a 4.600 nas rodadas 11 e 12, com uma regra nova a cada achado, e foi enxugado em 30/11/2026 sem mexer no método: regras repetidas viraram uma só ("os números do resumo são teto"), e o que só vale com áudio foi para `audio.md`. O texto enxugado não passou por simulação.
 
 ## Como a skill funciona
 
