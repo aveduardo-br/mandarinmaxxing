@@ -15,7 +15,7 @@ Outside the vocabulary table: **Hanzi in bold**, *pinyin in italics*, meaning in
 
 - **A chunk** takes three lines, with hard line breaks: the Hanzi, the pinyin, the meaning. Put the chunk list under one bold line with the label for useful phrases. When a word in a chunk can be swapped, say which in its meaning line, without giving the swap. Add a breakdown as a fourth line only when the parts are words the learner has met or meets in this part: 开车 = 开 (drive) + 车 (car).
 - **A corrected sentence** takes two lines: the Hanzi, then the pinyin. The learner has the meaning already, so it isn't repeated, except in a meaning or reply exercise.
-- **A word inside a sentence** is written inline: **超市** (*chāoshì*, supermarket). A word known since earlier parts needs only the bold Hanzi, unless it is the point of the correction.
+- **A word or phrase you mention inside a sentence of yours** (a usage note under the table, feedback, an answer to a question) is followed by its meaning in parentheses, whether it is new or old: **对不起** (sorry), **吃饭** (to eat a meal). Once per message is enough. The word a correction points at takes its pinyin too: **超市** (*chāoshì*, supermarket). Your own lines in rounds 2 and 3 are not mentions: they stay without translation.
 
 ## The vocabulary table
 
@@ -29,7 +29,7 @@ Draw the table with the chat's inline HTML or widget tool, in the conversation, 
     <tbody><tr><td><span lang="zh-Hans">商店</span></td><td>shāngdiàn</td><td>shop</td></tr></tbody>
   </table>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.9.0/skills/mandarinmaxxing/web/vocab.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.9.1/skills/mandarinmaxxing/web/vocab.js"></script>
 ```
 
 Under the table, add a one-line usage note only for a word whose use the meaning can't show: two words that translate the same way (帮 and 帮忙), a word that needs a pattern (让 + person + verb), a word used in a role the meaning doesn't show (不 alone as a reply: "no"), a word whose tone changes in the chunks (不 is said *bú* before a fourth tone), or a word that lives in writing. Give a polite form a meaning that says who it is for, such as 您 = "you (to sir or madam)".

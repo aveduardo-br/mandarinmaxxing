@@ -4,6 +4,7 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
+- **Branch `v0.9.1`, sem publicar:** um ajuste vindo da primeira aula de verdade do Eduardo na 0.9.0. Palavra em mandarim citada numa nota embaixo da tabela ou numa correção vem com o significado entre parênteses, também quando é palavra antiga. As falas do tutor nas baterias 2 e 3 continuam sem tradução.
 - **`main` e a release publicada: 0.9.0** (30/11/2026). Muda os exercícios (seção "Uma parte" abaixo) e tira a leitura da aula. O Eduardo mandou publicar depois das rodadas 10 a 12 de simulação, antes de fazer uma parte de verdade: o teste dele no app é a primeira coisa a fazer. A branch `v0.9-exercises` foi juntada na `main`.
 - **Site:** repositório `aveduardo-br/mandarinmaxxing-site`, no ar em mandarinmaxxing.vercel.app. Ainda descreve a 0.8.0: a seção 04, os cards da aula e o FAQ falam em leitura e em três baterias de tradução. Falta atualizar para a 0.9.0.
 - **Gravações das palavras:** repositório `aveduardo-br/mandarinmaxxing-audio` (seção "Som das palavras na tabela").

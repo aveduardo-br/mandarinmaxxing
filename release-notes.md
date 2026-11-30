@@ -1,5 +1,11 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.9.1**
+
+One small change from a real lesson:
+
+- **Meanings next to the words the tutor mentions.** In the notes under the vocabulary table and in the feedback on your answers, a Mandarin word mentioned in passing now comes with its meaning in parentheses, also when it is a word from an earlier lesson.
+
 **What's new in 0.9.0**
 
 The exercises change so that you decide more of what you say as a part goes on. The design was compared with research on how languages are taught before it was written.
