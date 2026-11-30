@@ -6,8 +6,8 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: ElevenLabs, voice Sarah
 - Route: 01–37
-- Next: Lesson 18, part 1 of 2
-- To reinforce: 一定, 打算
+- Next: Lesson 18, part 2 of 2
+- To reinforce: 为了健康, 坚持, 不是，是饭馆的人看见的
 
 ## Lessons
 01 Dar sua opinião
@@ -96,3 +96,4 @@
 3-16.2 | 起 刷 牙 洗澡 牙刷
 3-17.1 | 感冒 发烧 注意 检查 住院 腿
 3-17.2 | 出院 健康 病人 脚 锻炼 坚持
+3-18.1 | 丢 卡 以为

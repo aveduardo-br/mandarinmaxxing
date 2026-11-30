@@ -6,8 +6,8 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: none
 - Route: 01–19
-- Next: Lesson 05, part 1 of 1
-- To reinforce: none
+- Next: Lesson 06, part 1 of 2
+- To reinforce: 自己做饭
 
 ## Lessons
 01 Ask for help and say why
@@ -79,3 +79,4 @@
 2-03.1 | 过 次 已经 开始 完 时
 2-03.2 | 每 周 有时 经常 得 比 最
 2-04.1 | 正 着 从 快 慢 地
+2-05.1 | 介绍 位 丈夫 姓 爷爷 自己 妻子 姓名 奶奶

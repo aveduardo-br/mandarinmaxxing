@@ -35,6 +35,7 @@ It fails, with exit code 1, on:
 - new words in fewer than three round lines, alone or inside a longer word (not with EARLY,
   and only as advice in a part of eight new words or more: fifteen exercises can't carry
   that many words three times each and stay natural)
+- a new word in no round1 line (not with EARLY): the learner writes each new word once
 - a round with no line (round 3 may be missing with EARLY), the same sentence twice in
   the review and rounds (not with EARLY), a line with Hanzi and no label or an unknown one, more than two
   SUPPORT words, a KNOWN line with no numbers
@@ -204,6 +205,7 @@ def main(path):
     again = (level_list(level) & lower) - done_here - new  # this level re-teaches them with another reading or sense
 
     unmet, check, counts, alone = [], {}, {w: 0 for w in new}, set()
+    written = set()  # new words that stand in a round 1 answer: the learner writes them
     for label, text in plan:
         allowed = before if label == 'review' else vocab
         seen, missing = set(), []
@@ -231,6 +233,10 @@ def main(path):
                     alone.add(w)
                 elif w in joined or plain in joined:
                     counts[w] += 1
+                else:
+                    continue
+                if label == 'round1':
+                    written.add(w)
 
     if not plan:
         problems.append('No plan lines found: write the answers under PLAN, each with its label.')
@@ -250,6 +256,7 @@ def main(path):
     under = [] if early else sorted((c, w) for w, c in counts.items() if c < 3)
     large = len(new) >= 8  # too many words for three natural lines each: advice, not a failure
     never_alone = sorted(w for w in new if counts[w] and w not in alone)
+    unwritten = [] if early else sorted(w for w in new if w not in written)
     if problems:
         print('PLAN (fix these):')
         for p in dict.fromkeys(problems):
@@ -258,6 +265,8 @@ def main(path):
         print('NOT MET (rewrite the sentence, or list the word as a support word):')
         for chars, label, text in unmet:
             print(f'  {chars}  in {label}: {text}')
+    if unwritten:
+        print('NEW WORDS IN NO ROUND 1 LINE (the learner must write each new word in a translation): ' + ' '.join(unwritten))
     if under:
         print('NEW WORDS IN FEWER THAN THREE ROUND LINES' + (' (advice: this part has eight new words or more; use each at least twice):' if large else ':'))
         for c, w in under:
@@ -269,7 +278,7 @@ def main(path):
             print(f'  {w}: met words cover it, but it is also a word not met yet. Keep it only if you mean the parts. In: {texts[0]}{more}' if '(' not in w else f'  {w}. In: {texts[0]}{more}')
         for w in never_alone:
             print(f'  {w} never stands on its own in the rounds, only inside longer words: use it alone once if it is natural alone.')
-    failed = bool(problems or unmet or (under and not large))
+    failed = bool(problems or unmet or unwritten or (under and not large))
     if not failed:
         print(f'OK: {len(plan)} lines, every character met' + ('.' if early or under else ', every new word in three round lines or more.'))
     return 1 if failed else 0

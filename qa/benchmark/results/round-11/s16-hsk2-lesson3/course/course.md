@@ -6,8 +6,8 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: none
 - Route: 01–19
-- Next: Lesson 03, part 1 of 2
-- To reinforce: none
+- Next: Lesson 03, part 2 of 2
+- To reinforce: 那儿的菜, 吃饭时
 
 ## Lessons
 01 Ask for help and say why
@@ -93,3 +93,4 @@
 2-01.2 | 帮忙 让 记得 别1 忘 告诉
 2-02.1 | 跟 一起 啊 还是 可能 就
 2-02.2 | 但是 准备 等1 虽然 但
+2-03.1 | 过 次 已经 开始 完 时

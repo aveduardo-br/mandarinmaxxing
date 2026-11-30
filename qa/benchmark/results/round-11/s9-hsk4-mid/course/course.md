@@ -6,8 +6,8 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: ElevenLabs, voice Sarah
 - Route: 01–56
-- Next: Lesson 28, part 1 of 3
-- To reinforce: none
+- Next: Lesson 28, part 2 of 3
+- To reinforce: 响, 身体不太好所以去健身房
 
 ## Lessons
 01 Say how sure you are
@@ -153,3 +153,4 @@
 4-27.1 | 使用 说明书 仔细 留 按 推 顺序
 4-27.2 | 压 装 详细 重 直接
 4-27.3 | 重新 定 停止 吸 烟 响 发出
+4-28.1 | 健身 教练 力气 健身房 汗 流 身

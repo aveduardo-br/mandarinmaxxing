@@ -1,0 +1,105 @@
+LEVEL 2
+NEW 介绍 位 丈夫 姓 爷爷 自己 妻子 姓名 奶奶
+SUPPORT 贵姓
+NAMES 王 李
+DONE
+1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系 您 好 没事
+1-02.1 | 我 要 水 茶 你 吗 不
+1-02.2 | 喝 吃 饭 请 想 喜欢 做
+1-03.1 | 叫 什么 名字 请问 是 他 她 谁 也
+1-04.1 | 中国 人 在 哪 国 去
+1-04.2 | 哪儿 今天 说 明天 会1 中文 昨天 汉语
+1-05.1 | 这 那 朋友 的 认识 很 高兴
+1-05.2 | 先生 女士 呢 我们 你们 们 他们 她们 都
+1-06.1 | 岁 几 一 十 二 三 四 五
+1-06.2 | 六 七 八 九 今年 多 大 了
+1-07.1 | 家 有 爸爸 妈妈 口 个 两1 没有
+1-07.2 | 哥哥 妹妹 和1 姐姐 弟弟 爱 家人 多少 零
+1-08.1 | 电话 喂1 打电话 给 手机
+1-09.1 | 孩子 男 小 女 小朋友 狗 只
+1-09.2 | 儿子 女朋友 猫 它 女儿 男朋友 它们
+1-10.1 | 月 号 星期 天 星期天 第
+1-10.2 | 年 明年 日 去年 星期日
+1-11.1 | 现在 点1 半 早 起床 上午
+1-11.2 | 晚 时候 下午 早上 睡 时间
+1-11.3 | 中午 分 休息 小时 晚上 睡觉 白天 分钟
+1-12.1 | 早饭 面包 牛奶 鸡蛋 午饭 面条儿 菜 好吃
+1-12.2 | 晚饭 做饭 饺子 饭店 米饭 水果 包子 苹果 杯子
+1-13.1 | 买 东西 店 钱 块 贵 太
+1-13.2 | 便宜 一点儿 可以 百 千 元
+1-13.3 | 商店 卖 还 有点儿 一半 超市 书店 少
+1-14.1 | 衣服 件 些 穿 这个 这些
+1-14.2 | 好看 那个 那些 新 漂亮 一些 哪个 哪些
+1-15.1 | 住 这儿 房间 找 那儿 里
+1-15.2 | 桌子 上 哪里 椅子 下 这里
+1-15.3 | 前 边 那里 外 外边 这边 后 那边
+1-16.1 | 来 回 吧 车 开 开车
+1-16.2 | 怎么 坐 火车 出租车 飞机 到
+1-17.1 | 看 电视 大家 听 歌 好听 唱
+1-17.2 | 玩 好玩儿 见 正在 电影 电影院 说话 听见 看见 不要
+1-18.1 | 天气 怎么样 冷 热 非常 雨 下雨 雪 真
+1-19.1 | 学 写 字 书 本1 读
+1-19.2 | 问 问题 学习 一下 对 再 知道 读书 汉字
+1-20.1 | 学校 老师 学生 课 上课 同学 大学 大学生 下课
+1-20.2 | 中学 中学生 上学 有些 小学 小学生 有的
+1-21.1 | 工作 公司 忙 上班 事 能 下班 电脑
+1-22.1 | 病 看病 医生 生病 觉得 医院
+2-01.1 | 不好意思 帮 事情 为什么 因为 所以
+2-01.2 | 帮忙 让 记得 别1 忘 告诉
+2-02.1 | 跟 一起 啊 还是 可能 就
+2-02.2 | 但是 准备 等1 虽然 但
+2-03.1 | 过 次 已经 开始 完 时
+2-03.2 | 每 周 有时 经常 得 比 最
+2-04.1 | 正 着 从 快 慢 地
+PLAN
+review: 我给他打电话的时候，他正跟朋友吃饭呢。
+prompt: Quando eu liguei para ele, ele estava comendo com um amigo.
+review: 外边下着雨，我们坐出租车去吧。
+prompt: Está chovendo lá fora, vamos de táxi.
+review: 我从早上八点到下午五点上班。
+prompt: Eu trabalho das oito da manhã às cinco da tarde.
+review: 今天很冷，我们快回家吧。
+prompt: Hoje está muito frio, vamos logo para casa.
+review: 请你说慢一点儿，我的中文不太好。
+prompt: Por favor, fale um pouco mais devagar, meu chinês não é muito bom.
+review: 他高兴地告诉我，他已经去过三次中国了。
+prompt: Ele me contou, todo contente, que já foi à China três vezes.
+chunk: 我来介绍一下，这位是李老师。
+chunk: 您贵姓？我姓王。
+chunk: 我爷爷奶奶自己住。
+chunk: 请告诉我您的姓名。
+round1: 我想给你介绍一位朋友。
+prompt: Quero te apresentar um amigo.
+round1: 那位女士姓什么？
+prompt: Qual é o sobrenome daquela senhora?
+round1: 她丈夫高兴地给我们介绍了他的家人。
+prompt: O marido dela nos apresentou a família dele, todo contente.
+round1: 我爷爷八十岁了，还自己做饭。
+prompt: Meu avô já tem oitenta anos e ainda cozinha sozinho.
+round1: 我奶奶不会写字，所以我帮她写姓名和电话。
+prompt: Minha avó não sabe escrever, por isso eu a ajudo a escrever o nome completo e o telefone.
+round2: 你爷爷奶奶住在哪儿？
+prompt: (pergunta) Responda e diga com que frequência você os vê. Pode inventar.
+round2: 我爷爷奶奶住在我爸爸妈妈家，我每个星期都去看他们。
+round2: 你自己做饭吗？
+prompt: (pergunta) Responda e diga por quê.
+round2: 我自己做饭，因为在外边吃太贵了。
+round2: 大家好，我来介绍一下，这位是王女士，她从中国来。
+prompt: (situação) Uma colega nova, a senhora Wang, chegou hoje à sua empresa. Você está diante da equipe toda: faça com que todos saibam quem ela é e de onde vem.
+round2: 您好，请告诉我您的姓名和电话。
+prompt: (situação) Você trabalha na recepção de um hospital. Chega um senhor que você nunca viu. Consiga dele os dados de que precisa para a ficha.
+round2: 你奶奶做的菜好吃吗？你最喜欢吃什么？
+prompt: (pergunta) Responda às duas perguntas e diga quando você come isso. Pode inventar.
+round2: 我奶奶做的饺子最好吃，我每次去她家都吃很多。
+round3: 这是我哥哥和他妻子。他妻子姓王，是医生，在医院工作。
+prompt: (situação) Você mostra a um colega uma foto de um casal da sua família. Diga quem são os dois e conte duas coisas sobre um deles.
+round3: 你们好！我来介绍一下，这是我丈夫，他是中学老师，也很喜欢做饭。
+prompt: (situação) Você chega para jantar na casa de amigos chineses com seu marido ou sua esposa, que eles ainda não conhecem. Cumprimente, faça com que saibam quem é e conte duas coisas sobre ele ou ela.
+round3: 你好！我是王老师的妻子。这位是你丈夫吗？
+prompt: (conversa) Você está numa festa da escola com um homem ao seu lado. Uma mulher vem falar com você. Responda ao que ela disser.
+round3: 是，这是我丈夫，他姓李。
+round3: 你丈夫也是老师吗？
+round3: 你丈夫做什么工作？
+round3: 他是医生，在医院工作，所以经常很忙。
+round3: 我丈夫也很忙。你有孩子吗？
+round3: 有，我有一个女儿，今年五岁。

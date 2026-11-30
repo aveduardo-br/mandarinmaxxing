@@ -1,0 +1,55 @@
+LEVEL 1
+NEW 叫 什么 名字 请问
+NAMES 王明
+DONE
+1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系
+1-01.2 | 您 好 没事
+1-02.1 | 我 要 水 茶 你 吗 不
+1-02.2 | 喝 吃 饭 请 想 喜欢 做
+PLAN
+review: 我不喝茶，我要水。
+prompt: Eu não tomo chá, quero água.
+review: 你想吃饭吗？
+prompt: Você quer comer?
+review: 我不想吃饭，谢谢。
+prompt: Não quero comer, obrigado.
+review: 您好，请喝茶。
+prompt: Olá, senhor, tome um chá, por favor.
+review: 我想喝水，你要吗？
+prompt: Quero beber água, você quer?
+review: 对不起，我不喜欢喝茶。
+prompt: Desculpe, não gosto de tomar chá.
+review: 你喜欢做饭吗？
+prompt: Você gosta de cozinhar?
+chunk: 请问，你叫什么名字？
+chunk: 我叫王明。
+chunk: 你喜欢吃什么？
+round1: 对不起，您叫什么名字？
+prompt: Desculpe, como o senhor se chama?
+round1: 你想做什么？
+prompt: O que você quer fazer?
+round1: 我想做饭，你想吃什么？
+prompt: Quero cozinhar, o que você quer comer?
+round1: 您好！请问，您叫什么名字？您想喝茶吗？
+prompt: Olá, senhora! Com licença, como a senhora se chama? A senhora quer tomar chá?
+round2: 你好！你叫什么名字？
+prompt: (pergunta) Responda e devolva a pergunta.
+round2: 我叫Marco，你叫什么名字？
+round2: 你喜欢喝什么？
+prompt: (pergunta) Responda e diga também do que você não gosta.
+round2: 我喜欢喝茶，我不喜欢喝水。
+round2: 我要茶，你要什么？
+prompt: Você está num café com uma amiga e vai até o balcão fazer o pedido. Antes de ir, combine com ela o que pedir para as duas.
+round2: 你好！请问，你想喝什么？
+prompt: Uma visita acaba de chegar à sua casa. Receba-a e ofereça algo para beber.
+round3: 你好！我叫Marco，你叫什么名字？
+prompt: Primeiro dia de curso: você senta ao lado de um colega que nunca viu. Puxe conversa e fiquem sabendo o nome um do outro.
+round3: 您好！请问，您想吃什么？想喝什么？
+prompt: Você trabalha num restaurante e uma senhora acaba de sentar. Receba-a e anote o pedido completo, comida e bebida.
+round3: 你好！你想喝茶吗？
+prompt: (conversa, refeita depois da correção de 名字 na Bateria 3 · 1) Você chega à casa de um amigo e quem abre a porta é alguém que você não conhece. Converse e descubra o nome da pessoa.
+round3: 你好！我喝，谢谢。我叫Marco，你叫什么名字？
+round3: 好，请喝茶。我叫王明。你想吃饭吗？
+round3: 没关系。我叫王明。你想喝什么？
+round3: 我想喝水，谢谢。
+round3: 好，请喝水。

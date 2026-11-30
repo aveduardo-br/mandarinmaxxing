@@ -427,6 +427,8 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         print('NOTE: ' + note)
     if c['format'] < FORMAT:
         print('NOTE: this file is in an older format. Before teaching, run `course.py migrate <course.md>`, translate what it asks, and put the file back.')
+    if c['language'].strip().lower() not in ('', 'english', 'en') and course.name(num) == course.by_num[num]['name']:
+        print(f"NOTE: the lesson names in the file are still in English. Translate them into {c['language']} in the Lessons list (the names only), put the file back, and use the translated name.")
     print(f"PART: HSK {level} · Lesson {int(num)} · {course.name(num)}" + (f' · part {k} of {len(parts)}' if len(parts) > 1 else ''))
     if practice:
         print('PRACTICE: this part is already in Done. Teach it as practice; there is nothing to close.')
@@ -455,8 +457,9 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         print('ROUNDS AND LAST STEP: as first-parts.md says')
     else:
         per, last = min(5, n), min(3, n)
+        first = 7 if n >= 8 else per  # a large part needs more translations for the learner to write every new word
         more = '' if per == 5 else ' (up to 5 in rounds 1 and 2 when the words have that many different contexts)'
-        print(f'ROUNDS: round 1, {per} translation{"s" if per != 1 else ""}; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} situation{"s" if last != 1 else ""}, one of them a conversation{more}; every new word in at least ' + ('two round lines of the plan, three where it stays natural' if n >= 8 else 'three round lines of the plan'))
+        print(f'ROUNDS: round 1, {first} translation{"s" if first != 1 else ""}, with every new word in one of them; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} situation{"s" if last != 1 else ""}, one of them a conversation{more}; every new word in at least ' + ('two round lines of the plan, three where it stays natural' if n >= 8 else 'three round lines of the plan'))
         print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without audio, the part ends after round 3')
     if practice:
         print('AT THE CLOSE: nothing to save')

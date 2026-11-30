@@ -6,7 +6,7 @@
 - Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Audio: none
 - Route: 01–22
-- Next: Lesson 03, part 1 of 2
+- Next: Lesson 03, part 2 of 2
 - To reinforce: none
 
 ## Lessons
@@ -38,3 +38,4 @@
 1-01.2 | 您 好 没事
 1-02.1 | 我 要 水 茶 你 吗 不
 1-02.2 | 喝 吃 饭 请 想 喜欢 做
+1-03.1 | 叫 什么 名字 请问

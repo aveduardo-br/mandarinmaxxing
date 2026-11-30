@@ -1,0 +1,104 @@
+LEVEL 3
+NEW 丢 卡 以为
+DONE
+3-01.1 | 认为 应该 当然
+3-01.2 | 其实 比较 可是 同意 行 只
+3-01.3 | 相信 必须 挺 看来 可 一定
+3-02.1 | 先 然后 最后 把
+3-02.2 | 刚才 突然 发生 被
+3-02.3 | 以前 后来 终于 以后 一直 才1
+3-03.1 | 打算 如果 的话 决定 或者 最好
+3-03.2 | 得 为了 用 只能 只要 愿意 不行
+3-03.3 | 只有 需要 或 不用 该1
+3-04.1 | 平时 常常 几乎
+3-04.2 | 总是 习惯 又 最近 常 更
+3-04.3 | 一般 只是 特别 越 极 总
+3-05.1 | 好久 不见 见面 聊 听说 结婚
+3-05.2 | 遇到 变 年轻 遇见 聊天儿 变化
+3-05.3 | 变成 老 像 分开 难过 哭
+3-06.1 | 阿姨 照顾 老人 叔叔 关心 别人
+3-06.2 | 夫妻 出生 女人 大人 长 姐妹
+3-06.3 | 邻居 热情 爱人 男人 一样
+3-07.1 | 身高 米 矮
+3-07.2 | 头发 短 可爱 脸 胖 好像
+3-07.3 | 耳朵 瘦 努力 嘴 聪明 认真
+3-08.1 | 感到 开心 心里
+3-08.2 | 生气 急 为 担心 安全 满意
+3-08.3 | 着急 放心 怕 害怕 奇怪
+3-09.1 | 前年 过去2 久 前天 刚 不久
+3-09.2 | 后天 刻 大概 后年 刚刚 差不多
+3-10.1 | 新年 节 礼物
+3-10.2 | 做客 欢迎 假期 周末 一块儿 照相
+3-10.3 | 放假 过节 客人 节日 休假
+3-11.1 | 饿 菜单 请客
+3-11.2 | 尝 甜 勺子 渴 饮料 糖
+3-11.3 | 饱 筷子 服务 盘子 矿泉水
+3-11.4 | 酒 瓶子 子 一共 碗 啤酒
+3-12.1 | 新鲜 牛 斤 羊 公斤 好多
+3-12.2 | 西瓜 毛 差 鸡 香蕉 角
+3-13.1 | 外卖 方便 冰 加 冰激凌
+3-13.2 | 冰箱 放 蛋糕 方便面 咱们
+3-14.1 | 试 衬衫 合适
+3-14.2 | 裙子 大小 换 鞋 双 旧
+3-14.3 | 上衣 蓝 难看 选 黄色 别的
+3-14.4 | 大衣 种 怎样 短裤 选择
+3-15.1 | 搬 沙发 屋子 搬家 房子 小区
+3-15.2 | 灯 关 电 洗衣机
+3-16.1 | 扫 地 脏 打扫 干 半天
+3-16.2 | 起 刷 牙 洗澡 牙刷
+3-17.1 | 感冒 发烧 注意 检查 住院 腿
+3-17.2 | 出院 健康 病人 脚 锻炼 坚持
+PLAN
+review: 医生说我爷爷下个星期可以出院。
+prompt: O médico disse que meu avô pode ter alta na semana que vem.
+review: 为了健康，我叔叔现在不喝酒了。
+prompt: Pela saúde, meu tio agora não bebe mais.
+review: 这家医院的病人特别多，我们等了半天。
+prompt: Este hospital tem pacientes demais; esperamos um tempão.
+review: 我的脚疼了两天了，明天得去医院检查一下。
+prompt: Meu pé está doendo há dois dias; amanhã tenho que ir ao hospital fazer um exame.
+review: 我最近工作太忙，几乎没有时间锻炼。
+prompt: Ultimamente meu trabalho anda corrido demais, quase não tenho tempo de me exercitar.
+review: 她坚持每天早上跑步，已经跑了两年了。
+prompt: Ela mantém a corrida de toda manhã; já corre há dois anos.
+review: 你到家以后一定要给我打电话。
+prompt: Depois que chegar em casa, me ligue sem falta.
+review: 我打算周末买两斤羊肉，请邻居来家里吃饭。
+prompt: Pretendo comprar dois jin (1 kg) de carne de carneiro no fim de semana e convidar os vizinhos para comer lá em casa.
+chunk: 我的手机丢了。
+chunk: 我把手机丢在出租车上了。
+chunk: 可以刷卡吗？
+chunk: 我以为你不来了。
+round1: 我的卡丢了，但是手机还在。
+prompt: Perdi meu cartão, mas o celular ainda está aqui.
+round1: 你的手机是在哪儿丢的？
+prompt: Onde foi que você perdeu o celular?
+round1: 别着急，你的卡没丢，在桌子上呢。
+prompt: Calma, você não perdeu o cartão: ele está em cima da mesa.
+round1: 我以为卡丢在商场了，其实它一直在我的大衣里。
+prompt: Achei que tinha perdido o cartão no shopping; na verdade, ele estava o tempo todo no meu casaco.
+round2: 你丢过手机吗？
+round2: 我丢过手机，是前年在地铁上丢的。
+prompt: (pergunta) Responda e diga onde ou quando foi. Se nunca perdeu, pode inventar.
+round2: 如果你的卡丢了，你会先做什么？
+round2: 我会先在包里找一找，因为我常常以为东西丢了，其实没丢。
+prompt: (pergunta) Responda e diga por quê.
+round2: 你好，我没有手机，这里可以刷卡吗？这种卡能用吗？
+prompt: Você vai pagar numa loja de roupas na China. Está sem celular e sem dinheiro vivo, só com o cartão do seu país. Resolva com o vendedor.
+round2: 对不起，我以为你是我的邻居，你们长得很像。
+prompt: Na rua, você deu um oi animado para um homem: de longe ele parecia o seu vizinho, mas não era. Desfaça o mal-entendido com ele.
+round3: 你好，我今天早上在地铁上把包丢了，是一个黑色的包，里面有手机和卡。
+prompt: Você está no balcão de achados e perdidos do metrô. Conte ao atendente o que você perdeu, quando foi e como é o objeto.
+round3: 对不起，我拿错了。我以为这是我的手机，我们的手机一样。这是你的，给你。
+prompt: No café, você pegou da mesa o celular de um desconhecido: é igualzinho ao seu. Desfaça a confusão com ele.
+round3: 你昨天说手机丢了，现在找到了吗？
+prompt: (conversa) Ontem você contou a um amigo que tinha perdido o celular. Hoje ele te encontra. Responda e mantenha a conversa.
+round3: 还没找到。我以为丢在公司了，可是今天去找，也没有。
+round3: 太好了！是你自己找到的吗？
+round3: 不是，是饭馆的人看见的，我今天早上去拿了。
+round3: 别着急。你最后一次用手机是在哪儿？
+listening: 你看见我的卡了吗？
+listening: 他又把手机丢了。
+listening: 我以为今天不用上班。
+listening: 这家店不能刷卡。
+listening: 上个星期五晚上，我跟朋友吃完饭，打车回家。到家以后，我找不到手机了。我以为手机丢在饭馆了，心里特别着急。我用爱人的手机给自己打电话，一个男人说，他是开出租车的，我的手机在他的车上。第二天早上，他把手机送到了我家。我请他喝茶，还送了他一些水果。
