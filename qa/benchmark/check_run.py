@@ -151,12 +151,12 @@ def main(run, start):
             addresses = bool(re.search(r'[你您]|吗|[“”"「」]', script)) if kind == 'narration' else None
             audio.append({'kind': kind, 'chars': len(HAN.findall(script)), 'addresses_listener': addresses})
 
-    # older words by turn (as course.py older_candidates: every fifth word of the lines 3, 7, 14, 30, 60 back)
+    # older words by turn (rule of 0.5.1: one word per line 3, 7, 14, 30, 60 back)
     scheduled = []
     for k, off in enumerate([3, 7, 14, 30, 60], 1):
         if off <= len(start_lines):
             ws = start_lines[len(start_lines) - off][1]
-            scheduled += ws[k - 1::5] or [ws[(k - 1) % len(ws)]]
+            scheduled.append(ws[(k - 1) % len(ws)])
     all_exp = ' '.join(e for _, e in expected)
     older = {'scheduled': scheduled, 'used': [w for w in scheduled if w in all_exp]}
 

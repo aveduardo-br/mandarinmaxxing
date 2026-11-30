@@ -309,17 +309,18 @@ def lesson_state(lesson, done_lines, pace, total=None):
 
 def older_candidates(done):
     """Older words to bring back: for each distance in BACK that the log reaches, the Done
-    line that many parts back and the words of it whose turn this is. Every fifth word of a
-    part shares a distance, so each word has one distance of its own and a longer part gives
-    more words back; a part shorter than five words goes round again.
-    tools/review_coverage.py measures this same choice."""
+    line that many parts back and two of its words, taken by turn (every word from the
+    fifth on for the farthest line). tools/review_coverage.py measures this same choice."""
     out = []
     for turn, back in enumerate(BACK):
         if len(done) < back:
             continue
         line = done[-back]
         words = line['words']
-        pick = words[turn::len(BACK)] or words[turn % len(words):][:1]
+        if turn == len(BACK) - 1 and len(words) > turn + 1:
+            pick = words[turn:]
+        else:
+            pick = list(dict.fromkeys(words[(turn + j) % len(words)] for j in range(2)))
         out.append((back, line, pick))
     return out
 
@@ -480,10 +481,10 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         print('REVIEW: none, nothing studied yet. Start at the vocabulary.')
     older = older_candidates(done)
     if older:
-        print('OLDER WORDS: bring each back once, in a sentence where it fits:')
+        print('OLDER WORDS: use one from each line, the one that fits a sentence best:')
         for back, line, pick in older:
             key = line['raw'].split('|')[0].strip()
-            print(f'  {back} back ({key}): ' + ' '.join(pick))
+            print(f'  {back} back ({key}): ' + (' or '.join(pick) if len(pick) <= 2 else 'any of ' + ' '.join(pick)))
     if course.known:
         print('KNOWN LESSONS (never shown by the course): ' + ' '.join(course.known))
         print('  their words: ' + ' '.join(known_words))

@@ -122,7 +122,7 @@ The plan is a draft. When an answer needs a correction, rework an exercise still
 4. **Listening**, only when **Audio** names a provider, as `audio.md` describes, with every new word that fits and without retelling an exercise. With `none`, the part ends after round 3.
 5. **Close**, as "Closing a part" says, then the closing message.
 
-**Older words.** The brief lists words from a few earlier parts. Bring each back once, in the review or the rounds, in a sentence where it fits naturally; skip one that fits none.
+**Older words.** The brief lists two candidates from each of a few earlier parts. Use one from each line in the review or the rounds, the one that fits a sentence naturally; skip a line when neither fits.
 
 ### Every translation prompt
 

@@ -1,5 +1,14 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.9.2**
+
+Small fixes from a review of the HSK 1 to 4 maps:
+
+- **The right reading of words with two.** Some Hanzi are read two ways with different meanings, such as 干 (gàn, to do; gān, dry). The tutor now gets the official pinyin of every new word, so it teaches the reading the lesson is about.
+- **HSK 3, first lessons.** 把 and 被, and 只要 and 只有, no longer arrive in the same part.
+
+Your `course.md` keeps working as it is.
+
 **What's new in 0.9.1**
 
 One small change from a real lesson:
