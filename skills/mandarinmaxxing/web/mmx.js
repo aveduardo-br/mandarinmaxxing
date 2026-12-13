@@ -3,6 +3,8 @@
      with the title in an <h2> and one <p> per word, "Hanzi = meaning". The words and their pinyin come from
      web/data/hsk-N.js (written by tools/build_data.py from the maps); the meanings from the <p> lines. It draws
      the table, with its style, the Kaiti font, the stroke order on hover and the word's sound on click.
+     After the word lines, an <h3> (the useful-phrases label) and one <p> per chunk, "Hanzi = meaning": each is
+     drawn as a block under the table, with the chunk's pinyin from the data when it is one of the ready-made ones.
      Without this file, or without the data, the block still reads: the title and one line per word.
    - The setup card: <section id="mandarinmaxxing-setup"> in setup.md. */
 (function () {
@@ -35,9 +37,18 @@
   }
 
   // "商店 = shop" lines, by the word without its sense number (会1 is written 会)
+  // the <p> lines after the <h3> are the chunks
+  function lines(block, chunks) {
+    var h3 = block.querySelector('h3');
+    return Array.prototype.filter.call(block.querySelectorAll('p'), function (p) {
+      var after = !!h3 && !!(h3.compareDocumentPosition(p) & 4);
+      return chunks ? after : !after;
+    });
+  }
+
   function meanings(block) {
     var out = {}, order = [];
-    block.querySelectorAll('p').forEach(function (p) {
+    lines(block, false).forEach(function (p) {
       var text = p.textContent, at = text.search(/[=＝]/);
       if (at < 0) return;
       var word = text.slice(0, at).trim().replace(/\d+$/, '');
@@ -84,9 +95,45 @@
       tr.insertCell().textContent = r[2];
     });
     root.appendChild(t);
+    phrases(block, root, ids, data);
     block.textContent = '';
     block.appendChild(root);
     dress(root);
+  }
+
+  // One block per chunk: the Hanzi large, in the table's font; the pinyin soft, as in the table; the meaning plain.
+  function phrases(block, root, ids, data) {
+    var said = lines(block, true);
+    if (!said.length) return;
+    var plain = function (t) { return t.replace(/[\s，。？！、,.?!—-]/g, ''); };
+    var pinyin = {};
+    ids.forEach(function (id) {
+      ((data.chunks || {})[id] || []).forEach(function (c) { pinyin[plain(c[0])] = c[1]; });
+    });
+    var box = document.createElement('div');
+    box.className = 'mm-k';
+    var label = block.querySelector('h3');
+    if (label && label.textContent.trim()) {
+      var h3 = document.createElement('h3');
+      h3.textContent = label.textContent.trim();
+      box.appendChild(h3);
+    }
+    said.forEach(function (p) {
+      var text = p.textContent, at = text.search(/[=＝]/);
+      var zh = (at < 0 ? text : text.slice(0, at)).trim();
+      var row = document.createElement('div');
+      row.className = 'mm-kr';
+      [[zh, 'mm-kz'], [pinyin[plain(zh)] || '', 'mm-kp'], [at < 0 ? '' : text.slice(at + 1).trim(), 'mm-km']].forEach(function (part) {
+        if (!part[0]) return;
+        var d = document.createElement('div');
+        d.className = part[1];
+        if (part[1] === 'mm-kz') d.lang = 'zh-Hans';
+        d.textContent = part[0];
+        row.appendChild(d);
+      });
+      box.appendChild(row);
+    });
+    root.appendChild(box);
   }
 
   // The look, the font, the stroke order and the sound, as the 0.9.2 table had them (web/vocab.js).
@@ -104,7 +151,12 @@
       '#mandarinmaxxing-vocab span[lang="zh-Hans"]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:32px;line-height:1.2;font-synthesis:none;display:inline-flex;cursor:pointer;border-radius:4px}' +
       '#mandarinmaxxing-vocab span[lang="zh-Hans"]:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
       '#mandarinmaxxing-vocab .mm-c{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center}' +
-      '#mandarinmaxxing-vocab .mm-c svg{display:block}';
+      '#mandarinmaxxing-vocab .mm-c svg{display:block}' +
+      '#mandarinmaxxing-vocab .mm-k h3{font-size:13px;font-weight:500;color:var(--soft);margin:28px 0 0;padding:0 0 10px;border-bottom:1px solid var(--line)}' +
+      '#mandarinmaxxing-vocab .mm-kr{padding:14px 0;border-bottom:1px solid var(--line)}' +
+      '#mandarinmaxxing-vocab .mm-kz{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:28px;line-height:1.3;font-synthesis:none;user-select:text}' +
+      '#mandarinmaxxing-vocab .mm-kp{color:var(--soft);font-size:15px;margin-top:2px}' +
+      '#mandarinmaxxing-vocab .mm-km{font-size:15px;margin-top:2px}';
     var style = document.createElement('style');
     style.textContent = css;
     root.appendChild(style);

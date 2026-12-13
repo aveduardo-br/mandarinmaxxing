@@ -9,6 +9,7 @@ numbers: `words of the block | one or two sentences`. A line passes when
 That is the worst case: a learner who goes straight from the jump start to this lesson.
 A word of this level that was not taught yet also fails when it hides inside the sentence as
 characters the learner knows one by one (国家 read as 国 + 家).
+It also checks the level's ready-made chunks (skills/mandarinmaxxing/chunks/hsk-N.md), where it has them.
 Whether a sentence sounds natural is for a person to judge."""
 import csv, os, re, sys
 n = int(sys.argv[1]); root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -73,5 +74,33 @@ for l in lessons:
             problems += 1
             print(f"{l['num']} {' '.join(b)} | {s}" + (f"  << block word not used: {' '.join(missing)}" if missing else '') + (f"  << not taught yet: {' '.join(bad)}" if bad else ''))
 for (num, w) in anchors: print(f'{num} anchor for a block that is not in the map: {w}'); problems += 1
+# The ready-made chunks of skills/mandarinmaxxing/chunks/hsk-N.md, where the level has them: each one uses a word
+# of its block and only taught words (same worst case), is more than a table word or a greeting said back, and has
+# one pinyin syllable per Hanzi (儿 joins the syllable before it).
+sys.path.insert(0, skill); import course
+chunks = {bid: cs for lesson in course.read_chunks(n).values() for bid, cs in lesson.items()}
+VOWELS = re.compile(r'[aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+', re.I)
+chunk_total = 0
+for l in lessons:
+    known = set(lower)
+    for num, ws in jump.items():
+        if not l['jump'] or num < l['num']: known |= ws
+    for i, b in enumerate(l['blocks']):
+        known |= {bare(w) for w in b}
+        for zh, py, gloss in chunks.pop(f"{n}-{int(l['num'])}.{i + 1}", []):
+            chunk_total += 1; why = []
+            if not any(bare(w) in zh for w in b): why.append('uses no word of its block')
+            bad = uncovered(zh, known) + hidden(zh, known)
+            if bad: why.append('not taught yet: ' + ' '.join(bad))
+            sides = [x for x in re.split(SEP, zh) if x]
+            if len(sides) == 1 and sides[0] in {bare(w) for w in b}: why.append('only a table word')
+            if '—' in zh and len({re.sub(SEP, '', x) for x in zh.split('—')}) == 1: why.append('says the same line back')
+            han = len(re.findall(r'[㐀-鿿]', zh)) - len(re.findall(r'(?<=[㐀-鿿])儿', zh))
+            names = re.findall(r'[A-Za-z]+', zh)  # a name in Latin letters is the same in both
+            syl = len(VOWELS.findall(' '.join(w for w in re.findall(r"[^\s.,?!—]+", py) if w not in names)))
+            if han != syl: why.append(f'{han} Hanzi but {syl} pinyin syllables')
+            if why: problems += 1; print(f"chunk {zh} ({' '.join(b)}): " + '; '.join(why))
+for bid in chunks: print(f'chunk for a block that is not in the map: {bid}'); problems += 1
+if chunk_total: print(f'HSK {n}: {chunk_total} chunks checked')
 print(f'HSK {n}: {total} blocks, {problems} problems')
 sys.exit(1 if problems else 0)

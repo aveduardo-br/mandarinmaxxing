@@ -82,6 +82,24 @@ def read_map(level):
     return lessons
 
 
+def read_chunks(level):
+    """chunks/hsk-N.md: {lesson number: {block id: [(Hanzi, pinyin, gloss)]}}, only for the lessons it covers."""
+    path = os.path.join(HERE, 'chunks', f'hsk-{level}.md')
+    lessons = {}
+    if not os.path.exists(path):
+        return lessons
+    num = None
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if line.startswith('## '):
+            num = line[3:5]
+            lessons[num] = {}
+        elif num and line.count('|') == 3:
+            bid, zh, py, gloss = [x.strip() for x in line.split('|')]
+            lessons[num].setdefault(bid, []).append((zh, py, gloss))
+    return lessons
+
+
 def split_parts(lesson, split_index):
     """The lesson's parts, each a list of blocks, for one of the three paces."""
     out, i = [], 0
@@ -473,6 +491,16 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         print('  their pinyin in the official list: ' + ', '.join(said))
     ids = ' '.join(f"{level}-{int(num)}.{course.by_num[num]['blocks'].index(b) + 1}" for b in blocks)
     print(f'TABLE: <div data-mmx="vocab" data-blocks="{ids}" data-cols="Hanzi|Pinyin|Meaning">')
+    ready = read_chunks(level).get(num)
+    if ready is not None:
+        chunks = [c for i in ids.split() for c in ready.get(i, [])]
+        if chunks:
+            print("CHUNKS, ready and checked: this part's useful phrases are these, and no others:")
+            for zh, py, gloss in chunks:
+                print(f'  {zh} ({gloss})')
+            print('  write them inside the table block, after the word lines: an <h3> with the useful-phrases label, then one <p>Hanzi = meaning</p> per chunk, the Hanzi copied exactly')
+        else:
+            print('CHUNKS: none, these words make no natural chunk yet. Show no useful phrases in this part.')
     last = done[-1] if done else None
     if last:
         how = 'the lines of' if early else 'one prompt per word of'

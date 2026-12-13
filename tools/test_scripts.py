@@ -13,7 +13,7 @@ import tempfile
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SKILL = os.path.join(ROOT, 'skills', 'mandarinmaxxing')
 HEAD = '# mandarinmaxxing course\n- Syllabus: HSK 3.0 (2025-11), level {level}\n- Pace: about {pace} words per part\n- Route: {route}\n{next}- To reinforce: none\n\n## Lessons\n{lessons}\n## Done\n{done}\n'
-WORDS = 4178  # SKILL.md and lesson-format.md together on 13/12/2026, before mmx.js; lower it when they shrink
+WORDS = 4175  # SKILL.md and lesson-format.md together on 13/12/2026, after the chunks pilot; lower it when they shrink
 L1P1 = '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系'
 
 
@@ -26,8 +26,12 @@ def plan(body, head='LEVEL 1\nNEW 你好\nDONE\nPLAN\n'):
 
 
 COURSE = [
-    # name, file, command and arguments (the file's path is added after the command), exit code, text the output must hold
+    # name, file, command and arguments (the file's path is added after the command), exit code, text the output must hold (with !, must not)
     ('first part', course(), ['part'], 0, 'NEW WORDS, in blocks that work together: 你好 再见 谢谢 | 不客气 对不起 没关系'),
+    ('a lesson with ready-made chunks gives them in the brief', course(), ['part'], 0, '谢谢！— 不客气。 (Thank you! — You\'re welcome.)'),
+    ('a part whose blocks make no chunk says to show none',
+     course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
+    ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 13, part 1 of 3', route='13'), ['part'], 0, '!CHUNKS'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
     ('the brief gives each new word its pinyin', course(), ['part'], 0, 'their pinyin in the official list: 你好 nǐ hǎo'),
     ('a word the list holds with two readings says which one the lesson teaches',
@@ -134,7 +138,7 @@ def main():
     failed = 0
     for name, text, args, code, want in COURSE:
         got, out, after = run('course.py', text, args)
-        ok = got == code and (want in out if want else '- To reinforce: 三, 四, 五, 六, 七' in after)
+        ok = got == code and ((want[1:] not in out if want.startswith('!') else want in out) if want else '- To reinforce: 三, 四, 五, 六, 七' in after)
         if ok and got == 0 and args[0] not in ('part', 'check'):
             again, report, _ = run('course.py', after, ['check'])
             # the test files carry no labels and some have a short route: only a wrong Next or Done fails here

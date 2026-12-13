@@ -6,7 +6,8 @@ Usage: python3 tools/build_data.py          rewrite skills/mandarinmaxxing/web/d
 web/mmx.js loads web/data/hsk-N.js from the same version and draws the vocabulary table from a
 block id such as 1-13.2 (HSK 1, lesson 13, second block). The pinyin is the one course.py gives
 in the brief: the lesson's `Reading` line where the map has one, else the official list's.
-Run it after any change to a map or a syllabus file; the tests fail while a file is stale.
+The chunks come from chunks/hsk-N.md, where a level has one.
+Run it after any change to a map, a chunks file or a syllabus file; the tests fail while a file is stale.
 """
 import json
 import os
@@ -27,6 +28,9 @@ def data(level):
         lessons[str(int(lesson['num']))] = [
             [[course.bare(w), lesson['reading'].get(course.bare(w)) or ' / '.join(pins.get(w, []))] for w in block]
             for block in lesson['blocks']]
+    chunks = {bid: [[zh, py] for zh, py, _ in cs] for lesson in course.read_chunks(level).values() for bid, cs in lesson.items()}
+    if chunks:
+        lessons['chunks'] = chunks
     body = json.dumps(lessons, ensure_ascii=False, separators=(',', ':'))
     return (f'/* mandarinmaxxing HSK {level}: each lesson\'s blocks, as [word, pinyin]. Written by tools/build_data.py from the map; do not edit. */\n'
             f'(window.MMX_DATA = window.MMX_DATA || {{}})[{level}] = {body};\n')

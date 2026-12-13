@@ -4,6 +4,14 @@ Estado em 13/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
+- **Branch `claude/project-thread-pziuaz` (13/12/2026), saída da `mmx-js`, não publicada.** Item 2 da ordem de 13/12, piloto: chunks prontos no jump start do HSK 1 (aulas 1 a 7). **Não revisado por nativo.**
+  - Os chunks ficam em `skills/mandarinmaxxing/chunks/hsk-1.md`, um por linha: id do bloco (`1-1.2`), hanzi, pinyin como se fala (com a mudança de tom de 不 e 一) e um significado em inglês. São 48 chunks. **Sem número fixo por bloco** (decisão do Eduardo): cada bloco ganha só os chunks que as palavras formam com naturalidade. Os blocos 1-6.3 (六 七 八 九, números) e 1-7.5 (多少 零) ficaram sem chunk.
+  - O `course.py part` imprime uma linha `CHUNKS` com os chunks da parte. A instrução de onde escrever cada um vem na própria linha. Se a aula está no arquivo e a parte não tem chunk, a linha manda não mostrar frases úteis. Aula fora do arquivo (da 8 em diante) segue como antes: o tutor inventa os chunks em Markdown.
+  - O tutor escreve os chunks dentro do bloco da tabela, depois das palavras: um `<h3>` com o rótulo de frases úteis e uma linha `<p>hanzi = significado</p>` por chunk. O `mmx.js` desenha um bloco por chunk embaixo da tabela, com o hanzi grande na fonte da tabela, o pinyin cinza (vindo de `web/data/hsk-1.js`, onde o `build_data.py` agora põe os chunks) e o significado em texto normal. Sem o script, o aluno lê as linhas como texto. O botão de escutar fica para o item 3, quando houver gravação.
+  - O `check_anchors.py 1` agora confere também os chunks. Cada um precisa usar uma palavra do bloco e só palavras já ensinadas (no pior caso). Não pode ser só uma palavra da tabela nem repetir a mesma fala dos dois lados (como 你好！— 你好！). O número de sílabas do pinyin tem que bater com o de hanzi.
+  - `SKILL.md` ganhou "the brief's `CHUNKS`, or else" no passo 2 e perdeu duas explicações curtas. O texto lido em toda aula caiu para 4.175 palavras, e o teste trava esse número.
+  - Falta: o Eduardo testar no app com o ZIP de teste. Um nativo revisar os 48 chunks. Se o piloto funcionar, escrever os chunks das outras aulas.
+
 - **Branch `mmx-js` (13/12/2026), não publicada.** Item 1 da ordem de 13/12: a tabela de vocabulário passa a ser um trecho mínimo mais um script só, sem mudar conteúdo nem visual.
   - O tutor escreve `<div data-mmx="vocab" data-blocks="1-13.1" data-cols="Hanzi|Pinyin|Significado">`, o título em `<h2>` e uma linha `<p>hanzi = significado</p>` por palavra. A linha de abertura vem pronta do `course.py part` (linha `TABLE:`); o tutor só traduz os nomes das colunas. O id `1-13.1` é nível-aula.bloco, contado a partir de 1 na ordem do mapa.
   - `web/mmx.js` substitui `web/vocab.js` e `web/setup.js` (o código dos dois entrou sem mudança). Ele carrega `web/data/hsk-N.js` (as palavras de cada bloco com o pinyin oficial, ou o da linha `Reading:` do mapa) como `<script>`, não por `fetch`, porque só se sabe que o chat aceita script do jsDelivr. Os arquivos de dados são gerados por `tools/build_data.py`; o teste falha se um mapa mudar sem rodar o script.
@@ -116,7 +124,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 ## Como testar
 
 1. `python3 tools/test_scripts.py`: 69 testes do `course.py` e do `check_plan.py`, mais os dados da tabela em dia com os mapas e o teto de palavras do texto lido em toda aula. Roda na release. Depois de mudar um mapa, rode `python3 tools/build_data.py`.
-2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas.
+2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas e os chunks prontos.
 3. `sh tools/build.sh test` gera `download/mandarinmaxxing-claude-test.zip`, que carrega os scripts do commit atual (precisa estar no GitHub). `sh tools/build.sh` gera o ZIP de release.
 4. No Claude: **Customize → Skills → + → Create skill → Upload a skill**. Num projeto com a linha de instruções do README, escrever "start mandarinmaxxing".
 5. Fazer uma parte inteira, abrir um segundo chat no mesmo projeto e pedir a próxima.
@@ -142,7 +150,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 **3. Gramática.** As estruturas (过, 得, 着, 把, 被) estão nos mapas como palavras comuns. A 0.9 só pede que apareçam em duas formas nos chunks; quem decide o que é estrutura é o tutor. Próximo passo possível: marcar as estruturas no mapa, com o uso que a aula ensina, para o `course.py` avisar.
 
-**4. Nenhum nativo leu as frases** dos mapas, das âncoras nem das simulações.
+**4. Nenhum nativo leu as frases** dos mapas, das âncoras, das simulações nem dos chunks do piloto (`chunks/hsk-1.md`).
 
 **5. Ideias aprovadas e não feitas:** prova de fechamento no fim de uma aula ou nível; instalação mais simples que o ZIP; mapas do HSK 5 e 6.
 
