@@ -1,8 +1,17 @@
 # Handoff: skill mandarinmaxxing
 
-Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
+Estado em 13/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
 
 ## Onde está cada coisa
+
+- **Branch `mmx-js` (13/12/2026), não publicada.** Item 1 da ordem de 13/12: a tabela de vocabulário passa a ser um trecho mínimo mais um script só, sem mudar conteúdo nem visual.
+  - O tutor escreve `<div data-mmx="vocab" data-blocks="1-13.1" data-cols="Hanzi|Pinyin|Significado">`, o título em `<h2>` e uma linha `<p>hanzi = significado</p>` por palavra. A linha de abertura vem pronta do `course.py part` (linha `TABLE:`); o tutor só traduz os nomes das colunas. O id `1-13.1` é nível-aula.bloco, contado a partir de 1 na ordem do mapa.
+  - `web/mmx.js` substitui `web/vocab.js` e `web/setup.js` (o código dos dois entrou sem mudança). Ele carrega `web/data/hsk-N.js` (as palavras de cada bloco com o pinyin oficial, ou o da linha `Reading:` do mapa) como `<script>`, não por `fetch`, porque só se sabe que o chat aceita script do jsDelivr. Os arquivos de dados são gerados por `tools/build_data.py`; o teste falha se um mapa mudar sem rodar o script.
+  - Sem o script ou sem os dados, o aluno ainda lê o título e uma linha `hanzi = significado` por palavra. Linha de uma palavra fora dos blocos entra no fim da tabela, sem pinyin.
+  - Conferido: `qa/render/compare.js` desenha num Chrome sem tela as mesmas tabelas (seis, com 空 e 重 de duas leituras) e os dois cartões de setup com os scripts da 0.9.2 e com o `mmx.js`. A tela, o DOM e o áudio pedido por cada palavra saíram iguais em todos. O `lesson-format.md` ficou com 1 palavra e 200 caracteres a menos. Um teste novo trava `SKILL.md` + `lesson-format.md` em 4.178 palavras (contadas pelo Python).
+  - **Falta testar no app:** se o widget da aula aceita o segundo script (`web/data/hsk-N.js`), que é carregado pelo próprio `mmx.js`. Gerar o ZIP de teste (`sh tools/build.sh test`, com a branch no GitHub) e abrir uma parte.
+  - **Antes de publicar:** subir a versão em `plugin.json` e nos endereços de `setup.md` e `lesson-format.md`. Eles ainda apontam para `v0.9.2`, e essa tag não tem o `mmx.js`.
+  - É a base do item 2 (chunks e áudio por bloco): o id do bloco já chega ao script.
 
 - **`main` e a release publicada: 0.9.2** (30/11/2026). Saiu da avaliação dos mapas do HSK 1 a 4 (doc: https://claude.ai/artifact/U6xZMAZTfQLwLmEapuwuYA). O que muda:
   - O resumo da parte traz o pinyin oficial de cada palavra nova, e avisa quando o hanzi tem outra leitura no curso (`干 gàn`, `着 zháo (here, not zhe)`). Palavra que a lista oficial traz duas vezes no mesmo nível (过, 得, 空, 重) leva uma linha `Reading:` na aula, no mapa; o `check_map.py` cobra essa linha.
@@ -53,7 +62,7 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 | `check_plan.py` | Nunca lê; roda | Confere o vocabulário da parte planejada |
 | `maps/hsk-N.md` | Nunca; o `course.py` lê | O mapa de cada nível (HSK 1 a 4) |
 | `syllabus/hsk-1..6.csv` | Consulta palavra por palavra | Lista oficial de novembro de 2025 |
-| `web/`, `fonts/` | Nunca | Scripts do cartão e da tabela, fonte Kaiti; carregados pelo jsDelivr |
+| `web/`, `fonts/` | Nunca | `mmx.js` (cartão e tabela), `data/hsk-N.js` (blocos com pinyin, gerados por `tools/build_data.py`), fonte Kaiti; carregados pelo jsDelivr |
 
 **Aula e parte.** Cada situação do mapa é uma aula, com número fixo dentro do nível. A aula é dada em partes; o ritmo (3, 5 ou 7) é a meta de palavras novas por parte, e as partes são feitas de blocos inteiros, então variam (no ritmo 5, de 3 a 7 palavras; no 7, até 10). Totais de partes nos ritmos 3 / 5 / 7: HSK 1, 96 / 58 / 41; HSK 2, 66 / 38 / 29; HSK 3, 168 / 94 / 68; HSK 4, 319 / 173 / 130.
 
@@ -106,7 +115,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 ## Como testar
 
-1. `python3 tools/test_scripts.py`: 66 testes do `course.py` e do `check_plan.py`. Roda na release.
+1. `python3 tools/test_scripts.py`: 69 testes do `course.py` e do `check_plan.py`, mais os dados da tabela em dia com os mapas e o teto de palavras do texto lido em toda aula. Roda na release. Depois de mudar um mapa, rode `python3 tools/build_data.py`.
 2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas.
 3. `sh tools/build.sh test` gera `download/mandarinmaxxing-claude-test.zip`, que carrega os scripts do commit atual (precisa estar no GitHub). `sh tools/build.sh` gera o ZIP de release.
 4. No Claude: **Customize → Skills → + → Create skill → Upload a skill**. Num projeto com a linha de instruções do README, escrever "start mandarinmaxxing".
@@ -117,7 +126,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 ## Ao publicar
 
 - Publicar é automático: com a versão nova em `plugin.json` e o `release-notes.md` atualizado, junte a branch na `main`. A automação em `.github/workflows/release.yml` roda os testes, gera o ZIP e cria a release com a tag.
-- Os modelos de `setup.md` (duas vezes) e `lesson-format.md` carregam `web/setup.js` e `web/vocab.js` pela tag da versão. O `tools/build.sh` para se a versão deles não bater com o `plugin.json`.
+- Os modelos de `setup.md` (duas vezes) e `lesson-format.md` carregam `web/mmx.js` pela tag da versão (na branch `mmx-js`; a 0.9.2 ainda usa `web/setup.js` e `web/vocab.js`). O `tools/build.sh` para se a versão deles não bater com o `plugin.json`.
 - As sessões do Claude não criam tags nem releases direto neste repositório. É a automação que faz isso.
 - Avisar o que mudou, para a copy do site ser reescrita.
 

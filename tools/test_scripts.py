@@ -13,6 +13,7 @@ import tempfile
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SKILL = os.path.join(ROOT, 'skills', 'mandarinmaxxing')
 HEAD = '# mandarinmaxxing course\n- Syllabus: HSK 3.0 (2025-11), level {level}\n- Pace: about {pace} words per part\n- Route: {route}\n{next}- To reinforce: none\n\n## Lessons\n{lessons}\n## Done\n{done}\n'
+WORDS = 4178  # SKILL.md and lesson-format.md together on 13/12/2026, before mmx.js; lower it when they shrink
 L1P1 = '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系'
 
 
@@ -82,6 +83,9 @@ COURSE = [
     ('the brief says its numbers are a ceiling', course('Lesson 05, part 1 of 1', L1P1, pace=7, level=2, route='05–19').replace(L1P1, '2-01.1 | 帮'), ['part'], 0, 'ROUNDS, at most, and fewer when exercises would repeat a move'),
     ('a large part gets seven translations',
      course('Lesson 05, part 1 of 1', L1P1, pace=7, level=2, route='05–19').replace(L1P1, '2-01.1 | 帮'), ['part'], 0, 'round 1, 7 translations'),
+    ('the brief gives the opening line of the vocabulary table, with the blocks of the part',
+     course('Lesson 01, part 2 of 2', L1P1), ['part'], 0, 'TABLE: <div data-mmx="vocab" data-blocks="1-1.3" data-cols="Hanzi|Pinyin|Meaning">'),
+    ('a part of two blocks names both', course(), ['part'], 0, 'data-blocks="1-1.1 1-1.2"'),
     ('the Rounds line of a file written before 0.9 is read and dropped',
      course().replace('- Route', '- Rounds: Chunks, Ações completas, Sequências\n- Route'), ['migrate'], 0, 'SAVED'),
 ]
@@ -143,7 +147,18 @@ def main():
         if got != code or want not in out:
             failed += 1
             print(f'FAIL check_plan.py: {name}\n  wanted exit {code} and "{want}"\n  got exit {got}:\n    ' + out.strip().replace('\n', '\n    '))
-    print(f'{len(COURSE) + len(PLAN) - failed} of {len(COURSE) + len(PLAN)} tests passed')
+    # the data web/mmx.js draws the table from is written from the maps
+    stale = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build_data.py'), '--check'], capture_output=True, text=True)
+    if stale.returncode:
+        failed += 1
+        print('FAIL web/data: ' + stale.stdout.strip())
+    # the text every lesson reads must not grow: a new rule takes the place of an old one
+    words = sum(len(open(os.path.join(SKILL, f), encoding='utf-8').read().split()) for f in ('SKILL.md', 'lesson-format.md'))
+    if words > WORDS:
+        failed += 1
+        print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
+    total = len(COURSE) + len(PLAN) + 2
+    print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
 

@@ -1,0 +1,53 @@
+"""Write the data the lesson's HTML reads: each lesson's blocks with the official pinyin of every word.
+
+Usage: python3 tools/build_data.py          rewrite skills/mandarinmaxxing/web/data/hsk-N.js
+       python3 tools/build_data.py --check  exit 1 if a data file is out of step with the maps
+
+web/mmx.js loads web/data/hsk-N.js from the same version and draws the vocabulary table from a
+block id such as 1-13.2 (HSK 1, lesson 13, second block). The pinyin is the one course.py gives
+in the brief: the lesson's `Reading` line where the map has one, else the official list's.
+Run it after any change to a map or a syllabus file; the tests fail while a file is stale.
+"""
+import json
+import os
+import sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+SKILL = os.path.join(ROOT, 'skills', 'mandarinmaxxing')
+sys.path.insert(0, SKILL)
+import course  # noqa: E402
+
+LEVELS = (1, 2, 3, 4)
+
+
+def data(level):
+    pins = course.level_pinyin(level)
+    lessons = {}
+    for lesson in course.read_map(level):
+        lessons[str(int(lesson['num']))] = [
+            [[course.bare(w), lesson['reading'].get(course.bare(w)) or ' / '.join(pins.get(w, []))] for w in block]
+            for block in lesson['blocks']]
+    body = json.dumps(lessons, ensure_ascii=False, separators=(',', ':'))
+    return (f'/* mandarinmaxxing HSK {level}: each lesson\'s blocks, as [word, pinyin]. Written by tools/build_data.py from the map; do not edit. */\n'
+            f'(window.MMX_DATA = window.MMX_DATA || {{}})[{level}] = {body};\n')
+
+
+def main(check=False):
+    stale = []
+    for level in LEVELS:
+        path = os.path.join(SKILL, 'web', 'data', f'hsk-{level}.js')
+        text = data(level)
+        old = open(path, encoding='utf-8').read() if os.path.exists(path) else None
+        if old != text:
+            stale.append(path)
+            if not check:
+                open(path, 'w', encoding='utf-8').write(text)
+    if check and stale:
+        print('Out of step with the maps, run `python3 tools/build_data.py`: ' + ', '.join(os.path.relpath(p, ROOT) for p in stale))
+        return 1
+    print(('wrote ' + ', '.join(os.path.relpath(p, ROOT) for p in stale)) if stale and not check else 'data files up to date')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main('--check' in sys.argv))

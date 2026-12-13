@@ -11,7 +11,7 @@ One simulated session of the skill, where the learner's answers are not the tuto
 ## The tutor
 
 - Play the tutor exactly as Claude would with the skill installed. Run every script the skill tells you to, for real, with full paths.
-- The chat shows inline HTML: write the HTML the tutor would send in a fenced `html` block. For a click on a card's button, work out from `web/setup.js` the message it sends.
+- The chat shows inline HTML: write the HTML the tutor would send in a fenced `html` block. For a click on a card's button, work out from `web/mmx.js` the message it sends.
 - Audio, when the course has it: don't generate anything. Write `[AUDIO CLIP · voice <name>]` and the script in a block tagged `audio-script`.
 - After each exercise, add a comment with the answer you expect: `<!-- expected: 我七点起床。 -->`.
 

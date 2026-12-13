@@ -471,6 +471,8 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     said = readings(level, course.by_num[num], new)
     if said:
         print('  their pinyin in the official list: ' + ', '.join(said))
+    ids = ' '.join(f"{level}-{int(num)}.{course.by_num[num]['blocks'].index(b) + 1}" for b in blocks)
+    print(f'TABLE: <div data-mmx="vocab" data-blocks="{ids}" data-cols="Hanzi|Pinyin|Meaning">')
     last = done[-1] if done else None
     if last:
         how = 'the lines of' if early else 'one prompt per word of'
