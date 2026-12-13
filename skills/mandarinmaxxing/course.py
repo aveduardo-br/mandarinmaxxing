@@ -495,10 +495,10 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     if ready is not None:
         chunks = [c for i in ids.split() for c in ready.get(i, [])]
         if chunks:
-            print("CHUNKS, ready and checked: this part's useful phrases are these, and no others:")
+            print("CHUNKS, ready and checked: this part's useful phrases are these, and no others. Brackets mark their blocks of meaning:")
             for zh, py, gloss in chunks:
                 print(f'  {zh} ({gloss})')
-            print('  write them inside the table block, after the word lines: an <h3> with the useful-phrases label, then one <p>Hanzi = meaning</p> per chunk, the Hanzi copied exactly')
+            print('  write them inside the table block, after the word lines: an <h3> with the useful-phrases label, then one <p> per chunk, its blocks joined by " | ", "=", and each block\'s meaning in the same order, joined by " | ": <p>我喜欢喝茶 | 你呢 = I like tea | and you?</p>')
         else:
             print('CHUNKS: none, these words make no natural chunk yet. Show no useful phrases in this part.')
     last = done[-1] if done else None

@@ -28,7 +28,7 @@ def plan(body, head='LEVEL 1\nNEW 你好\nDONE\nPLAN\n'):
 COURSE = [
     # name, file, command and arguments (the file's path is added after the command), exit code, text the output must hold (with !, must not)
     ('first part', course(), ['part'], 0, 'NEW WORDS, in blocks that work together: 你好 再见 谢谢 | 不客气 对不起 没关系'),
-    ('a lesson with ready-made chunks gives them in the brief', course(), ['part'], 0, '谢谢！— 不客气。 (Thank you! — You\'re welcome.)'),
+    ('a lesson with ready-made chunks gives them in the brief', course(), ['part'], 0, '[谢谢]！— [不客气]。 (thank you / you\'re welcome)'),
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
     ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 13, part 1 of 3', route='13'), ['part'], 0, '!CHUNKS'),

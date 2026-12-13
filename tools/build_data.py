@@ -17,6 +17,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SKILL = os.path.join(ROOT, 'skills', 'mandarinmaxxing')
 sys.path.insert(0, SKILL)
 import course  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import chunks as ready  # noqa: E402
 
 LEVELS = (1, 2, 3, 4)
 
@@ -28,7 +30,12 @@ def data(level):
         lessons[str(int(lesson['num']))] = [
             [[course.bare(w), lesson['reading'].get(course.bare(w)) or ' / '.join(pins.get(w, []))] for w in block]
             for block in lesson['blocks']]
-    chunks = {bid: [[zh, py] for zh, py, _ in cs] for lesson in course.read_chunks(level).values() for bid, cs in lesson.items()}
+    chunks = {}
+    for bid, cs in ready.by_block(level).items():
+        lesson, block = bid.split('-')[1].split('.')
+        words = {course.bare(w) for w in course.read_map(level)[int(lesson) - 1]['blocks'][int(block) - 1]}
+        # a block of meaning: [Hanzi, pinyin, one syllable per Hanzi, 1 if it holds a word of the map block]
+        chunks[bid] = [[p if isinstance(p, str) else p + [int(any(w in p[0] for w in words))] for p in ready.parse(*c)[0]] for c in cs]
     if chunks:
         lessons['chunks'] = chunks
     body = json.dumps(lessons, ensure_ascii=False, separators=(',', ':'))

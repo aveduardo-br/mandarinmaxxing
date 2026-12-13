@@ -94,24 +94,32 @@
       tr.insertCell().textContent = r[1];
       tr.insertCell().textContent = r[2];
     });
-    root.appendChild(t);
-    phrases(block, root, ids, data);
+    var card = document.createElement('div');
+    card.className = 'mm-card';
+    card.appendChild(t);
+    root.appendChild(card);
+    phrases(block, root, ids, data, said.of);
     block.textContent = '';
     block.appendChild(root);
     dress(root);
   }
 
-  // One block per chunk: the Hanzi large, in the table's font; the pinyin soft, as in the table; the meaning plain.
-  function phrases(block, root, ids, data) {
+  // The chunks, as drawn in the Paper design (13/12/2026): each chunk in its blocks of meaning, the pinyin centred
+  // under each block. The block that holds a word of the lesson is lit and the others are faded. Hovering (or
+  // tapping) a block lights it alone and shows its meaning in a balloon; a Hanzi inside it turns orange with its
+  // syllable, and the balloon gives the Hanzi (with its meaning when it is a word of the table) over the block's.
+  function phrases(block, root, ids, data, words) {
     var said = lines(block, true);
     if (!said.length) return;
-    var plain = function (t) { return t.replace(/[\s，。？！、,.?!—-]/g, ''); };
-    var pinyin = {};
+    var bare = function (t) { return t.replace(/[\s，。？！、,.?!—\-\[\]|]/g, ''); };
+    var ready = {};
     ids.forEach(function (id) {
-      ((data.chunks || {})[id] || []).forEach(function (c) { pinyin[plain(c[0])] = c[1]; });
+      ((data.chunks || {})[id] || []).forEach(function (parts) {
+        ready[bare(parts.map(function (p) { return typeof p === 'string' ? '' : p[0]; }).join(''))] = parts;
+      });
     });
     var box = document.createElement('div');
-    box.className = 'mm-k';
+    box.className = 'mm-card mm-k';
     var label = block.querySelector('h3');
     if (label && label.textContent.trim()) {
       var h3 = document.createElement('h3');
@@ -120,20 +128,118 @@
     }
     said.forEach(function (p) {
       var text = p.textContent, at = text.search(/[=＝]/);
-      var zh = (at < 0 ? text : text.slice(0, at)).trim();
+      var left = (at < 0 ? text : text.slice(0, at)).split('|').map(function (x) { return x.trim(); }).filter(Boolean);
+      var means = at < 0 ? [] : text.slice(at + 1).split('|').map(function (x) { return x.trim(); });
+      var parts = ready[bare(left.join(''))] ||
+        left.map(function (x) { return [x, '', [], 1]; });
       var row = document.createElement('div');
       row.className = 'mm-kr';
-      [[zh, 'mm-kz'], [pinyin[plain(zh)] || '', 'mm-kp'], [at < 0 ? '' : text.slice(at + 1).trim(), 'mm-km']].forEach(function (part) {
-        if (!part[0]) return;
-        var d = document.createElement('div');
-        d.className = part[1];
-        if (part[1] === 'mm-kz') d.lang = 'zh-Hans';
-        d.textContent = part[0];
-        row.appendChild(d);
+      var k = 0;
+      parts.forEach(function (part) {
+        if (typeof part === 'string') {
+          var punct = document.createElement('span');
+          punct.className = 'mm-kq';
+          punct.textContent = part;
+          row.appendChild(punct);
+          return;
+        }
+        var mean = means.length === left.length ? means[k] : means.join(' | ');
+        k++;
+        row.appendChild(chunkBlock(part, mean, words));
       });
       box.appendChild(row);
     });
     root.appendChild(box);
+    var off = function (e) { if (!e.target.closest || !e.target.closest('.mm-b')) clear(box); };
+    document.addEventListener('click', off);
+  }
+
+  function clear(box) {
+    box.querySelectorAll('.mm-tip').forEach(function (t) { t.remove(); });
+    box.querySelectorAll('.mm-hot,.mm-hz').forEach(function (e) { e.classList.remove('mm-hot', 'mm-hz'); });
+    box.querySelectorAll('.mm-kr.mm-on').forEach(function (r) { r.classList.remove('mm-on'); });
+  }
+
+  function tip(at, top, sub) {
+    var t = document.createElement('span');
+    t.className = 'mm-tip';
+    var a = document.createElement('span');
+    a.className = 'mm-ta';
+    top.forEach(function (x, i) {
+      if (!x) return;
+      var s = document.createElement('span');
+      s.textContent = x;
+      if (i === 0 && top.length > 1) { s.lang = 'zh-Hans'; s.className = 'mm-th'; }
+      a.appendChild(s);
+    });
+    t.appendChild(a);
+    if (sub) {
+      var b = document.createElement('span');
+      b.className = 'mm-ts';
+      b.textContent = sub;
+      t.appendChild(b);
+    }
+    at.appendChild(t);
+  }
+
+  function chunkBlock(part, mean, words) {
+    var el = document.createElement('span');
+    el.className = 'mm-b' + (part[3] ? ' mm-lit' : '');
+    el.tabIndex = 0;
+    var zh = document.createElement('span');
+    zh.className = 'mm-bz';
+    zh.lang = 'zh-Hans';
+    var py = document.createElement('span');
+    py.className = 'mm-bp';
+    var units = part[0].match(/[A-Za-z]+|./g) || [], syl = part[2] || [], rest = part[1], cut = 0, chars = [];
+    units.forEach(function (u, i) {
+      var c = document.createElement('span');
+      c.className = 'mm-u';
+      c.textContent = u;
+      zh.appendChild(c);
+      var s = syl[i], pos = s ? rest.toLowerCase().indexOf(s.toLowerCase(), cut) : -1, sp = null;
+      if (pos > -1) {
+        py.appendChild(document.createTextNode(rest.slice(cut, pos)));
+        sp = document.createElement('span');
+        sp.textContent = rest.substr(pos, s.length);
+        py.appendChild(sp);
+        cut = pos + s.length;
+      }
+      if (/[㐀-鿿]/.test(u)) chars.push({ el: c, ch: u, syl: sp, said: rest.substr(pos, s ? s.length : 0) });
+    });
+    py.appendChild(document.createTextNode(rest.slice(cut)));
+    el.appendChild(zh);
+    if (rest) el.appendChild(py);
+    var row = function () { return el.parentNode; };
+    function lightBlock() {
+      clear(el.closest('.mm-k'));
+      row().classList.add('mm-on');
+      el.classList.add('mm-hot');
+      if (mean) tip(el, [mean]);
+    }
+    function lightChar(c) {
+      clear(el.closest('.mm-k'));
+      row().classList.add('mm-on');
+      el.classList.add('mm-hot', 'mm-hz');
+      c.el.classList.add('mm-hot');
+      if (c.syl) c.syl.classList.add('mm-hot');
+      tip(c.el, [c.ch, words[c.ch] || c.said], mean);
+    }
+    var mouse = function (e) { return !e.pointerType || e.pointerType === 'mouse'; };
+    el.addEventListener('pointerenter', function (e) { if (mouse(e)) lightBlock(); });
+    el.addEventListener('pointerleave', function (e) { if (mouse(e)) clear(el.closest('.mm-k')); });
+    el.addEventListener('focus', lightBlock);
+    el.addEventListener('blur', function () { clear(el.closest('.mm-k')); });
+    chars.forEach(function (c) {
+      c.el.addEventListener('pointerenter', function (e) { if (mouse(e)) lightChar(c); });
+      c.el.addEventListener('pointerleave', function (e) { if (mouse(e)) lightBlock(); });
+      // a tap: the first on a block opens it, the next on a Hanzi of the open block opens the Hanzi
+      c.el.addEventListener('click', function (e) {
+        if (mouse(e)) return;
+        if (el.classList.contains('mm-hot') && !c.el.classList.contains('mm-hot')) lightChar(c); else lightBlock();
+      });
+    });
+    return el;
   }
 
   // The look, the font, the stroke order and the sound, as the 0.9.2 table had them (web/vocab.js).
@@ -141,25 +247,51 @@
     var font = HERE.replace(/web\/mmx\.js.*$/, 'fonts/kaiti-hsk-1-6.woff');
     var css =
       '@font-face{font-family:"Mandarinmaxxing Kaiti";src:local("LXGW WenKai GB"),local("LXGW WenKai GB Lite"),url("' + font + '") format("woff");font-display:swap}' +
-      '#mandarinmaxxing-vocab{--soft:var(--text-secondary,color-mix(in srgb,currentColor 65%,transparent));--line:var(--border,color-mix(in srgb,currentColor 15%,transparent));padding:4px 0 24px}' +
-      '#mandarinmaxxing-vocab h2{font-size:16px;font-weight:500;margin:0 0 8px}' +
+      // colours from the chat's own text colour, so the light theme works too; in the dark one they come out as the Paper design's
+      '#mandarinmaxxing-vocab{--strong:var(--text-primary,currentColor);--soft:color-mix(in srgb,currentColor 62%,transparent);--card:color-mix(in srgb,currentColor 4%,transparent);--line:color-mix(in srgb,currentColor 9%,transparent);--py:color-mix(in srgb,currentColor 68%,transparent);--punct:color-mix(in srgb,currentColor 38%,transparent);--hov:color-mix(in srgb,currentColor 9%,transparent);--hov2:color-mix(in srgb,currentColor 6%,transparent);--orange:#F07A42;padding:4px 0 24px}' +
+      '#mandarinmaxxing-vocab h2{font-size:16px;font-weight:500;line-height:20px;margin:0 0 20px}' +
+      '#mandarinmaxxing-vocab .mm-card{background:var(--card);border-radius:12px;padding:20px 24px 8px}' +
       '#mandarinmaxxing-vocab table{width:100%;border-collapse:collapse}' +
-      '#mandarinmaxxing-vocab th,#mandarinmaxxing-vocab td{text-align:left;font-weight:400;padding:10px 64px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle;user-select:text}' +
-      '#mandarinmaxxing-vocab th{font-size:13px;font-weight:500;color:var(--soft)}' +
-      '#mandarinmaxxing-vocab th:nth-child(-n+2),#mandarinmaxxing-vocab td:nth-child(-n+2){width:1%;white-space:nowrap}' +
+      '#mandarinmaxxing-vocab th,' + '#mandarinmaxxing-vocab td{text-align:left;font-weight:400;font-size:16px;line-height:20px;padding:12px 24px 12px 0;border-bottom:1px solid var(--line);vertical-align:middle;user-select:text}' +
+      '#mandarinmaxxing-vocab tr:last-child td{border-bottom:0}' +
+      '#mandarinmaxxing-vocab th{font-size:13px;font-weight:500;line-height:16px;color:var(--soft);padding-top:0}' +
+      '#mandarinmaxxing-vocab th:nth-child(-n+2),' + '#mandarinmaxxing-vocab td:nth-child(-n+2){width:1%;white-space:nowrap}' +
+      '@media (min-width:600px){' + '#mandarinmaxxing-vocab th:nth-child(1){width:210px;min-width:210px}' + '#mandarinmaxxing-vocab th:nth-child(2){width:170px;min-width:170px}}' +
       '#mandarinmaxxing-vocab td:nth-child(2){color:var(--soft)}' +
-      '#mandarinmaxxing-vocab span[lang="zh-Hans"]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:32px;line-height:1.2;font-synthesis:none;display:inline-flex;cursor:pointer;border-radius:4px}' +
-      '#mandarinmaxxing-vocab span[lang="zh-Hans"]:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
-      '#mandarinmaxxing-vocab .mm-c{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center}' +
+      '#mandarinmaxxing-vocab td span[lang="zh-Hans"]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:36px;font-weight:700;line-height:48px;font-synthesis:weight;display:inline-flex;gap:4px;cursor:pointer;border-radius:4px;color:var(--strong)}' +
+      '#mandarinmaxxing-vocab td span[lang="zh-Hans"]:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
+      '#mandarinmaxxing-vocab .mm-c{width:40px;height:48px;display:inline-flex;align-items:center;justify-content:center}' +
       '#mandarinmaxxing-vocab .mm-c svg{display:block}' +
-      '#mandarinmaxxing-vocab .mm-k h3{font-size:13px;font-weight:500;color:var(--soft);margin:28px 0 0;padding:0 0 10px;border-bottom:1px solid var(--line)}' +
-      '#mandarinmaxxing-vocab .mm-kr{padding:14px 0;border-bottom:1px solid var(--line)}' +
-      '#mandarinmaxxing-vocab .mm-kz{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:28px;line-height:1.3;font-synthesis:none;user-select:text}' +
-      '#mandarinmaxxing-vocab .mm-kp{color:var(--soft);font-size:15px;margin-top:2px}' +
-      '#mandarinmaxxing-vocab .mm-km{font-size:15px;margin-top:2px}';
+      // useful phrases
+      '#mandarinmaxxing-vocab .mm-k{margin-top:16px;padding-bottom:12px}' +
+      '#mandarinmaxxing-vocab .mm-k h3{font-size:13px;font-weight:500;line-height:16px;color:var(--soft);margin:0;padding:0 0 8px}' +
+      '#mandarinmaxxing-vocab .mm-kr{display:flex;flex-wrap:wrap;align-items:flex-start;row-gap:4px;padding:10px 0}' +
+      '#mandarinmaxxing-vocab .mm-b{position:relative;display:inline-flex;flex-direction:column;align-items:center;border-radius:6px;padding:0 4px;opacity:.5;outline:0;cursor:default}' +
+      '#mandarinmaxxing-vocab .mm-b.mm-lit{opacity:1}' +
+      '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b{opacity:.5}' +
+      '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hot{opacity:1;background:var(--hov)}' +
+      '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hz{background:var(--hov2)}' +
+      '#mandarinmaxxing-vocab .mm-bz,' + '#mandarinmaxxing-vocab .mm-kq,' + '#mandarinmaxxing-vocab .mm-th{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-weight:700;font-synthesis:weight}' +
+      '#mandarinmaxxing-vocab .mm-bz{font-size:21px;line-height:30px;color:var(--strong);display:flex}' +
+      '#mandarinmaxxing-vocab .mm-u{position:relative}' +
+      '#mandarinmaxxing-vocab .mm-kq{font-size:21px;line-height:30px;color:var(--punct);white-space:pre}' +
+      '#mandarinmaxxing-vocab .mm-bp{font-size:12px;line-height:16px;color:var(--py);white-space:nowrap}' +
+      '#mandarinmaxxing-vocab .mm-hot>.mm-bp{color:color-mix(in srgb,currentColor 80%,transparent)}' +
+      '#mandarinmaxxing-vocab .mm-u.mm-hot,' + '#mandarinmaxxing-vocab .mm-bp .mm-hot{color:var(--orange)}' +
+      // the balloon: the chat's text colour as its background
+      '#mandarinmaxxing-vocab .mm-tip{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 12px;border-radius:8px;background:var(--tipbg);color:var(--tipfg);white-space:pre;pointer-events:none;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-weight:400}' +
+      '#mandarinmaxxing-vocab .mm-u .mm-tip{bottom:calc(100% + 8px)}' +
+      '#mandarinmaxxing-vocab .mm-tip::after{content:"";position:absolute;left:50%;bottom:-4px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg)}' +
+      '#mandarinmaxxing-vocab .mm-ta{display:flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;line-height:18px}' +
+      '#mandarinmaxxing-vocab .mm-th{font-size:18px;line-height:22px}' +
+      '#mandarinmaxxing-vocab .mm-ts{font-size:12px;line-height:16px;font-weight:400;opacity:.6}';
     var style = document.createElement('style');
     style.textContent = css;
     root.appendChild(style);
+    var rgb = (getComputedStyle(root).color.match(/\d+(\.\d+)?/g) || [0, 0, 0]).map(Number);
+    var dark = rgb[0] * .3 + rgb[1] * .59 + rgb[2] * .11 > 128;  // light text: a dark chat
+    root.style.setProperty('--tipbg', dark ? '#F2F2F2' : '#1E1E1E');
+    root.style.setProperty('--tipfg', dark ? '#1E1E1E' : '#F2F2F2');
 
     // One recording per word lives in the mandarinmaxxing-audio repository, named with the word itself.
     // A click plays it; a word with no recording yet stays silent. When this address changes, update it here.
@@ -200,7 +332,7 @@
 
     var HAN = /[㐀-鿿]/;
     var words = [];
-    root.querySelectorAll('span[lang="zh-Hans"]').forEach(function (w) {
+    root.querySelectorAll('td span[lang="zh-Hans"]').forEach(function (w) {
       var text = w.textContent.trim().replace(/\d+$/, '');  // 会1 is shown and played as 会
       w.textContent = '';
       w.setAttribute('tabindex', '0');
