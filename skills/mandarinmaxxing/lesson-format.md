@@ -19,17 +19,14 @@ Outside the vocabulary table: **Hanzi in bold**, *pinyin in italics*, meaning in
 
 ## The vocabulary table
 
-Draw the table with the chat's inline HTML or widget tool, in the conversation, never as an artifact or a file. Copy the block below character for character, including the `<script>` line, and change only the heading (the title line), the rows, and the column headers in the learner's language. Keep every Hanzi inside `<span lang="zh-Hans">`, one span per word. Add no `<style>` and no other script: the script line loads the table's look, its font, the stroke-order animation and the word's sound. If the rendering tool has its own design guidance, this template still wins. If the chat can't show HTML, use a Markdown table with the Hanzi in bold, under a bold title line.
+Draw the table with the chat's inline HTML or widget tool, in the conversation, never as an artifact or a file. Write the block below. Its first line is the brief's `TABLE` line, with the column names translated; then the title line, and one line per word in the brief's blocks, `Hanzi = meaning`. Copy the `<script>` line character for character: it adds the pinyin, the table's look, its font, the stroke-order animation and the word's sound. Add no `<style>` and no other script. If the rendering tool has its own design guidance, this template still wins. If the chat can't show HTML, use a Markdown table with the Hanzi in bold, under a bold title line.
 
 ```html
-<section id="mandarinmaxxing-vocab">
-  <h2>HSK 1 · Lesson 13 · Shopping and paying · part 1 of 3</h2>
-  <table>
-    <thead><tr><th scope="col">Hanzi</th><th scope="col">Pinyin</th><th scope="col">Meaning</th></tr></thead>
-    <tbody><tr><td><span lang="zh-Hans">商店</span></td><td>shāngdiàn</td><td>shop</td></tr></tbody>
-  </table>
-</section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.9.2/skills/mandarinmaxxing/web/vocab.js"></script>
+<div data-mmx="vocab" data-blocks="1-13.1" data-cols="Hanzi|Pinyin|Meaning">
+<h2>HSK 1 · Lesson 13 · Shopping and paying · part 1 of 3</h2>
+<p>买 = to buy</p>
+</div>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
 ```
 
 Under the table, add a one-line usage note only for a word whose use the meaning can't show: two words that translate the same way (帮 and 帮忙), a word that needs a pattern (让 + person + verb), a word used in a role the meaning doesn't show (不 alone as a reply: "no"), a word whose tone changes in the chunks (不 is said *bú* before a fourth tone), or a word that lives in writing. Give a polite form a meaning that says who it is for, such as 您 = "you (to sir or madam)".

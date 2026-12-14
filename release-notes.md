@@ -1,5 +1,15 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.10.0**
+
+A new look for the vocabulary table and the useful phrases:
+
+- **The table sits in a card**, with larger Hanzi, and fits a phone screen. Hovering a word still shows its stroke order, and a click plays it.
+- **Ready-made useful phrases in the first seven HSK 1 lessons** (the jump start), checked to use only words you have met. Each phrase is split into blocks of meaning with the pinyin under each block, and the block with the lesson's word is lit. Hover a block (or tap it on a phone) to see what it means; hover a word to see its meaning and pinyin. A block only gets a phrase when its words make a natural one. The phrases have not been read by a native speaker yet.
+- From lesson 8 on, the tutor still writes the useful phrases as before.
+
+Your `course.md` keeps working as it is.
+
 **What's new in 0.9.2**
 
 Small fixes from a review of the HSK 1 to 4 maps:

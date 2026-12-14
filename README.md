@@ -129,7 +129,7 @@ Use `-a codex` for Codex. The installer needs Node.js 22.20.0 or newer.
 | `skills/mandarinmaxxing/maps/` | The lesson map for each level |
 | `skills/mandarinmaxxing/syllabus/` | The official word lists, levels 1 to 6 |
 | `skills/mandarinmaxxing/fonts/` | The Hanzi font used in the vocabulary table. The table loads it from this repository, so the ZIP leaves the font file out |
-| `skills/mandarinmaxxing/web/` | The scripts the lesson's HTML blocks load: the vocabulary table (its look, the font, the stroke-order animation on hover, the word's sound on click) and the setup and course screens |
+| `skills/mandarinmaxxing/web/` | `mmx.js`, the one script the lesson's HTML blocks load, and `data/`, each lesson's words with their pinyin, written from the maps by `tools/build_data.py`: the vocabulary table (its look, the font, the stroke-order animation on hover, the word's sound on click) and the setup and course screens |
 | `skills/mandarinmaxxing/LICENSE` | A copy of the [license](LICENSE), so it travels with the ZIP |
 | `qa/anchors/` | One test sentence for every group of words in a map. The skill doesn't read these |
 | `qa/benchmark/` | Simulated lessons used to test each version: scenarios, scripts, results |

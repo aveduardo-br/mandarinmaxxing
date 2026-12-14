@@ -1,10 +1,31 @@
 # Handoff: skill mandarinmaxxing
 
-Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
+Estado em 13/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
 
 ## Onde está cada coisa
 
-- **`main` e a release publicada: 0.9.2** (30/11/2026). Saiu da avaliação dos mapas do HSK 1 a 4 (doc: https://claude.ai/artifact/U6xZMAZTfQLwLmEapuwuYA). O que muda:
+- **`main` e a release publicada: 0.10.0 (14/12/2026)**, com as branches `mmx-js` e `claude/project-thread-pziuaz` juntadas. Item 2 da ordem de 13/12, piloto: chunks prontos no jump start do HSK 1 (aulas 1 a 7), no visual que o Eduardo desenhou no Paper (arquivo "Xenodochial dragon", página Pa1). **Não revisado por nativo.**
+  - Os chunks ficam em `skills/mandarinmaxxing/chunks/hsk-1.md`, um por linha: id do bloco (`1-5.3`), hanzi com os blocos de sentido entre colchetes (`[我喜欢喝茶]，[你呢]？`), o pinyin de cada bloco (como se fala, com a mudança de tom de 不 e 一) e um significado em inglês por bloco. São 48 chunks. Decisões do Eduardo: **sem número fixo por bloco**, porque cada bloco ganha só os chunks que as palavras formam com naturalidade (1-6.3, os números, e 1-7.5, 多少 零, ficaram sem chunk); e **só palavras já vistas**, também nos blocos esmaecidos.
+  - `tools/chunks.py` divide cada chunk em blocos e dá a cada hanzi a sua sílaba (儿 junta com a sílaba anterior). O `build_data.py` põe isso em `web/data/hsk-1.js`, e marca como aceso o bloco que tem uma palavra do bloco do mapa. O `check_anchors.py 1` confere os chunks: só palavras ensinadas, um bloco aceso, pinyin alinhado com o hanzi, e nada de chunk que é só uma palavra da tabela ou que repete a mesma fala (como 你好！— 你好！).
+  - O `course.py part` imprime uma linha `CHUNKS` com os chunks da parte e a instrução de como escrever. O tutor escreve, dentro do bloco da tabela, um `<h3>` com o rótulo e uma linha por chunk: `<p>我喜欢喝茶 | 你呢 = gosto de chá | e você?</p>`, ou seja, os blocos e o significado de cada um, na língua do aluno. Se a aula está no arquivo e a parte não tem chunk, a linha manda não mostrar frases úteis. Da aula 8 em diante segue como antes, com o tutor inventando os chunks em Markdown.
+  - O `mmx.js` desenha a tabela num card (hanzi de 36px) e as frases úteis num segundo card. O pinyin fica centralizado embaixo de cada bloco, o bloco da aula fica aceso e os outros a 50%. O hover num bloco acende só esse bloco e mostra a tradução num balão. O hover num hanzi vale para a palavra inteira a que ele pertence (pedido do Eduardo em 13/12): a palavra e as sílabas dela ficam em laranja, e o balão mostra o significado em cima e, embaixo e menores, a palavra e o pinyin, sem a tradução do bloco. A divisão em palavras vem do `course.chunk_words` (as palavras do curso até o nível, a mais longa primeiro) e vai pronta nos dados. O significado das palavras da tabela vem das linhas da tabela; o das outras palavras das frases, de uma linha escondida que o tutor escreve (`<p hidden>你 = você · 在 = estar em</p>`), com as palavras listadas pelo `course.py` na linha `CHUNKS`. No celular, o toque faz o mesmo papel do hover. As cores saem da cor do texto do chat, então o tema claro funciona; no escuro, batem com o Paper.
+  - Ficou de fora do Paper: o botão de play da frase (só quando houver gravação, item 3) e a dica "Passe o mouse num bloco ou num hanzi" (estaria em português fixo). A fonte é a Kaiti do repositório, com negrito sintetizado.
+  - `SKILL.md` ganhou "the brief's `CHUNKS`, or else" no passo 2 e perdeu duas explicações curtas. O texto lido em toda aula caiu para 4.175 palavras, e o teste trava esse número.
+  - Conferido num Chrome sem tela (prints dos estados no tema escuro e no claro). O clique na tabela continua pedindo o som de cada palavra, e as frases não pedem som. O `qa/render/compare.js` não vale mais para a tabela, porque o visual mudou de propósito.
+  - **Testado no app pelo Eduardo (14/12/2026):** "do meu lado está tudo certo".
+  - **Stress test (14/12/2026):** as 59 partes das aulas 1 a 7 nos ritmos 3, 5 e 7 pelo `course.py` (todo chunk aparece na parte certa, e toda palavra das frases tem significado na tabela ou na linha escondida); as 12 partes do ritmo 7 desenhadas com 360 e 760 px, tema escuro e claro, com hover em cada palavra (816) e em cada bloco (368); e oito variações de escrita do tutor (pontuação, ＝, frase sem " | ", número errado de significados, frase fora dos dados, sem linha escondida, sem `<h3>`, significado longo). Corrigido com ele: o balão agora não sai da tela, quebra a linha num significado longo e acompanha a palavra com a seta; a tabela cabe num celular (hanzi de 28px abaixo de 480 px); uma linha com " | " vira frase mesmo sem o `<h3>`; e uma frase escrita sem " | " leva o significado inteiro em cada bloco.
+  - Falta: um nativo revisar os 48 chunks. Escrever os chunks das outras aulas é decisão para depois (prontos no repositório, ou o tutor escrevendo o pinyin).
+  - A página Pa2 do mesmo arquivo do Paper desenha o player de áudio da aula (item 3 ou 4): MP3 pré-gravado, barra dividida por fala e transcrição que abre com três falas, usando os mesmos blocos e o mesmo hover das frases úteis.
+
+- **`mmx-js` (13/12/2026), publicada na 0.10.0.** Item 1 da ordem de 13/12: a tabela de vocabulário passa a ser um trecho mínimo mais um script só, sem mudar conteúdo nem visual.
+  - O tutor escreve `<div data-mmx="vocab" data-blocks="1-13.1" data-cols="Hanzi|Pinyin|Significado">`, o título em `<h2>` e uma linha `<p>hanzi = significado</p>` por palavra. A linha de abertura vem pronta do `course.py part` (linha `TABLE:`); o tutor só traduz os nomes das colunas. O id `1-13.1` é nível-aula.bloco, contado a partir de 1 na ordem do mapa.
+  - `web/mmx.js` substitui `web/vocab.js` e `web/setup.js` (o código dos dois entrou sem mudança). Ele carrega `web/data/hsk-N.js` (as palavras de cada bloco com o pinyin oficial, ou o da linha `Reading:` do mapa) como `<script>`, não por `fetch`, porque só se sabe que o chat aceita script do jsDelivr. Os arquivos de dados são gerados por `tools/build_data.py`; o teste falha se um mapa mudar sem rodar o script.
+  - Sem o script ou sem os dados, o aluno ainda lê o título e uma linha `hanzi = significado` por palavra. Linha de uma palavra fora dos blocos entra no fim da tabela, sem pinyin.
+  - Conferido: `qa/render/compare.js` desenha num Chrome sem tela as mesmas tabelas (seis, com 空 e 重 de duas leituras) e os dois cartões de setup com os scripts da 0.9.2 e com o `mmx.js`. A tela, o DOM e o áudio pedido por cada palavra saíram iguais em todos. O `lesson-format.md` ficou com 1 palavra e 200 caracteres a menos. Um teste novo trava `SKILL.md` + `lesson-format.md` em 4.178 palavras (contadas pelo Python).
+  - **Testado no app pelo Eduardo (13/12/2026), com o ZIP de teste do commit `ffc307f`:** a tabela apareceu completa, com o pinyin. Ou seja, o widget aceita o segundo script (`web/data/hsk-N.js`), que o próprio `mmx.js` carrega. Nas palavras dele: "funcionou perfeitamente".
+  - É a base do item 2 (chunks e áudio por bloco): o id do bloco já chega ao script.
+
+- **0.9.2** (30/11/2026). Saiu da avaliação dos mapas do HSK 1 a 4 (doc: https://claude.ai/artifact/U6xZMAZTfQLwLmEapuwuYA). O que muda:
   - O resumo da parte traz o pinyin oficial de cada palavra nova, e avisa quando o hanzi tem outra leitura no curso (`干 gàn`, `着 zháo (here, not zhe)`). Palavra que a lista oficial traz duas vezes no mesmo nível (过, 得, 空, 重) leva uma linha `Reading:` na aula, no mapa; o `check_map.py` cobra essa linha.
   - HSK 3, largada: blocos das aulas 02 e 03 reordenados para 把 e 被, e 只要 e 只有, caírem em partes diferentes em todo ritmo. O total de partes não mudou. O `check_themes.py` avisa se voltarem a se juntar.
   - Quatro âncoras reescritas (HSK 1 aulas 07 e 11, HSK 2 aula 17, HSK 4 aula 13).
@@ -53,7 +74,7 @@ Estado em 29/11/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 | `check_plan.py` | Nunca lê; roda | Confere o vocabulário da parte planejada |
 | `maps/hsk-N.md` | Nunca; o `course.py` lê | O mapa de cada nível (HSK 1 a 4) |
 | `syllabus/hsk-1..6.csv` | Consulta palavra por palavra | Lista oficial de novembro de 2025 |
-| `web/`, `fonts/` | Nunca | Scripts do cartão e da tabela, fonte Kaiti; carregados pelo jsDelivr |
+| `web/`, `fonts/` | Nunca | `mmx.js` (cartão e tabela), `data/hsk-N.js` (blocos com pinyin, gerados por `tools/build_data.py`), fonte Kaiti; carregados pelo jsDelivr |
 
 **Aula e parte.** Cada situação do mapa é uma aula, com número fixo dentro do nível. A aula é dada em partes; o ritmo (3, 5 ou 7) é a meta de palavras novas por parte, e as partes são feitas de blocos inteiros, então variam (no ritmo 5, de 3 a 7 palavras; no 7, até 10). Totais de partes nos ritmos 3 / 5 / 7: HSK 1, 96 / 58 / 41; HSK 2, 66 / 38 / 29; HSK 3, 168 / 94 / 68; HSK 4, 319 / 173 / 130.
 
@@ -106,8 +127,8 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 ## Como testar
 
-1. `python3 tools/test_scripts.py`: 66 testes do `course.py` e do `check_plan.py`. Roda na release.
-2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas.
+1. `python3 tools/test_scripts.py`: 69 testes do `course.py` e do `check_plan.py`, mais os dados da tabela em dia com os mapas e o teto de palavras do texto lido em toda aula. Roda na release. Depois de mudar um mapa, rode `python3 tools/build_data.py`.
+2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas e os chunks prontos.
 3. `sh tools/build.sh test` gera `download/mandarinmaxxing-claude-test.zip`, que carrega os scripts do commit atual (precisa estar no GitHub). `sh tools/build.sh` gera o ZIP de release.
 4. No Claude: **Customize → Skills → + → Create skill → Upload a skill**. Num projeto com a linha de instruções do README, escrever "start mandarinmaxxing".
 5. Fazer uma parte inteira, abrir um segundo chat no mesmo projeto e pedir a próxima.
@@ -117,7 +138,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 ## Ao publicar
 
 - Publicar é automático: com a versão nova em `plugin.json` e o `release-notes.md` atualizado, junte a branch na `main`. A automação em `.github/workflows/release.yml` roda os testes, gera o ZIP e cria a release com a tag.
-- Os modelos de `setup.md` (duas vezes) e `lesson-format.md` carregam `web/setup.js` e `web/vocab.js` pela tag da versão. O `tools/build.sh` para se a versão deles não bater com o `plugin.json`.
+- Os modelos de `setup.md` (duas vezes) e `lesson-format.md` carregam `web/mmx.js` pela tag da versão (na branch `mmx-js`; a 0.9.2 ainda usa `web/setup.js` e `web/vocab.js`). O `tools/build.sh` para se a versão deles não bater com o `plugin.json`.
 - As sessões do Claude não criam tags nem releases direto neste repositório. É a automação que faz isso.
 - Avisar o que mudou, para a copy do site ser reescrita.
 
@@ -133,7 +154,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 **3. Gramática.** As estruturas (过, 得, 着, 把, 被) estão nos mapas como palavras comuns. A 0.9 só pede que apareçam em duas formas nos chunks; quem decide o que é estrutura é o tutor. Próximo passo possível: marcar as estruturas no mapa, com o uso que a aula ensina, para o `course.py` avisar.
 
-**4. Nenhum nativo leu as frases** dos mapas, das âncoras nem das simulações.
+**4. Nenhum nativo leu as frases** dos mapas, das âncoras, das simulações nem dos chunks do piloto (`chunks/hsk-1.md`).
 
 **5. Ideias aprovadas e não feitas:** prova de fechamento no fim de uma aula ou nível; instalação mais simples que o ZIP; mapas do HSK 5 e 6.
 
