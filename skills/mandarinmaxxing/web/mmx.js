@@ -185,7 +185,12 @@
     if (sub) {
       var b = document.createElement('span');
       b.className = 'mm-ts';
-      b.textContent = sub;
+      [].concat(sub).forEach(function (x, i) {
+        var s = document.createElement('span');
+        s.textContent = x;
+        if (i === 0 && typeof sub !== 'string') { s.lang = 'zh-Hans'; s.className = 'mm-tz'; }
+        b.appendChild(s);
+      });
       t.appendChild(b);
     }
     at.appendChild(t);
@@ -245,7 +250,8 @@
       w.el.classList.add('mm-hot');
       w.syl.forEach(function (s) { s.classList.add('mm-hot'); });
       var said = w.said.join('').toLowerCase();
-      if (words[w.text]) tip(w.el, [w.text, words[w.text]], said);
+      // the meaning on top; the word and its pinyin under it, smaller
+      if (words[w.text]) tip(w.el, [words[w.text]], [w.text, said]);
       else tip(w.el, [w.text, said]);
     }
     var chars = list;
@@ -308,7 +314,8 @@
       '#mandarinmaxxing-vocab .mm-tip::after{content:"";position:absolute;left:50%;bottom:-4px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg)}' +
       '#mandarinmaxxing-vocab .mm-ta{display:flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;line-height:18px}' +
       '#mandarinmaxxing-vocab .mm-th{font-size:18px;line-height:22px}' +
-      '#mandarinmaxxing-vocab .mm-ts{font-size:12px;line-height:16px;font-weight:400;opacity:.6}';
+      '#mandarinmaxxing-vocab .mm-ts{display:flex;align-items:baseline;gap:5px;font-size:12px;line-height:16px;font-weight:400;opacity:.6}' +
+      '#mandarinmaxxing-vocab .mm-tz{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:14px}';
     var style = document.createElement('style');
     style.textContent = css;
     root.appendChild(style);
