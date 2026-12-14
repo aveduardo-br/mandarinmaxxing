@@ -40,7 +40,7 @@
   // the <p> lines after the <h3> are the chunks
   function lines(block, chunks) {
     var h3 = block.querySelector('h3');
-    return Array.prototype.filter.call(block.querySelectorAll('p'), function (p) {
+    return Array.prototype.filter.call(block.querySelectorAll('p:not([hidden])'), function (p) {
       var after = !!h3 && !!(h3.compareDocumentPosition(p) & 4);
       return chunks ? after : !after;
     });
@@ -118,6 +118,15 @@
         ready[bare(parts.map(function (p) { return typeof p === 'string' ? '' : p[0]; }).join(''))] = parts;
       });
     });
+    // the hidden line: the meaning of the other words in the chunks, "你 = you · 在 = at"
+    var known = {};
+    Object.keys(words).forEach(function (w) { known[w] = words[w]; });
+    block.querySelectorAll('p[hidden]').forEach(function (p) {
+      p.textContent.split(/[·•]/).forEach(function (pair) {
+        var at = pair.search(/[=＝]/);
+        if (at > 0) known[pair.slice(0, at).trim()] = pair.slice(at + 1).trim();
+      });
+    });
     var box = document.createElement('div');
     box.className = 'mm-card mm-k';
     var label = block.querySelector('h3');
@@ -145,7 +154,7 @@
         }
         var mean = means.length === left.length ? means[k] : means.join(' | ');
         k++;
-        row.appendChild(chunkBlock(part, mean, words));
+        row.appendChild(chunkBlock(part, mean, known));
       });
       box.appendChild(row);
     });
@@ -191,21 +200,32 @@
     zh.lang = 'zh-Hans';
     var py = document.createElement('span');
     py.className = 'mm-bp';
-    var units = part[0].match(/[A-Za-z]+|./g) || [], syl = part[2] || [], rest = part[1], cut = 0, chars = [];
-    units.forEach(function (u, i) {
-      var c = document.createElement('span');
-      c.className = 'mm-u';
-      c.textContent = u;
-      zh.appendChild(c);
-      var s = syl[i], pos = s ? rest.toLowerCase().indexOf(s.toLowerCase(), cut) : -1, sp = null;
-      if (pos > -1) {
-        py.appendChild(document.createTextNode(rest.slice(cut, pos)));
-        sp = document.createElement('span');
-        sp.textContent = rest.substr(pos, s.length);
-        py.appendChild(sp);
-        cut = pos + s.length;
+    var units = part[0].match(/[A-Za-z]+|./g) || [], syl = part[2] || [], rest = part[1], cut = 0;
+    var sizes = part[4] || units.map(function () { return 1; }), at = 0, list = [];
+    // one span per course word (its length in characters comes from the data), its syllables lit together
+    sizes.forEach(function (n) {
+      var w = { el: document.createElement('span'), text: '', syl: [], said: [] };
+      w.el.className = 'mm-w';
+      for (var i = at; i < at + n && i < units.length; i++) {
+        var c = document.createElement('span');
+        c.className = 'mm-u';
+        c.textContent = units[i];
+        w.el.appendChild(c);
+        w.text += units[i];
+        var s = syl[i], pos = s ? rest.toLowerCase().indexOf(s.toLowerCase(), cut) : -1;
+        if (pos > -1) {
+          py.appendChild(document.createTextNode(rest.slice(cut, pos)));
+          var sp = document.createElement('span');
+          sp.textContent = rest.substr(pos, s.length);
+          py.appendChild(sp);
+          w.syl.push(sp);
+          w.said.push(sp.textContent);
+          cut = pos + s.length;
+        }
       }
-      if (/[㐀-鿿]/.test(u)) chars.push({ el: c, ch: u, syl: sp, said: rest.substr(pos, s ? s.length : 0) });
+      at += n;
+      zh.appendChild(w.el);
+      if (/[㐀-鿿]/.test(w.text)) list.push(w);
     });
     py.appendChild(document.createTextNode(rest.slice(cut)));
     el.appendChild(zh);
@@ -217,14 +237,18 @@
       el.classList.add('mm-hot');
       if (mean) tip(el, [mean]);
     }
-    function lightChar(c) {
+    // a word: the word and its syllables in orange; the balloon gives the word with its meaning, and its pinyin
+    function lightChar(w) {
       clear(el.closest('.mm-k'));
       row().classList.add('mm-on');
       el.classList.add('mm-hot', 'mm-hz');
-      c.el.classList.add('mm-hot');
-      if (c.syl) c.syl.classList.add('mm-hot');
-      tip(c.el, [c.ch, words[c.ch] || c.said], mean);
+      w.el.classList.add('mm-hot');
+      w.syl.forEach(function (s) { s.classList.add('mm-hot'); });
+      var said = w.said.join('').toLowerCase();
+      if (words[w.text]) tip(w.el, [w.text, words[w.text]], said);
+      else tip(w.el, [w.text, said]);
     }
+    var chars = list;
     var mouse = function (e) { return !e.pointerType || e.pointerType === 'mouse'; };
     el.addEventListener('pointerenter', function (e) { if (mouse(e)) lightBlock(); });
     el.addEventListener('pointerleave', function (e) { if (mouse(e)) clear(el.closest('.mm-k')); });
@@ -273,14 +297,14 @@
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hz{background:var(--hov2)}' +
       '#mandarinmaxxing-vocab .mm-bz,' + '#mandarinmaxxing-vocab .mm-kq,' + '#mandarinmaxxing-vocab .mm-th{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-weight:700;font-synthesis:weight}' +
       '#mandarinmaxxing-vocab .mm-bz{font-size:21px;line-height:30px;color:var(--strong);display:flex}' +
-      '#mandarinmaxxing-vocab .mm-u{position:relative}' +
+      '#mandarinmaxxing-vocab .mm-w{position:relative;display:inline-flex}' +
       '#mandarinmaxxing-vocab .mm-kq{font-size:21px;line-height:30px;color:var(--punct);white-space:pre}' +
       '#mandarinmaxxing-vocab .mm-bp{font-size:12px;line-height:16px;color:var(--py);white-space:nowrap}' +
       '#mandarinmaxxing-vocab .mm-hot>.mm-bp{color:color-mix(in srgb,currentColor 80%,transparent)}' +
-      '#mandarinmaxxing-vocab .mm-u.mm-hot,' + '#mandarinmaxxing-vocab .mm-bp .mm-hot{color:var(--orange)}' +
+      '#mandarinmaxxing-vocab .mm-w.mm-hot,' + '#mandarinmaxxing-vocab .mm-bp .mm-hot{color:var(--orange)}' +
       // the balloon: the chat's text colour as its background
       '#mandarinmaxxing-vocab .mm-tip{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 12px;border-radius:8px;background:var(--tipbg);color:var(--tipfg);white-space:pre;pointer-events:none;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-weight:400}' +
-      '#mandarinmaxxing-vocab .mm-u .mm-tip{bottom:calc(100% + 8px)}' +
+      '#mandarinmaxxing-vocab .mm-w .mm-tip{bottom:calc(100% + 8px)}' +
       '#mandarinmaxxing-vocab .mm-tip::after{content:"";position:absolute;left:50%;bottom:-4px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg)}' +
       '#mandarinmaxxing-vocab .mm-ta{display:flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;line-height:18px}' +
       '#mandarinmaxxing-vocab .mm-th{font-size:18px;line-height:22px}' +

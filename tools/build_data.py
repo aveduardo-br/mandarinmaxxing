@@ -11,6 +11,7 @@ Run it after any change to a map, a chunks file or a syllabus file; the tests fa
 """
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -34,8 +35,10 @@ def data(level):
     for bid, cs in ready.by_block(level).items():
         lesson, block = bid.split('-')[1].split('.')
         words = {course.bare(w) for w in course.read_map(level)[int(lesson) - 1]['blocks'][int(block) - 1]}
-        # a block of meaning: [Hanzi, pinyin, one syllable per Hanzi, 1 if it holds a word of the map block]
-        chunks[bid] = [[p if isinstance(p, str) else p + [int(any(w in p[0] for w in words))] for p in ready.parse(*c)[0]] for c in cs]
+        # a block of meaning: [Hanzi, pinyin, one syllable per Hanzi, 1 if it holds a word of the map block,
+        # and the length of each course word in it, in characters (a name in letters counts as one)
+        chunks[bid] = [[p if isinstance(p, str) else p + [int(any(w in p[0] for w in words)), [1 if re.match(r'[A-Za-z]', w) else len(w) for w in course.chunk_words(p[0], level)]]
+                        for p in ready.parse(*c)[0]] for c in cs]
     if chunks:
         lessons['chunks'] = chunks
     body = json.dumps(lessons, ensure_ascii=False, separators=(',', ':'))

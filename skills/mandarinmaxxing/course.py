@@ -100,6 +100,21 @@ def read_chunks(level):
     return lessons
 
 
+def chunk_words(text, level):
+    """A chunk cut into course words (longest first, from this level and the ones below), letters kept whole."""
+    vocab = {'没'}
+    for n in range(1, level + 1):
+        vocab |= level_words(n)
+    out = []
+    for run in re.findall(r'[A-Za-z]+|[㐀-鿿]+|.', text):
+        i = 0
+        while i < len(run):
+            size = next((k for k in range(min(6, len(run) - i), 0, -1) if run[i:i + k] in vocab), 1) if re.match(r'[㐀-鿿]', run) else len(run)
+            out.append(run[i:i + size])
+            i += size
+    return out
+
+
 def split_parts(lesson, split_index):
     """The lesson's parts, each a list of blocks, for one of the three paces."""
     out, i = [], 0
@@ -499,6 +514,14 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
             for zh, py, gloss in chunks:
                 print(f'  {zh} ({gloss})')
             print('  write them inside the table block, after the word lines: an <h3> with the useful-phrases label, then one <p> per chunk, its blocks joined by " | ", "=", and each block\'s meaning in the same order, joined by " | ": <p>我喜欢喝茶 | 你呢 = I like tea | and you?</p>')
+            table = {bare(w) for w in new}
+            more = []
+            for zh, _, _ in chunks:
+                for w in chunk_words(zh.replace('[', '').replace(']', ''), level):
+                    if re.match(r'[㐀-鿿]', w) and w not in table and w not in more:
+                        more.append(w)
+            if more:
+                print('  last, one hidden line with the meaning of the other words in them, shown on hover: <p hidden>' + ' · '.join(f'{w} = …' for w in more) + '</p>')
         else:
             print('CHUNKS: none, these words make no natural chunk yet. Show no useful phrases in this part.')
     last = done[-1] if done else None
