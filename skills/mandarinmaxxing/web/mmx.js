@@ -41,7 +41,9 @@
   function lines(block, chunks) {
     var h3 = block.querySelector('h3');
     return Array.prototype.filter.call(block.querySelectorAll('p:not([hidden])'), function (p) {
-      var after = !!h3 && !!(h3.compareDocumentPosition(p) & 4);
+      // a chunk line comes after the <h3>; one whose Hanzi has " | " is a chunk even if the <h3> was forgotten
+      var at = p.textContent.search(/[=＝]/);
+      var after = (!!h3 && !!(h3.compareDocumentPosition(p) & 4)) || p.textContent.slice(0, at < 0 ? undefined : at).indexOf('|') > -1;
       return chunks ? after : !after;
     });
   }
@@ -143,7 +145,7 @@
         left.map(function (x) { return [x, '', [], 1]; });
       var row = document.createElement('div');
       row.className = 'mm-kr';
-      var k = 0;
+      var k = 0, count = parts.filter(function (x) { return typeof x !== 'string'; }).length;
       parts.forEach(function (part) {
         if (typeof part === 'string') {
           var punct = document.createElement('span');
@@ -152,7 +154,7 @@
           row.appendChild(punct);
           return;
         }
-        var mean = means.length === left.length ? means[k] : means.join(' | ');
+        var mean = means.length === count ? means[k] : means.join(' | ');
         k++;
         row.appendChild(chunkBlock(part, mean, known));
       });
@@ -194,6 +196,11 @@
       t.appendChild(b);
     }
     at.appendChild(t);
+    // keep the balloon on screen: slide it sideways and leave its arrow over the word
+    var r = t.getBoundingClientRect(), room = document.documentElement.clientWidth - 4, dx = 0;
+    if (r.right > room) dx = room - r.right;
+    if (r.left + dx < 4) dx = 4 - r.left;
+    if (dx) t.style.setProperty('--dx', Math.round(dx) + 'px');
   }
 
   function chunkBlock(part, mean, words) {
@@ -309,9 +316,11 @@
       '#mandarinmaxxing-vocab .mm-hot>.mm-bp{color:color-mix(in srgb,currentColor 80%,transparent)}' +
       '#mandarinmaxxing-vocab .mm-w.mm-hot,' + '#mandarinmaxxing-vocab .mm-bp .mm-hot{color:var(--orange)}' +
       // the balloon: the chat's text colour as its background
-      '#mandarinmaxxing-vocab .mm-tip{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 12px;border-radius:8px;background:var(--tipbg);color:var(--tipfg);white-space:pre;pointer-events:none;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-weight:400}' +
+      '#mandarinmaxxing-vocab .mm-tip{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translateX(calc(-50% + var(--dx,0px)));z-index:5;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 12px;border-radius:8px;background:var(--tipbg);color:var(--tipfg);width:max-content;max-width:min(320px,calc(100vw - 16px));text-align:center;white-space:normal;pointer-events:none;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-weight:400}' +
       '#mandarinmaxxing-vocab .mm-w .mm-tip{bottom:calc(100% + 8px)}' +
-      '#mandarinmaxxing-vocab .mm-tip::after{content:"";position:absolute;left:50%;bottom:-4px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg)}' +
+      '#mandarinmaxxing-vocab .mm-tip::after{content:"";position:absolute;left:calc(50% - var(--dx,0px));bottom:-4px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg)}' +
+      // a phone: smaller Hanzi and tighter columns, so the table fits
+      '@media (max-width:480px){#mandarinmaxxing-vocab .mm-card{padding:16px 14px 6px}#mandarinmaxxing-vocab th,#mandarinmaxxing-vocab td{padding-right:12px;font-size:15px}#mandarinmaxxing-vocab td span[lang="zh-Hans"]{font-size:28px;line-height:36px;gap:2px}#mandarinmaxxing-vocab .mm-c{width:30px;height:36px}#mandarinmaxxing-vocab td:nth-child(3){white-space:normal}}' +
       '#mandarinmaxxing-vocab .mm-ta{display:flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;line-height:18px}' +
       '#mandarinmaxxing-vocab .mm-th{font-size:18px;line-height:22px}' +
       '#mandarinmaxxing-vocab .mm-ts{display:flex;align-items:baseline;gap:5px;font-size:12px;line-height:16px;font-weight:400;opacity:.6}' +
