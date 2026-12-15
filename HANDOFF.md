@@ -4,7 +4,7 @@ Estado em 15/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
-- **Índice do curso (15/12/2026), branch `claude/course-index`, sem versão nova.** A página Pa3 do Paper ("Xenodochial dragon"), feita como o Eduardo desenhou ("o jeito que tá ali tá bom"). Entra no lugar da lista em Markdown que fechava o setup, e aparece de novo no /setup, embaixo do cartão do curso.
+- **Índice do curso (15/12/2026), na `main` (PR 6) sem versão nova.** A página Pa3 do Paper ("Xenodochial dragon"), feita como o Eduardo desenhou ("o jeito que tá ali tá bom"). Entra no lugar da lista em Markdown que fechava o setup, e aparece de novo no /setup, embaixo do cartão do curso.
   - `course.py index <nível> <ritmo>` (ou `index <course.md>`, com os nomes do arquivo, sem as aulas `(known)` e com a data contada das partes que faltam) imprime o HTML pronto: título, três números (aulas, partes, previsão de término com uma parte por dia a partir de amanhã), a nota, e um card por grupo (Largada e Situações) com uma `<details>` por aula. Aberta, a aula mostra "São N palavras novas. Ao final desta aula, você vai conseguir dizer:" e as frases. O tutor traduz o texto visível e escreve o significado de cada frase; o `setup.md` diz como, e o script vai numa linha só, como no cartão.
   - As frases: os chunks prontos, quando a aula tem (o mais longo de cada bloco, de até três blocos: na aula 2 sai igual ao Paper, 我要茶 eu quero chá / 你要茶吗？— 不要，谢谢 quer chá? não, obrigado / 我喜欢做饭 eu gosto de cozinhar). Sem chunk, as duas frases-âncora mais curtas da aula (pedido do Eduardo: nenhuma aula vazia). Sem âncora, a primeira palavra de dois blocos. As âncoras saíram de `qa/anchors/` para `skills/mandarinmaxxing/anchors/`, porque agora a skill lê; continuam sem revisão de nativo, como os chunks.
   - O `mmx.js` (`courseIndex`) só põe o visual: sem o script, a lista já é um acordeão nativo que se lê. Uma aula aberta por vez (`<details name>` e, para navegador antigo, o script fecha a anterior). A setinha é borda em CSS e as regras vão com `!important`, porque o chat estiliza `svg`, `details` e títulos. As cores saem da cor do texto do chat, lida uma vez na seção (`--ink`), então o tema claro funciona e no escuro batem com o Paper.
@@ -146,7 +146,7 @@ Antes de mudar os exercícios, o desenho foi comparado com a pesquisa de ensino 
 
 ## Como testar
 
-1. `python3 tools/test_scripts.py`: 69 testes do `course.py` e do `check_plan.py`, mais os dados da tabela em dia com os mapas e o teto de palavras do texto lido em toda aula. Roda na release. Depois de mudar um mapa, rode `python3 tools/build_data.py`.
+1. `python3 tools/test_scripts.py`: 79 testes do `course.py` e do `check_plan.py`, mais os dados da tabela em dia com os mapas e o teto de palavras do texto lido em toda aula. Roda na release. Depois de mudar um mapa, rode `python3 tools/build_data.py`.
 2. `python3 tools/check_map.py skills/mandarinmaxxing/maps/hsk-1.md` e `python3 tools/check_anchors.py 1` (e 2, 3, 4) conferem os mapas e os chunks prontos.
 3. `sh tools/build.sh test` gera `download/mandarinmaxxing-claude-test.zip`, que carrega os scripts do commit atual (precisa estar no GitHub). `sh tools/build.sh` gera o ZIP de release.
 4. No Claude: **Customize → Skills → + → Create skill → Upload a skill**. Num projeto com a linha de instruções do README, escrever "start mandarinmaxxing".
