@@ -8,7 +8,7 @@
      Without this file, or without the data, the block still reads: the title and one line per word.
    - The lesson's audio (prototype, not yet in the lessons): <div data-mmx="audio" data-id="1-1">, see audio() below.
    - The course index: <section data-mmx="index">, printed by course.py index, see courseIndex() below.
-   - The setup card: <section id="mandarinmaxxing-setup"> in setup.md. */
+   - The setup card: <section id="mandarinmaxxing-setup"> in setup.md, drawn as the Paper design's Pa4. */
 (function () {
   var HERE = document.currentScript ? document.currentScript.src : '';
 
@@ -812,161 +812,116 @@
   document.querySelectorAll('[data-mmx="index"]').forEach(courseIndex);
   document.querySelectorAll('[data-mmx="audio"]').forEach(audio);
 
-  // ---------- setup card (web/setup.js in 0.9.2, unchanged) ----------
+  // ---------- setup card (the Paper design's Pa4) ----------
 (function () {
   var root = document.getElementById('mandarinmaxxing-setup');
   if (!root || root.dataset.mm) return;
   root.dataset.mm = '1';
-  var ORANGE = '#F07A42', INK = '#161616', DUR = 190;
-  var CLOSE = 'cubic-bezier(.6,0,.8,.3)', OPEN = 'cubic-bezier(.2,.7,.2,1)';
-  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var R = '#mandarinmaxxing-setup';
-  function imp(d) { return d.split(';').join(' !important;') + ' !important'; }
+  var ORANGE = '#F07A42', INK = '#1E1E1E';
+  var TOTALS = {"1":[22,[96,96,96,87,58,50,41,37,36,33]],"2":[19,[66,66,66,56,38,34,29,27,23,22]],"3":[37,[168,168,168,151,94,85,68,64,56,52]],"4":[56,[319,319,319,312,173,168,130,129,105,99]]};  // lessons and parts at paces 1 to 10, written by tools/build_data.py
+  var S = '#mandarinmaxxing-setup';
+  // every shade is the chat's text colour, read once on the section; the oranges follow the theme
+  root.style.setProperty('--ink', getComputedStyle(root).color);
+  var rgb = (getComputedStyle(root).color.match(/[\d.]+/g) || [0, 0, 0]).map(Number);
+  var darkTheme = (rgb[0] * 299 + rgb[1] * 587 + rgb[2] * 114) / 1000 > 128;
+  var HOT = darkTheme ? '#FFA97A' : '#D2581F', NEARBAR = darkTheme ? '#B85E36' : '#F2B391', NEARNUM = darkTheme ? '#C2693F' : '#D86F3E';
+  var mix = function (p) { return 'color-mix(in srgb,var(--ink,currentColor) ' + p + '%,transparent)'; };
+  var strong = 'var(--text-primary,var(--ink,currentColor))';
   var css =
-    R + '{--soft:var(--text-secondary,color-mix(in srgb,currentColor 65%,transparent));--line:var(--border,color-mix(in srgb,currentColor 15%,transparent));--off:color-mix(in srgb,currentColor 10%,transparent);--offfg:color-mix(in srgb,currentColor 55%,transparent);--onoff:color-mix(in srgb,currentColor 88%,transparent);padding:4px 0 20px}' +
-    // three levels: the card's title, a small label over each section, and the name of each choice
-    R + ' h2{font-size:20px;font-weight:600;line-height:28px;margin:0 0 6px}' +
-    R + ' h3{font-size:11px;font-weight:600;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--offfg);margin:36px 0 14px}' +
-    R + ' p b{font-weight:600;color:var(--text-primary,currentColor)}' +
-    R + ' p{margin:0 0 12px;font-size:15px;line-height:1.7}' +
-    R + ' details:last-of-type{margin-bottom:0}' +
-    R + '[data-home] details:first-of-type{margin-top:28px}' +
-    R + '[data-home] details:last-of-type{margin-bottom:0}' +
-    R + ' summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:6px 0;font-size:14px;font-weight:600;user-select:none}' +
-    R + ' summary::-webkit-details-marker{display:none}' +
-    R + ' summary:focus-visible{outline:1px dashed ' + ORANGE + ';outline-offset:-2px}' +
-    R + ' .mm-t{flex:none;display:grid;place-items:center;width:28px;height:28px;background:var(--off)}' +
-    R + ' .mm-t svg{width:14px;height:12px;fill:var(--offfg)}' +
-    R + ' summary:hover .mm-t:not(.on) svg{fill:currentColor}' +
-    R + ' .mm-t.on{background:' + ORANGE + '}' +
-    R + ' .mm-t.on svg{fill:' + INK + ';transform:scaleY(-1)}' +
-    R + ' details>:not(summary){margin:0 0 0 40px;color:var(--soft);font-size:14px}' +
-    R + ' details>:last-child{padding-bottom:6px}' +
-    R + ' fieldset{border:0;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:4px 24px;min-width:0}' +
-    R + ' legend{padding:0;margin:0 0 4px;font-size:14px;font-weight:600;line-height:22px;color:var(--text-primary,inherit)}' +
-    R + ' legend small{font-size:13px;font-weight:400;margin-left:8px;color:var(--soft)}' +
+    S + '{display:block;container:mmsetup/inline-size;padding:4px 0 20px;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-size:15px;line-height:23px}' +
+    S + ' .mm-w{margin:4px 0 0}' +
+    S + ' .mm-w svg{display:block;width:100%;max-width:445px;height:auto;fill:' + ORANGE + '}' +
+    S + ' .mm-w span{display:block;margin-top:6px;font-size:12px;line-height:16px;color:' + mix(55) + '}' +
+    S + '>p{' + imp('margin:20px 0 0;padding:0;font-size:15px;line-height:23px;color:' + mix(84)) + '}' +
+    S + '>p:last-of-type{' + imp('margin-top:20px;font-size:13px;line-height:16px;color:' + mix(55)) + '}' +
+    S + '>div:not(.mm-w){margin-top:16px;background:' + mix(4) + ';border-radius:12px;padding:20px 24px 8px}' +
+    S + '>p+div{margin-top:24px}' +
+    S + ' h3{' + imp('display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0;padding:0 0 10px;font-size:15px;font-weight:600;line-height:18px;letter-spacing:0;text-transform:none;color:' + strong) + '}' +
+    S + ' h3 small{' + imp('font-size:12px;font-weight:400;line-height:16px;color:' + mix(48)) + '}' +
+    S + ' details{' + imp('margin:0;padding:0;border:0;border-top:1px solid ' + mix(9) + ';background:none') + '}' +
+    S + ' summary{' + imp('list-style:none;display:flex;align-items:center;gap:12px;margin:0;padding:12px 0;cursor:pointer;font-size:15px;font-weight:400;line-height:18px;color:' + mix(90)) + ';user-select:none}' +
+    S + ' summary::-webkit-details-marker{display:none}' +
+    S + ' summary::marker{content:""}' +
+    S + ' summary:focus-visible{outline:1px dashed ' + ORANGE + ';outline-offset:-1px}' +
+    // the arrow is a border, not an svg: the chat's own look styles every svg
+    S + ' summary::after{content:"";flex-shrink:0;box-sizing:border-box;width:7px;height:7px;margin:0 3px 4px auto;border-right:1.4px solid ' + mix(48) + ';border-bottom:1.4px solid ' + mix(48) + ';transform:rotate(45deg)}' +
+    S + ' summary:hover,' + S + ' details[open]>summary{' + imp('color:' + strong) + '}' +
+    S + ' details[open]>summary::after{transform:translateY(3px) rotate(-135deg)}' +
+    S + ' details>:not(summary){' + imp('margin:0 0 14px;padding:0;font-size:14px;line-height:22px;color:' + mix(64)) + '}' +
+    // a row: the label on the left, its choices on the right
+    S + ' fieldset{' + imp('display:flex;align-items:center;min-width:0;margin:0;padding:18px 0;border:0;border-top:1px solid ' + mix(9)) + '}' +
+    S + ' legend{' + imp('float:left;flex:none;width:200px;margin:0;padding:0 16px 0 0;font-size:15px;font-weight:400;line-height:18px;color:' + mix(90)) + '}' +
+    S + ' legend small{' + imp('display:block;margin-top:2px;font-size:12px;line-height:16px;color:' + mix(48)) + '}' +
     // the host styles every button (border, radius, background) and wins over plain rules, so these are !important
-    // a choice is plain text with a small tile in front of it; the tile of the chosen one is orange
-    R + ' fieldset button{' + imp('box-sizing:border-box;cursor:pointer;width:auto;height:28px;margin:0;padding:0;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font:inherit;font-size:14px;font-weight:500;line-height:28px;border:0;border-radius:0;box-shadow:none;transform:none;background:transparent;color:var(--soft);transition:color .12s ease') + '}' +
-    R + ' fieldset button small{font-size:13px;font-weight:400;margin-left:-2px;opacity:.85}' +
-    R + ' fieldset button:hover,' + R + ' fieldset button[aria-pressed="true"]{' + imp('color:inherit') + '}' +
-    R + ' fieldset button:focus-visible{outline:1px dashed ' + ORANGE + ';outline-offset:3px}' +
-    R + ' .mm-m{flex:none;width:10px;height:10px;background:color-mix(in srgb,currentColor 24%,transparent);transition:background-color .12s ease}' +
-    R + ' fieldset button:hover .mm-m{background:color-mix(in srgb,' + ORANGE + ' 45%,transparent)}' +
-    R + ' fieldset button[data-note] .mm-m,' + R + ' fieldset button[disabled] .mm-m{background:transparent;outline:1px dashed var(--offfg);outline-offset:-1px}' +
-    R + ' fieldset button[aria-pressed="true"] .mm-m{background:' + ORANGE + ';outline:0}' +
-    R + ' fieldset button[disabled]{' + imp('cursor:default;color:var(--offfg)') + '}' +
-    R + ' .mm-note{flex-basis:100%;margin:6px 0 0;font-size:13px;line-height:20px;color:var(--soft)}' +
-    // one filled button per card: the main action. The other actions are plain text
-    R + ' .mm-go,' + R + ' nav button[data-primary]{' + imp('box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;height:36px;margin:6px 0 0;padding:0 16px;font:inherit;font-size:14px;font-weight:600;line-height:36px;border:0;border-radius:0;box-shadow:none;transform:none;background:' + ORANGE + ';color:' + INK) + '}' +
-    R + ' .mm-go:focus-visible,' + R + ' nav button:focus-visible{outline:1px dashed ' + ORANGE + ';outline-offset:3px}' +
-    R + ' nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:16px 0 0}' +
-    R + ' nav button{' + imp('box-sizing:border-box;cursor:pointer;height:36px;margin:0;padding:0;display:inline-flex;align-items:center;white-space:nowrap;font:inherit;font-size:14px;font-weight:500;line-height:36px;border:0;border-radius:0;box-shadow:none;transform:none;background:transparent;color:var(--soft);transition:color .12s ease') + '}' +
-    R + ' nav button:hover{' + imp('color:inherit') + '}' +
-    R + ' nav button[data-primary]{' + imp('margin:0') + '}' +
-    R + ' nav button[data-primary]:hover{' + imp('color:' + INK) + '}' +
-    R + ' [data-progress]{margin:0;font-size:14px;line-height:22px;color:var(--soft)}' +
-    R + ' [data-progress] strong{font-weight:600;color:var(--text-primary,currentColor);margin-right:8px}' +
-    R + '[data-home] .mm-go[hidden]{' + imp('display:none') + '}' +
-    R + ' .mm-w{margin:4px 0 28px;max-width:440px}' +
-    R + ' .mm-w svg{display:block;width:100%;height:auto;overflow:visible}' +
-    R + ' .mm-w rect{fill:currentColor;opacity:.3}' +
-    R + ' .mm-w .x rect{fill:' + ORANGE + ';opacity:1}' +
-    R + ' .mm-w text{fill:' + INK + ';font-size:2px;font-weight:700;text-anchor:middle}' +
-    R + ' .mm-w pre{margin:0;padding:0;border:0;background:none;overflow:hidden;font-family:ui-monospace,"SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:8.6px;line-height:1.18;letter-spacing:0;white-space:pre;color:' + ORANGE + '}' +
-    R + ' .mm-w.a{max-width:none}' +
-    R + ' .mm-w span{display:block;margin-top:10px;font-size:12px;line-height:16px;letter-spacing:.04em;color:var(--offfg)}' +
-    R + ' .mm-out{margin:12px 0 0;font-size:13px;color:var(--soft)}';
+    S + ' button{' + imp('box-sizing:border-box;cursor:pointer;margin:0;padding:0;width:auto;min-width:0;height:auto;border:0;border-radius:0;box-shadow:none;transform:none;background:transparent;font:inherit;letter-spacing:0;text-transform:none') + '}' +
+    S + ' button:focus-visible{outline:1px dashed ' + ORANGE + ';outline-offset:3px}' +
+    S + ' .mm-tabs{display:flex;flex-wrap:wrap;gap:8px 26px}' +
+    S + ' .mm-tabs button{' + imp('white-space:nowrap;font-size:15px;font-weight:400;line-height:18px;color:' + mix(60)) + '}' +
+    S + ' .mm-tabs button:hover{' + imp('color:' + strong) + '}' +
+    S + ' .mm-tabs button[aria-pressed="true"]{' + imp('font-weight:600;color:' + HOT) + '}' +
+    S + ' .mm-tabs button[data-off]{' + imp('cursor:default;color:' + mix(28)) + '}' +
+    S + ' .mm-tabs .mm-note{' + imp('flex-basis:100%;margin:2px 0 0;padding:0;font-size:12px;line-height:16px;color:' + mix(55)) + '}' +
+    S + ' .mm-rule{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px}' +
+    S + ' .mm-ends{display:flex;justify-content:space-between}' +
+    S + ' .mm-ends span{padding:2px 8px;background:' + mix(9) + ';font-size:11px;font-weight:500;line-height:14px;color:' + mix(66) + '}' +
+    S + ' .mm-ticks{display:flex;gap:3px}' +
+    S + ' .mm-ticks button{' + imp('flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:2px 0 0;font-size:12px;font-weight:400;line-height:16px;color:' + mix(42)) + ';font-variant-numeric:tabular-nums}' +
+    S + ' .mm-ticks button::before{content:"";display:block;width:100%;height:6px;background:' + mix(10) + '}' +
+    S + ' .mm-ticks button:hover{' + imp('color:' + strong) + '}' +
+    S + ' .mm-ticks button.mm-near{' + imp('color:' + NEARNUM) + '}' +
+    S + ' .mm-ticks button.mm-near::before{background:' + NEARBAR + '}' +
+    S + ' .mm-ticks button[aria-pressed="true"]{' + imp('font-weight:600;color:' + HOT) + '}' +
+    S + ' .mm-ticks button[aria-pressed="true"]::before{background:' + HOT + '}' +
+    // the result row: the totals on the left, the one filled button on the right
+    S + ' .mm-end{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 0 12px;border-top:1px solid ' + mix(9) + '}' +
+    S + ' .mm-sum{flex:1 1 220px;display:flex;flex-direction:column;gap:3px}' +
+    S + ' .mm-sum b{font-size:15px;font-weight:500;line-height:18px;color:' + strong + '}' +
+    S + ' .mm-sum span{font-size:12px;line-height:16px;color:' + mix(55) + '}' +
+    S + ' .mm-go,' + S + ' nav button[data-primary]{' + imp('display:inline-flex;align-items:center;gap:10px;padding:10px 18px;font-size:14px;font-weight:600;line-height:18px;background:' + ORANGE + ';color:' + INK) + '}' +
+    S + ' .mm-go::after{content:"\\2192";font-weight:600}' +
+    S + ' .mm-go[hidden],' + S + ' .mm-end[hidden]{' + imp('display:none') + '}' +
+    S + ' nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:6px 0 14px}' +
+    S + ' nav button{' + imp('font-size:14px;font-weight:500;line-height:18px;color:' + mix(64)) + '}' +
+    S + ' nav button:hover{' + imp('color:' + strong) + '}' +
+    S + ' nav button[data-primary]:hover{' + imp('color:' + INK) + '}' +
+    S + ' div>p{' + imp('margin:0;padding:0 0 12px;font-size:15px;line-height:22px;color:' + mix(84)) + '}' +
+    S + ' div>p b{font-weight:500;color:' + strong + '}' +
+    S + ' [data-progress]{' + imp('font-size:13px;color:' + mix(60)) + '}' +
+    S + ' [data-progress] strong{font-weight:600;color:' + strong + ';margin-right:8px}' +
+    S + ' .mm-out{margin:0 0 12px;font-size:13px;color:' + mix(64) + '}' +
+    // narrow (a phone, or a narrow chat column): each label goes above its choices
+    '@container mmsetup (max-width:520px){' + S + '>div:not(.mm-w){padding:16px 16px 6px}' + S + ' fieldset{' + imp('flex-wrap:wrap;row-gap:12px') + '}' +
+    S + ' legend{' + imp('width:100%;flex-basis:100%;padding:0') + '}' + S + ' .mm-tabs{column-gap:20px}' + S + ' .mm-rule{flex-basis:100%}}';
   var style = document.createElement('style');
   style.textContent = css;
   root.appendChild(style);
 
-  // The wordmark: MANDARIN in the tiles of the site's hero, MAXXING in seven tiles over its bottom edge.
-  // An element with data-wordmark gets it drawn above its own text, which stays as the caption.
-  var MARK = [
-    '.............................###########......##..............................',
-    '.....................####....#############....##....########..................',
-    '................#....####....#############...####...#########.###.............',
-    '..........##...####..#####...######...####..######..################..........',
-    '.........###..######.#####...######....############.###....#########..........',
-    '###.....####.#############...######....#######..#######....###########.....###',
-    '####...#########.###########.######....######....######....############...####',
-    '######.########....#########.######....######....######....############.######',
-    '###############....#####.###.######....########..#############################',
-    '########..#####...######.##########....######################.######.#########',
-    '###.####..##############..#########...##############################..####.###',
-    '###..##...##############..###################....######....#########...#...###',
-    '###.......##############..###############.###....######....#########.......###',
-    '###.......#####....#####....############..###....######....#########.......###',
-    '###.......#####....####..............................##....#########.......###',
-    '###.......####................................................######.......###',
-    '###.......##......................................................##.......###',
-    '###........................................................................###',
-    '##.........................................................................###'
-  ];
-  // data-wordmark="ascii" draws the name as a terminal banner instead
-  var BANNER = [
-    "███╗   ███╗ █████╗ ███╗   ██╗██████╗  █████╗ ██████╗ ██╗███╗   ██╗███╗   ███╗ █████╗ ██╗  ██╗██╗  ██╗██╗███╗   ██╗ ██████╗",
-    "████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔══██╗██╔══██╗██║████╗  ██║████╗ ████║██╔══██╗╚██╗██╔╝╚██╗██╔╝██║████╗  ██║██╔════╝",
-    "██╔████╔██║███████║██╔██╗ ██║██║  ██║███████║██████╔╝██║██╔██╗ ██║██╔████╔██║███████║ ╚███╔╝  ╚███╔╝ ██║██╔██╗ ██║██║  ███╗",
-    "██║╚██╔╝██║██╔══██║██║╚██╗██║██║  ██║██╔══██║██╔══██╗██║██║╚██╗██║██║╚██╔╝██║██╔══██║ ██╔██╗  ██╔██╗ ██║██║╚██╗██║██║   ██║",
-    "██║ ╚═╝ ██║██║  ██║██║ ╚████║██████╔╝██║  ██║██║  ██║██║██║ ╚████║██║ ╚═╝ ██║██║  ██║██╔╝ ██╗██╔╝ ██╗██║██║ ╚████║╚██████╔╝",
-    "╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝"
-  ];
+  // The wordmark: the name in pixel letters, five pixels high, with the element's own text as the caption.
+  var GLYPHS = {
+    M: ['##...##', '###.###', '##.#.##', '##...##', '##...##'],
+    A: ['.#####.', '##...##', '#######', '##...##', '##...##'],
+    N: ['##...##', '###..##', '##.#.##', '##..###', '##...##'],
+    D: ['######.', '##...##', '##...##', '##...##', '######.'],
+    R: ['######.', '##...##', '######.', '##..##.', '##...##'],
+    I: ['##', '##', '##', '##', '##'],
+    X: ['##...##', '.##.##.', '..###..', '.##.##.', '##...##'],
+    G: ['.######', '##.....', '##..###', '##...##', '.#####.']
+  };
   var mark = root.querySelector('[data-wordmark]');
-  if (mark && mark.getAttribute('data-wordmark') === 'ascii') {
-    var line = mark.textContent.trim();
-    mark.className = 'mm-w a';
-    mark.innerHTML = '<pre role="img" aria-label="mandarinmaxxing"></pre>' + (line ? '<span></span>' : '');
-    mark.querySelector('pre').textContent = BANNER.join('\n');
-    if (line) mark.querySelector('span').textContent = line;
-    // the banner is 123 characters wide: its font shrinks until the whole line fits the card
-    var pre = mark.querySelector('pre');
-    var fit = function () {
-      var size = 9;
-      pre.style.fontSize = size + 'px';
-      while (size > 4 && pre.scrollWidth > pre.clientWidth + 1) { size -= 0.2; pre.style.fontSize = size + 'px'; }
-    };
-    fit();
-    window.addEventListener('resize', fit);
-  } else if (mark) {
-    var caption = mark.textContent.trim(), out = '', NS = ' xmlns="http://www.w3.org/2000/svg"';
-    MARK.forEach(function (row, y) {
-      for (var x = 0; x < row.length; x++) if (row.charAt(x) === '#') out += '<rect x="' + x + '" y="' + y + '" width=".84" height=".84"/>';
+  if (mark) {
+    var caption = mark.textContent.trim(), out = '', x = 0;
+    'MANDARINMAXXING'.split('').forEach(function (ch) {
+      var g = GLYPHS[ch];
+      g.forEach(function (row, y) {
+        for (var i = 0; i < row.length; i++) if (row.charAt(i) === '#') out += '<rect x="' + (x + i) + '" y="' + y + '" width="1.02" height="1.02"/>';
+      });
+      x += g[0].length + 1;
     });
-    var size = 3, gap = 0.3, left = (MARK[0].length - (7 * size + 6 * gap)) / 2, top = MARK.length - 3.4;
-    out += '<g class="x">';
-    'MAXXING'.split('').forEach(function (ch, i) {
-      var x = left + i * (size + gap);
-      out += '<rect x="' + x.toFixed(2) + '" y="' + top + '" width="' + size + '" height="' + size + '"/>' +
-        '<text x="' + (x + size / 2).toFixed(2) + '" y="' + (top + 2.2).toFixed(2) + '">' + ch + '</text>';
-    });
-    out += '</g>';
     mark.className = 'mm-w';
-    mark.innerHTML = '<svg' + NS + ' viewBox="0 0 ' + MARK[0].length + ' ' + (top + size).toFixed(2) + '" role="img" aria-label="mandarinmaxxing">' + out + '</svg>' +
+    mark.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + (x - 1) + ' 5" shape-rendering="crispEdges" role="img" aria-label="mandarinmaxxing">' + out + '</svg>' +
       (caption ? '<span></span>' : '');
     if (caption) mark.querySelector('span').textContent = caption;
   }
-
-  var ARROW = '<svg viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h1v3h-1zM1 3h1v1h-1zM5 3h1v1h-1zM2 4h3v1h-3zM3 3h1v3h-1z"/></svg>';
-  function flip(tile, on) {
-    if (calm || !tile.animate) { tile.classList.toggle('on', on); return; }
-    var a = tile.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(0)' }], { duration: DUR, easing: CLOSE, fill: 'forwards' });
-    a.onfinish = function () {
-      a.cancel();
-      tile.classList.toggle('on', on);
-      tile.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: DUR, easing: OPEN });
-    };
-  }
-  root.querySelectorAll('details').forEach(function (d) {
-    var s = d.querySelector('summary');
-    if (!s) return;
-    var tile = document.createElement('span');
-    tile.className = 'mm-t' + (d.open ? ' on' : '');
-    tile.innerHTML = ARROW;
-    s.insertBefore(tile, s.firstChild);
-    d.addEventListener('toggle', function () { flip(tile, d.open); });
-  });
 
   // "14/57" on a line puts the share done, as a percentage, in front of it
   var prog = root.querySelector('[data-progress]');
@@ -979,150 +934,166 @@
       prog.insertBefore(pct, prog.firstChild);
     }
   }
-  Array.prototype.forEach.call(root.querySelectorAll('nav button'), function (b) { b.type = 'button'; });
+  Array.prototype.forEach.call(root.querySelectorAll('button'), function (b) { b.type = 'button'; });
 
-  // The choices. State lives on the group, events are delegated from the document, and the colours are
-  // also set inline, so a choice still works if the host re-renders the block or drops a style rule.
+  // The choices. A fieldset whose buttons are numbers is the pace ruler; any other is a row of tabs.
+  // State lives on the group, and clicks are delegated from the document, so a choice still works
+  // if the host re-renders the block.
   var groups = [];
-  function paint(g) {
-    if (g.busy) return;
-    g.buttons().forEach(function (b) {
-      var on = b === g.current();
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      var m = b.querySelector('.mm-m');
-      if (m) m.style.background = on ? ORANGE : '';
-    });
-    // a choice can carry a note, shown under its group while it is the one chosen
-    var el = g.el(), note = el.querySelector('.mm-note'), text = g.current() ? g.current().getAttribute('data-note') : null;
-    if (text && !note) { note = document.createElement('p'); note.className = 'mm-note'; el.appendChild(note); }
-    if (note) { note.textContent = text || ''; note.style.display = text ? '' : 'none'; }
-  }
-  // a choice turns like every tile: the old and the new one close, change colour, and open again
-  function turn(g, pair) {
-    if (calm || !pair[0].animate) { paint(g); return; }
-    g.busy = true;
-    var left = pair.length;
-    pair.forEach(function (button) {
-      var b = button.querySelector('.mm-m') || button;
-      var a = b.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(0)' }], { duration: DUR, easing: CLOSE, fill: 'forwards' });
-      a.onfinish = function () {
-        a.cancel();
-        if (--left === 0) { g.busy = false; paint(g); }
-        b.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: DUR, easing: OPEN });
-      };
-    });
-  }
   function live() { return document.getElementById('mandarinmaxxing-setup') || root; }
+  function text(node) {
+    var t = '';
+    for (var k = 0; k < node.childNodes.length; k++) if (node.childNodes[k].nodeType === 3) t += node.childNodes[k].textContent;
+    return t.trim();
+  }
+  function paint(g) {
+    var at = g.at;
+    g.buttons().forEach(function (b, i) {
+      b.setAttribute('aria-pressed', i === at ? 'true' : 'false');
+      b.classList.toggle('mm-near', g.ruler && at > -1 && Math.abs(i - at) === 1);
+    });
+  }
+  function note(g, words) {
+    var el = g.el(), box = el.querySelector('.mm-note');
+    if (words && !box) { box = document.createElement('p'); box.className = 'mm-note'; (el.querySelector('.mm-tabs') || el).appendChild(box); }
+    if (box) { box.textContent = words || ''; box.style.display = words ? '' : 'none'; }
+  }
   Array.prototype.forEach.call(root.querySelectorAll('fieldset'), function (f, index) {
     var legend = f.querySelector('legend');
     var first = Array.prototype.slice.call(f.querySelectorAll('button'));
     if (!first.length) return;
-    var start = first.indexOf(f.querySelector('button[data-on]'));
+    var ruler = first.every(function (b) { return /^\d+$/.test(b.textContent.trim()); });
+    var box = document.createElement('div');
+    if (ruler) {
+      box.className = 'mm-rule';
+      var ends = (f.getAttribute('data-ends') || '').split('|');
+      if (ends[0]) {
+        var row = document.createElement('div');
+        row.className = 'mm-ends';
+        ends.forEach(function (e) { var s = document.createElement('span'); s.textContent = e.trim(); row.appendChild(s); });
+        box.appendChild(row);
+      }
+      var ticks = document.createElement('div');
+      ticks.className = 'mm-ticks';
+      first.forEach(function (b) { ticks.appendChild(b); });
+      box.appendChild(ticks);
+    } else {
+      box.className = 'mm-tabs';
+      first.forEach(function (b) { box.appendChild(b); });
+    }
+    f.appendChild(box);
     var g = {
-      name: legend ? (legend.firstChild && legend.firstChild.nodeType === 3 ? legend.firstChild.textContent : legend.textContent).trim() : '',
-      at: start,  // -1: no choice marked, as with a pace that is none of the three
+      ruler: ruler,
+      name: legend ? text(legend) || legend.textContent.trim() : '',
+      unit: legend && legend.querySelector('small') ? legend.querySelector('small').textContent.trim() : '',
+      at: first.indexOf(f.querySelector('button[data-on]')),  // -1: nothing marked
       el: function () { return live().querySelectorAll('fieldset')[index] || f; },
       buttons: function () { return Array.prototype.slice.call(g.el().querySelectorAll('button')); },
       current: function () { return g.buttons()[g.at]; },
       value: function () {
         var b = g.current();
         if (!b) return '';
-        var small = b.querySelector('small');
-        var label = '';
-        for (var k = 0; k < b.childNodes.length; k++) if (b.childNodes[k].nodeType === 3) label += b.childNodes[k].textContent;
-        label = label.trim();
-        var text = b.getAttribute('data-value') || (small ? label + ' (' + small.textContent.trim() + ')' : label);
-        return text.replace(/\s+/g, ' ');
-      }
+        var v = b.getAttribute('data-value') || (g.ruler ? text(b) + (g.unit ? ' ' + g.unit : '') : text(b));
+        return v.replace(/\s+/g, ' ');
+      },
+      number: function () { var m = (g.current() ? text(g.current()) : '').match(/\d+/); return m ? parseInt(m[0], 10) : 0; }
     };
-    first.forEach(function (b) {
-      b.type = 'button';
-      var m = document.createElement('span');
-      m.className = 'mm-m';
-      m.setAttribute('aria-hidden', 'true');
-      b.insertBefore(m, b.firstChild);
-    });
     groups.push(g);
     paint(g);
   });
-  var initial = groups.map(function (g) { return g.value() ? g.name + ': ' + g.value() : ''; });
+  var initial = groups.map(line);
+  function line(g) { return g.value() ? g.name + ': ' + g.value() : ''; }
   function groupOf(b) {
     for (var i = 0; i < groups.length; i++) if (groups[i].buttons().indexOf(b) > -1) return groups[i];
     return null;
   }
-  function buttonAt(e) {
-    var t = e.target && e.target.closest ? e.target.closest('#mandarinmaxxing-setup fieldset button:not([disabled])') : null;
-    return t;
+
+  // The totals line: lessons and parts at the chosen level and pace, and the day the last part falls on
+  var sum = root.querySelector('[data-total]');
+  var go = root.querySelector('[data-start]');
+  if (go) go.classList.add('mm-go');
+  if (go || sum) {
+    var end = document.createElement('div');
+    end.className = 'mm-end';
+    (go || sum).parentNode.insertBefore(end, go || sum);
+    if (sum) { end.appendChild(sum); sum.classList.add('mm-sum'); }
+    if (go) end.appendChild(go);
   }
-  var clicks = 0;
+  var lang = root.getAttribute('lang') || document.documentElement.lang || navigator.language || 'en';
+  function count() {
+    var r = live(), p = r.querySelector('[data-total]');
+    if (!p) return;
+    var level = groups.filter(function (g) { return !g.ruler; })[0], pace = groups.filter(function (g) { return g.ruler; })[0];
+    var row = TOTALS[level ? level.number() : 0], n = pace ? pace.number() : 0;
+    var words = (p.getAttribute('data-total') || '').split('|');
+    if (!row || !n || !words[0]) return;
+    var parts = row[1][n - 1], day = new Date();
+    day.setDate(day.getDate() + parts);  // the first part tomorrow, one a day
+    var opts = { day: 'numeric', month: 'long' };
+    if (parts > 300) opts.year = 'numeric';
+    var date;
+    try { date = day.toLocaleDateString(lang, opts); } catch (e) { date = day.toLocaleDateString('en', opts); }
+    var fill = function (t) { return t.replace('{lessons}', row[0]).replace('{parts}', parts).replace('{date}', date); };
+    p.innerHTML = '<b></b>' + (words[1] ? '<span></span>' : '');
+    p.querySelector('b').textContent = fill(words[0]);
+    if (words[1]) p.querySelector('span').textContent = fill(words[1]);
+  }
+  count();
+
   document.addEventListener('click', function (e) {
-    var b = buttonAt(e);
+    var t = e.target && e.target.closest ? e.target : null;
+    if (!t) return;
+    var b = t.closest('#mandarinmaxxing-setup fieldset button');
     if (b) {
       var g = groupOf(b);
       if (!g) return;
-      clicks++;
-      var prev = g.current();
-      if (prev === b) return;
+      if (b.hasAttribute('data-off')) { note(g, b.getAttribute('data-note')); return; }
+      note(g, '');
       g.at = g.buttons().indexOf(b);
-      turn(g, prev ? [prev, b] : [b]);
+      paint(g);
+      count();
       showSave();
-      report();
       return;
     }
-    var cut = e.target && e.target.closest ? e.target.closest('#mandarinmaxxing-setup nav button') : null;
+    var cut = t.closest('#mandarinmaxxing-setup nav button');
     if (cut) { send(cut.getAttribute('data-send') || cut.textContent.trim()); return; }
-    var go = e.target && e.target.closest ? e.target.closest('#mandarinmaxxing-setup [data-start]') : null;
-    if (!go) return;
-    var now = groups.map(function (g) { return g.value() ? g.name + ': ' + g.value() : ''; });
+    var start = t.closest('#mandarinmaxxing-setup [data-start]');
+    if (!start) return;
+    var now = groups.map(line);
     // at home only what changed is sent, and nothing is sent when nothing changed
     if (live().hasAttribute('data-home')) {
-      now = now.filter(function (line, i) { return line && line !== initial[i]; });
-      if (!now.length) { say(go.getAttribute('data-same') || ''); return; }
+      now = now.filter(function (l, i) { return l && l !== initial[i]; });
+      if (!now.length) { say(start.getAttribute('data-same') || ''); return; }
     }
-    var lead = go.getAttribute('data-lead');
+    var lead = start.getAttribute('data-lead');
     send((lead ? lead + ' ' : '') + now.filter(Boolean).join('. ') + '.');
   });
-  function send(text) {
+  function send(words) {
     if (live().hasAttribute('data-preview') || typeof sendPrompt !== 'function') {
       // the chat can't take the click: show the line and ask the learner to send it themselves
-      say(((live().getAttribute('data-manual') || '') + ' ' + text).trim());
+      say(((live().getAttribute('data-manual') || '') + ' ' + words).trim());
       return;
     }
-    sendPrompt(text);
+    sendPrompt(words);
   }
-  var go = root.querySelector('[data-start]');
-  if (go) { go.type = 'button'; go.classList.add('mm-go'); }
-  function changed() {
-    return groups.some(function (g, i) { return (g.value() ? g.name + ': ' + g.value() : '') !== initial[i]; });
-  }
+  function changed() { return groups.some(function (g, i) { return line(g) !== initial[i]; }); }
   function showSave() {
     var r = live(), b = r.querySelector('[data-start]');
-    if (b && r.hasAttribute('data-home')) b.hidden = !changed();
+    if (b && r.hasAttribute('data-home')) {
+      b.hidden = !changed();
+      if (b.parentNode.classList.contains('mm-end')) b.parentNode.hidden = b.hidden;
+    }
   }
   showSave();
-  function say(text) {
+  function say(words) {
     var r = live(), out = r.querySelector('.mm-out');
     if (!out) {
       out = document.createElement('p');
       out.className = 'mm-out';
-      var after = r.querySelector('[data-start]');
-      if (after) after.parentNode.insertBefore(out, after.nextSibling); else r.appendChild(out);
+      var at = r.querySelector('.mm-end');
+      if (at) at.parentNode.insertBefore(out, at.nextSibling); else r.appendChild(out);
     }
-    out.textContent = text;
+    out.textContent = words;
   }
-  // In a preview, one line under the card says what the script sees, to debug a host that swallows events.
-  function report() {
-    var r = live();
-    if (!r.hasAttribute('data-debug')) return;
-    var b = r.querySelector('fieldset button');
-    var box = b.getBoundingClientRect();
-    var top = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
-    say('debug · clicks ' + clicks + ' · same block ' + (r === root) + ' · style ' + !!r.querySelector('style') +
-      ' · pressed ' + r.querySelectorAll('button[aria-pressed="true"]').length +
-      ' · on top ' + (top ? top.tagName.toLowerCase() : 'none') +
-      ' · bg ' + getComputedStyle(b).backgroundColor);
-  }
-  report();
-  setTimeout(report, 1500);
 })();
 })();

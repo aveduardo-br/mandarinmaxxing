@@ -1,8 +1,15 @@
-"""Write the per-situation lesson splits into a level map.
-usage: split_map.py <map.md>   (rewrites the file in place)"""
+"""Write the per-situation lesson splits into a level map, for every pace from 1 to 10.
+usage: split_map.py <map.md> [--fresh]   (rewrites the file in place)
+
+A `Split` line already in the map keeps its parts for a pace when they still add up to the
+lesson's blocks: splits set by hand survive (with an older three-pace line, read as paces
+3 / 5 / 7). --fresh computes every pace again. A block is never cut, so paces 1 and 2 take
+the parts of pace 3: one block a part."""
 import sys, re
 path = sys.argv[1]
-PACES = [(3, 4), (5, 7), (7, 10)]  # pace, max new words per lesson
+fresh = '--fresh' in sys.argv
+PACES = range(1, 11)
+def most(pace): return max(4, pace * 29 // 20)  # most new words in a part: 4, 7 and 10 at paces 3, 5 and 7
 def split(n, hi, max_blocks=None):
     total = sum(n); k = -(-total // hi)
     while True:
@@ -18,24 +25,34 @@ def split(n, hi, max_blocks=None):
     out, i = [], len(n)
     for j in range(k, 0, -1): p = best[(i, j)][1]; out.append(i - p); i = p
     return out[::-1]
-lines = [l for l in open(path, encoding='utf-8').read().split('\n') if not l.startswith('Split:')]
-sits, cur = [], None
-for idx, l in enumerate(lines):
-    if l.startswith('## '): cur = {'head': idx, 'blocks': []}; sits.append(cur)
+lines = open(path, encoding='utf-8').read().split('\n')
+sits, cur, kept = [], None, []
+for l in lines:
+    if not l.startswith('Split:'): kept.append(l)
+    if l.startswith('## '): cur = {'head': len(kept) - 1, 'blocks': [], 'old': {}}; sits.append(cur)
+    elif l.startswith('Split:') and cur:
+        segs = [[int(x) for x in s.strip().split('-')] for s in l[6:].split('/')]
+        cur['old'] = dict(zip((3, 5, 7) if len(segs) == 3 else PACES, segs))
     elif l.startswith('- ') and cur: cur['blocks'].append(len(l[2:].split()))
-totals = [0, 0, 0]; inserts = {}
+lines = kept
+totals = {p: 0 for p in PACES}; inserts = {}
 for s_i, s in enumerate(sits):
-    parts = []
-    for p_i, (pace, hi) in enumerate(PACES):
-        sp = split(s['blocks'], hi, 2 if s_i < 2 else None)
-        totals[p_i] += len(sp); parts.append('-'.join(map(str, sp)))
-    inserts[s['head']] = 'Split: ' + ' / '.join(parts)
+    parts = {}
+    for pace in [3] + [p for p in PACES if p != 3]:
+        old = s['old'].get(pace)
+        if pace < 3: sp = parts[3]
+        elif old and not fresh and sum(old) == len(s['blocks']): sp = old
+        else: sp = split(s['blocks'], most(pace), 2 if s_i < 2 else None)
+        parts[pace] = sp
+    for p in PACES: totals[p] += len(parts[p])
+    inserts[s['head']] = 'Split: ' + ' / '.join('-'.join(map(str, parts[p])) for p in PACES)
 out = []
 for idx, l in enumerate(lines):
     if l.startswith('Source:'):
         l = re.sub(r'below: \d+ lessons\.', f'below: {len(sits)} lessons.', l)
-        l = re.sub(r'Parts at paces 3 / 5 / 7: [\d /]+\.', f'Parts at paces 3 / 5 / 7: {totals[0]} / {totals[1]} / {totals[2]}.', l)
+        l = re.sub(r'Parts at paces [^:]*: [\d /]+\.', 'Parts at paces 1 to 10: ' + ' / '.join(str(totals[p]) for p in PACES) + '.', l)
+        l = l.replace('number of blocks in each part at paces 3 / 5 / 7', 'number of blocks in each part at paces 1 to 10')
     out.append(l)
     if idx in inserts: out.append(inserts[idx])
 open(path, 'w', encoding='utf-8').write('\n'.join(out))
-print('parts at paces 3 / 5 / 7:', totals)
+print('parts at paces 1 to 10:', ' / '.join(str(totals[p]) for p in PACES))

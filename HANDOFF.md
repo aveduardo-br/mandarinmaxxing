@@ -4,6 +4,14 @@ Estado em 15/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
+- **Setup novo e ritmo de 1 a 10 (15/12/2026), branch `claude/setup-pa4`, sem versão nova.** A página Pa4 do Paper ("Xenodochial dragon"). Decisões do Eduardo no mesmo dia: o ritmo é livre de 1 a 10 (antes só 3, 5 e 7), o áudio sai totalmente do setup, e o /setup usa o mesmo card.
+  - **Ritmo.** A linha `Split` de cada aula, nos mapas, agora tem 10 divisões (ritmos 1 a 10). As de 3, 5 e 7 são as de antes, sem mudança, então os cursos em andamento não mudam. As outras saíram do `split_map.py` (mesma regra, com o máximo de palavras por parte em `max(4, ritmo × 1,45)`), que agora guarda as divisões já escritas à mão. Um bloco nunca se divide, então os ritmos 1 e 2 dão as mesmas partes do 3 (o Eduardo aceitou que o card mostre isso). Três divisões foram acertadas à mão para nenhum ritmo maior ter mais partes que um menor: HSK 1 aula 01 (abre com dois blocos, como antes, até o ritmo 6) e HSK 3 aula 01 (2-3 do ritmo 7 em diante). Totais nos ritmos 1 a 10: HSK 1, 96 / 96 / 96 / 87 / 58 / 50 / 41 / 37 / 36 / 33; HSK 2, 66 / 66 / 66 / 56 / 38 / 34 / 29 / 27 / 23 / 22; HSK 3, 168 / 168 / 168 / 151 / 94 / 85 / 68 / 64 / 56 / 52; HSK 4, 319 / 319 / 319 / 312 / 173 / 168 / 130 / 129 / 105 / 99.
+  - O `course.py` aceita qualquer ritmo de 1 a 10 (acima de 10 vira 10). Corrigido junto: trocar o ritmo antes de começar a aula da vez agora divide essa aula no ritmo novo (antes ficava com o "de N" do ritmo antigo). O `check_themes.py` roda nos 10 ritmos: 把 e 被, e 只要 e 只有, ficam em partes diferentes em todos. Testes novos: os 40 totais (4 níveis × 10 ritmos) batem com o cabeçalho dos mapas, ritmo 4 e 12, troca para 9 e 11, aula começada no ritmo 4 e continuada no 9.
+  - **O card.** O `mmx.js` desenha o Pa4: o nome em letras de pixel (desenhadas no próprio script, sem fonte nova), o texto de abertura, o card "Antes de começar" (duas perguntas: a do áudio saiu) e o card "Seu curso", com as abas de nível (HSK 5 e 6 apagados; o clique mostra uma nota), a régua de 1 a 10 (o escolhido aceso, os vizinhos em laranja fraco), os totais e a data de término, que mudam na hora, e o botão "Ver minhas aulas →". O botão envia "Nível: HSK 1. Ritmo: 5 palavras novas por parte." Os totais vêm de uma linha `TOTALS` no `mmx.js`, escrita pelo `build_data.py`; o teste falha se ela não bater com os mapas.
+  - O /setup tem o mesmo visual: um card com o progresso, a próxima aula e os botões Continuar, Revisar e Pular, e um card "Ajustes" com as abas e a régua; "Salvar mudanças" só aparece quando algo muda.
+  - A largura estreita (celular ou coluna de chat estreita) põe o rótulo em cima das opções, por container query. As cores saem da cor do texto do chat, e os laranjas mudam no tema claro.
+  - Conferido num Chrome sem tela (prints em `setup-pa4-prints/` no Desktop do Mac do Eduardo): tema escuro e claro, 760 e 360 px, sem script, o estilo do chat simulado, cliques (ritmo, nível, HSK 5, envio, /setup sem mudança). Falta testar dentro do chat do Claude com um ZIP de teste, e o site: o FAQ e a seção do ritmo ainda falam em leve, recomendado e intenso e em áudio no setup.
+
 - **Índice do curso (15/12/2026), branch `claude/course-index`, sem versão nova.** A página Pa3 do Paper ("Xenodochial dragon"), feita como o Eduardo desenhou ("o jeito que tá ali tá bom"). Entra no lugar da lista em Markdown que fechava o setup, e aparece de novo no /setup, embaixo do cartão do curso.
   - `course.py index <nível> <ritmo>` (ou `index <course.md>`, com os nomes do arquivo, sem as aulas `(known)` e com a data contada das partes que faltam) imprime o HTML pronto: título, três números (aulas, partes, previsão de término com uma parte por dia a partir de amanhã), a nota, e um card por grupo (Largada e Situações) com uma `<details>` por aula. Aberta, a aula mostra "São N palavras novas. Ao final desta aula, você vai conseguir dizer:" e as frases. O tutor traduz o texto visível e escreve o significado de cada frase; o `setup.md` diz como, e o script vai numa linha só, como no cartão.
   - As frases: os chunks prontos, quando a aula tem (o mais longo de cada bloco, de até três blocos: na aula 2 sai igual ao Paper, 我要茶 eu quero chá / 你要茶吗？— 不要，谢谢 quer chá? não, obrigado / 我喜欢做饭 eu gosto de cozinhar). Sem chunk, as duas frases-âncora mais curtas da aula (pedido do Eduardo: nenhuma aula vazia). Sem âncora, a primeira palavra de dois blocos. As âncoras saíram de `qa/anchors/` para `skills/mandarinmaxxing/anchors/`, porque agora a skill lê; continuam sem revisão de nativo, como os chunks.
@@ -95,7 +103,7 @@ Estado em 15/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 | `syllabus/hsk-1..6.csv` | Consulta palavra por palavra | Lista oficial de novembro de 2025 |
 | `web/`, `fonts/` | Nunca | `mmx.js` (cartão, tabela, player e índice), `data/hsk-N.js` (blocos com pinyin, gerados por `tools/build_data.py`), fonte Kaiti; carregados pelo jsDelivr |
 
-**Aula e parte.** Cada situação do mapa é uma aula, com número fixo dentro do nível. A aula é dada em partes; o ritmo (3, 5 ou 7) é a meta de palavras novas por parte, e as partes são feitas de blocos inteiros, então variam (no ritmo 5, de 3 a 7 palavras; no 7, até 10). Totais de partes nos ritmos 3 / 5 / 7: HSK 1, 96 / 58 / 41; HSK 2, 66 / 38 / 29; HSK 3, 168 / 94 / 68; HSK 4, 319 / 173 / 130.
+**Aula e parte.** Cada situação do mapa é uma aula, com número fixo dentro do nível. A aula é dada em partes; o ritmo (de 1 a 10 desde 15/12/2026) é a meta de palavras novas por parte, e as partes são feitas de blocos inteiros, então variam (no ritmo 5, de 3 a 7 palavras; no 7, até 10) e os ritmos 1 e 2 dão as partes do 3. Totais de partes nos ritmos 3 / 5 / 7: HSK 1, 96 / 58 / 41; HSK 2, 66 / 38 / 29; HSK 3, 168 / 94 / 68; HSK 4, 319 / 173 / 130 (os 10 ritmos estão no cabeçalho de cada mapa).
 
 **Uma parte (0.9).** Antes da primeira mensagem a skill planeja a parte inteira em `plan.txt` e roda o `check_plan.py`.
 
@@ -126,7 +134,8 @@ Com menos de vinte palavras vistas valem as regras de `first-parts.md`: partes d
 - **Distinções de sentido (过 e 了) em exercícios separados,** nunca lado a lado, e cobradas pelo que o aluno produz.
 - **Sem salvar no meio da parte.** O chat fica guardado e o aluno volta nele.
 - **Sem acompanhar domínio de cada palavra nem gramática** em arquivo. O `Done` registra palavras, não usos.
-- **Ritmo só 3, 5 e 7.** A troca vale a partir da próxima aula.
+- **Ritmo de 1 a 10** (15/12/2026; antes só 3, 5 e 7). A troca vale a partir da próxima aula. Bloco nunca se divide, mesmo no ritmo 1.
+- **Sem áudio no setup** (15/12/2026). O áudio das aulas vai ser refeito por inteiro; quem quiser o de agora pede depois (`requests.md`).
 - **HSK 5 e 6 fora** até terem mapa conferido como os níveis 1 a 4.
 - **Uma hora por parte é o padrão** depois das primeiras partes. A skill não promete progresso com vinte minutos por dia.
 - **Áudio de uma voz só.** Diálogo com duas vozes, script local com chave e o botão "ler em voz alta" do Claude foram descartados (motivos no histórico).
@@ -198,9 +207,9 @@ O mapa do HSK 1 (`skills/mandarinmaxxing/maps/hsk-1.md`) é o modelo. Os outros 
 
 **Formato do arquivo**
 
-- Cabeçalho com a fonte, o número de aulas e o total de partes nos ritmos 3 / 5 / 7.
+- Cabeçalho com a fonte, o número de aulas e o total de partes nos ritmos 1 a 10.
 - Uma aula por situação: `## NN | jump-start ou situation | Nome`.
-- Abaixo, a linha `Split:` e uma linha `- ` por bloco, na ordem em que as palavras são ensinadas.
+- Abaixo, a linha `Split:` (blocos por parte em cada ritmo, de 1 a 10) e uma linha `- ` por bloco, na ordem em que as palavras são ensinadas.
 - As palavras ficam com a grafia oficial, incluindo o número de sentido (como `本1`).
 
 **Critérios que o Eduardo aprovou no HSK 1**
@@ -210,7 +219,7 @@ O mapa do HSK 1 (`skills/mandarinmaxxing/maps/hsk-1.md`) é o modelo. Os outros 
 - **Palavras parecidas ou da mesma categoria em blocos diferentes**, para não confundir (a pesquisa está em `docs/research.md` do site).
 - **Palavras de função cedo.** No HSK 1, as aulas 01 a 07 são o jump start: o que toda aula depois usa. Método "igual um bebê": eu quero, eu gosto, eu sou.
 - **Passos pequenos no começo.** As duas primeiras aulas têm partes menores.
-- **A aula tem que fazer sentido em qualquer ritmo.** Confira as partes nos ritmos 3, 5 e 7 antes de fechar.
+- **A aula tem que fazer sentido em qualquer ritmo.** Confira as partes nos ritmos 1 a 10 antes de fechar (`qa_map.py`), e que nenhum ritmo maior dá mais partes que um menor.
 - **Palavra de apoio é exceção**, nunca requisito, e nunca se inventa um chunk para justificar uma.
 - Não precisa ser perfeito. O Eduardo prefere fechar um mapa bom e melhorar com o uso.
 

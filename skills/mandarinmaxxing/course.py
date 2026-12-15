@@ -3,7 +3,7 @@ writes every change to the file, so the tutor never edits it by hand.
 
 Reading:
     python3 course.py overview LEVEL PACE
-        The lessons of a level with their parts at that pace (3, 5 or 7) and the totals.
+        The lessons of a level with their parts at that pace (1 to 10) and the totals.
         Jump-start lessons come with their words, for asking a learner which they know.
     python3 course.py index LEVEL PACE   or   python3 course.py index COURSE.md
         The course index as ready HTML (setup.md says how to send it): each lesson with its
@@ -28,7 +28,7 @@ Writing (each rewrites COURSE.md and prints what changed; save the file after it
     python3 course.py jump COURSE.md N        put lesson N first on the route
     python3 course.py known COURSE.md N [N…]  mark lessons as known: off the route
     python3 course.py study COURSE.md N       undo that: lesson N goes back on the route, first
-    python3 course.py pace COURSE.md PACE     3, 5 or 7, from the next lesson on
+    python3 course.py pace COURSE.md PACE     1 to 10, from the next lesson on
     python3 course.py level COURSE.md LEVEL   move the course to another level
     python3 course.py audio COURSE.md TEXT    `none`, or the provider and voice
     python3 course.py migrate COURSE.md       bring an older file to the current format
@@ -47,7 +47,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORMAT = 2
-PACES = (3, 5, 7)
+PACES = tuple(range(1, 11))  # new words a part; a block is never cut, so 1 and 2 give the parts of 3
 BACK = (3, 7, 14, 30, 60)  # lines back in the Done log that give a word to reuse
 NEXT = re.compile(r'^lesson\s+(\d+)\s*,?\s*part\s+(\d+)(?:\s+of\s+(\d+))?$', re.I)
 LABELS = ('lesson', 'part', 'review', 'round', 'dictation', 'audio', 'reading', 'phrases', 'jump start')
@@ -63,7 +63,7 @@ def bare(word):
 
 
 def nearest_pace(pace):
-    return 3 if pace <= 4 else 5 if pace <= 6 else 7
+    return min(max(pace, PACES[0]), PACES[-1])
 
 
 def read_map(level):
@@ -77,7 +77,8 @@ def read_map(level):
             num, kind, name = [x.strip() for x in line[3:].split('|')]
             lessons.append({'num': num, 'jump': kind == 'jump-start', 'name': name, 'blocks': [], 'split': None, 'reading': {}})
         elif line.startswith('Split:') and lessons:
-            lessons[-1]['split'] = [[int(n) for n in seg.strip().split('-')] for seg in line[6:].split('/')]
+            segs = [[int(n) for n in seg.strip().split('-')] for seg in line[6:].split('/')]
+            lessons[-1]['split'] = dict(zip((3, 5, 7) if len(segs) == 3 else PACES, segs))
         elif line.startswith('Reading:') and lessons:
             pairs = line[8:].split()
             lessons[-1]['reading'].update(zip(pairs[::2], pairs[1::2]))
@@ -134,10 +135,10 @@ def read_listening(level):
     return out
 
 
-def split_parts(lesson, split_index):
-    """The lesson's parts, each a list of blocks, for one of the three paces."""
+def split_parts(lesson, pace):
+    """The lesson's parts, each a list of blocks, at one pace (the map's `Split` line)."""
     out, i = [], 0
-    for count in lesson['split'][split_index]:
+    for count in lesson['split'][pace]:
         out.append(lesson['blocks'][i:i + count])
         i += count
     return out
@@ -187,18 +188,18 @@ def readings(level, lesson, words):
 
 
 def overview(level, pace):
-    lessons, idx = read_map(level), PACES.index(nearest_pace(pace))
+    lessons, pace = read_map(level), nearest_pace(pace)
     total = 0
     for group, label in ((True, 'JUMP START'), (False, 'SITUATIONS')):
         rows = [l for l in lessons if l['jump'] == group]
         if rows:
             print(label)
         for l in rows:
-            n = len(l['split'][idx])
+            n = len(l['split'][pace])
             total += n
             words = ': ' + ' '.join(w for b in l['blocks'] for w in b) if group else ''
             print(f"  {l['num']} {l['name']} ({n} part{'s' if n != 1 else ''}){words}")
-    print(f'TOTAL: {len(lessons)} lessons, {total} parts at pace {PACES[idx]}: about {round(total / 7)} weeks at one part a day')
+    print(f'TOTAL: {len(lessons)} lessons, {total} parts at pace {pace}: about {round(total / 7)} weeks at one part a day')
 
 
 def read_anchors(level):
@@ -265,10 +266,10 @@ def index(level=None, pace=None, course_path=None):
     if course:
         level, pace = course.level, course.c['pace']
     lessons = course.lessons if course else read_map(level)
-    idx = PACES.index(nearest_pace(pace))
+    pace = nearest_pace(pace)
     chunks, anchors = read_chunks(level), read_anchors(level)
     known = set(course.known) if course else set()
-    parts_of = {l['num']: (course.state[l['num']][0] if course else split_parts(l, idx)) for l in lessons}
+    parts_of = {l['num']: (course.state[l['num']][0] if course else split_parts(l, pace)) for l in lessons}
     active = [l for l in lessons if l['num'] not in known]
     total = sum(len(parts_of[l['num']]) for l in active)
     left = total - (sum(course.state[l['num']][1] for l in active) if course else 0)
@@ -347,7 +348,7 @@ def read_course(path):
                 found = re.search(r'\d+', value)
                 pace = int(found.group()) if found else 0
                 if pace not in PACES:
-                    c['notes'].append(f'Pace is {pace or "missing"}: using {nearest_pace(pace or 5)}, the nearest of 3, 5 and 7.')
+                    c['notes'].append(f'Pace is {pace or "missing"}: using {nearest_pace(pace or 5)}, the nearest from 1 to 10.')
                 c['pace'] = nearest_pace(pace or 5)
             elif key == 'language':
                 c['language'] = value
@@ -432,13 +433,12 @@ def lesson_state(lesson, done_lines, pace, total=None):
     part and the rest is divided at the current pace. `total` is the "of N" that `Next`
     gives for this lesson, when it names it."""
     lines = sorted(done_lines, key=lambda d: d['part'])
-    current = PACES.index(pace)
     if not lines:
-        return split_parts(lesson, current), 0
+        return split_parts(lesson, pace), 0
     had = [set(d['words']) for d in lines]
     fits = []
-    for idx in [current] + [i for i in range(3) if i != current]:
-        parts = split_parts(lesson, idx)
+    for other in [pace] + [p for p in PACES if p != pace]:
+        parts = split_parts(lesson, other)
         if len(parts) >= len(had) and all({w for b in parts[i] for w in b} == had[i] for i in range(len(had))):
             fits.append(parts)
     # two paces can share a lesson's first parts: `Next` then says which one the lesson was begun at
@@ -770,7 +770,7 @@ def check(course_path):
 def new(path, level, pace, language):
     lessons = read_map(level)
     pace = nearest_pace(pace)
-    first = len(lessons[0]['split'][PACES.index(pace)])
+    first = len(lessons[0]['split'][pace])
     lines = ['# mandarinmaxxing course', f'- Format: {FORMAT}', f'- Syllabus: HSK 3.0 (2025-11), level {level}',
              f'- Pace: about {pace} words per part', f'- Language: {language}',
              '- Labels: ' + ', '.join(f'{k}={ENGLISH[k]}' for k in LABELS),
@@ -863,13 +863,17 @@ def study(path, lesson):
 
 def set_pace(path, pace):
     if pace not in PACES:
-        sys.exit('Pace is 3, 5 or 7.')
+        sys.exit('Pace is a whole number from 1 to 10.')
     course = Course(path)
     begun = course.keep_next()  # worked out at the old pace: a lesson already begun keeps its parts
+    found = NEXT.match(begun)
+    started = bool(found) and course.state[found.group(1).zfill(2)][1] > 0
     course.c['next'] = begun
     course.c['pace'] = pace
     course.c['notes'] = [n for n in course.c['notes'] if not n.startswith('Pace is')]
     course.refresh()
+    if not started:  # a lesson not begun yet takes the new pace's parts
+        begun = course.keep_next()
     course.write(begun)
     active = [n for n in course.by_num if n not in course.known]
     print(f'PACE {pace}: {sum(len(course.state[n][0]) for n in active)} parts in the level now. A lesson already begun finishes at its old pace: tell the learner the new pace starts with the next lesson.')

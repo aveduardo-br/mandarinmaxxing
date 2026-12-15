@@ -22,11 +22,11 @@ Use the lesson's lines in the **Done** log: a review-style set of prompts for it
 
 ## Change the pace
 
-Run `python3 course.py pace <course.md> 7`: light is 3, recommended is 5, intense is 7. It takes effect at the next lesson: a lesson already begun finishes at the old pace. Tell the learner that, and the new number of parts it prints.
+Run `python3 course.py pace <course.md> 7`, with any pace from 1 to 10 (light is 3, intense is 7 or more; 1 and 2 give the same parts as 3, since a block is never cut). It takes effect at the next lesson: a lesson already begun finishes at the old pace. Tell the learner that, and the new number of parts it prints.
 
 ## Change the audio
 
-Run `python3 course.py audio <course.md> none`, or with the provider and voice in place of `none`. Turning it on follows "Audio" in `setup.md`; turning it off takes effect at the next listening step.
+Run `python3 course.py audio <course.md> none`, or with the provider and voice in place of `none`. Turning it on: the learner connects a text-to-speech provider to the chat themselves, usually ElevenLabs through its connector; until it appears, teach without the listening step. Turning it off takes effect at the next listening step.
 
 ## Change the level
 
