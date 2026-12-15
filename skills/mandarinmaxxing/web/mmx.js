@@ -304,7 +304,7 @@
       '#mandarinmaxxing-vocab th:nth-child(-n+2),' + '#mandarinmaxxing-vocab td:nth-child(-n+2){width:1%;white-space:nowrap}' +
       '@media (min-width:600px){' + '#mandarinmaxxing-vocab th:nth-child(1){width:210px;min-width:210px}' + '#mandarinmaxxing-vocab th:nth-child(2){width:170px;min-width:170px}}' +
       '#mandarinmaxxing-vocab td:nth-child(2){color:var(--soft)}' +
-      '#mandarinmaxxing-vocab td span[lang="zh-Hans"]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:36px;font-weight:700;line-height:48px;font-synthesis:weight;display:inline-flex;gap:4px;cursor:pointer;border-radius:4px;color:var(--strong)}' +
+      '#mandarinmaxxing-vocab td span[lang="zh-Hans"]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:36px;font-weight:400;line-height:48px;font-synthesis:none;display:inline-flex;gap:4px;cursor:pointer;border-radius:4px;color:var(--strong)}' +
       '#mandarinmaxxing-vocab td span[lang="zh-Hans"]:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
       '#mandarinmaxxing-vocab .mm-c{width:40px;height:48px;display:inline-flex;align-items:center;justify-content:center}' +
       '#mandarinmaxxing-vocab .mm-c svg{display:block}' +
@@ -317,7 +317,7 @@
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b{opacity:.5}' +
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hot{opacity:1;background:var(--hov)}' +
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hz{background:var(--hov2)}' +
-      '#mandarinmaxxing-vocab .mm-bz,' + '#mandarinmaxxing-vocab .mm-kq,' + '#mandarinmaxxing-vocab .mm-th{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-weight:700;font-synthesis:weight}' +
+      '#mandarinmaxxing-vocab .mm-bz,' + '#mandarinmaxxing-vocab .mm-kq,' + '#mandarinmaxxing-vocab .mm-th{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-weight:400;font-synthesis:none}' +
       '#mandarinmaxxing-vocab .mm-bz{font-size:21px;line-height:30px;color:var(--strong);display:flex}' +
       '#mandarinmaxxing-vocab .mm-w{position:relative;display:inline-flex}' +
       '#mandarinmaxxing-vocab .mm-kq{font-size:21px;line-height:30px;color:var(--punct);white-space:pre}' +
@@ -788,7 +788,7 @@
     X + ' details>p{' + imp('display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;margin:0 0 8px 36px;padding:0;font-size:13px;line-height:16px;color:' + mix(64)) + '}' +
     X + ' details>p:nth-of-type(1){' + imp('display:block;margin-top:4px;margin-bottom:14px;font-weight:500;color:' + mix(79)) + '}' +
     X + ' details>p:last-child{' + imp('margin-bottom:20px') + '}' +
-    X + ' details span[lang]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:18px;font-weight:700;line-height:26px;font-synthesis:weight;color:' + mix(94) + '}' +
+    X + ' details span[lang]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:18px;font-weight:400;line-height:26px;font-synthesis:none;color:' + mix(94) + '}' +
     '@media (max-width:480px){' + X + '>div{padding:16px 14px 8px}' + X + ' dl{' + imp('column-gap:24px') + '}' + X + ' details>p{' + imp('margin-left:0') + '}}';
 
   function courseIndex(sec) {
