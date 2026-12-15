@@ -6,7 +6,6 @@ Usage: python3 tools/listening.py 1 1-1   find the pauses in the MP3 of recordin
 The recording needs a clear pause between lines (half a second is plenty); the longest pauses are taken as the
 breaks, one fewer than the lines. macOS only: the MP3 is decoded with afconvert.
 """
-import aifc
 import array
 import os
 import re
@@ -38,6 +37,7 @@ def read(level):
 
 def loudness(mp3):
     """Loudness in 10 ms frames, and the frame length in seconds."""
+    import aifc  # here, not at the top: Python 3.13 removed aifc, and build_data.py only needs read()
     with tempfile.TemporaryDirectory() as tmp:
         pcm = os.path.join(tmp, 'a.aiff')
         subprocess.run(['afconvert', '-f', 'AIFF', '-d', 'BEI16@16000', '-c', '1', mp3, pcm], check=True)
