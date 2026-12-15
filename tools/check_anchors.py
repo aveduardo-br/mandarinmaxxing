@@ -1,7 +1,7 @@
 """Check the anchor sentences of a level against its map.
 usage: python3 tools/check_anchors.py 2        (level number)
 
-qa/anchors/hsk-N.md holds one line per block of maps/hsk-N.md, under the same `## NN` lesson
+skills/mandarinmaxxing/anchors/hsk-N.md holds one line per block of maps/hsk-N.md, under the same `## NN` lesson
 numbers: `words of the block | one or two sentences`. A line passes when
 - the sentences contain every word of the block, and
 - every other word in them was already taught: all lower levels, this level's jump start
@@ -24,7 +24,7 @@ for l in open(os.path.join(skill, 'maps', f'hsk-{n}.md'), encoding='utf-8'):
     if l.startswith('## '): cur = {'num': l[3:5], 'jump': 'jump-start' in l, 'blocks': []}; lessons.append(cur)
     elif l.startswith('- '): cur['blocks'].append(l[2:].split())
 anchors, num = {}, None
-path = os.path.join(root, 'qa', 'anchors', f'hsk-{n}.md')
+path = os.path.join(skill, 'anchors', f'hsk-{n}.md')
 for l in open(path, encoding='utf-8'):
     l = l.strip()
     if l.startswith('## '): num = l[3:5]

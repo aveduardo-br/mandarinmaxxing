@@ -170,6 +170,13 @@ def main():
             if (want[1:] in out) if want.startswith('!') else (want not in out):
                 failed += 1
                 print(f'FAIL course.py: {name}\n  wanted "{want}"')
+    # the course index: every lesson of every level is there, with its parts and something to say
+    for level, pace, lessons, parts in ((1, 7, 22, 41), (2, 5, 19, 38), (3, 3, 37, 168), (4, 5, 56, 173)):
+        out = subprocess.run([sys.executable, os.path.join(SKILL, 'course.py'), 'index', str(level), str(pace)], capture_output=True, text=True).stdout
+        blocks = out.split('<details')[1:]
+        if len(blocks) != lessons or f'<dt>{parts}</dt>' not in out or any('lang="zh-Hans"' not in b for b in blocks):
+            failed += 1
+            print(f'FAIL course.py index {level} {pace}: wanted {lessons} lessons, {parts} parts and a phrase in each')
     # the data web/mmx.js draws the table from is written from the maps
     stale = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build_data.py'), '--check'], capture_output=True, text=True)
     if stale.returncode:
@@ -180,7 +187,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 4
+    total = len(COURSE) + len(PLAN) + 8
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
