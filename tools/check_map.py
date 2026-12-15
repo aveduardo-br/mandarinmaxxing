@@ -25,11 +25,11 @@ def content(b):  # block has something besides nouns / numerals / measure words
     return any(not set(p for p in pos[w].replace('（', '、').replace('）', '').split('、') if p) <= {'名', '数', '量', '数量'} or not pos[w] for w in b)
 weak = [(t.split('|')[0].strip(), ' '.join(b)) for t, bs in sits for b in bs if not content(b)]
 print('blocks with only nouns/numerals/measure words:', weak if weak else 'none')
-parts = [0, 0, 0]
+parts = [0] * 10
 for line in open(mapfile, encoding='utf-8'):
     if line.startswith('Split:'):
         for i, seg in enumerate(line[6:].split('/')): parts[i] += len(seg.strip().split('-'))
-print('parts at paces 3 / 5 / 7:', ' / '.join(map(str, parts)))
+print('parts at paces 1 to 10:', ' / '.join(map(str, parts)))
 # a word the list holds twice needs a `Reading` line in each lesson that teaches it, with one of its readings
 pins = collections.defaultdict(set)
 for r in rows: pins[r['word']].add(r['pinyin'])

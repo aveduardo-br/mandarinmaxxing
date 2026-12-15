@@ -8,6 +8,7 @@ block id such as 1-13.2 (HSK 1, lesson 13, second block). The pinyin is the one 
 in the brief: the lesson's `Reading` line where the map has one, else the official list's.
 The chunks come from chunks/hsk-N.md, where a level has one.
 The recordings come from listening/hsk-N.md.
+It also writes, in web/mmx.js, the line the setup card counts from: each level's lessons and its parts at paces 1 to 10.
 Run it after any change to a map, a chunks file, a listening file or a syllabus file; the tests fail while a file is stale.
 """
 import json
@@ -59,8 +60,26 @@ def data(level):
             f'(window.MMX_DATA = window.MMX_DATA || {{}})[{level}] = {body};\n')
 
 
+TOTALS = re.compile(r'^  var TOTALS = .*$', re.M)
+
+
+def totals():
+    levels = {}
+    for level in LEVELS:
+        lessons = course.read_map(level)
+        levels[level] = [len(lessons), [sum(len(l['split'][p]) for l in lessons) for p in course.PACES]]
+    return '  var TOTALS = ' + json.dumps(levels, separators=(',', ':')) + ';  // lessons and parts at paces 1 to 10, written by tools/build_data.py'
+
+
 def main(check=False):
     stale = []
+    script = os.path.join(SKILL, 'web', 'mmx.js')
+    old = open(script, encoding='utf-8').read()
+    new = TOTALS.sub(lambda m: totals(), old, count=1)
+    if new != old:
+        stale.append(script)
+        if not check:
+            open(script, 'w', encoding='utf-8').write(new)
     for level in LEVELS:
         path = os.path.join(SKILL, 'web', 'data', f'hsk-{level}.js')
         text = data(level)

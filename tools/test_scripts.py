@@ -58,7 +58,12 @@ COURSE = [
     ('Next on a lesson marked known', course(lessons='01 Say hello (known)\n'), ['part'], 1, 'marked (known)'),
     ('Done and known words are counted once', course('Lesson 02, part 1 of 2', L1P1, lessons='01 Say hello (known)\n'), ['part'], 0, '(9 words met before this part)'),
     ('Next says complete with lessons left', course('level complete', L1P1), ['part'], 1, 'still has Lesson 01, part 2 of 2'),
-    ('a pace that is none of the three', course(pace=4), ['part'], 0, 'NOTE: Pace is 4: using 3'),
+    ('any pace from 1 to 10 is kept', course(pace=4), ['part'], 0, '!NOTE: Pace'),
+    ('a pace above 10 is read as 10', course(pace=12), ['part'], 0, 'NOTE: Pace is 12: using 10'),
+    ('a pace change takes any pace from 1 to 10', course(), ['pace', '9'], 0, 'PACE 9'),
+    ('a pace change refuses a pace above 10', course(), ['pace', '11'], 1, 'from 1 to 10'),
+    ('a lesson begun at pace 4 keeps its split at pace 9',
+     course('Lesson 03, part 2 of 2', '1-03.1 | 叫 什么 名字 请问', route='03', pace=9), ['part'], 0, 'NEW WORDS, in blocks that work together: 是 他 她 | 谁 也'),
     ('practice of a part already studied changes nothing', course('Lesson 01, part 2 of 2', L1P1), ['part', '--lesson', '1', '--part', '1'], 0, 'AT THE CLOSE: nothing to save'),
     ('--lesson alone gives the first part not yet studied', course('Lesson 02, part 1 of 2', L1P1), ['part', '--lesson', '1'], 0, 'part 2 of 2'),
     ('the old Known line still works', course('Lesson 08, part 1 of 1', lessons='').replace('- To reinforce', '- Known: jump start\n- To reinforce'), ['part'], 0, 'KNOWN LESSONS (never shown by the course): 01 02 03 04 05 06 07'),
@@ -177,6 +182,15 @@ def main():
         if len(blocks) != lessons or f'<dt>{parts}</dt>' not in out or any('lang="zh-Hans"' not in b for b in blocks):
             failed += 1
             print(f'FAIL course.py index {level} {pace}: wanted {lessons} lessons, {parts} parts and a phrase in each')
+    # every pace of every level: the parts course.py counts are the totals the map's header gives
+    for level in (1, 2, 3, 4):
+        head = open(os.path.join(SKILL, 'maps', f'hsk-{level}.md'), encoding='utf-8').read()
+        said = head.split('Parts at paces 1 to 10: ')[1].split('.')[0].split(' / ')
+        for pace in range(1, 11):
+            out = subprocess.run([sys.executable, os.path.join(SKILL, 'course.py'), 'overview', str(level), str(pace)], capture_output=True, text=True).stdout
+            if f' {said[pace - 1]} parts at pace {pace}:' not in out:
+                failed += 1
+                print(f'FAIL course.py overview {level} {pace}: wanted {said[pace - 1]} parts')
     # the data web/mmx.js draws the table from is written from the maps
     stale = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build_data.py'), '--check'], capture_output=True, text=True)
     if stale.returncode:
@@ -187,7 +201,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 8
+    total = len(COURSE) + len(PLAN) + 48
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
