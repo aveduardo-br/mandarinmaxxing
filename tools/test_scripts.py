@@ -6,6 +6,7 @@ Each case is a small course file or plan with the result it must give: the exit 
 a piece of the output. Most come from defects found in the reviews of November 2026.
 """
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -32,9 +33,8 @@ COURSE = [
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
     ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 13, part 1 of 3', route='13'), ['part'], 0, '!CHUNKS'),
-    ('a recorded lesson gives its audio only in its last part', course(), ['part'], 0, '!AUDIO'),
-    ('the last part of a recorded lesson gives the audio block',
-     course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '<div data-mmx="audio" data-id="1-1"'),
+    ('the example recording is tied to no lesson',
+     course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!AUDIO'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
     ('the brief gives each new word its pinyin', course(), ['part'], 0, 'their pinyin in the official list: 你好 nǐ hǎo'),
     ('a word the list holds with two readings says which one the lesson teaches',
@@ -154,6 +154,22 @@ def main():
         if got != code or want not in out:
             failed += 1
             print(f'FAIL check_plan.py: {name}\n  wanted exit {code} and "{want}"\n  got exit {got}:\n    ' + out.strip().replace('\n', '\n    '))
+    # a lesson with a recording gets the player in its last part only (in a copy of the skill whose lesson 1 has one)
+    with tempfile.TemporaryDirectory() as tmp:
+        copy = os.path.join(tmp, 'skill')
+        shutil.copytree(SKILL, copy, ignore=shutil.ignore_patterns('*.mp3', '*.woff', 'web'))
+        heard = os.path.join(copy, 'listening', 'hsk-1.md')
+        open(heard, 'a', encoding='utf-8').write('\n## 1-1 | hsk-1/1-1.mp3 | 0.0 2.0 | 4.0\nA | [你好]！ | nǐ hǎo\nB | [再见]！ | zàijiàn\n')
+        for name, text, want in (('a recorded lesson gives no audio before its last part', course(), '!AUDIO'),
+                                 ('the last part of a recorded lesson gives the player',
+                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), '<div data-mmx="audio" data-id="1-1"')):
+            with tempfile.NamedTemporaryFile('w', suffix='.md', delete=False, encoding='utf-8') as f:
+                f.write(text)
+            out = subprocess.run([sys.executable, os.path.join(copy, 'course.py'), 'part', f.name], capture_output=True, text=True).stdout
+            os.unlink(f.name)
+            if (want[1:] in out) if want.startswith('!') else (want not in out):
+                failed += 1
+                print(f'FAIL course.py: {name}\n  wanted "{want}"')
     # the data web/mmx.js draws the table from is written from the maps
     stale = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build_data.py'), '--check'], capture_output=True, text=True)
     if stale.returncode:
@@ -164,7 +180,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 2
+    total = len(COURSE) + len(PLAN) + 4
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
