@@ -7,6 +7,7 @@
      drawn as a block under the table, with the chunk's pinyin from the data when it is one of the ready-made ones.
      Without this file, or without the data, the block still reads: the title and one line per word.
    - The lesson's audio (prototype, not yet in the lessons): <div data-mmx="audio" data-id="1-1">, see audio() below.
+   - The course index: <section data-mmx="index">, printed by course.py index, see courseIndex() below.
    - The setup card: <section id="mandarinmaxxing-setup"> in setup.md. */
 (function () {
   var HERE = document.currentScript ? document.currentScript.src : '';
@@ -751,7 +752,64 @@
     A + '.mm-aplay:disabled{' + imp('opacity:.35;cursor:default') + '}' +
     '@media (max-width:480px){' + A + '.mm-atotal{display:none}' + A + '.mm-ac{padding:16px 14px 18px}' + A + '.mm-abar{gap:10px;padding:10px}' + A + '.mm-at{padding:14px 10px}' + A + '.mm-al{gap:8px}' + A + '.mm-as{width:18px}}';
 
+  // ---------- the course index (Paper, page Pa3) ----------
+  // <section data-mmx="index">, printed by `course.py index`: a title, three numbers in a <dl>, a note, then one
+  // <div> per group (Jump start, Situations) with an <h3>, a line and one <details> per lesson. The HTML is the
+  // whole content and works without this script: a native accordion. The script gives it the look, and closes
+  // the open lesson when another opens where the browser doesn't know <details name>.
+  var X = '.mmx-index';
+  // every shade is the chat's text colour, read once on the section: currentColor would be the parent's shade
+  var mix = function (p) { return 'color-mix(in srgb,var(--ink,currentColor) ' + p + '%,transparent)'; };
+  var INDEX_CSS =
+    X + '{display:block;padding:4px 0 24px;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-size:13px;line-height:16px}' +
+    X + ' h2{' + imp('margin:0 0 14px;padding:0;font-size:16px;font-weight:500;line-height:20px;letter-spacing:0;color:var(--text-primary,currentColor)') + '}' +
+    X + ' dl{' + imp('display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 36px;margin:0 0 14px;padding:0') + '}' +
+    X + ' dl>div{display:flex;flex-direction:column;gap:2px}' +
+    X + ' dt{' + imp('margin:0;font-size:28px;font-weight:600;line-height:34px;letter-spacing:-.02em;color:var(--text-primary,currentColor)') + '}' +
+    X + ' dd{' + imp('margin:0;padding:0;font-size:12px;line-height:16px;color:' + mix(49)) + '}' +
+    X + '>p{' + imp('margin:0 0 8px;font-size:12px;line-height:16px;color:' + mix(41)) + '}' +
+    X + '>div{margin-top:16px;background:' + mix(4) + ';border-radius:12px;padding:20px 24px 12px}' +
+    X + ' h3{' + imp('display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:0 0 4px;font-size:15px;font-weight:600;line-height:18px;letter-spacing:0;text-transform:none;color:var(--text-primary,currentColor)') + '}' +
+    X + ' h3 small{' + imp('font-size:12px;font-weight:400;line-height:16px;color:' + mix(41)) + '}' +
+    X + '>div>p{' + imp('margin:0;padding:0 0 10px;font-size:13px;line-height:20px;color:' + mix(57)) + '}' +
+    X + ' details{' + imp('margin:0;padding:0;border:0;border-top:1px solid ' + mix(9) + ';background:none') + '}' +
+    X + ' summary{' + imp('list-style:none;display:flex;align-items:center;gap:12px;margin:0;padding:10px 0;cursor:pointer;font-size:15px;font-weight:400;line-height:18px;color:' + mix(94)) + ';user-select:none}' +
+    X + ' summary::-webkit-details-marker{display:none}' +
+    X + ' summary::marker{content:""}' +
+    X + ' summary:focus-visible{outline:1px dashed #F07A42;outline-offset:-1px}' +
+    X + ' summary b{' + imp('flex-shrink:0;width:24px;font-size:13px;font-weight:400;line-height:16px;color:' + mix(33)) + ';font-variant-numeric:tabular-nums}' +
+    X + ' summary small{' + imp('flex:1 1 0;min-width:max-content;padding-left:2px;font-size:12px;line-height:16px;color:' + mix(41)) + ';white-space:nowrap}' +
+    // the arrow is a border, not an svg: the chat's own look styles every svg
+    X + ' summary::after{content:"";flex-shrink:0;box-sizing:border-box;width:7px;height:7px;margin:0 7px 4px auto;border-right:1.4px solid ' + mix(41) + ';border-bottom:1.4px solid ' + mix(41) + ';transform:rotate(45deg)}' +
+    X + ' summary:hover{' + imp('color:var(--text-primary,currentColor)') + '}' +
+    X + ' details[open]>summary{' + imp('font-weight:500;color:var(--text-primary,currentColor)') + '}' +
+    X + ' details[open]>summary b{' + imp('font-weight:600;color:#F07A42') + '}' +
+    X + ' details[open]>summary::after{border-color:#F07A42;transform:translateY(3px) rotate(-135deg)}' +
+    X + ' details>p{' + imp('display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;margin:0 0 8px 36px;padding:0;font-size:13px;line-height:16px;color:' + mix(64)) + '}' +
+    X + ' details>p:nth-of-type(1){' + imp('display:block;margin-top:4px;margin-bottom:14px;font-weight:500;color:' + mix(79)) + '}' +
+    X + ' details>p:last-child{' + imp('margin-bottom:20px') + '}' +
+    X + ' details span[lang]{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:18px;font-weight:700;line-height:26px;font-synthesis:weight;color:' + mix(94) + '}' +
+    '@media (max-width:480px){' + X + '>div{padding:16px 14px 8px}' + X + ' dl{' + imp('column-gap:24px') + '}' + X + ' details>p{' + imp('margin-left:0') + '}}';
+
+  function courseIndex(sec) {
+    if (sec.dataset.mm) return;
+    sec.dataset.mm = '1';
+    sec.classList.add('mmx-index');
+    sec.style.setProperty('--ink', getComputedStyle(sec).color);
+    var font = HERE.replace(/web\/mmx\.js.*$/, 'fonts/kaiti-hsk-1-6.woff');
+    var style = document.createElement('style');
+    style.textContent = '@font-face{font-family:"Mandarinmaxxing Kaiti";src:local("LXGW WenKai GB"),local("LXGW WenKai GB Lite"),url("' + font + '") format("woff");font-display:swap}' + INDEX_CSS;
+    sec.appendChild(style);
+    var all = sec.querySelectorAll('details');
+    all.forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (d.open) all.forEach(function (o) { if (o !== d && o.open) o.open = false; });
+      });
+    });
+  }
+
   document.querySelectorAll('[data-mmx="vocab"]').forEach(vocab);
+  document.querySelectorAll('[data-mmx="index"]').forEach(courseIndex);
   document.querySelectorAll('[data-mmx="audio"]').forEach(audio);
 
   // ---------- setup card (web/setup.js in 0.9.2, unchanged) ----------

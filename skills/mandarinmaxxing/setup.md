@@ -68,13 +68,15 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
 
 ## Show the level and agree on the route
 
-Run `python3 course.py overview <level> <pace>`: it prints the level's lessons, each with its parts at that pace, and the totals. Translate the lesson names, then show a compact overview before the first part:
+Run `python3 course.py index <level> <pace>`: it prints the course index as ready HTML, the level's lessons in two groups (the jump start, taught first and in order, and the situations, in any order after it), each with its parts at that pace, its number of new words and two or three things it teaches to say. Send it drawn with the chat's inline HTML or widget tool, followed by this script line and nothing else:
 
-- The number of lessons, the total number of parts, and what that means in weeks at one part a day. Present it as an estimate. Say once, in one sentence, that each lesson is one situation studied a part at a time.
-- The jump start, when the level has one: the lessons every later lesson depends on, taught first and in order.
-- The other lessons, in map order.
+```html
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
+```
 
-Write both lists as bullets, one lesson per line: the map's two-digit number in bold, the lesson name, and its number of parts, such as `- **08** Phone calls (1 part)`. Never a numbered list, which adds a second set of numbers. This list is the source of truth for the whole course: never renumber it.
+Copy the HTML as printed and change only the text: translate every visible text into the learner's language (the title, the labels, the lesson names, the date) and write each phrase's meaning as one natural sentence in that language, replacing the English after the Hanzi, or `MEANING` where the command gives none. Keep the Hanzi, the numbers and every tag and attribute. Add no `<style>`. This list is the source of truth for the whole course: never renumber it.
+
+**Where the chat can't show HTML**, send the same content as text: the totals in one line, then each group as bullets, one lesson per line, with the map's two-digit number in bold, the name and its parts, such as `- **08** Phone calls (1 part)`.
 
 Then:
 
@@ -118,5 +120,6 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
 - Put `data-on` on the level, pace and audio the file holds. An older file with a pace other than 3, 5 or 7 gets it on the nearest.
 - The three buttons at the top send their `data-send` text, translated: answer each as the request it is. "Continue" asks for the part in **Next**.
 - "Save changes" sends only what the learner changed, after the line `Change my course.` Apply each change as `requests.md` says under "Change the pace", "Change the audio" and "Change the level".
+- Under the card, in the same HTML and before the script line, put the course index that `python3 course.py index <course.md>` prints, written as "Show the level and agree on the route" says. It takes the lesson names from the file and counts the finish date from the parts left.
 
 Where the chat can't show HTML, send the same content as a short plain-text summary and ask what they want to change.

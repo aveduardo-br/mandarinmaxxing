@@ -5,6 +5,10 @@ Reading:
     python3 course.py overview LEVEL PACE
         The lessons of a level with their parts at that pace (3, 5 or 7) and the totals.
         Jump-start lessons come with their words, for asking a learner which they know.
+    python3 course.py index LEVEL PACE   or   python3 course.py index COURSE.md
+        The course index as ready HTML (setup.md says how to send it): each lesson with its
+        parts and a few things it teaches to say. With COURSE.md, the file's lesson names,
+        lessons marked (known) left out, and the finish date counted from the parts left.
     python3 course.py part COURSE.md [PLAN.txt] [--lesson N [--part K]]
         The brief for one part: by default the one in `Next`, or the lesson given (its first
         part not yet studied, or the part given, as practice). With PLAN.txt, it also writes
@@ -195,6 +199,109 @@ def overview(level, pace):
             words = ': ' + ' '.join(w for b in l['blocks'] for w in b) if group else ''
             print(f"  {l['num']} {l['name']} ({n} part{'s' if n != 1 else ''}){words}")
     print(f'TOTAL: {len(lessons)} lessons, {total} parts at pace {PACES[idx]}: about {round(total / 7)} weeks at one part a day')
+
+
+def read_anchors(level):
+    """anchors/hsk-N.md: {lesson number: [one checked sentence per block, in map order]}."""
+    path = os.path.join(HERE, 'anchors', f'hsk-{level}.md')
+    out, num = {}, None
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if line.startswith('## '):
+            num = line[3:5]
+            out[num] = []
+        elif num and '|' in line:
+            out[num].append(line.split('|', 1)[1].strip())
+    return out
+
+
+def spread(items, k=3):
+    """Up to k items, spread over the list: the first, the middle one and the last."""
+    if len(items) <= k:
+        return list(items)
+    return [items[0], items[(len(items) - 1) // 2], items[-1]]
+
+
+PUNCT = {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '、': ', ', '：': ': ', '；': '; ', '—': ' — '}
+
+
+def chunk_gloss(zh, gloss):
+    """The English of a ready-made chunk as one sentence: each block's gloss in its place, the punctuation kept."""
+    glosses = [re.sub(r'\s*\([^)]*\)', '', g).strip() for g in gloss.split(' / ')]
+    out, i = '', 0
+    for piece in re.findall(r'\[[^\]]*\]|[^\[]', zh):
+        if piece.startswith('['):
+            out += (' ' if out and not out.endswith(' ') else '') + (glosses[i] if i < len(glosses) else '')
+            i += 1
+        else:
+            out += PUNCT.get(piece, piece)
+    out = re.sub(r'\s+', ' ', out).strip()
+    out = re.sub(r'(^|[.?!] (?:— )?|— )([a-z])', lambda m: m[1] + m[2].upper(), out)
+    return out
+
+
+def lesson_says(level, num, chunks, anchors, lesson):
+    """What the course index shows in an open lesson: [(Hanzi, English or None)]. The ready-made chunks when the
+    lesson has them (the longest of each block, from up to three blocks), or else the two shortest anchor sentences, or else a
+    word of each block: every lesson has something to say."""
+    if num in chunks and chunks[num]:
+        blocks = sorted(chunks[num], key=lambda b: int(b.split('.')[1]))
+        picked = [max(chunks[num][b], key=lambda c: len(re.sub(r'[^㐀-鿿]', '', c[0]))) for b in spread(blocks)]
+        return [(zh.replace('[', '').replace(']', ''), chunk_gloss(zh, gloss)) for zh, py, gloss in picked]
+    if anchors.get(num):
+        # the two shortest, kept in map order: they are written to prove a block, so many are long
+        short = sorted(sorted(range(len(anchors[num])), key=lambda i: len(anchors[num][i]))[:2])
+        return [(anchors[num][i], None) for i in short]
+    return [(bare(b[0]), None) for b in spread(lesson['blocks'])]
+
+
+def index(level=None, pace=None, course_path=None):
+    """The course index (the Paper design's Pa3): the ready HTML of the level's lessons, for the chat."""
+    import datetime
+    from html import escape
+    course = Course(course_path) if course_path else None
+    if course:
+        level, pace = course.level, course.c['pace']
+    lessons = course.lessons if course else read_map(level)
+    idx = PACES.index(nearest_pace(pace))
+    chunks, anchors = read_chunks(level), read_anchors(level)
+    known = set(course.known) if course else set()
+    parts_of = {l['num']: (course.state[l['num']][0] if course else split_parts(l, idx)) for l in lessons}
+    active = [l for l in lessons if l['num'] not in known]
+    total = sum(len(parts_of[l['num']]) for l in active)
+    left = total - (sum(course.state[l['num']][1] for l in active) if course else 0)
+    today = datetime.date.today()
+    end = today + datetime.timedelta(days=left)  # the first part tomorrow, one a day
+    date = f"{end.day} {end:%b}" + (f" {end.year}" if (end - today).days > 300 else '')
+    name = (lambda n: course.name(n)) if course else (lambda n: next(l['name'] for l in lessons if l['num'] == n))
+    plural = lambda n, w: f"{n} {w}{'s' if n != 1 else ''}"
+    out = ['<section data-mmx="index">',
+           f'  <h2>Your HSK {level} course</h2>',
+           f'  <dl><div><dt>{len(active)}</dt><dd>lessons</dd></div><div><dt>{total}</dt><dd>parts</dd></div>'
+           f'<div><dt>{date}</dt><dd>expected finish</dd></div></dl>',
+           '  <p>Doing one part a day. It\'s only an estimate, and you can change your pace whenever you like.</p>']
+    groups = ((True, 'Jump start', 'The base every other lesson stands on. It comes first, in this order.'),
+              (False, 'Situations', 'One everyday situation per lesson. After the jump start, you choose the order.'))
+    for jump, title, line in groups:
+        rows = [l for l in active if l['jump'] == jump]
+        if not rows:
+            continue
+        if not any(l['jump'] for l in active):
+            line = 'One everyday situation per lesson. You choose the order.'
+        out += ['  <div>', f'    <h3>{title} <small>{plural(len(rows), "lesson")}</small></h3>', f'    <p>{line}</p>']
+        for l in rows:
+            n = len(parts_of[l['num']])
+            words = sum(len(b) for b in l['blocks'])
+            out.append(f'    <details name="mmx-index"><summary><b>{l["num"]}</b> {escape(name(l["num"]), quote=False)} <small>{plural(n, "part")}</small></summary>')
+            out.append(f'      <p>{words} new words. By the end of this lesson, you\'ll be able to say:</p>')
+            for zh, en in lesson_says(level, l['num'], chunks, anchors, l):
+                out.append(f'      <p><span lang="zh-Hans">{zh}</span> {escape(en, quote=False) if en else "MEANING"}</p>')
+            out.append('    </details>')
+        out.append('  </div>')
+    out.append('</section>')
+    print('\n'.join(out))
 
 
 # ---------------------------------------------------------------- the course file
@@ -811,6 +918,10 @@ def main(argv):
     try:
         if cmd == 'overview' and len(rest) == 2:
             return overview(int(rest[0]), int(rest[1]))
+        if cmd == 'index' and len(rest) == 2:
+            return index(int(rest[0]), int(rest[1]))
+        if cmd == 'index' and len(rest) == 1:
+            return index(course_path=rest[0])
         if cmd == 'part' and rest:
             lesson, k = option(rest, '--lesson'), option(rest, '--part')
             return part(rest[0], rest[1] if len(rest) > 1 else None, int(lesson) if lesson else None, int(k) if k else None)
