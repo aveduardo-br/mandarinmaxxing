@@ -24,7 +24,7 @@ if [ "$1" = "test" ]; then
   rm -f "$STAGE"/mandarinmaxxing/*.bak
 fi
 rm -f "$OUT"
-# The vocabulary table loads the font from the repository, so the installed copy doesn't need it.
-(cd "$STAGE" && zip -qr - mandarinmaxxing -x '*.DS_Store' '*.woff' '*__pycache__*') > "$OUT"
+# The vocabulary table loads the font, and the audio player its recordings, from the repository: the installed copy needs neither.
+(cd "$STAGE" && zip -qr - mandarinmaxxing -x '*.DS_Store' '*.woff' '*.mp3' '*__pycache__*') > "$OUT"
 rm -rf "$STAGE"
 echo "$OUT"

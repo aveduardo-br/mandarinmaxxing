@@ -6,6 +6,7 @@
      After the word lines, an <h3> (the useful-phrases label) and one <p> per chunk, "Hanzi = meaning": each is
      drawn as a block under the table, with the chunk's pinyin from the data when it is one of the ready-made ones.
      Without this file, or without the data, the block still reads: the title and one line per word.
+   - The lesson's audio (prototype, not yet in the lessons): <div data-mmx="audio" data-id="1-1">, see audio() below.
    - The setup card: <section id="mandarinmaxxing-setup"> in setup.md. */
 (function () {
   var HERE = document.currentScript ? document.currentScript.src : '';
@@ -242,7 +243,7 @@
     py.appendChild(document.createTextNode(rest.slice(cut)));
     el.appendChild(zh);
     if (rest) el.appendChild(py);
-    var row = function () { return el.parentNode; };
+    var row = function () { return el.closest('.mm-kr'); };
     function lightBlock() {
       clear(el.closest('.mm-k'));
       row().classList.add('mm-on');
@@ -281,6 +282,13 @@
 
   // The look, the font, the stroke order and the sound, as the 0.9.2 table had them (web/vocab.js).
   function dress(root) {
+    look(root);
+    dressTable(root);
+  }
+
+  // The shared look: the font, the card, the chunk blocks and the balloon. The table's rules and the audio player's
+  // are written for #mandarinmaxxing-vocab and serve the player's .mmx-audio too.
+  function look(root, more) {
     var font = HERE.replace(/web\/mmx\.js.*$/, 'fonts/kaiti-hsk-1-6.woff');
     var css =
       '@font-face{font-family:"Mandarinmaxxing Kaiti";src:local("LXGW WenKai GB"),local("LXGW WenKai GB Lite"),url("' + font + '") format("woff");font-display:swap}' +
@@ -326,12 +334,17 @@
       '#mandarinmaxxing-vocab .mm-ts{display:flex;align-items:baseline;gap:5px;font-size:12px;line-height:16px;font-weight:400;opacity:.6}' +
       '#mandarinmaxxing-vocab .mm-tz{font-family:"Mandarinmaxxing Kaiti","Kaiti SC","STKaiti","KaiTi",serif;font-size:14px}';
     var style = document.createElement('style');
-    style.textContent = css;
+    style.textContent = css.split('#mandarinmaxxing-vocab').join(':is(#mandarinmaxxing-vocab,.mmx-audio)') + (more || '');
     root.appendChild(style);
     var rgb = (getComputedStyle(root).color.match(/\d+(\.\d+)?/g) || [0, 0, 0]).map(Number);
     var dark = rgb[0] * .3 + rgb[1] * .59 + rgb[2] * .11 > 128;  // light text: a dark chat
     root.style.setProperty('--tipbg', dark ? '#F2F2F2' : '#1E1E1E');
     root.style.setProperty('--tipfg', dark ? '#1E1E1E' : '#F2F2F2');
+    // the audio player's well: darker than the card in a dark chat, a light tint in a light one
+    root.style.setProperty('--well', dark ? 'color-mix(in srgb,#000 22%,transparent)' : 'color-mix(in srgb,currentColor 5%,transparent)');
+  }
+
+  function dressTable(root) {
 
     // One recording per word lives in the mandarinmaxxing-audio repository, named with the word itself.
     // A click plays it; a word with no recording yet stays silent. When this address changes, update it here.
@@ -445,7 +458,295 @@
     document.head.appendChild(lib);
   }
 
+  // ---------- the lesson's audio (Paper design, page Pa2, 14/12/2026) ----------
+  // <div data-mmx="audio" data-id="1-1" data-head="Áudio 1 de 2|Ouça e responda em chinês|Transcrição">, with one
+  // hidden line of meanings per spoken line ("对不起 | 我来晚了 = desculpa | cheguei atrasado"), one hidden line with
+  // the other words ("早 = cedo · 点 = um pouco") and the questions in an <ol>. The recording, who says each line, its
+  // blocks with their pinyin and when each line starts come from web/data/hsk-N.js (listening/hsk-N.md).
+  function audio(block) {
+    if (block.dataset.mm) return;
+    block.dataset.mm = '1';
+    var id = block.dataset.id || '';
+    var level = id.split('-')[0];
+    if (!level) return;
+    withData(level, function (data) {
+      var clip = (data.listening || {})[id];
+      if (!clip) { if (window.console) console.warn('mandarinmaxxing: no audio ' + id); return; }
+      player(block, clip);
+    });
+  }
+
+  var players = [];
+  function clock(t) {
+    t = Math.max(0, Math.floor(t || 0));
+    return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2);
+  }
+
+  function player(block, clip) {
+    var bare = function (t) { return t.replace(/[\s，。？！、,.?!—\-\[\]|]/g, ''); };
+    var head = (block.dataset.head || '||Transcript').split('|').map(function (x) { return x.trim(); });
+    // the hidden lines: a spoken line's meanings (its Hanzi is the line's), or "word = meaning" pairs
+    var said = {}, words = {};
+    var spoken = clip.lines.map(function (l) {
+      return bare(l.slice(1).map(function (p) { return typeof p === 'string' ? '' : p[0]; }).join(''));
+    });
+    block.querySelectorAll('p').forEach(function (p) {
+      var text = p.textContent, at = text.search(/[=＝]/);
+      if (at < 0) return;
+      var left = text.slice(0, at);
+      if (spoken.indexOf(bare(left)) > -1) {
+        said[bare(left)] = text.slice(at + 1).split('|').map(function (x) { return x.trim(); });
+        return;
+      }
+      text.split(/[·•]/).forEach(function (pair) {
+        var k = pair.search(/[=＝]/);
+        if (k > 0) words[pair.slice(0, k).trim()] = pair.slice(k + 1).trim();
+      });
+    });
+    var asks = Array.prototype.map.call(block.querySelectorAll('li'), function (li) { return li.textContent.trim(); });
+
+    var root = document.createElement('section');
+    root.className = 'mmx-audio';
+    var card = document.createElement('div');
+    card.className = 'mm-card mm-ac';
+    root.appendChild(card);
+    if (head[0] || head[1]) {
+      var top = document.createElement('div');
+      top.className = 'mm-ah';
+      [head[0], head[1]].forEach(function (x, i) {
+        var s = document.createElement('span');
+        s.className = i ? 'mm-ahint' : 'mm-alabel';
+        s.textContent = x || '';
+        top.appendChild(s);
+      });
+      card.appendChild(top);
+    }
+    var box = document.createElement('div');
+    box.className = 'mm-ap';
+    card.appendChild(box);
+    var bar = document.createElement('div');
+    bar.className = 'mm-abar';
+    box.appendChild(bar);
+
+    var play = document.createElement('button');
+    play.type = 'button';
+    play.className = 'mm-aplay';
+    var PLAY = '<svg width="9" height="11" viewBox="0 0 10 12" aria-hidden="true"><path d="M1 1l8 5-8 5z" fill="currentColor"/></svg>';
+    var PAUSE = '<svg width="9" height="11" viewBox="0 0 10 12" aria-hidden="true"><rect x="1" y="1" width="3" height="10" fill="currentColor"/><rect x="6" y="1" width="3" height="10" fill="currentColor"/></svg>';
+    bar.appendChild(play);
+
+    var starts = clip.times, end = clip.end;
+    var track = document.createElement('div');
+    track.className = 'mm-atrack';
+    var segs = starts.map(function (s, i) {
+      var seg = document.createElement('span');
+      seg.className = 'mm-aseg';
+      seg.style.flexGrow = String(Math.max(.1, (starts[i + 1] || end) - s));
+      var fill = document.createElement('span');
+      seg.appendChild(fill);
+      track.appendChild(seg);
+      return fill;
+    });
+    bar.appendChild(track);
+    var time = document.createElement('span');
+    time.className = 'mm-atime';
+    bar.appendChild(time);
+    var open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'mm-aopen';
+    open.setAttribute('aria-expanded', 'false');
+    open.innerHTML = '<span></span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+    open.firstChild.textContent = head[2] || 'Transcript';
+    bar.appendChild(open);
+
+    // the transcript: every line drawn, three shown (the one before, the one playing, the one after)
+    var list = document.createElement('div');
+    list.className = 'mm-k mm-at';
+    list.hidden = true;
+    var rows = clip.lines.map(function (l, i) {
+      var row = document.createElement('div');
+      row.className = 'mm-al';
+      var who = document.createElement('span');
+      who.className = 'mm-as';
+      who.textContent = l[0];
+      row.appendChild(who);
+      var line = document.createElement('div');
+      line.className = 'mm-kr';
+      var parts = l.slice(1), means = said[spoken[i]] || [], k = 0;
+      var count = parts.filter(function (x) { return typeof x !== 'string'; }).length;
+      parts.forEach(function (part) {
+        if (typeof part === 'string') {
+          var punct = document.createElement('span');
+          punct.className = 'mm-kq';
+          punct.textContent = part;
+          // the punctuation stays with the block before it, so a long line never starts with a comma
+          (line.lastChild && line.lastChild.className === 'mm-ag' ? line.lastChild : line).appendChild(punct);
+          return;
+        }
+        var mean = means.length === count ? means[k] : means.join(' | ');
+        k++;
+        var group = document.createElement('span');
+        group.className = 'mm-ag';
+        group.appendChild(chunkBlock(part, mean, words));
+        line.appendChild(group);
+      });
+      row.appendChild(line);
+      // a click on the line (not a tap that opens a block) goes back to its start
+      row.addEventListener('click', function (e) {
+        if (e.pointerType && e.pointerType !== 'mouse' && e.target.closest('.mm-b')) return;
+        seek(starts[i] + .01);
+      });
+      list.appendChild(row);
+      return row;
+    });
+    box.appendChild(list);
+
+    if (asks.length) {
+      var ol = document.createElement('ol');
+      ol.className = 'mm-aq';
+      asks.forEach(function (q) {
+        var li = document.createElement('li');
+        li.textContent = q;
+        ol.appendChild(li);
+      });
+      card.appendChild(ol);
+    }
+
+    var sound = typeof Audio === 'undefined' ? null : new Audio();
+    if (sound) {
+      sound.preload = 'metadata';
+      sound.src = HERE.replace(/web\/mmx\.js.*$/, 'listening/' + clip.file);
+    }
+    var current = -1, ticking = false;
+    function lineAt(t) {
+      var at = 0;
+      starts.forEach(function (s, i) { if (t >= s) at = i; });
+      return at;
+    }
+    function paint() {
+      var t = sound ? sound.currentTime : 0;
+      var total = (sound && isFinite(sound.duration) && sound.duration) || end;
+      if (!root.classList.contains('mm-aoff')) time.innerHTML = clock(t) + '<span class="mm-atotal"> / ' + clock(total) + '</span>';
+      segs.forEach(function (fill, i) {
+        var a = starts[i], b = starts[i + 1] || end;
+        fill.style.width = Math.max(0, Math.min(1, (t - a) / (b - a))) * 100 + '%';
+      });
+      var at = lineAt(t);
+      if (at !== current) {
+        current = at;
+        var from = Math.max(0, Math.min(at - 1, rows.length - 3));
+        rows.forEach(function (r, i) {
+          r.hidden = i < from || i > from + 2;
+          r.classList.toggle('mm-anow', i === at);
+        });
+        clear(list);
+      }
+    }
+    function tick() {
+      paint();
+      if (sound && !sound.paused) requestAnimationFrame(tick); else ticking = false;
+    }
+    function seek(t) {
+      if (!sound) return;
+      sound.currentTime = t;
+      paint();
+    }
+    function icon() {
+      var on = sound && !sound.paused;
+      play.innerHTML = on ? PAUSE : PLAY;
+      play.setAttribute('aria-label', on ? 'Pause' : 'Play');
+    }
+    play.addEventListener('click', function () {
+      if (!sound) return;
+      if (sound.paused) {
+        if (sound.ended) sound.currentTime = 0;
+        var started = sound.play();
+        if (started && started.catch) started.catch(function () {});
+      } else sound.pause();
+    });
+    if (sound) {
+      // one recording at a time: starting this one pauses any other player on the page
+      players.push(sound);
+      sound.addEventListener('play', function () {
+        players.forEach(function (other) { if (other !== sound && !other.paused) other.pause(); });
+        icon();
+        if (!ticking) { ticking = true; tick(); }
+      });
+      // a recording that can't be loaded: the play button goes quiet and the time says so, the rest still reads
+      sound.addEventListener('error', function () {
+        root.classList.add('mm-aoff');
+        play.disabled = true;
+        time.textContent = '-:-- / -:--';
+      });
+      sound.addEventListener('pause', icon);
+      sound.addEventListener('ended', function () { icon(); paint(); });
+      sound.addEventListener('loadedmetadata', paint);
+      sound.addEventListener('timeupdate', function () { if (!ticking) paint(); });
+    }
+    track.addEventListener('click', function (e) {
+      var r = track.getBoundingClientRect();
+      var x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+      // the bar is drawn in segments with gaps; map the click back to the time inside its segment
+      var cells = track.children, t = 0;
+      for (var i = 0; i < cells.length; i++) {
+        var c = cells[i].getBoundingClientRect();
+        if (e.clientX <= c.right || i === cells.length - 1) {
+          var f = Math.max(0, Math.min(1, (e.clientX - c.left) / c.width));
+          t = starts[i] + f * ((starts[i + 1] || end) - starts[i]);
+          break;
+        }
+      }
+      seek(isFinite(t) ? t : x * end);
+    });
+    open.addEventListener('click', function () {
+      list.hidden = !list.hidden;
+      open.setAttribute('aria-expanded', String(!list.hidden));
+      clear(list);
+    });
+    document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.mm-b')) clear(list); });
+
+    icon();
+    paint();
+    block.textContent = '';
+    block.appendChild(root);
+    look(root, AUDIO_CSS);
+  }
+
+  // the shared rules carry the table's id in their weight, so the player's own rules carry it too
+  var A = '.mmx-audio:is(#mandarinmaxxing-vocab,.mmx-audio) ';
+  var AUDIO_CSS =
+    '.mmx-audio{--strong:var(--text-primary,currentColor);--soft:color-mix(in srgb,currentColor 62%,transparent);--card:color-mix(in srgb,currentColor 4%,transparent);--py:color-mix(in srgb,currentColor 68%,transparent);--punct:color-mix(in srgb,currentColor 38%,transparent);--hov:color-mix(in srgb,currentColor 9%,transparent);--hov2:color-mix(in srgb,currentColor 6%,transparent);--orange:#F07A42;padding:4px 0 24px;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif}' +
+    A + '.mm-ac{display:flex;flex-direction:column;gap:16px;padding:20px 24px 24px}' +
+    A + '.mm-ah{display:flex;justify-content:space-between;align-items:baseline;gap:12px}' +
+    A + '.mm-alabel{font-size:13px;font-weight:500;line-height:16px;color:color-mix(in srgb,currentColor 62%,transparent)}' +
+    A + '.mm-ahint{font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 50%,transparent);text-align:right}' +
+    A + '.mm-ap{background:var(--well);border-radius:8px}' +
+    A + '.mm-abar{display:flex;align-items:center;gap:14px;padding:12px 14px}' +
+    A + 'button{font:inherit;color:inherit;background:none;border:0;margin:0;padding:0;cursor:pointer}' +
+    A + '.mm-aplay{width:28px;height:28px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,currentColor 12%,transparent);color:var(--strong)}' +
+    A + '.mm-aplay:focus-visible,' + A + '.mm-aopen:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
+    A + '.mm-atrack{flex:1;display:flex;gap:3px;align-items:center;padding:10px 0;cursor:pointer;min-width:60px}' +
+    A + '.mm-aseg{flex-basis:0;height:3px;background:color-mix(in srgb,currentColor 18%,transparent);overflow:hidden}' +
+    A + '.mm-aseg>span{display:block;height:100%;width:0;background:color-mix(in srgb,currentColor 82%,transparent)}' +
+    A + '.mm-atime{flex-shrink:0;font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 55%,transparent);font-variant-numeric:tabular-nums}' +
+    A + '.mm-aopen{flex-shrink:0;display:flex;align-items:center;gap:4px;padding-left:4px;font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 82%,transparent)}' +
+    A + '.mm-aopen[aria-expanded="true"] svg{transform:rotate(180deg)}' +
+    A + '.mm-at{margin:0;border-top:1px solid color-mix(in srgb,currentColor 5%,transparent);padding:16px 14px;display:flex;flex-direction:column;gap:12px}' +
+    A + '.mm-at[hidden],' + A + '.mm-al[hidden]{display:none}' +
+    A + '.mm-al{display:flex;align-items:flex-start;gap:14px;opacity:.35;cursor:pointer;transition:opacity .2s}' +
+    A + '.mm-al.mm-anow,' + A + '.mm-al:has(.mm-hot){opacity:1}' +
+    A + '.mm-as{width:28px;flex-shrink:0;text-align:center;font-size:12px;line-height:30px;color:color-mix(in srgb,currentColor 55%,transparent)}' +
+    A + '.mm-anow .mm-as{font-weight:600;color:color-mix(in srgb,currentColor 84%,transparent)}' +
+    A + '.mm-kr{padding:0}' +
+    A + '.mm-ag{display:inline-flex;align-items:flex-start}' +
+    A + '.mm-aq{margin:0;padding:0 2px;list-style:none;counter-reset:q;display:flex;flex-direction:column;gap:6px}' +
+    A + '.mm-aq li{counter-increment:q;display:flex;font-size:15px;line-height:24px;color:var(--strong)}' +
+    A + '.mm-aq li::before{content:counter(q);width:20px;flex-shrink:0;color:color-mix(in srgb,currentColor 42%,transparent)}' +
+    A + '.mm-aplay:disabled{opacity:.35;cursor:default}' +
+    '@media (max-width:480px){' + A + '.mm-atotal{display:none}' + A + '.mm-ac{padding:16px 14px 18px}' + A + '.mm-abar{gap:10px;padding:10px}' + A + '.mm-at{padding:14px 10px}' + A + '.mm-al{gap:8px}' + A + '.mm-as{width:18px}}';
+
   document.querySelectorAll('[data-mmx="vocab"]').forEach(vocab);
+  document.querySelectorAll('[data-mmx="audio"]').forEach(audio);
 
   // ---------- setup card (web/setup.js in 0.9.2, unchanged) ----------
 (function () {

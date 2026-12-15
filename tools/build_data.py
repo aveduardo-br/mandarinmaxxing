@@ -7,7 +7,8 @@ web/mmx.js loads web/data/hsk-N.js from the same version and draws the vocabular
 block id such as 1-13.2 (HSK 1, lesson 13, second block). The pinyin is the one course.py gives
 in the brief: the lesson's `Reading` line where the map has one, else the official list's.
 The chunks come from chunks/hsk-N.md, where a level has one.
-Run it after any change to a map, a chunks file or a syllabus file; the tests fail while a file is stale.
+The recordings come from listening/hsk-N.md.
+Run it after any change to a map, a chunks file, a listening file or a syllabus file; the tests fail while a file is stale.
 """
 import json
 import os
@@ -20,6 +21,7 @@ sys.path.insert(0, SKILL)
 import course  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import chunks as ready  # noqa: E402
+import listening  # noqa: E402
 
 LEVELS = (1, 2, 3, 4)
 
@@ -41,6 +43,17 @@ def data(level):
                         for p in ready.parse(*c)[0]] for c in cs]
     if chunks:
         lessons['chunks'] = chunks
+    # the lesson's recordings: each line as [speaker, its parts as a chunk's, every block lit]
+    heard = {}
+    for rid, rec in listening.read(level).items():
+        lines = []
+        for who, zh, py in rec['lines']:
+            parts = ready.parse(zh, py, ' / '.join('-' * (zh.count('[') or 1)))[0]
+            lines.append([who] + [p if isinstance(p, str) else p + [1, [1 if re.match(r'[A-Za-z]', w) else len(w) for w in course.chunk_words(p[0], level)]]
+                                  for p in parts])
+        heard[rid] = {'file': rec['file'], 'times': rec['times'], 'end': rec['end'], 'lines': lines}
+    if heard:
+        lessons['listening'] = heard
     body = json.dumps(lessons, ensure_ascii=False, separators=(',', ':'))
     return (f'/* mandarinmaxxing HSK {level}: each lesson\'s blocks, as [word, pinyin]. Written by tools/build_data.py from the map; do not edit. */\n'
             f'(window.MMX_DATA = window.MMX_DATA || {{}})[{level}] = {body};\n')
