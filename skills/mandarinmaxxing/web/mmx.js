@@ -494,7 +494,8 @@
       var text = p.textContent, at = text.search(/[=＝]/);
       if (at < 0) return;
       var left = text.slice(0, at);
-      if (spoken.indexOf(bare(left)) > -1) {
+      // a line of words ("好 = bom · 我 = eu") may start with a word that is also a whole spoken line
+      if (!/[·•]/.test(text) && spoken.indexOf(bare(left)) > -1) {
         said[bare(left)] = text.slice(at + 1).split('|').map(function (x) { return x.trim(); });
         return;
       }
@@ -712,6 +713,7 @@
     look(root, AUDIO_CSS);
   }
 
+  function imp(d) { return d.split(';').join(' !important;') + ' !important'; }
   // the shared rules carry the table's id in their weight, so the player's own rules carry it too
   var A = '.mmx-audio:is(#mandarinmaxxing-vocab,.mmx-audio) ';
   var AUDIO_CSS =
@@ -722,14 +724,18 @@
     A + '.mm-ahint{font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 50%,transparent);text-align:right}' +
     A + '.mm-ap{background:var(--well);border-radius:8px}' +
     A + '.mm-abar{display:flex;align-items:center;gap:14px;padding:12px 14px}' +
-    A + 'button{font:inherit;color:inherit;background:none;border:0;margin:0;padding:0;cursor:pointer}' +
-    A + '.mm-aplay{width:28px;height:28px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,currentColor 12%,transparent);color:var(--strong)}' +
+    // the chat's own look styles every button and svg (a border, a size, no fill), so the player's are forced back
+    A + 'button{' + imp('box-sizing:border-box;font:inherit;color:inherit;background:none;border:0;border-radius:0;box-shadow:none;margin:0;padding:0;min-width:0;min-height:0;width:auto;height:auto;transform:none;cursor:pointer') + '}' +
+    A + 'button svg{' + imp('display:block;flex-shrink:0;width:auto;height:auto') + '}' +
+    A + '.mm-aplay svg *{' + imp('fill:currentColor;stroke:none') + '}' +
+    A + '.mm-aopen svg *{' + imp('fill:none;stroke:currentColor') + '}' +
+    A + '.mm-aplay{' + imp('width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,currentColor 12%,transparent);color:var(--strong)') + ';flex-shrink:0}' +
     A + '.mm-aplay:focus-visible,' + A + '.mm-aopen:focus-visible{outline:1px solid var(--soft);outline-offset:2px}' +
     A + '.mm-atrack{flex:1;display:flex;gap:3px;align-items:center;padding:10px 0;cursor:pointer;min-width:60px}' +
     A + '.mm-aseg{flex-basis:0;height:3px;background:color-mix(in srgb,currentColor 18%,transparent);overflow:hidden}' +
     A + '.mm-aseg>span{display:block;height:100%;width:0;background:color-mix(in srgb,currentColor 82%,transparent)}' +
     A + '.mm-atime{flex-shrink:0;font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 55%,transparent);font-variant-numeric:tabular-nums}' +
-    A + '.mm-aopen{flex-shrink:0;display:flex;align-items:center;gap:4px;padding-left:4px;font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 82%,transparent)}' +
+    A + '.mm-aopen{' + imp('display:flex;align-items:center;gap:4px;padding:0 0 0 4px;font-size:12px;line-height:16px;color:color-mix(in srgb,currentColor 82%,transparent)') + ';flex-shrink:0}' +
     A + '.mm-aopen[aria-expanded="true"] svg{transform:rotate(180deg)}' +
     A + '.mm-at{margin:0;border-top:1px solid color-mix(in srgb,currentColor 5%,transparent);padding:16px 14px;display:flex;flex-direction:column;gap:12px}' +
     A + '.mm-at[hidden],' + A + '.mm-al[hidden]{display:none}' +
@@ -742,7 +748,7 @@
     A + '.mm-aq{margin:0;padding:0 2px;list-style:none;counter-reset:q;display:flex;flex-direction:column;gap:6px}' +
     A + '.mm-aq li{counter-increment:q;display:flex;font-size:15px;line-height:24px;color:var(--strong)}' +
     A + '.mm-aq li::before{content:counter(q);width:20px;flex-shrink:0;color:color-mix(in srgb,currentColor 42%,transparent)}' +
-    A + '.mm-aplay:disabled{opacity:.35;cursor:default}' +
+    A + '.mm-aplay:disabled{' + imp('opacity:.35;cursor:default') + '}' +
     '@media (max-width:480px){' + A + '.mm-atotal{display:none}' + A + '.mm-ac{padding:16px 14px 18px}' + A + '.mm-abar{gap:10px;padding:10px}' + A + '.mm-at{padding:14px 10px}' + A + '.mm-al{gap:8px}' + A + '.mm-as{width:18px}}';
 
   document.querySelectorAll('[data-mmx="vocab"]').forEach(vocab);
