@@ -243,7 +243,7 @@
     py.appendChild(document.createTextNode(rest.slice(cut)));
     el.appendChild(zh);
     if (rest) el.appendChild(py);
-    var row = function () { return el.parentNode; };
+    var row = function () { return el.closest('.mm-kr'); };
     function lightBlock() {
       clear(el.closest('.mm-k'));
       row().classList.add('mm-on');
@@ -476,6 +476,7 @@
     });
   }
 
+  var players = [];
   function clock(t) {
     t = Math.max(0, Math.floor(t || 0));
     return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2);
@@ -578,12 +579,16 @@
           var punct = document.createElement('span');
           punct.className = 'mm-kq';
           punct.textContent = part;
-          line.appendChild(punct);
+          // the punctuation stays with the block before it, so a long line never starts with a comma
+          (line.lastChild && line.lastChild.className === 'mm-ag' ? line.lastChild : line).appendChild(punct);
           return;
         }
         var mean = means.length === count ? means[k] : means.join(' | ');
         k++;
-        line.appendChild(chunkBlock(part, mean, words));
+        var group = document.createElement('span');
+        group.className = 'mm-ag';
+        group.appendChild(chunkBlock(part, mean, words));
+        line.appendChild(group);
       });
       row.appendChild(line);
       // a click on the line (not a tap that opens a block) goes back to its start
@@ -621,7 +626,7 @@
     function paint() {
       var t = sound ? sound.currentTime : 0;
       var total = (sound && isFinite(sound.duration) && sound.duration) || end;
-      time.textContent = clock(t) + ' / ' + clock(total);
+      if (!root.classList.contains('mm-aoff')) time.textContent = clock(t) + ' / ' + clock(total);
       segs.forEach(function (fill, i) {
         var a = starts[i], b = starts[i + 1] || end;
         fill.style.width = Math.max(0, Math.min(1, (t - a) / (b - a))) * 100 + '%';
@@ -660,7 +665,19 @@
       } else sound.pause();
     });
     if (sound) {
-      sound.addEventListener('play', function () { icon(); if (!ticking) { ticking = true; tick(); } });
+      // one recording at a time: starting this one pauses any other player on the page
+      players.push(sound);
+      sound.addEventListener('play', function () {
+        players.forEach(function (other) { if (other !== sound && !other.paused) other.pause(); });
+        icon();
+        if (!ticking) { ticking = true; tick(); }
+      });
+      // a recording that can't be loaded: the play button goes quiet and the time says so, the rest still reads
+      sound.addEventListener('error', function () {
+        root.classList.add('mm-aoff');
+        play.disabled = true;
+        time.textContent = '-:-- / -:--';
+      });
       sound.addEventListener('pause', icon);
       sound.addEventListener('ended', function () { icon(); paint(); });
       sound.addEventListener('loadedmetadata', paint);
@@ -721,9 +738,11 @@
     A + '.mm-as{width:28px;flex-shrink:0;text-align:center;font-size:12px;line-height:30px;color:color-mix(in srgb,currentColor 55%,transparent)}' +
     A + '.mm-anow .mm-as{font-weight:600;color:color-mix(in srgb,currentColor 84%,transparent)}' +
     A + '.mm-kr{padding:0}' +
+    A + '.mm-ag{display:inline-flex;align-items:flex-start}' +
     A + '.mm-aq{margin:0;padding:0 2px;list-style:none;counter-reset:q;display:flex;flex-direction:column;gap:6px}' +
     A + '.mm-aq li{counter-increment:q;display:flex;font-size:15px;line-height:24px;color:var(--strong)}' +
     A + '.mm-aq li::before{content:counter(q);width:20px;flex-shrink:0;color:color-mix(in srgb,currentColor 42%,transparent)}' +
+    A + '.mm-aplay:disabled{opacity:.35;cursor:default}' +
     '@media (max-width:480px){' + A + '.mm-ac{padding:16px 14px 18px}' + A + '.mm-abar{gap:10px;padding:10px}' + A + '.mm-at{padding:14px 10px}' + A + '.mm-al{gap:8px}' + A + '.mm-as{width:18px}}';
 
   document.querySelectorAll('[data-mmx="vocab"]').forEach(vocab);
