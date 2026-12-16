@@ -782,8 +782,8 @@
     // the arrow is a border, not an svg: the chat's own look styles every svg
     X + ' summary::after{content:"";flex-shrink:0;box-sizing:border-box;width:7px;height:7px;margin:0 7px 4px auto;border-right:1.4px solid ' + mix(41) + ';border-bottom:1.4px solid ' + mix(41) + ';transform:rotate(45deg)}' +
     X + ' summary:hover{' + imp('color:var(--text-primary,currentColor)') + '}' +
-    X + ' details[open]>summary{' + imp('font-weight:500;color:var(--text-primary,currentColor)') + '}' +
-    X + ' details[open]>summary b{' + imp('font-weight:600;color:#F07A42') + '}' +
+    X + ' details[open]>summary{' + imp('color:var(--text-primary,currentColor)') + '}' +
+    X + ' details[open]>summary b{' + imp('color:#F07A42') + '}' +
     X + ' details[open]>summary::after{border-color:#F07A42;transform:translateY(3px) rotate(-135deg)}' +
     X + ' details>p{' + imp('display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;margin:0 0 8px 36px;padding:0;font-size:13px;line-height:16px;color:' + mix(64)) + '}' +
     X + ' details>p:nth-of-type(1){' + imp('display:block;margin-top:4px;margin-bottom:14px;font-weight:500;color:' + mix(79)) + '}' +
@@ -803,9 +803,54 @@
     var all = sec.querySelectorAll('details');
     all.forEach(function (d) {
       d.addEventListener('toggle', function () {
-        if (d.open) all.forEach(function (o) { if (o !== d && o.open) o.open = false; });
+        if (d.open) all.forEach(function (o) { if (o !== d && o.open && !o.mmShut) o.open = false; });
       });
     });
+    slide(all, true);
+  }
+
+  // A <details> that opens or closes slides its height over 200 ms instead of jumping. With `one`, opening
+  // one closes the others, sliding too. Without the script, or with reduced motion, they open at once.
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function slide(list, one) {
+    list = Array.prototype.slice.call(list);
+    if (still) return;
+    list.forEach(function (d) {
+      var s = d.querySelector('summary');
+      if (!s || !d.animate) return;
+      if (one) d.removeAttribute('name');  // the browser would close the others at once
+      s.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (d.open && !d.mmShut) { move(d, false); return; }
+        if (one) list.forEach(function (o) { if (o !== d && o.open && !o.mmShut) move(o, false); });
+        move(d, true);
+      });
+    });
+  }
+  function move(d, open) {
+    var from = d.mmRun ? d.getBoundingClientRect().height : null;  // a slide under way goes on from where it is
+    if (d.mmRun) d.mmRun.cancel();
+    d.mmShut = !open;
+    d.style.overflow = 'hidden';  // also keeps the last line's margin inside the box while it slides
+    d.style.boxSizing = 'border-box';
+    if (from === null) from = d.getBoundingClientRect().height;
+    d.open = true;
+    var full = d.getBoundingClientRect().height;
+    var s = d.querySelector('summary'), cs = getComputedStyle(d);
+    var closed = s.getBoundingClientRect().height + parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    var run = d.mmRun = d.animate([{ height: from + 'px' }, { height: (open ? full : closed) + 'px' }], { duration: 200, easing: 'cubic-bezier(.2,.7,.2,1)' });
+    // the end comes from the animation or, where a hidden frame holds its events back, from a timer
+    var end = function () {
+      if (d.mmRun !== run) return;
+      run.cancel();
+      if (!open) d.open = false;
+      d.mmShut = false;
+      d.mmRun = null;
+      d.style.overflow = '';
+      d.style.boxSizing = '';
+    };
+    run.onfinish = end;
+    setTimeout(end, 260);
   }
 
   document.querySelectorAll('[data-mmx="vocab"]').forEach(vocab);
@@ -922,6 +967,8 @@
       (caption ? '<span></span>' : '');
     if (caption) mark.querySelector('span').textContent = caption;
   }
+
+  slide(root.querySelectorAll('details'), false);
 
   // "14/57" on a line puts the share done, as a percentage, in front of it
   var prog = root.querySelector('[data-progress]');
