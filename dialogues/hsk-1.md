@@ -95,16 +95,13 @@ A | [没关系]，[谢谢]！ | méi guānxi / xièxie
 ## 1-3b | At the school door she asks a man if he is Professor Wang; he isn't
 Q: Is B Professor Wang? | 不是
 Q: Who does she want to see? | 王老师
-Q: What does he call himself? | 老张
+Q: Who does she thank at the end? | 老张
 A | [请问]，[您是王老师吗]？ | qǐngwèn / nín shì Wáng lǎoshī ma
 B | [不是]，[我是老张]。 | bú shì / wǒ shì Lǎo Zhāng
 A | [哦]，[对不起]！ | ò / duìbuqǐ
-B | [没事]。[王老师]？[他]，[他是王老师]。 | méishì / Wáng lǎoshī / tā / tā shì Wáng lǎoshī
-A | [他]？[他是谁]？ | tā / tā shì shéi
-B | [嗯]，[他是王老师]。 | ǹg / tā shì Wáng lǎoshī
-A | [哦]，[谢谢]！[请问]，[您叫什么名字]？ | ò / xièxie / qǐngwèn / nín jiào shénme míngzi
-B | [我]？[老张]！ | wǒ / Lǎo Zhāng
-B | [不客气]。 | bú kèqi
+B | [没事]。[王老师]？[他是王老师]。 | méishì / Wáng lǎoshī / tā shì Wáng lǎoshī
+A | [他]？[哦]，[谢谢]！[谢谢老张]！ | tā / ò / xièxie / xièxie Lǎo Zhāng
+B | [不客气]！ | bú kèqi
 
 ## 1-3c | Making tea for friends: who wants what
 Q: Does B like tea? | 喜欢
