@@ -182,12 +182,27 @@ def main():
     if stale.returncode:
         failed += 1
         print('FAIL web/data: ' + stale.stdout.strip())
+    # the written dialogues (dialogues/hsk-N.md) pass, and the checker catches a word not met and a lesson word left out
+    sys.path.insert(0, os.path.join(ROOT, 'tools')); import check_dialogues as dia
+    for level in range(1, 5):
+        if dia.check(level, quiet=True):
+            failed += 1
+            print(f'FAIL dialogues/hsk-{level}.md: run python3 tools/check_dialogues.py {level}')
+    good = '## 1-1a | test\nQ: q | 再见\nA | [你好]！[谢谢]！[不客气]。 | nǐ hǎo / xièxie / bú kèqi\nB | [对不起]，[没关系]，[您好]，[没事]，[再见]。 | duìbuqǐ / méi guānxi / nín hǎo / méishì / zàijiàn\n'
+    for name, text, want in (('a dialogue that keeps the rules', good, 0),
+                              ('a word the learner has not met', good.replace('[再见]。', '[再见]，[老师]。').replace('zàijiàn\n', 'zàijiàn / lǎoshī\n'), 1),
+                              ('a new word of the lesson in no dialogue', good.replace('[没事]，', '').replace('méishì / ', ''), 1),
+                              ('pinyin that does not line up', good.replace('bú kèqi', 'bú kè'), 1),
+                              ('a dialogue with no question', good.replace('Q: q | 再见\n', ''), 1)):
+        if bool(dia.check(1, quiet=True, text=text)) != bool(want):
+            failed += 1
+            print(f'FAIL check_dialogues: {name}')
     # the text every lesson reads must not grow: a new rule takes the place of an old one
     words = sum(len(open(os.path.join(SKILL, f), encoding='utf-8').read().split()) for f in ('SKILL.md', 'lesson-format.md'))
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 8
+    total = len(COURSE) + len(PLAN) + 8 + 4 + 5
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 

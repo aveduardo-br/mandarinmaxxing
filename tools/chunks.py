@@ -23,7 +23,7 @@ def splits(word, first=True):
     """Every way to cut one pinyin word into syllables (a syllable after the first starts with a consonant)."""
     if not word:
         return [[]]
-    out = []
+    out = [[word]] if first and plain(word) in ('ng', 'n', 'm', 'hm') else []  # 嗯, 呣, 哼: a whole word only
     for i in range(1, len(word) + 1):
         piece = word[:i]
         if SYLLABLE.match(plain(piece)) and (first or plain(piece)[0] not in 'aeiouv') and len(re.findall(r'[̀-̌]', unicodedata.normalize('NFD', piece))) <= 1:

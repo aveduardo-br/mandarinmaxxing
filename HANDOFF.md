@@ -1,8 +1,17 @@
 # Handoff: skill mandarinmaxxing
 
-Estado em 17/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
+Estado em 17/12/2026 (molde dos diálogos). Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
 
 ## Onde está cada coisa
+
+- **Molde dos diálogos de áudio (17/12/2026), em `docs/molde-dialogos.md`. Só texto: nada gravado e nenhum arquivo lido pela skill mudou.**
+  - O padrão para escrever os áudios de todas as aulas do HSK 1 ao 4. As regras: três por aula (menos só quando a aula tem pouca palavra), toda palavra nova em algum áudio, tudo o que se ouve já visto (pior caso, como as âncoras), cena do dia a dia com uma virada, mandarim solto, a meta de 3 perguntas por áudio sobre a nuance (quando, por quê, quem, o que mudou) e a meta de 20 a 25 s quando o vocabulário deixa.
+  - Decisões do Eduardo (17/12): **expressões de fala são bem-vindas** (嗯 uhum, 哦 ah, 好的 tá bom...), em `dialogues/extras.md`, com o significado; a meta é de 3 perguntas, sem travar ("no começo não vai ter nem como responder 3"), e elas pegam a nuance; os áudios podem ser grandes, de 20 a 25 s, porque a aula não precisa ser curta; os áudios são feitos de **blocos que o aluno repete no dia a dia**. Ele também quer, nas aulas, uma expressão a mais sempre que couber, para mudar o fluxo; isso ainda não entrou na skill, e é outra frente.
+  - Os diálogos escritos ficam em `dialogues/hsk-N.md` (fora do ZIP), com id `1-7a`, `1-7b` e `1-7c`, perguntas `Q: pergunta | resposta` e as falas no formato de `listening/`. O `tools/check_dialogues.py N` trava em palavra não vista, em palavra da aula fora dos áudios, em pinyin desalinhado e em áudio sem pergunta. Ele avisa (sem travar) sobre menos de 3 áudios ou de 3 perguntas e palavra ouvida uma vez só, e mostra o tempo estimado, as frases úteis ouvidas inteiras e os nomes e expressões a explicar. Ele está no `test_scripts.py`, que passou a ter 88 testes.
+  - `syllabus/proper-nouns.csv`: os 231 nomes próprios oficiais (de ofou/hsk), por faixa. O HSK 1 a 3 usa a faixa básica (26) e o HSK 4 soma a intermediária (78). Fecha o item 5 da análise só para os diálogos; o `check_anchors.py` ainda não aceita nomes.
+  - O `tools/chunks.py` passou a aceitar 嗯 (ǹg) como sílaba: só a palavra inteira, então nada mudou nos dados.
+  - **Piloto:** HSK 1 aulas 1, 2, 3 e 7, com 12 diálogos e 0 problemas. Não foi revisado por nativo nem ouvido.
+  - Próximo: o Eduardo lê o piloto; depois vêm o mapa de gramática do HSK 1 (para os diálogos mostrarem 了 e 呢) e os áudios das outras aulas do HSK 1. Falta também adaptar o `course.py` e o player para 3 áudios na última parte.
 
 - **Análise do HSK 3.0 contra o método (16 e 17/12/2026), em `docs/hsk3-analise.md`. Só análise: nenhum arquivo da skill mudou.**
   - O vocabulário da skill já é o do HSK 3.0: `syllabus/hsk-1..6.csv` bate palavra por palavra e pinyin por pinyin com o programa oficial de 2025 (dados em github.com/ofou/hsk), e os mapas do HSK 1 ao 4 cobrem tudo. Nenhuma aula precisa ser refeita por vocabulário, então o áudio pode começar pelo HSK 1.
