@@ -1,8 +1,14 @@
 # Handoff: skill mandarinmaxxing
 
-Estado em 15/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
+Estado em 17/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa chegou aqui (rodadas de revisão, versões antigas, decisões já superadas) está em `HANDOFF-history.md`, que ninguém precisa ler para continuar.
 
 ## Onde está cada coisa
+
+- **Análise do HSK 3.0 contra o método (16 e 17/12/2026), em `docs/hsk3-analise.md`. Só análise: nenhum arquivo da skill mudou.**
+  - O vocabulário da skill já é o do HSK 3.0: `syllabus/hsk-1..6.csv` bate palavra por palavra e pinyin por pinyin com o programa oficial de 2025 (dados em github.com/ofou/hsk), e os mapas do HSK 1 ao 4 cobrem tudo. Nenhuma aula precisa ser refeita por vocabulário, então o áudio pode começar pelo HSK 1.
+  - O que o programa tem e a skill não usa: gramática por nível (70 / 78 / 96 / 95 pontos do HSK 1 ao 4) e uma lista de 231 nomes próprios fora das 11.000 palavras.
+  - Decisões do Eduardo: **3 áudios por aula, os três no fim da aula** (última parte, depois da última bateria); **nomes próprios oficiais nas aulas com uma nota** (fora da tabela, na linha de significados); **moldes** (a mesma estrutura com peças trocadas, até virar automático) sem passo novo nem rótulo, usados em 2 ou 3 exercícios seguidos quando os dados da parte têm um, e de volta na revisão. Ele avalia os moldes no teste.
+  - Próximo passo da lista: mapa de gramática e moldes do HSK 1, nomes próprios em `syllabus/`, frases úteis das aulas 8 a 22 do HSK 1, depois os 66 áudios do HSK 1.
 
 - **Índice do curso (15/12/2026), branch `claude/course-index`, sem versão nova.** A página Pa3 do Paper ("Xenodochial dragon"), feita como o Eduardo desenhou ("o jeito que tá ali tá bom"). Entra no lugar da lista em Markdown que fechava o setup, e aparece de novo no /setup, embaixo do cartão do curso.
   - `course.py index <nível> <ritmo>` (ou `index <course.md>`, com os nomes do arquivo, sem as aulas `(known)` e com a data contada das partes que faltam) imprime o HTML pronto: título, três números (aulas, partes, previsão de término com uma parte por dia a partir de amanhã), a nota, e um card por grupo (Largada e Situações) com uma `<details>` por aula. Aberta, a aula mostra "São N palavras novas. Ao final desta aula, você vai conseguir dizer:" e as frases. O tutor traduz o texto visível e escreve o significado de cada frase; o `setup.md` diz como, e o script vai numa linha só, como no cartão.
@@ -232,7 +238,7 @@ O mapa do HSK 1 (`skills/mandarinmaxxing/maps/hsk-1.md`) é o modelo. Os outros 
 - **Sufixos e palavras presas** (子, 员, 性, 感, 者) vão depois das palavras que os contêm, para o aluno reconhecer o padrão.
 - **Números de aula só mudam antes de publicar.** Depois de publicado, o número é para sempre. No HSK 1, já publicado, as correções trocaram palavras de bloco sem mudar o tamanho dos blocos, para os totais de partes não mudarem.
 - **Frase que passa no script não é frase natural.** O conferidor só garante o vocabulário. Quem julga se a frase soa como chinês de verdade é um revisor que não a escreveu.
-- **Faltas da lista oficial:** não há 切 (cortar), 杯 (copo, como classificador) nem sobrenomes ou nomes de cidade nos níveis 1 a 4. São os casos típicos de palavra de apoio.
+- **Faltas da lista oficial:** não há 切 (cortar) nem 杯 (copo, como classificador) nos níveis 1 a 4. São os casos típicos de palavra de apoio. Sobrenomes e cidades (陈 Chen, 刘 Liu, 北京 Pequim, 上海 Xangai) existem, na lista oficial de nomes próprios, fora das palavras: ver `docs/hsk3-analise.md`.
 
 **Passo a passo**
 
