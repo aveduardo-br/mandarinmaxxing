@@ -47,7 +47,7 @@ If you start the skill outside a project, it shows you these same steps and offe
 The first message is a short card with three choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
 
 - **Level.** New to Mandarin? Start with HSK 1, lesson 1. If you've studied before, name the level or the lesson you want to pick up from, and tell the skill which earlier lessons you already know: it counts their words as known and reminds you of them when they come up.
-- **Pace.** How many new words each part brings: light is about 3, recommended is about 5, intense is about 7. Parts are built from whole groups of words, so some come out a word or two shorter or longer. When a part ends early, as in the first lessons, the skill offers the next part right away.
+- **Pace.** How many new words each part brings, from 1 to 10: light is about 3, 5 is the default, intense is 7 or more. Parts are built from whole groups of two to four words, so some come out a word or two shorter or longer, and paces 1 and 2 give the same parts as 3. When a part ends early, as in the first lessons, the skill offers the next part right away.
 - **Audio.** Optional. See below.
 
 Then the skill shows you the full list of lessons for your level and how long it should take. You can move lessons around before you start, for example to study food before phone calls.
@@ -75,7 +75,7 @@ Without audio there is nothing to set up, and the part ends after the exercises.
 ## What it covers
 
 - **HSK 1 to 4 are ready.** 2,000 words in 134 lessons: HSK 1 has 300 words in 22 lessons, HSK 2 has 200 in 19, HSK 3 has 500 in 37, and HSK 4 has 1,000 in 56.
-- **How long it takes.** At the recommended pace, HSK 1 is 58 parts, about two months at one part a day. HSK 2 is 38 parts, HSK 3 is 94, and HSK 4 is 173. The skill shows the estimate for your own pace when you start.
+- **How long it takes.** At pace 5, HSK 1 is 58 parts, about two months at one part a day. HSK 2 is 38 parts, HSK 3 is 94, and HSK 4 is 173. The skill shows the estimate for your own pace when you start.
 - **Each level opens with a jump start.** In HSK 1 it's greetings, saying what you want, saying who you are. In the later levels it's the connecting words every other lesson uses, such as "because", "already" and "if".
 - **Finish a level and the course moves on to the next.** Words from the level you finished keep coming back.
 - **HSK 5 and 6 aren't ready yet.** Their official word lists are included, and their lesson maps will be written and checked the same way as the others.

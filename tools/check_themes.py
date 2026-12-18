@@ -4,7 +4,7 @@ words that are taught in different parts, and pairs that are easy to confuse in 
 Usage: python3 tools/check_themes.py
 
 The rules below are written by hand: the script can't know by itself that a lesson about
-a lost card wants 张 and 银行. It walks each level at paces 3, 5 and 7, in map order, and
+a lost card wants 张 and 银行. It walks each level at every pace from 1 to 10, in map order, and
 prints one line per warning. A warning asks for a person's judgement; it is not an error,
 and the script always exits 0. Add a rule when a lesson is found to miss a word.
 """
@@ -31,7 +31,7 @@ def main():
         for pace in course.PACES:
             units = []
             for lesson in lessons:
-                for k, blocks in enumerate(course.split_parts(lesson, course.PACES.index(pace)), 1):
+                for k, blocks in enumerate(course.split_parts(lesson, pace), 1):
                     units.append((lesson['num'], k, {course.bare(w) for b in blocks for w in b}))
             where = lambda word: [(i, n, k) for i, (n, k, ws) in enumerate(units) if word in ws]
             for num, words in WANTS.get(level, {}).items():
