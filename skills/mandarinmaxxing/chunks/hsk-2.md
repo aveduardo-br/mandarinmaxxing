@@ -57,7 +57,7 @@ Not yet read by a native speaker.
 2-3.3 | [我有时][在家吃饭]。 | wǒ yǒushí / zài jiā chī fàn | sometimes I / eat at home
 2-3.3 | [这周][我很忙]。 | zhè zhōu / wǒ hěn máng | this week / I'm very busy
 2-3.4 | [你汉语说得真好]！ | nǐ Hànyǔ shuō de zhēn hǎo | your Chinese is really good
-2-3.4 | [哪里哪里]，[说得不好]。 | nǎli nǎli / shuō de bù hǎo | oh no, not at all / I don't speak it well
+2-3.4 | [没有没有]，[说得不好]。 | méiyǒu méiyǒu / shuō de bù hǎo | no, no / I don't speak it well
 2-3.4 | [我经常][来这儿]。 | wǒ jīngcháng / lái zhèr | I often / come here
 2-3.5 | [我最喜欢][饺子]。 | wǒ zuì xǐhuan / jiǎozi | my favorite is / dumplings
 2-3.5 | [今天比昨天冷]。 | jīntiān bǐ zuótiān lěng | today is colder than yesterday
@@ -179,7 +179,7 @@ Not yet read by a native speaker.
 2-11.1 | [机票太贵了]！ | jīpiào tài guì le | the plane tickets are too expensive
 2-11.2 | [我在机场]。 | wǒ zài jīchǎng | I'm at the airport
 2-11.2 | [几点飞]？ | jǐ diǎn fēi | what time is the flight
-2-11.2 | [你去过外国吗]？ | nǐ qù guo wàiguó ma | have you been abroad
+2-11.2 | [你有外国朋友吗]？ | nǐ yǒu wàiguó péngyou ma | do you have foreign friends
 2-11.3 | [酒店怎么样]？ | jiǔdiàn zěnmeyàng | how's the hotel
 2-11.3 | [我想要一间大的]。 | wǒ xiǎng yào yì jiān dà de | I'd like a big room
 2-11.3 | [这个床][太小了]！ | zhège chuáng / tài xiǎo le | this bed / is too small
@@ -187,7 +187,7 @@ Not yet read by a native speaker.
 ## 12
 2-12.1 | [请进]！ | qǐng jìn | come in, please
 2-12.1 | [门开着呢]。 | mén kāi zhe ne | the door is open
-2-12.1 | [请打开门]。 | qǐng dǎkāi mén | please open the door
+2-12.1 | [你能帮我][打开门吗]？ | nǐ néng bāng wǒ / dǎkāi mén ma | can you / open the door for me
 2-12.2 | [快进来]！ | kuài jìnlái | come on in
 2-12.2 | [我在门口]。 | wǒ zài ménkǒu | I'm at the door
 2-12.2 | [你过来一下]。 | nǐ guòlái yíxià | come over here a moment

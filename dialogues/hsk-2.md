@@ -106,7 +106,7 @@ A | [电影已经开始了]！[你吃完了吗]？ | diànyǐng yǐjīng kāish�
 B | [还没吃完]……[几点开始的]？ | hái méi chī wán / jǐ diǎn kāishǐ de
 A | [七点]。[现在已经七点十分了]！ | qī diǎn / xiànzài yǐjīng qī diǎn shí fēn le
 B | [哎呀]！[我每次看电影都来晚]。 | āiyā / wǒ měi cì kàn diànyǐng dōu lái wǎn
-A | [是啊]，[你经常来晚]！[别吃了]，[看电影时][不能吃饭]。 | shì a / nǐ jīngcháng lái wǎn / bié chī le / kàn diànyǐng shí / bù néng chī fàn
+A | [是啊]，[你经常来晚]！[别吃了]，[看电影时][不能吃东西]。 | shì a / nǐ jīngcháng lái wǎn / bié chī le / kàn diànyǐng shí / bù néng chī dōngxi
 B | [好吧]，[好吧]。 | hǎo ba / hǎo ba
 
 ## 2-3c | He studies every day, she only three times a week, but she speaks better: she talks with Chinese friends
@@ -115,7 +115,7 @@ Q: How often does he study? | 每天
 Q: Where does he study? | 有时在家，有时在学校
 Q: What does she do often? | 跟中国朋友说话
 B | [你汉语说得真好]！ | nǐ Hànyǔ shuō de zhēn hǎo
-A | [哪里哪里]！[我每周就学三次]。 | nǎli nǎli / wǒ měi zhōu jiù xué sān cì
+A | [没有没有]！[我每周就学三次]。 | méiyǒu méiyǒu / wǒ měi zhōu jiù xué sān cì
 B | [三次]？[我每天都学]，[但是我说得不好]。 | sān cì / wǒ měi tiān dōu xué / dànshì wǒ shuō de bù hǎo
 A | [你在哪儿学]？ | nǐ zài nǎr xué
 B | [有时在家]，[有时在学校]。[你呢]？ | yǒushí zài jiā / yǒushí zài xuéxiào / nǐ ne
@@ -134,16 +134,17 @@ A | [你什么时候来]？[我们都等着你呢]！ | nǐ shénme shíhou lái
 B | [我从公司来]，[快到了]！ | wǒ cóng gōngsī lái / kuài dào le
 A | [好]，[快一点儿]！[菜都要冷了]！ | hǎo / kuài yìdiǎnr / cài dōu yào lěng le
 
-## 2-4b | A man asks where she's from too fast; slowed down, it turns out he loves Shanghai too
+## 2-4b | A man asks where she's from too fast; slowed down, it turns out they're both from Shanghai
 Q: What does she ask him to do? | 慢一点儿说
-Q: Where is she coming from? | 上海
+Q: Where is she from? | 上海
 Q: Why didn't she understand at first? | 他说得太快了
-A | [不好意思]…… | bù hǎoyìsi
+Q: Where is he from? | 也从上海来
 B | [你好]！[你是从哪儿来的]？ | nǐ hǎo / nǐ shì cóng nǎr lái de
 A | [对不起]，[请慢一点儿说]。 | duìbuqǐ / qǐng màn yìdiǎnr shuō
 B | [好]。[你]，[从]，[哪儿]，[来]？ | hǎo / nǐ / cóng / nǎr / lái
 A | [哈哈]，[我从上海来]。[你说得太快了]！ | hāha / wǒ cóng Shànghǎi lái / nǐ shuō de tài kuài le
-B | [哦]，[不好意思]。[我慢慢地说]：[上海]……[我最喜欢]！ | ò / bù hǎoyìsi / wǒ mànmàn de shuō / Shànghǎi / wǒ zuì xǐhuan
+B | [哦]，[不好意思]。[上海]？[我也从上海来]！ | ò / bù hǎoyìsi / Shànghǎi / wǒ yě cóng Shànghǎi lái
+A | [真的]？[太好了]！[那你慢慢地说吧]。 | zhēn de / tài hǎo le / nà nǐ mànmàn de shuō ba
 
 ## 2-4c | It's raining; he's at the supermarket, coming home by taxi, and tells her not to wait to eat
 Q: What's the weather like? | 下着雨
@@ -164,7 +165,7 @@ Q: Who is with him, and what's her surname? | 他妻子，也姓陈
 Q: What does she tell them to do if they need something? | 找她
 B | [你好]！[我介绍一下自己]：[我姓陈]，[是新来的]。 | nǐ hǎo / wǒ jièshào yíxià zìjǐ / wǒ xìng Chén / shì xīn lái de
 A | [你也姓陈]？[我也姓陈]！ | nǐ yě xìng Chén / wǒ yě xìng Chén
-B | [哈哈]，[真的]？[这位是我妻子]，[她也姓陈]！ | hāha / zhēn de / zhè wèi shì wǒ qīzi / tā yě xìng Chén
+B | [哈哈]，[真的]？[这是我妻子]，[她也姓陈]！ | hāha / zhēn de / zhè shì wǒ qīzi / tā yě xìng Chén
 A | [你好]！[你们住在这儿]？ | nǐ hǎo / nǐmen zhù zài zhèr
 B | [是啊]，[住在那边]。 | shì a / zhù zài nàbiān
 A | [太好了]！[有事情]，[你们就找我]！ | tài hǎo le / yǒu shìqing / nǐmen jiù zhǎo wǒ
@@ -287,7 +288,7 @@ Q: How much was the watch? | 两万
 Q: How much did he spend himself? | 一万
 Q: Who paid the rest? | 他爸爸
 B | [你看]，[我的新手表]！ | nǐ kàn / wǒ de xīn shǒubiǎo
-A | [真好看]！[多少钱]？ | zhēn hǎokàn / duōshao qián
+A | [真好看]！[在哪个商场买的]？[多少钱]？ | zhēn hǎokàn / zài nǎge shāngchǎng mǎi de / duōshao qián
 B | [嗯]……[两万]。 | ǹg / liǎng wàn
 A | [两万]？[你花了两万块]？ | liǎng wàn / nǐ huā le liǎng wàn kuài
 B | [不是]，[不是]！[我花了一万]，[我爸爸给了我一万]。 | bú shì / bú shì / wǒ huā le yí wàn / wǒ bàba gěi le wǒ yí wàn
@@ -302,7 +303,7 @@ Q: When will she come back? | 明天
 A | [你好]，[我想要那样的包]，[有白色的吗]？ | nǐ hǎo / wǒ xiǎng yào nàyàng de bāo / yǒu báisè de ma
 B | [白色的]？[不好意思]，[白色的没有了]。[有绿色的]。 | báisè de / bù hǎoyìsi / báisè de méiyǒu le / yǒu lǜsè de
 A | [绿色]？[嗯]……[我不太喜欢绿色]。 | lǜsè / ǹg / wǒ bú tài xǐhuan lǜsè
-B | [这样吧]，[明天商场有新的]，[你明天再来]？ | zhèyàng ba / míngtiān shāngchǎng yǒu xīn de / nǐ míngtiān zài lái
+B | [这样吧]，[明天会有新的]，[你明天再来]？ | zhèyàng ba / míngtiān huì yǒu xīn de / nǐ míngtiān zài lái
 A | [明天有白色的]？[好]，[那我明天再来]！ | míngtiān yǒu báisè de / hǎo / nà wǒ míngtiān zài lái
 
 ## 2-9a | A man asks for the bookstore; she sends him past the supermarket, then sees there's one right behind him
@@ -328,17 +329,18 @@ B | [右边]？[我看见了一个饭店]，[但是在左边]。 | yòubian / w�
 A | [哎呀]，[你往左走了]！[往回走]，[我在饭店旁边等你]。 | āiyā / nǐ wǎng zuǒ zǒu le / wǎng huí zǒu / wǒ zài fàndiàn pángbiān děng nǐ
 B | [好的]，[好的]！ | hǎo de / hǎo de
 
-## 2-9c | He wants a taxi to the cinema; she says it's five minutes on foot, and he doubts it
+## 2-9c | She wants to walk to the cinema, five minutes away; then she can't say if it's left or right
 Q: Where is the cinema? | 商店后面
 Q: How does he want to go? | 坐出租车
-Q: How does she want to go? | 走过去
-Q: How long does she say it takes? | 五分钟
+Q: How long does she say it takes on foot? | 五分钟
+Q: Does she know the way? | 不认识路
+Q: How do they go in the end? | 坐出租车
 A | [我们去看电影吧]！[电影院在哪儿]？ | wǒmen qù kàn diànyǐng ba / diànyǐngyuàn zài nǎr
 B | [在商店后面]。[我们坐出租车过去]？ | zài shāngdiàn hòumiàn / wǒmen zuò chūzūchē guòqù
-A | [别坐车了]，[走过去吧]！[走路很快]。 | bié zuò chē le / zǒu guòqù ba / zǒulù hěn kuài
-B | [走路]？[要走多少分钟]？ | zǒulù / yào zǒu duōshao fēnzhōng
-A | [五分钟]！[就在前面]。 | wǔ fēnzhōng / jiù zài qiánmiàn
-B | [好吧]……[你说五分钟]，[可能是二十分钟]！ | hǎo ba / nǐ shuō wǔ fēnzhōng / kěnéng shì èrshí fēnzhōng
+A | [别坐车了]，[走过去吧]！[走路五分钟]，[就在前面]。 | bié zuò chē le / zǒu guòqù ba / zǒulù wǔ fēnzhōng / jiù zài qiánmiàn
+B | [好吧]。[往左走][还是往右走]？ | hǎo ba / wǎng zuǒ zǒu / háishi wǎng yòu zǒu
+A | [往左]……[不对]，[往右]！[嗯]……[在左边吧]？ | wǎng zuǒ / bú duì / wǎng yòu / ǹg / zài zuǒbian ba
+B | [哈哈]，[你也不认识路吧]？[我们还是坐出租车吧]！ | hāha / nǐ yě bú rènshi lù ba / wǒmen háishi zuò chūzūchē ba
 
 ## 2-10a | The train station is far, but the subway is right there; a taxi could take two hours
 Q: Is the train station far? | 很远
@@ -378,17 +380,19 @@ B | [哦]，[多少钱]？[我给你钱]。 | ò / duōshao qián / wǒ gěi nǐ
 A | [别给了]！[你明天请我喝茶吧]！ | bié gěi le / nǐ míngtiān qǐng wǒ hē chá ba
 B | [好啊]！ | hǎo a
 
-## 2-11a | She wants a trip abroad; the tickets cost too much, so they pick Hainan
-Q: Where does she want to go at first? | 外国
+## 2-11a | She wants a trip abroad; the tickets cost too much, so he picks Hainan, which isn't abroad
+Q: Where does she want to go at first? | 出国
 Q: Why don't they go? | 机票太贵了
 Q: How much is a ticket? | 一个人八千块
+Q: What's her complaint about Hainan? | 海南不是外国
 Q: Where will they go? | 海南
 A | [这个月我们去旅游吧]！ | zhège yuè wǒmen qù lǚyóu ba
 B | [好啊]！[去哪儿]？ | hǎo a / qù nǎr
-A | [我想出国]！[去外国看看]。 | wǒ xiǎng chūguó / qù wàiguó kànkan
-B | [出国]？[机票太贵了]！[一个人八千块]。 | chūguó / jīpiào tài guì le / yí ge rén bāqiān kuài
-A | [八千]？[哎呀]……[那我们去海南吧]！ | bāqiān / āiyā / nà wǒmen qù Hǎinán ba
-B | [海南好]！[机票便宜]，[天气也好]。 | Hǎinán hǎo / jīpiào piányi / tiānqì yě hǎo
+A | [我想出国旅游]！ | wǒ xiǎng chūguó lǚyóu
+B | [出国]？[机票太贵了]！[一个人八千块]。[我们去海南吧]！ | chūguó / jīpiào tài guì le / yí ge rén bāqiān kuài / wǒmen qù Hǎinán ba
+A | [海南]？[海南不是外国啊]！ | Hǎinán / Hǎinán bú shì wàiguó a
+B | [哈哈]，[但是机票便宜]，[天气也好]！ | hāha / dànshì jīpiào piányi / tiānqì yě hǎo
+A | [好吧]……[那就海南]！ | hǎo ba / nà jiù Hǎinán
 
 ## 2-11b | He's at the airport for today's flight, but the flight is tomorrow
 Q: Where is he? | 机场
@@ -402,7 +406,7 @@ B | [哎呀]！[明天]……[真的是明天]。 | āiyā / míngtiān / zhēn 
 A | [哈哈]，[回家吧]！[明天我们一起去机场]。 | hāha / huí jiā ba / míngtiān wǒmen yìqǐ qù jīchǎng
 
 ## 2-11c | At the hotel the room has one big bed; the two friends take two rooms
-Q: How many people are there? | 两个人
+Q: Why do they take two rooms? | 他们是朋友
 Q: What is the room like? | 很大，床也很大
 Q: How many rooms do they take? | 两间
 Q: How much is a room? | 三百块
@@ -438,17 +442,18 @@ B | [它下去了]！[下楼了]！ | tā xiàqù le / xià lóu le
 A | [我去找它]！[你进去坐吧]！ | wǒ qù zhǎo tā / nǐ jìnqù zuò ba
 B | [别]，[我跟你一起去]！ | bié / wǒ gēn nǐ yìqǐ qù
 
-## 2-12c | Mom calls him down for dinner; he wants her to come up and look at his computer
+## 2-12c | Mom calls him down for dinner; he gets her to come up first: it has started snowing
 Q: Where is he? | 楼上
-Q: Why does he want mom to come up? | 他的电脑有问题
-Q: What does she say? | 吃完饭再看
-Q: Does he come down? | 下去了
+Q: Why does he want mom to come up? | 下雪了
+Q: Does she go up? | 上去了
+Q: What do they do after? | 下去吃饭
 A | [吃饭了]！[你下来吧]！ | chī fàn le / nǐ xiàlái ba
-B | [我在楼上]，[正看书呢]。[你上来一下]，[好吗]？ | wǒ zài lóu shàng / zhèng kàn shū ne / nǐ shànglái yíxià / hǎo ma
+B | [我在楼上]！[你上来一下]，[好吗]？ | wǒ zài lóu shàng / nǐ shànglái yíxià / hǎo ma
 A | [我上去做什么]？ | wǒ shàngqù zuò shénme
-B | [我的电脑有问题]。 | wǒ de diànnǎo yǒu wèntí
-A | [吃完饭再看]！[快下来]！[菜都冷了]！ | chī wán fàn zài kàn / kuài xiàlái / cài dōu lěng le
-B | [好吧]，[我下去了]！ | hǎo ba / wǒ xiàqù le
+B | [你上来看]！[下雪了]！ | nǐ shànglái kàn / xià xuě le
+A | [下雪了]？[真的]？……[哇]，[真好看]！ | xià xuě le / zhēn de / wā / zhēn hǎokàn
+B | [是吧]！ | shì ba
+A | [好了]，[看完了]。[我们下去吃饭吧]！ | hǎo le / kàn wán le / wǒmen xiàqù chī fàn ba
 
 ## 2-13a | He searches everywhere for his phone, and he's holding it
 Q: What is he looking for? | 手机
@@ -562,7 +567,7 @@ B | [好啊]！ | hǎo a
 ## 2-16a | He wants basketball, she plays soccer; and she says she's faster than him
 Q: What does he want to play? | 篮球
 Q: What does she like to play? | 足球
-Q: Who says they are faster? | 她
+Q: Can she play basketball well? | 不太会
 B | [下午我们去打篮球吧]！ | xiàwǔ wǒmen qù dǎ lánqiú ba
 A | [篮球]？[我不太会]。[我喜欢踢足球]。 | lánqiú / wǒ bú tài huì / wǒ xǐhuan tī zúqiú
 B | [你会踢足球]？[我也喜欢]！ | nǐ huì tī zúqiú / wǒ yě xǐhuan
@@ -570,18 +575,18 @@ A | [我经常跟朋友踢]。 | wǒ jīngcháng gēn péngyou tī
 B | [好]，[那我们去踢足球]！[我跑得很快]！ | hǎo / nà wǒmen qù tī zúqiú / wǒ pǎo de hěn kuài
 A | [哈哈]，[我比你快]！ | hāha / wǒ bǐ nǐ kuài
 
-## 2-16b | He says he runs every morning; it turns out he has run once
+## 2-16b | He runs every morning, he says; she wants to join at six, but his "morning" is ten
 Q: What does he say he does every morning? | 跑步
-Q: Why didn't he run today? | 下雨了
-Q: How many times has he really run? | 一次
-Q: What does she invite him to do? | 游泳
+Q: What time does she want to run? | 六点
+Q: What time does he really run? | 十点
+Q: What does she think of that? | 十点不是早上
 A | [你每天运动吗]？ | nǐ měi tiān yùndòng ma
 B | [运动]！[我每天早上跑步]。 | yùndòng / wǒ měi tiān zǎoshang pǎobù
-A | [每天]？[真的]？[今天跑了吗]？ | měi tiān / zhēn de / jīntiān pǎo le ma
-B | [今天]……[下雨了]，[没跑]。 | jīntiān / xià yǔ le / méi pǎo
-A | [昨天呢]？ | zuótiān ne
-B | [昨天太忙了]……[好吧]，[我跑过一次]。 | zuótiān tài máng le / hǎo ba / wǒ pǎo guo yí cì
-A | [哈哈]！[那明天跟我一起去游泳吧]！ | hāha / nà míngtiān gēn wǒ yìqǐ qù yóuyǒng ba
+A | [真的]？[我也想跑步]！[明天我跟你一起跑]，[好吗]？ | zhēn de / wǒ yě xiǎng pǎobù / míngtiān wǒ gēn nǐ yìqǐ pǎo / hǎo ma
+B | [好啊]！ | hǎo a
+A | [几点]？[早上六点]？ | jǐ diǎn / zǎoshang liù diǎn
+B | [六点]？[不]，[不]！[我十点跑]。 | liù diǎn / bù / bù / wǒ shí diǎn pǎo
+A | [十点]？[哈哈]，[十点不是早上]！ | shí diǎn / hāha / shí diǎn bú shì zǎoshang
 
 ## 2-16c | She swam for an hour; he can't swim, and is worried the water is cold
 Q: What did she do? | 游泳
@@ -603,7 +608,7 @@ Q: Does he agree to go? | 去看看
 A | [你有什么爱好]？ | nǐ yǒu shénme àihào
 B | [我]……[我喜欢上网]。 | wǒ / wǒ xǐhuan shàngwǎng
 A | [上网]？[没意思]！[我的爱好是跳舞]。 | shàngwǎng / méi yìsi / wǒ de àihào shì tiàowǔ
-B | [跳舞]？[我在网上][经常看跳舞]！ | tiàowǔ / wǒ zài wǎngshang / jīngcháng kàn tiàowǔ
+B | [跳舞]？[我经常在网上][看跳舞]！ | tiàowǔ / wǒ jīngcháng zài wǎngshang / kàn tiàowǔ
 A | [哈哈]，[看跳舞][没意思]！[跟我一起去跳舞吧]！ | hāha / kàn tiàowǔ / méi yìsi / gēn wǒ yìqǐ qù tiàowǔ ba
 B | [我不会跳舞]……[好吧]，[去看看]！ | wǒ bú huì tiàowǔ / hǎo ba / qù kànkan
 
