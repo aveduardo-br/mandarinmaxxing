@@ -427,7 +427,7 @@ B | [有]……[我想休息]……[十分钟]！ | yǒu / wǒ xiǎng xiūxi / s
 A | [十分钟]？[好吧]。[我做饭]。 | shí fēnzhōng / hǎo ba / wǒ zuò fàn
 B | [谢谢]……[八点十分起床]！ | xièxie / bā diǎn shí fēn qǐchuáng
 
-## 1-11b | Finding a time to meet tomorrow: not the morning, not three, so lunch, and he changes the time
+## 1-11b | Finding a time to meet tomorrow: not the morning, not three, so lunch, and then she changes the time
 Q: Is he free tomorrow morning? | 没有时间
 Q: Why not three o'clock? | 她三点不在
 Q: When do they meet? | 中午
