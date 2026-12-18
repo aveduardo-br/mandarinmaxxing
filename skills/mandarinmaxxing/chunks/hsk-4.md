@@ -122,3 +122,158 @@ Not yet read by a native speaker.
 4-5.6 | [究竟][怎么回事]？ | jiūjìng / zěnme huí shì | what on earth / is going on
 4-5.6 | [禁止][拍照]。 | jìnzhǐ / pāi zhào | no / photos (on a sign)
 
+## 06
+4-6.1 | [我父母][身体][都很好]。 | wǒ fùmǔ / shēntǐ / dōu hěn hǎo | my parents / health-wise / are both fine
+4-6.1 | [他们][很幸福]。 | tāmen / hěn xìngfú | they're / very happy
+4-6.1 | [每个家庭][都不一样]。 | měi ge jiātíng / dōu bù yíyàng | every family / is different
+4-6.2 | [我父亲][很严格]。 | wǒ fùqīn / hěn yángé | my father / is strict
+4-6.2 | [他又][批评我了]。 | tā yòu / pīpíng wǒ le | he / criticized me again
+4-6.2 | [别老是][批评他]。 | bié lǎoshì / pīpíng tā | don't keep / criticizing him
+4-6.3 | [我母亲][很有耐心]。 | wǒ mǔqīn / hěn yǒu nàixīn | my mother / is very patient
+4-6.3 | [她一直][鼓励我]。 | tā yìzhí / gǔlì wǒ | she always / encourages me
+4-6.3 | [耐心][一点儿]。 | nàixīn / yìdiǎnr | be a little / more patient
+4-6.4 | [你们俩][去哪儿]？ | nǐmen liǎ / qù nǎr | where are you two / going
+4-6.4 | [我们][互相][帮助]。 | wǒmen / hùxiāng / bāngzhù | we / each other / help
+4-6.4 | [我们俩][是兄弟]。 | wǒmen liǎ / shì xiōngdì | we two / are brothers
+4-6.5 | [我陪你去]。 | wǒ péi nǐ qù | I'll go with you
+4-6.5 | [周末][我陪父母]。 | zhōumò / wǒ péi fùmǔ | on weekends / I spend time with my parents
+4-6.5 | [来]，[让奶奶][抱抱]！ | lái / ràng nǎinai / bàobao | come here / let grandma / give you a hug
+4-6.5 | [奶奶][最喜欢][孙子]。 | nǎinai / zuì xǐhuan / sūnzi | grandma / loves most / her grandson
+4-6.6 | [我们][什么时候][聚一聚]？ | wǒmen / shénme shíhou / jù yi jù | we / when / get together
+4-6.6 | [家里][很热闹]。 | jiā li / hěn rènao | the house / is lively
+4-6.6 | [过年][亲戚][都来了]。 | guò nián / qīnqi / dōu lái le | at New Year / the relatives / all came
+4-6.7 | [跟去年相比]，[好多了]。 | gēn qùnián xiāngbǐ / hǎo duō le | compared to last year / it's much better
+4-6.7 | [他们父子俩][很像]。 | tāmen fùzǐ liǎ / hěn xiàng | father and son / look alike
+4-6.8 | [明天][开家长会]。 | míngtiān / kāi jiāzhǎng huì | tomorrow / there's a parents' meeting
+4-6.8 | [他们母子][关系很好]。 | tāmen mǔzǐ / guānxi hěn hǎo | mother and son / get along well
+
+## 07
+4-7.1 | [我的童年][很快乐]。 | wǒ de tóngnián / hěn kuàilè | my childhood / was very happy
+4-7.1 | [那是][一段][难忘的][回忆]。 | nà shì / yí duàn / nánwàng de / huíyì | that's / a / unforgettable / memory
+4-7.1 | [这让我][回忆起][小时候]。 | zhè ràng wǒ / huíyì qǐ / xiǎo shíhou | this makes me / remember / when I was little
+4-7.2 | [你是][哪年][生的]？ | nǐ shì / nǎ nián / shēng de | you were / what year / born
+4-7.2 | [生命][最重要]。 | shēngmìng / zuì zhòngyào | life / matters most
+4-7.2 | [这是][儿童][看的书]。 | zhè shì / értóng / kàn de shū | this is / a children's / book
+4-7.3 | [我想][当老师]。 | wǒ xiǎng / dāng lǎoshī | I want / to be a teacher
+4-7.3 | [他成为了][一名医生]。 | tā chéngwéi le / yì míng yīshēng | he became / a doctor
+4-7.4 | [这个小伙子][真帅]！ | zhège xiǎohuǒzi / zhēn shuài | this young guy / is really handsome
+4-7.4 | [他年轻的时候][很帅]。 | tā niánqīng de shíhou / hěn shuài | when he was young / he was handsome
+4-7.5 | [这就是][人生]。 | zhè jiù shì / rénshēng | that's / life
+4-7.5 | [年龄][不是问题]。 | niánlíng / bú shì wèntí | age / isn't a problem
+4-7.5 | [那个姑娘][是谁]？ | nàge gūniang / shì shéi | that girl / who is she
+4-7.6 | [他经历了][很多事]。 | tā jīnglì le / hěn duō shì | he's been through / a lot
+4-7.6 | [那段日子][很难]。 | nà duàn rìzi / hěn nán | those days / were hard
+4-7.6 | [好日子][来了]！ | hǎo rìzi / lái le | good times / are here
+4-7.7 | [我想][活到一百岁]。 | wǒ xiǎng / huó dào yìbǎi suì | I want / to live to a hundred
+4-7.7 | [美好的][一天]！ | měihǎo de / yì tiān | a wonderful / day
+4-7.7 | [他一生][都在这儿]。 | tā yìshēng / dōu zài zhèr | all his life / he's been here
+
+## 08
+4-8.1 | [她很活泼]。 | tā hěn huópō | she's very lively
+4-8.1 | [别害羞]！ | bié hàixiū | don't be shy
+4-8.1 | [他的性格][很好]。 | tā de xìnggé / hěn hǎo | his personality / is great
+4-8.2 | [冷静][一点儿]！ | lěngjìng / yìdiǎnr | calm down / a bit
+4-8.2 | [他脾气][不好]。 | tā píqi / bù hǎo | he has / a bad temper
+4-8.2 | [我讨厌][下雨天]。 | wǒ tǎoyàn / xià yǔ tiān | I hate / rainy days
+4-8.3 | [你的优点][是什么]？ | nǐ de yōudiǎn / shì shénme | your strengths / what are they
+4-8.3 | [他很诚实]。 | tā hěn chéngshí | he's very honest
+4-8.3 | [勇敢][一点儿]！ | yǒnggǎn / yìdiǎnr | be brave / a little
+4-8.4 | [我太粗心了]。 | wǒ tài cūxīn le | I'm so careless
+4-8.4 | [每个人][都有缺点]。 | měi ge rén / dōu yǒu quēdiǎn | everyone / has flaws
+4-8.4 | [别这么懒]！ | bié zhème lǎn | don't be so lazy
+4-8.5 | [我开玩笑的]！ | wǒ kāi wánxiào de | I'm just kidding!
+4-8.5 | [他很幽默]。 | tā hěn yōumò | he's very funny
+4-8.5 | [你别开玩笑了]。 | nǐ bié kāi wánxiào le | stop joking
+4-8.5 | [他对工作][很积极]。 | tā duì gōngzuò / hěn jījí | about work / he's very keen
+4-8.6 | [她很细心]。 | tā hěn xìxīn | she's very careful
+4-8.6 | [这样][不礼貌]。 | zhèyàng / bù lǐmào | that's / rude
+4-8.6 | [大家][都很友好]。 | dàjiā / dōu hěn yǒuhǎo | everyone / is very friendly
+4-8.7 | [我为你][骄傲]！ | wǒ wèi nǐ / jiāo'ào | I'm / proud of you
+4-8.7 | [要有自信]。 | yào yǒu zìxìn | be confident
+4-8.7 | [她是][很优秀的][学生]。 | tā shì / hěn yōuxiù de / xuésheng | she's / an excellent / student
+4-8.8 | [别客气]！ | bié kèqi | don't mention it
+4-8.8 | [我真笨]！ | wǒ zhēn bèn | I'm so dumb!
+4-8.8 | [有什么好笑的]？ | yǒu shénme hǎoxiào de | what's so funny
+
+## 09
+4-9.1 | [今天][心情][很好]。 | jīntiān / xīnqíng / hěn hǎo | today / my mood / is great
+4-9.1 | [考完了]，[真轻松]！ | kǎo wán le / zhēn qīngsōng | the exam is over / what a relief
+4-9.1 | [周末][过得愉快吗]？ | zhōumò / guò de yúkuài ma | the weekend / did you have a nice time
+4-9.2 | [我好羡慕你]！ | wǒ hǎo xiànmù nǐ | I'm so jealous of you!
+4-9.2 | [我太激动了]！ | wǒ tài jīdòng le | I'm so excited!
+4-9.2 | [感觉][怎么样]？ | gǎnjué / zěnmeyàng | how does it / feel
+4-9.3 | [祝贺你]！ | zhùhè nǐ | congratulations!
+4-9.3 | [我很感动]。 | wǒ hěn gǎndòng | I'm really touched
+4-9.3 | [你看他][多得意]！ | nǐ kàn tā / duō déyì | look at him / so pleased with himself
+4-9.4 | [感谢][你的支持]！ | gǎnxiè / nǐ de zhīchí | thank you / for your support
+4-9.4 | [我支持你]！ | wǒ zhīchí nǐ | I'm with you!
+4-9.4 | [我内心][其实][很想去]。 | wǒ nèixīn / qíshí / hěn xiǎng qù | deep down / actually / I really want to go
+4-9.5 | [太棒了]！ | tài bàng le | awesome!
+4-9.5 | [你真棒]！ | nǐ zhēn bàng | you're amazing!
+4-9.5 | [我很吃惊]。 | wǒ hěn chījīng | I'm really surprised
+4-9.5 | [孩子们][都很兴奋]。 | háizimen / dōu hěn xīngfèn | the kids / are all excited
+
+## 10
+4-10.1 | [别伤心了]。 | bié shāngxīn le | don't be sad
+4-10.1 | [我对他][很失望]。 | wǒ duì tā / hěn shīwàng | I'm / very disappointed in him
+4-10.1 | [他的心][很好]。 | tā de xīn / hěn hǎo | he has / a good heart
+4-10.2 | [真可惜]！ | zhēn kěxī | what a pity!
+4-10.2 | [我好后悔]！ | wǒ hǎo hòuhuǐ | I really regret it!
+4-10.2 | [我错过了][最后一班车]。 | wǒ cuòguò le / zuìhòu yì bān chē | I missed / the last bus
+4-10.3 | [别紧张]。 | bié jǐnzhāng | don't be nervous
+4-10.3 | [最近][压力][很大]。 | zuìjìn / yālì / hěn dà | lately / the pressure / is huge
+4-10.3 | [真烦]！ | zhēn fán | so annoying!
+4-10.4 | [放松一下吧]。 | fàngsōng yíxià ba | relax a bit
+4-10.4 | [周末][好无聊]。 | zhōumò / hǎo wúliáo | the weekend / is so boring
+4-10.4 | [你有什么烦恼]？ | nǐ yǒu shénme fánnǎo | what's bothering you
+4-10.5 | [我心里][很难受]。 | wǒ xīnli / hěn nánshòu | inside / I feel awful
+4-10.5 | [我不想][失去你]。 | wǒ bù xiǎng / shīqù nǐ | I don't want / to lose you
+4-10.5 | [他们的感情][很好]。 | tāmen de gǎnqíng / hěn hǎo | their relationship / is very good
+4-10.6 | [我受不了了]！ | wǒ shòubuliǎo le | I can't take it anymore!
+4-10.6 | [别气了]。 | bié qì le | don't be mad
+4-10.6 | [我们][要面对][问题]。 | wǒmen / yào miànduì / wèntí | we / have to face / the problem
+4-10.7 | [抱歉]，[我来晚了]。 | bàoqiàn / wǒ lái wǎn le | sorry / I'm late
+4-10.7 | [请原谅我]。 | qǐng yuánliàng wǒ | please forgive me
+4-10.7 | [我知道][你的感受]。 | wǒ zhīdào / nǐ de gǎnshòu | I know / how you feel
+4-10.8 | [你误会了]。 | nǐ wùhuì le | you've got it wrong
+4-10.8 | [听我解释]！ | tīng wǒ jiěshì | let me explain!
+4-10.8 | [你应该][跟她道歉]。 | nǐ yīnggāi / gēn tā dàoqiàn | you should / apologize to her
+
+## 11
+4-11.1 | [我理解你]。 | wǒ lǐjiě nǐ | I understand you
+4-11.1 | [你要][尊重][别人]。 | nǐ yào / zūnzhòng / biérén | you have to / respect / other people
+4-11.1 | [我们的友谊][很重要]。 | wǒmen de yǒuyì / hěn zhòngyào | our friendship / matters a lot
+4-11.2 | [你明天][有空吗]？ | nǐ míngtiān / yǒu kòng ma | tomorrow / are you free
+4-11.2 | [我们约][明天三点]。 | wǒmen yuē / míngtiān sān diǎn | let's meet / tomorrow at three
+4-11.2 | [他答应了]！ | tā dāying le | he said yes!
+4-11.2 | [跟大家][打招呼]。 | gēn dàjiā / dǎ zhāohu | to everyone / say hi
+4-11.3 | [今天晚上][有约会]。 | jīntiān wǎnshang / yǒu yuēhuì | tonight / I have a date
+4-11.3 | [真浪漫]！ | zhēn làngmàn | how romantic!
+4-11.3 | [他们的爱情故事][很浪漫]。 | tāmen de àiqíng gùshi / hěn làngmàn | their love story / is very romantic
+4-11.4 | [她拒绝了我]。 | tā jùjué le wǒ | she turned me down
+4-11.4 | [我有点儿怀疑]。 | wǒ yǒudiǎnr huáiyí | I have my doubts
+4-11.4 | [要多想想][对方]。 | yào duō xiǎngxiang / duìfāng | think more / about the other person
+4-11.5 | [我们][多联系]！ | wǒmen / duō liánxì | let's / keep in touch
+4-11.5 | [他是][我的网友]。 | tā shì / wǒ de wǎngyǒu | he's / a friend I met online
+4-11.5 | [她还没][回信]。 | tā hái méi / huíxìn | she hasn't / written back yet
+4-11.6 | [谢谢你的邀请]！ | xièxie nǐ de yāoqǐng | thanks for the invitation!
+4-11.6 | [我不能][接受]。 | wǒ bù néng / jiēshòu | I can't / accept that
+4-11.6 | [我们][遇到了][同样的问题]。 | wǒmen / yùdào le / tóngyàng de wèntí | we / ran into / the same problem
+4-11.7 | [不好意思]，[打扰一下]。 | bù hǎoyìsi / dǎrǎo yíxià | sorry / to bother you
+4-11.7 | [我们][商量一下]。 | wǒmen / shāngliang yíxià | let's / talk it over
+4-11.7 | [你有什么意见]？ | nǐ yǒu shénme yìjiàn | what do you think
+
+## 12
+4-12.1 | [来]，[干杯]！ | lái / gānbēi | come on / cheers!
+4-12.1 | [祝你][生日快乐]！ | zhù nǐ / shēngrì kuàilè | wishing you / a happy birthday
+4-12.1 | [周末][有个聚会]。 | zhōumò / yǒu ge jùhuì | this weekend / there's a party
+4-12.2 | [我们][庆祝一下]！ | wǒmen / qìngzhù yíxià | let's / celebrate
+4-12.2 | [祝你][成功]！ | zhù nǐ / chénggōng | wishing you / success
+4-12.2 | [今天晚上][公司聚餐]。 | jīntiān wǎnshang / gōngsī jùcān | tonight / there's a company dinner
+4-12.3 | [过年][给孩子][红包]。 | guò nián / gěi háizi / hóngbāo | at New Year / you give kids / red envelopes
+4-12.3 | [你喜欢][吃月饼吗]？ | nǐ xǐhuan / chī yuèbing ma | do you like / mooncakes
+4-12.3 | [假日][你去哪儿]？ | jiàrì / nǐ qù nǎr | on the holiday / where are you going
+4-12.4 | [这花][真香]！ | zhè huā / zhēn xiāng | these flowers / smell so good
+4-12.4 | [我给她][买了鲜花]。 | wǒ gěi tā / mǎi le xiānhuā | I / bought her fresh flowers
+4-12.4 | [节假日][人很多]。 | jiéjiàrì / rén hěn duō | on public holidays / it's crowded
+
