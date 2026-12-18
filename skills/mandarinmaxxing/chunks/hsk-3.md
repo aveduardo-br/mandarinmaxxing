@@ -327,3 +327,68 @@ Not yet read by a native speaker.
 3-20.5 | [带上雨衣]。 | dàishang yǔyī | take a raincoat
 3-20.5 | [南方很热]。 | nánfāng hěn rè | the south is hot
 3-20.6 | [这里四季][都很舒服]。 | zhèlǐ sìjì / dōu hěn shūfu | here all four seasons / are pleasant
+
+## 21
+3-21.1 | [我们去公园吧]。 | wǒmen qù gōngyuán ba | let's go to the park
+3-21.1 | [骑自行车去]。 | qí zìxíngchē qù | go by bike
+3-21.1 | [这儿的环境真好]。 | zhèr de huánjìng zhēn hǎo | it's really nice here
+3-21.2 | [星期六][去爬山吧]！ | xīngqīliù / qù pá shān ba | on Saturday / let's go hiking
+3-21.2 | [今天的月亮][真好看]！ | jīntiān de yuèliang / zhēn hǎokàn | the moon tonight / is beautiful
+3-21.3 | [我们坐船吧]！ | wǒmen zuò chuán ba | let's take a boat
+3-21.3 | [一边走][一边说]。 | yìbiān zǒu / yìbiān shuō | walk / and talk
+3-21.3 | [河边][很漂亮]。 | hébiān / hěn piàoliang | the riverside / is lovely
+3-21.4 | [我们在树下][休息一下吧]。 | wǒmen zài shù xià / xiūxi yíxià ba | under the tree / let's rest a bit
+3-21.4 | [别站在草上]。 | bié zhàn zài cǎo shang | don't stand on the grass
+3-21.5 | [到处都是人]！ | dàochù dōu shì rén | there are people everywhere
+3-21.5 | [我想去海边]。 | wǒ xiǎng qù hǎibiān | I want to go to the seaside
+3-21.5 | [坐在草地上]。 | zuò zài cǎodì shang | sit on the grass
+
+## 22
+3-22.1 | [你喜欢什么动物]？ | nǐ xǐhuan shénme dòngwù | what animals do you like
+3-22.1 | [我家养了一只狗]。 | wǒ jiā yǎngle yì zhī gǒu | we have a dog at home
+3-22.1 | [马跑得真快]！ | mǎ pǎo de zhēn kuài | horses run so fast
+3-22.2 | [我们去动物园吧]！ | wǒmen qù dòngwùyuán ba | let's go to the zoo
+3-22.2 | [我想看大熊猫]！ | wǒ xiǎng kàn dàxióngmāo | I want to see the pandas
+3-22.2 | [大家都喜爱][大熊猫]。 | dàjiā dōu xǐ'ài / dàxióngmāo | everyone loves / pandas
+3-22.3 | [帮我照一下]。 | bāng wǒ zhào yíxià | take one of me
+3-22.3 | [今天游客很多]。 | jīntiān yóukè hěn duō | there are lots of visitors today
+3-22.4 | [可以拍照吗]？ | kěyǐ pāizhào ma | can I take pictures
+3-22.4 | [看不清楚]。 | kàn bu qīngchu | I can't see clearly
+3-22.4 | [你的相机真好]！ | nǐ de xiàngjī zhēn hǎo | nice camera
+3-22.5 | [给我们照一张照片吧]！ | gěi wǒmen zhào yì zhāng zhàopiàn ba | take a picture of us
+3-22.5 | [这张照片][真好看]！ | zhè zhāng zhàopiàn / zhēn hǎokàn | this picture / is so nice
+
+## 23
+3-23.1 | [附近有超市吗]？ | fùjìn yǒu chāoshì ma | is there a supermarket nearby
+3-23.1 | [我查一下地图]。 | wǒ chá yíxià dìtú | let me check the map
+3-23.1 | [你在附近吗]？ | nǐ zài fùjìn ma | are you nearby
+3-23.2 | [到了路口][向右走]。 | dàole lùkǒu / xiàng yòu zǒu | at the crossing / turn right
+3-23.2 | [这条街][叫什么]？ | zhè tiáo jiē / jiào shénme | this street / what's it called
+3-23.3 | [过马路][要小心]！ | guò mǎlù / yào xiǎoxīn | crossing the road / be careful
+3-23.3 | [小心车]！ | xiǎoxīn chē | watch out for cars
+3-23.3 | [在红绿灯那儿]。 | zài hónglǜdēng nàr | at the traffic lights
+3-23.4 | [我在路边等你]。 | wǒ zài lùbiān děng nǐ | I'll wait for you by the road
+3-23.4 | [经过一个银行]。 | jīngguò yí ge yínháng | you go past a bank
+3-23.5 | [就在你面前]！ | jiù zài nǐ miànqián | it's right in front of you
+3-23.5 | [书店在超市和银行中间]。 | shūdiàn zài chāoshì hé yínháng zhōngjiān | the bookstore is between the supermarket and the bank
+3-23.6 | [这是什么地方]？ | zhè shì shénme dìfang | where is this
+3-23.6 | [我就在你身边]。 | wǒ jiù zài nǐ shēnbiān | I'm right next to you
+
+## 24
+3-24.1 | [哪个方向]？ | nǎge fāngxiàng | which way
+3-24.1 | [往北走]。 | wǎng běi zǒu | head north
+3-24.2 | [这个城市很大]。 | zhège chéngshì hěn dà | this city is big
+3-24.2 | [往东走]。 | wǎng dōng zǒu | head east
+3-24.3 | [你去过哪些国家]？ | nǐ qùguo nǎxiē guójiā | which countries have you been to
+3-24.3 | [世界很大]！ | shìjiè hěn dà | the world is big
+3-24.3 | [他住在南边]。 | tā zhù zài nánbian | he lives in the south part
+3-24.4 | [我是外地人]。 | wǒ shì wàidì rén | I'm not from around here
+3-24.4 | [我家在城市的西边]。 | wǒ jiā zài chéngshì de xībian | my home is on the west side of the city
+3-24.5 | [我是东北人]。 | wǒ shì dōngběi rén | I'm from the northeast
+3-24.5 | [关于这个城市]，[你知道什么]？ | guānyú zhège chéngshì / nǐ zhīdào shénme | about this city / what do you know
+3-24.6 | [你来自哪个国家]？ | nǐ láizì nǎge guójiā | which country are you from
+3-24.6 | [我来自西南]。 | wǒ láizì xīnán | I'm from the southwest
+3-24.7 | [这个城市][发展得很快]。 | zhège chéngshì / fāzhǎn de hěn kuài | this city / is growing fast
+3-24.7 | [东南][比较热]。 | dōngnán / bǐjiào rè | the southeast / is rather hot
+3-24.8 | [我住在市里]。 | wǒ zhù zài shì lǐ | I live in the city
+3-24.8 | [西北][很大]。 | xīběi / hěn dà | the northwest / is huge

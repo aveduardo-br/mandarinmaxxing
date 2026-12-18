@@ -859,3 +859,155 @@ B | [我是南方人]，[没见过雪]。 | wǒ shì nánfāng rén / méi jiàn
 A | [那你一定会喜欢]！[北京的冬天][跟南方很不同]。 | nà nǐ yídìng huì xǐhuan / Běijīng de dōngtiān / gēn nánfāng hěn bù tóng
 B | [下雪的时候][刮风吗]？ | xià xuě de shíhou / guā fēng ma
 A | [有时候刮]。[可是][太阳出来][就不太冷了]。 | yǒu shíhou guā / kěshì / tàiyáng chūlái / jiù bú tài lěng le
+
+## 3-21a | A bike ride to the park to picnic on the grass, until his bike turns out to be broken
+Q: How do they plan to go? | 骑自行车
+Q: What's the park like? | 环境很好，到处都是树
+Q: What will they do there? | 坐在草地上，一边吃东西一边看书
+Q: Why do they walk in the end? | 他的自行车坏了
+A | [今天天气真好]！[我们骑自行车去公园吧]！ | jīntiān tiānqì zhēn hǎo / wǒmen qí zìxíngchē qù gōngyuán ba
+B | [好啊]！[那个公园环境很好]，[到处都是树]。 | hǎo a / nàge gōngyuán huánjìng hěn hǎo / dàochù dōu shì shù
+A | [我们可以坐在草地上]，[一边吃东西]，[一边看书]。 | wǒmen kěyǐ zuò zài cǎodì shang / yìbiān chī dōngxi / yìbiān kàn shū
+B | [好]！[我的自行车呢]？……[哎呀]，[坏了]！ | hǎo / wǒ de zìxíngchē ne / āiyā / huài le
+A | [没关系]，[我们走路去吧]，[不远]。 | méi guānxi / wǒmen zǒulù qù ba / bù yuǎn
+B | [好]，[那我们一边走一边说]。 | hǎo / nà wǒmen yìbiān zǒu yìbiān shuō
+
+## 3-21b | She drags him up the hill at night to see the moon, and at the top there's no moon
+Q: Why do they climb the hill? | 看月亮
+Q: What time is it? | 晚上八点
+Q: How long does she say it takes? | 一个小时
+Q: What do they find at the top? | 没有月亮
+A | [我们爬到山上看月亮吧]！ | wǒmen pádào shān shang kàn yuèliang ba
+B | [现在]？[已经晚上八点了]！ | xiànzài / yǐjīng wǎnshang bā diǎn le
+A | [山不高]，[一个小时就到]。 | shān bù gāo / yí ge xiǎoshí jiù dào
+B | [好吧]……[哎呀]，[太累了]！[还有多远]？ | hǎo ba / āiyā / tài lèi le / hái yǒu duō yuǎn
+A | [快到了]！[你看]，[山下有河]，[还有很多树]！[到了]！ | kuài dào le / nǐ kàn / shān xià yǒu hé / hái yǒu hěn duō shù / dào le
+B | [月亮呢]？ | yuèliang ne
+A | [嗯]……[今天可能没有月亮]…… | ǹg / jīntiān kěnéng méiyǒu yuèliang
+B | [什么]？ | shénme
+
+## 3-21c | He wants a boat ride on the river, but the line is an hour; they go to the garden and plan the sea for next time
+Q: What does he want to do? | 坐船
+Q: What's the problem? | 到处都是人，要等一个小时
+Q: Where do they go instead? | 花园
+Q: What's the plan for next time? | 去海边坐大船
+B | [你看]，[河上有很多船]！[我们坐船吧]？ | nǐ kàn / hé shang yǒu hěn duō chuán / wǒmen zuò chuán ba
+A | [好啊]！[可是][你看那边]，[到处都是人]。 | hǎo a / kěshì / nǐ kàn nàbiān / dàochù dōu shì rén
+B | [站在这儿][要等一个小时]！ | zhàn zài zhèr / yào děng yí ge xiǎoshí
+A | [那我们去花园吧]。[花园里人少]。 | nà wǒmen qù huāyuán ba / huāyuán lǐ rén shǎo
+B | [好]。[我们坐在草地上休息一下]。[下次][我们去海边]，[坐大船]！ | hǎo / wǒmen zuò zài cǎodì shang xiūxi yíxià / xià cì / wǒmen qù hǎibiān / zuò dà chuán
+A | [好啊]！[去海边骑自行车]！ | hǎo a / qù hǎibiān qí zìxíngchē
+
+## 3-22a | They wait an hour in the crowd to see the panda, and it's asleep
+Q: Why are there so many visitors? | 都来看大熊猫
+Q: Can she see well? | 看不清楚
+Q: What is the panda doing? | 在睡觉
+Q: How long did they wait? | 一个小时
+A | [今天动物园的游客真多]！ | jīntiān dòngwùyuán de yóukè zhēn duō
+B | [大家都来看大熊猫]。 | dàjiā dōu lái kàn dàxióngmāo
+A | [我看不清楚]……[大熊猫在哪儿]？ | wǒ kàn bu qīngchu / dàxióngmāo zài nǎr
+B | [在那边]！[它在睡觉]！ | zài nàbiān / tā zài shuìjiào
+A | [睡觉]？[我们等了一个小时]，[它在睡觉]？ | shuìjiào / wǒmen děngle yí ge xiǎoshí / tā zài shuìjiào
+B | [哈哈]，[大熊猫每天都睡很多]。 | hāha / dàxióngmāo měitiān dōu shuì hěn duō
+A | [好吧]，[那我拍照]。[然后][我们去园里看看马]。 | hǎo ba / nà wǒ pāizhào / ránhòu / wǒmen qù yuán lǐ kànkan mǎ
+
+## 3-22b | Her son wants to keep a horse, then a panda; they settle on a cat
+Q: What does he want to keep first? | 马
+Q: Why can't they? | 家太小了
+Q: Where can you see pandas? | 动物园
+Q: What will they keep? | 猫
+B | [妈妈]，[我想养马]！ | māma / wǒ xiǎng yǎng mǎ
+A | [马]？[我们家太小了]！ | mǎ / wǒmen jiā tài xiǎo le
+B | [那养大熊猫]？ | nà yǎng dàxióngmāo
+A | [哈哈]！[大熊猫][只能在动物园看]。 | hāha / dàxióngmāo / zhǐ néng zài dòngwùyuán kàn
+B | [那]……[我们养一只猫吧]。 | nà / wǒmen yǎng yì zhī māo ba
+A | [猫可以]。[可是][你得每天给它吃东西]。 | māo kěyǐ / kěshì / nǐ děi měitiān gěi tā chī dōngxi
+B | [好]！[我最喜爱动物了]！ | hǎo / wǒ zuì xǐ'ài dòngwù le
+
+## 3-22c | A visitor asks her to take a photo with his camera; the first one is blurry, and the second one gets the horse in too
+Q: What does he ask her? | 帮他们照一张照片
+Q: Whose camera is it? | 他的相机
+Q: Is the first photo clear? | 不太清楚
+Q: What's in the second photo too? | 马
+B | [您好]，[可以帮我们照一张照片吗]？ | nín hǎo / kěyǐ bāng wǒmen zhào yì zhāng zhàopiàn ma
+A | [好的]！[用你的相机吗]？ | hǎo de / yòng nǐ de xiàngjī ma
+B | [对]，[谢谢]！[这儿可以拍照吧]？ | duì / xièxie / zhèr kěyǐ pāizhào ba
+A | [可以]！ | kěyǐ
+A | [一]，[二]，[三]！……[你看]，[清楚吗]？ | yī / èr / sān / nǐ kàn / qīngchu ma
+B | [嗯]……[不太清楚]。[可以再照一张吗]？ | ǹg / bú tài qīngchu / kěyǐ zài zhào yì zhāng ma
+A | [没问题]！[这次][把后边的马也照上]！ | méi wèntí / zhè cì / bǎ hòubian de mǎ yě zhàoshang
+B | [哈哈]，[好]！ | hāha / hǎo
+
+## 3-23a | Lost, she asks the way to a supermarket; he checks the map and explains, then sees it's right in front of her
+Q: What is she looking for? | 超市
+Q: What does he check? | 地图
+Q: What does she pass on the way, according to him? | 一个银行
+Q: Where is the supermarket? | 就在她面前
+A | [请问]，[这是什么地方]？[附近有超市吗]？ | qǐngwèn / zhè shì shénme dìfang / fùjìn yǒu chāoshì ma
+B | [超市]？[我查一下地图]……[向前走]，[到了路口][向右]，[经过一个银行]…… | chāoshì / wǒ chá yíxià dìtú / xiàng qián zǒu / dàole lùkǒu / xiàng yòu / jīngguò yí ge yínháng
+A | [有红绿灯的那个路口吗]？ | yǒu hónglǜdēng de nàge lùkǒu ma
+B | [对]……[哦]，[等一下]！[你看你面前]！ | duì / ò / děng yíxià / nǐ kàn nǐ miànqián
+A | [我面前]？ | wǒ miànqián
+B | [这就是一个超市]！[哈哈]。 | zhè jiù shì yí ge chāoshì / hāha
+A | [哎呀]！[谢谢]，[谢谢]！ | āiyā / xièxie / xièxie
+
+## 3-23b | Both are at the meeting point between the bank and the bookstore, and can't see each other; he's right beside her
+Q: Where does he say he is? | 在路边，银行和书店中间
+Q: Which street is she on? | 这条街
+Q: Where is he, in the end? | 在她身边
+B | [喂]，[你到了吗]？[我在你说的地点]。 | wéi / nǐ dào le ma / wǒ zài nǐ shuō de dìdiǎn
+A | [我也到了]！[你在哪儿]？ | wǒ yě dào le / nǐ zài nǎr
+B | [我在路边]，[银行和书店中间]。 | wǒ zài lùbiān / yínháng hé shūdiàn zhōngjiān
+A | [中间]？[我也在]！[我怎么没看见你]？ | zhōngjiān / wǒ yě zài / wǒ zěnme méi kànjiàn nǐ
+B | [你在哪条街]？ | nǐ zài nǎ tiáo jiē
+A | [这条街]……[啊]！[你就在我身边]！ | zhè tiáo jiē / à / nǐ jiù zài wǒ shēnbiān
+B | [哈哈]，[你好]！ | hāha / nǐ hǎo
+
+## 3-23c | Mom teaches her son to cross the road, then starts walking on red, and he stops her
+Q: What does he look at to cross? | 红绿灯
+Q: When can you walk? | 绿色的时候
+Q: What color is the light when mom starts to walk? | 红色
+Q: Who says "be careful" at the end? | 儿子
+A | [过马路的时候][要小心]！ | guò mǎlù de shíhou / yào xiǎoxīn
+B | [我知道]！[看红绿灯]。 | wǒ zhīdào / kàn hónglǜdēng
+A | [对]。[红色的时候][不能走]，[绿色的时候][可以走]。 | duì / hóngsè de shíhou / bù néng zǒu / lǜsè de shíhou / kěyǐ zǒu
+B | [妈妈]，[你看]，[现在是红色]！[你别走]！ | māma / nǐ kàn / xiànzài shì hóngsè / nǐ bié zǒu
+A | [哦]……[对]，[对]。[你说得对]。 | ò / duì / duì / nǐ shuō de duì
+B | [哈哈]，[妈妈]，[你也要小心]！ | hāha / māma / nǐ yě yào xiǎoxīn
+
+## 3-24a | At a party: he's from the northeast, she's from the southwest; neither of them is local
+Q: Where is he from? | 东北
+Q: Is she from here? | 不是，她也是外地人
+Q: Where is she from? | 西南
+Q: What does he say about the northeast? | 非常冷，这几年发展得很快
+A | [你来自哪个城市]？ | nǐ láizì nǎge chéngshì
+B | [我是东北人]。[你呢]？[你是这儿的人吗]？ | wǒ shì dōngběi rén / nǐ ne / nǐ shì zhèr de rén ma
+A | [不是]，[我也是外地人]。[我来自西南]。 | bú shì / wǒ yě shì wàidì rén / wǒ láizì xīnán
+B | [西南]！[那儿的菜很好吃]。 | xīnán / nàr de cài hěn hǎochī
+A | [是啊]！[东北呢]？[冷吗]？ | shì a / dōngběi ne / lěng ma
+B | [非常冷]！[可是][东北这几年发展得很快]。 | fēicháng lěng / kěshì / dōngběi zhè jǐ nián fāzhǎn de hěn kuài
+
+## 3-24b | In a taxi to Beijing West Station, she notices they're heading east, and the driver isn't local either
+Q: Where is she going? | 北京西站
+Q: Which way should they go? | 先往北，然后往西
+Q: Which way are they going now? | 往东
+Q: Why did he go the wrong way? | 他也是外地人
+A | [您好]，[去北京西站]。 | nín hǎo / qù Běijīng Xīzhàn
+B | [好的]。 | hǎo de
+A | [这个方向对吗]？[是往西走吗]？ | zhège fāngxiàng duì ma / shì wǎng xī zǒu ma
+B | [对]。[先往北]，[然后往西]。 | duì / xiān wǎng běi / ránhòu wǎng xī
+A | [哦]……[可是][我们现在是往东走]！ | ò / kěshì / wǒmen xiànzài shì wǎng dōng zǒu
+B | [哎呀]！[对不起]，[我也是外地人]…… | āiyā / duìbuqǐ / wǒ yě shì wàidì rén
+
+## 3-24c | He's reading a book about the world: he's only been to one country, but to many Chinese cities; she's only been downtown
+Q: What's the book about? | 世界
+Q: How many countries has he been to? | 一个
+Q: Which city in the northwest has he been to? | 西安
+Q: Where has she been? | 只去过市里
+A | [你在看什么]？ | nǐ zài kàn shénme
+B | [一本关于世界的书]。[世界上有两百个国家]！ | yì běn guānyú shìjiè de shū / shìjiè shang yǒu liǎngbǎi ge guójiā
+A | [你去过几个国家]？ | nǐ qùguo jǐ ge guójiā
+B | [只去过一个]。[可是][我去过中国很多城市]。 | zhǐ qùguo yí ge / kěshì / wǒ qùguo Zhōngguó hěn duō chéngshì
+A | [哪些]？ | nǎxiē
+B | [东南的上海]，[西北的西安]，[还有南边的海南]。 | dōngnán de Shànghǎi / xīběi de Xī'ān / hái yǒu nánbian de Hǎinán
+A | [哇]，[我只去过市里]！[哈哈]。 | wā / wǒ zhǐ qùguo shì lǐ / hāha
