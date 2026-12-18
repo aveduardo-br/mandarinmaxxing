@@ -277,3 +277,112 @@ Not yet read by a native speaker.
 4-12.4 | [我给她][买了鲜花]。 | wǒ gěi tā / mǎi le xiānhuā | I / bought her fresh flowers
 4-12.4 | [节假日][人很多]。 | jiéjiàrì / rén hěn duō | on public holidays / it's crowded
 
+## 13
+4-13.1 | [你的家乡][在哪儿]？ | nǐ de jiāxiāng / zài nǎr | your hometown / where is it
+4-13.1 | [你是][哪个省的]？ | nǐ shì / nǎge shěng de | you're / from which province
+4-13.1 | [我家在][北部]。 | wǒ jiā zài / běibù | my family is / in the north
+4-13.2 | [这是][国际学校]。 | zhè shì / guójì xuéxiào | this is / an international school
+4-13.2 | [首都][人很多]。 | shǒudū / rén hěn duō | the capital / is crowded
+4-13.2 | [我住在][东部]。 | wǒ zhù zài / dōngbù | I live / in the east
+4-13.3 | [我回老家][过年]。 | wǒ huí lǎojiā / guò nián | I go back to my hometown / for New Year
+4-13.3 | [各地的菜][都不一样]。 | gèdì de cài / dōu bù yíyàng | food from each place / is different
+4-13.3 | [南部][很热]。 | nánbù / hěn rè | the south / is hot
+4-13.4 | [我去过][亚洲的][很多国家]。 | wǒ qù guo / Yàzhōu de / hěn duō guójiā | I've been / to Asia's / many countries
+4-13.4 | [全球][都有]。 | quánqiú / dōu yǒu | all over the world / you find it
+4-13.4 | [西部][人比较少]。 | xībù / rén bǐjiào shǎo | the west / has fewer people
+4-13.5 | [这里的文化][很多样]。 | zhèlǐ de wénhuà / hěn duōyàng | the culture here / is very diverse
+4-13.5 | [中国有][五十六个民族]。 | Zhōngguó yǒu / wǔshíliù ge mínzú | China has / fifty-six ethnic groups
+
+## 14
+4-14.1 | [原来][是你]！ | yuánlái / shì nǐ | so / it's you!
+4-14.1 | [当时][我不在]。 | dāngshí / wǒ bú zài | at the time / I wasn't there
+4-14.1 | [天][忽然][下雨了]。 | tiān / hūrán / xià yǔ le | the sky / suddenly / started raining
+4-14.2 | [我本来][想去]，[后来][没时间]。 | wǒ běnlái / xiǎng qù / hòulái / méi shíjiān | I originally / wanted to go / then / had no time
+4-14.2 | [我之前][来过]。 | wǒ zhīqián / lái guo | I've / been here before
+4-14.2 | [他已][走了]。 | tā yǐ / zǒu le | he has already / left
+4-14.3 | [吃完饭之后][给我打电话]。 | chī wán fàn zhīhòu / gěi wǒ dǎ diànhuà | after dinner / give me a call
+4-14.3 | [目前][还不错]。 | mùqián / hái bú cuò | for now / it's pretty good
+4-14.3 | [飞机][将要][起飞]。 | fēijī / jiāngyào / qǐfēi | the plane / is about to / take off
+4-14.4 | [年底][很忙]。 | niándǐ / hěn máng | the end of the year / is busy
+4-14.4 | [你几月份][去]？ | nǐ jǐ yuèfèn / qù | which month / are you going
+4-14.4 | [日期][是哪天]？ | rìqī / shì nǎ tiān | the date / which day is it
+4-14.5 | [现在][三点整]。 | xiànzài / sān diǎn zhěng | it's / three o'clock sharp
+4-14.5 | [我等了][整整一天]。 | wǒ děng le / zhěngzhěng yì tiān | I waited / a whole day
+4-14.5 | [下个月末][我回来]。 | xià ge yuè mò / wǒ huílai | at the end of next month / I'll be back
+4-14.5 | [这是][上个世纪的][房子]。 | zhè shì / shàng ge shìjì de / fángzi | this is / a last-century / house
+4-14.6 | [其中][一个][是我的]。 | qízhōng / yí ge / shì wǒ de | of them / one / is mine
+4-14.6 | [我们之间][没问题]。 | wǒmen zhījiān / méi wèntí | between us / there's no problem
+4-14.6 | [这个学期][很忙]。 | zhège xuéqī / hěn máng | this semester / is busy
+4-14.7 | [一个星期以内][给你]。 | yí ge xīngqī yǐnèi / gěi nǐ | within a week / I'll give it to you
+4-14.7 | [过年前后][人很多]。 | guò nián qiánhòu / rén hěn duō | around New Year / it's crowded
+4-14.7 | [我们之中][谁去]？ | wǒmen zhīzhōng / shéi qù | among us / who goes
+4-14.8 | [从此][他不喝酒了]。 | cóngcǐ / tā bù hē jiǔ le | from then on / he quit drinking
+4-14.8 | [此次][会议][很重要]。 | cǐ cì / huìyì / hěn zhòngyào | this / meeting / is important
+
+## 15
+4-15.1 | [我太困了]。 | wǒ tài kùn le | I'm so sleepy
+4-15.1 | [你醒了吗]？ | nǐ xǐng le ma | are you awake
+4-15.1 | [我每天早晨][跑步]。 | wǒ měi tiān zǎochen / pǎo bù | every morning I / go running
+4-15.2 | [我躺一会儿]。 | wǒ tǎng yíhuìr | I'll lie down a bit
+4-15.2 | [昨天夜里][下雨了]。 | zuótiān yè li / xià yǔ le | last night / it rained
+4-15.2 | [他躺着][看手机]。 | tā tǎng zhe / kàn shǒujī | he's lying down / looking at his phone
+4-15.2 | [我梦到][你了]。 | wǒ mèng dào / nǐ le | I dreamed / of you
+4-15.3 | [晚安]，[早一点儿睡]。 | wǎn'ān / zǎo yìdiǎnr shuì | good night / go to bed early
+4-15.3 | [昨天][我做梦了]。 | zuótiān / wǒ zuòmèng le | last night / I had a dream
+4-15.3 | [夜晚][很安静]。 | yèwǎn / hěn ānjìng | the night / is quiet
+4-15.4 | [牙膏][用完了]。 | yágāo / yòng wán le | the toothpaste / is finished
+4-15.4 | [给我][一条毛巾]。 | gěi wǒ / yì tiáo máojīn | give me / a towel
+4-15.4 | [擦一下][桌子]。 | cā yíxià / zhuōzi | wipe / the table
+4-15.5 | [我们][去散步吧]。 | wǒmen / qù sànbù ba | let's / go for a walk
+4-15.5 | [平常][我七点起床]。 | píngcháng / wǒ qī diǎn qǐ chuáng | usually / I get up at seven
+4-15.5 | [今天][不外出]。 | jīntiān / bú wàichū | today / I'm not going out
+
+## 16
+4-16.1 | [房间][太乱了]！ | fángjiān / tài luàn le | the room / is such a mess
+4-16.1 | [收拾一下][房间]。 | shōushi yíxià / fángjiān | tidy up / the room
+4-16.1 | [整个房间][都是垃圾]！ | zhěnggè fángjiān / dōu shì lājī | the whole room / is full of trash
+4-16.2 | [我去][扔垃圾]。 | wǒ qù / rēng lājī | I'll go / take out the trash
+4-16.2 | [垃圾桶][在哪儿]？ | lājī tǒng / zài nǎr | the trash can / where is it
+4-16.2 | [整理一下][东西]。 | zhěnglǐ yíxià / dōngxi | sort out / your things
+4-16.2 | [月底][没钱了]。 | yuèdǐ / méi qián le | at the end of the month / I'm out of money
+4-16.3 | [辛苦了]！ | xīnkǔ le | thanks for your hard work!
+4-16.3 | [一起][干活儿]！ | yìqǐ / gànhuór | let's / get to work
+4-16.3 | [今天][打扫卫生]。 | jīntiān / dǎsǎo wèishēng | today / we clean the house
+4-16.4 | [我们要][节约用水]。 | wǒmen yào / jiéyuē yòng shuǐ | we should / save water
+4-16.4 | [塑料的东西][不环保]。 | sùliào de dōngxi / bù huánbǎo | plastic things / aren't eco-friendly
+4-16.5 | [你在干什么]？ | nǐ zài gàn shénme | what are you doing
+4-16.5 | [别浪费]！ | bié làngfèi | don't waste it!
+4-16.5 | [给我][一张纸巾]。 | gěi wǒ / yì zhāng zhǐjīn | give me / a tissue
+4-16.5 | [这是][浪费时间]。 | zhè shì / làngfèi shíjiān | it's / a waste of time
+
+## 17
+4-17.1 | [穿上外套]，[外面冷]。 | chuān shang wàitào / wàimiàn lěng | put on a coat / it's cold out
+4-17.1 | [今天][很暖和]。 | jīntiān / hěn nuǎnhuo | today / it's nice and warm
+4-17.1 | [这件外套][太厚了]。 | zhè jiàn wàitào / tài hòu le | this coat / is too thick
+4-17.2 | [把毛衣][脱了吧]。 | bǎ máoyī / tuō le ba | your sweater / take it off
+4-17.2 | [衣服][挂在哪儿]？ | yīfu / guà zài nǎr | the clothes / where do I hang them
+4-17.3 | [戴上帽子]！ | dài shang màozi | put on a hat!
+4-17.3 | [我的眼镜][在哪儿]？ | wǒ de yǎnjìng / zài nǎr | my glasses / where are they
+4-17.3 | [你戴眼镜][很好看]。 | nǐ dài yǎnjìng / hěn hǎokàn | you with glasses / look great
+4-17.4 | [袜子][破了]。 | wàzi / pò le | the sock / has a hole
+4-17.4 | [这双皮鞋][多少钱]？ | zhè shuāng píxié / duōshao qián | these leather shoes / how much
+4-17.5 | [我该][理发了]。 | wǒ gāi / lǐfà le | I need / a haircut
+4-17.5 | [你看][你的样子]！ | nǐ kàn / nǐ de yàngzi | look / at the state of you!
+4-17.5 | [照照镜子]！ | zhàozhao jìngzi | look in the mirror!
+4-17.5 | [真美]！ | zhēn měi | so beautiful!
+
+## 18
+4-18.1 | [味道][怎么样]？ | wèidào / zěnmeyàng | the taste / how is it
+4-18.1 | [太辣了]！ | tài là le | it's too spicy!
+4-18.1 | [有点儿咸]。 | yǒudiǎnr xián | it's a bit salty
+4-18.1 | [我不吃辣]。 | wǒ bù chī là | I don't eat spicy food
+4-18.2 | [先喝汤]。 | xiān hē tāng | have the soup first
+4-18.2 | [少放一点儿盐]。 | shǎo fàng yìdiǎnr yán | go easy on the salt
+4-18.2 | [汤][有点儿酸]。 | tāng / yǒudiǎnr suān | the soup / is a bit sour
+4-18.3 | [你闻闻][这个]。 | nǐ wénwen / zhège | smell / this
+4-18.3 | [这是][什么味]？ | zhè shì / shénme wèi | what's / that smell?
+4-18.3 | [这个药][很苦]。 | zhège yào / hěn kǔ | this medicine / is bitter
+4-18.4 | [这儿的小吃][很有名]。 | zhèr de xiǎochī / hěn yǒumíng | the snacks here / are famous
+4-18.4 | [我们][去找美食吧]。 | wǒmen / qù zhǎo měishí ba | let's / go find good food
+4-18.4 | [鱼][很鲜]。 | yú / hěn xiān | the fish / is very fresh
+

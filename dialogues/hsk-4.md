@@ -531,3 +531,251 @@ A | [一百二]。[今天][节假日]，[稍微][贵一点儿]。 | yìbǎi èr 
 B | [好]，[就要这个]。[送到][旁边那家][新饭馆]。 | hǎo / jiù yào zhège / sòng dào / pángbiān nà jiā / xīn fànguǎn
 A | [旁边那家]？[我今天早上][已经送了][十几次花了]！ | pángbiān nà jiā / wǒ jīntiān zǎoshang / yǐjīng sòng le / shí jǐ cì huā le
 B | [哈哈]，[那][我妈妈的饭馆][就像花店了]！ | hāha / nà / wǒ māma de fànguǎn / jiù xiàng huādiàn le
+
+## 4-13a | He guesses she's from the north; her hometown is Guangzhou, but she grew up in the capital
+Q: Where is her family from? | 广州
+Q: Where did she grow up? | 北京
+Q: Which province is he from? | 四川
+B | [你的家乡][在哪儿]？[听你说话][像北部人]。 | nǐ de jiāxiāng / zài nǎr / tīng nǐ shuō huà / xiàng běibù rén
+A | [不对]，[我老家][在南部]，[广州]。 | bú duì / wǒ lǎojiā / zài nánbù / Guǎngzhōu
+B | [广州]？[可是][你说话][一点儿][也不像南部人]。 | Guǎngzhōu / kěshì / nǐ shuō huà / yìdiǎnr / yě bú xiàng nánbù rén
+A | [因为][我在首都][长大]。[十岁][就去北京了]。 | yīnwèi / wǒ zài shǒudū / zhǎngdà / shí suì / jiù qù Běijīng le
+B | [哦]，[那你][是哪儿人]？ | ò / nà nǐ / shì nǎr rén
+A | [哈哈]，[我也不知道]！[你呢]？ | hāha / wǒ yě bù zhīdào / nǐ ne
+B | [我是][西部的]，[四川人]。[我们省的菜][很有名]。 | wǒ shì / xībù de / Sìchuān rén / wǒmen shěng de cài / hěn yǒumíng
+A | [四川菜]？[我最喜欢]！[什么时候][带我][去你家乡]？ | Sìchuān cài / wǒ zuì xǐhuan / shénme shíhou / dài wǒ / qù nǐ jiāxiāng
+
+## 4-13b | Their company has people from all over the world; the new man from a faraway province is from her home province
+Q: Where is the new colleague from? | 云南
+Q: What is that province like? | 很大，人很少
+Q: Who else is from Yunnan? | 她
+A | [我们公司][真国际]！[全球][都有人]。 | wǒmen gōngsī / zhēn guójì / quánqiú / dōu yǒu rén
+B | [是啊]。[亚洲的][各个国家][都有]。 | shì a / Yàzhōu de / gègè guójiā / dōu yǒu
+A | [新来的同事][是哪儿的]？ | xīn lái de tóngshì / shì nǎr de
+B | [他说][他是][从西部][一个小地方][来的]。[那个省][很大]，[人很少]。 | tā shuō / tā shì / cóng xībù / yí ge xiǎo dìfang / lái de / nàge shěng / hěn dà / rén hěn shǎo
+A | [西部][哪个省]？ | xībù / nǎge shěng
+B | [云南]。 | Yúnnán
+A | [云南]？[我老家][也是云南]！[他是哪个城市的]？ | Yúnnán / wǒ lǎojiā / yě shì Yúnnán / tā shì nǎge chéngshì de
+B | [你自己][去问他吧]！[也许][你们][是一个地方的]。 | nǐ zìjǐ / qù wèn tā ba / yěxǔ / nǐmen / shì yí ge dìfang de
+
+## 4-13c | He plans a seven-day trip through two western provinces; she has only seen the east, and they settle on one
+Q: How many ethnic groups does China have? | 五十六个
+Q: Which part of China has she seen? | 东部
+Q: How many days is the trip? | 七天
+Q: Where do they go in the end? | 只去云南
+A | [这个假期][你去哪儿]？ | zhège jiàqī / nǐ qù nǎr
+B | [我想去云南]。[那儿][民族][很多]。 | wǒ xiǎng qù Yúnnán / nàr / mínzú / hěn duō
+A | [对]，[中国有][五十六个民族]，[各地的文化][很多样]。 | duì / Zhōngguó yǒu / wǔshíliù ge mínzú / gèdì de wénhuà / hěn duōyàng
+B | [你去过吗]？ | nǐ qù guo ma
+A | [没有]。[我只去过][东部]，[上海][和南京]。 | méi yǒu / wǒ zhǐ qù guo / dōngbù / Shànghǎi / hé Nánjīng
+B | [那][我们一起去吧]！[先去云南]，[再去四川]。 | nà / wǒmen yìqǐ qù ba / xiān qù Yúnnán / zài qù Sìchuān
+A | [好啊]！[可是][你说][几天]？ | hǎo a / kěshì / nǐ shuō / jǐ tiān
+B | [七天]。 | qī tiān
+A | [七天][去两个省]？[恐怕][太累了]！[一个省][就行了]。 | qī tiān / qù liǎng ge shěng / kǒngpà / tài lèi le / yí ge shěng / jiù xíng le
+B | [哈哈]，[好吧]，[那就][只去云南]。 | hāha / hǎo ba / nà jiù / zhǐ qù Yúnnán
+
+## 4-14a | Ten years after university she runs into the friend who left suddenly without saying goodbye
+Q: How long since they last met? | 十年
+Q: What did he originally want to be? | 老师
+Q: Where does he live now? | 上海
+Q: When will he come back again? | 年底
+A | [你是]……[原来是你]！[我们][已经][整整十年][没见了]！ | nǐ shì / yuánlái shì nǐ / wǒmen / yǐjīng / zhěngzhěng shí nián / méi jiàn le
+B | [是啊]！[当时][我们][还在上大学]。 | shì a / dāngshí / wǒmen / hái zài shàng dàxué
+A | [大学之后][你去哪儿了]？ | dàxué zhīhòu / nǐ qù nǎr le
+B | [我本来][想做老师]，[后来][去了一家公司]。[目前][在上海]。 | wǒ běnlái / xiǎng zuò lǎoshī / hòulái / qù le yì jiā gōngsī / mùqián / zài Shànghǎi
+A | [你那时候][忽然][就走了]，[也没说再见]。 | nǐ nà shíhou / hūrán / jiù zǒu le / yě méi shuō zàijiàn
+B | [对不起]。[当时][我家][出了一点儿事]。[从此][我就][一直在上海]。 | duìbuqǐ / dāngshí / wǒ jiā / chū le yìdiǎnr shì / cóngcǐ / wǒ jiù / yìzhí zài Shànghǎi
+A | [此次][你回来][多久]？ | cǐ cì / nǐ huílai / duō jiǔ
+B | [一个星期以内][就回去]。[年底][再来]。 | yí ge xīngqī yǐnèi / jiù huíqu / niándǐ / zài lái
+
+## 4-14b | He picks the cheapest date for his December trip; it's her birthday, the day he promised to take her to dinner
+Q: Which month is he traveling? | 十二月
+Q: Why not at the end of December? | 年底机票很贵
+Q: Which date is the cheapest? | 八号
+Q: Why can't he go that day? | 那天是她的生日
+A | [你几月份][去旅游]？ | nǐ jǐ yuèfèn / qù lǚyóu
+B | [十二月]。[日期][还不知道]。 | shí'èr yuè / rìqī / hái bù zhīdào
+A | [十二月末]？[那是年底]，[机票][很贵]！ | shí'èr yuè mò / nà shì niándǐ / jīpiào / hěn guì
+B | [我知道]。[所以][我想][十号之前][去]。 | wǒ zhīdào / suǒyǐ / wǒ xiǎng / shí hào zhīqián / qù
+A | [一号][和十号之间]，[哪天][最便宜]？ | yī hào / hé shí hào zhījiān / nǎ tiān / zuì piányi
+B | [其中][八号的][最便宜]，[只要][一千五]。 | qízhōng / bā hào de / zuì piányi / zhǐ yào / yìqiān wǔ
+A | [八号]？[那天][是我的生日]！[你本来][说][那天][请我吃饭]！ | bā hào / nà tiān / shì wǒ de shēngrì / nǐ běnlái / shuō / nà tiān / qǐng wǒ chī fàn
+B | [哎呀]！[我忘了]……[那就][九号吧]。 | āiyā / wǒ wàng le / nà jiù / jiǔ hào ba
+
+## 4-14c | A guide shows her a house from the last century; it's for sale, for exactly ten million
+Q: How old is the house? | 一百年前后
+Q: Whose home was it originally? | 一个老师的家
+Q: How much does it cost? | 一千万
+B | [这个房子][是上个世纪的]。 | zhège fángzi / shì shàng ge shìjì de
+A | [多少年了]？ | duōshao nián le
+B | [一百年][前后]。[原来][是一个老师的家]。 | yìbǎi nián / qiánhòu / yuánlái / shì yí ge lǎoshī de jiā
+A | [现在][谁住]？ | xiànzài / shéi zhù
+B | [目前][没人住]。[听说][将要][卖了]。 | mùqián / méi rén zhù / tīngshuō / jiāngyào / mài le
+A | [卖]？[多少钱]？ | mài / duōshao qián
+B | [你想买]？[哈哈]，[一千万][整]！ | nǐ xiǎng mǎi / hāha / yìqiān wàn / zhěng
+A | [一千万]？[我们之中][谁][有这么多钱]？ | yìqiān wàn / wǒmen zhīzhōng / shéi / yǒu zhème duō qián
+B | [我][没有]！[走吧]，[去喝咖啡]。 | wǒ / méi yǒu / zǒu ba / qù hē kāfēi
+
+## 4-15a | His mother drags him out of bed after a night of exam nightmares; it's Saturday
+Q: When did he go to sleep? | 夜里两点
+Q: What did he dream about? | 他在考试
+Q: Why can he go back to sleep? | 今天星期六
+A | [醒醒]！[七点了]！ | xǐngxing / qī diǎn le
+B | [我好困]……[再躺五分钟]。 | wǒ hǎo kùn / zài tǎng wǔ fēnzhōng
+A | [你昨天][几点睡的]？ | nǐ zuótiān / jǐ diǎn shuì de
+B | [夜里两点]。[我一直][在做梦]。 | yè li liǎng diǎn / wǒ yìzhí / zài zuòmèng
+A | [梦到什么了]？ | mèng dào shénme le
+B | [梦到][我在考试]，[什么][都不会]！ | mèng dào / wǒ zài kǎoshì / shénme / dōu bú huì
+A | [快起来]！[牙膏][在那儿]，[毛巾][也给你][放好了]。 | kuài qǐlai / yágāo / zài nàr / máojīn / yě gěi nǐ / fàng hǎo le
+B | [妈妈]，[今天][星期六]！ | māma / jīntiān / xīngqīliù
+A | [啊]？[哦]……[那][你再睡吧]！ | á / ò / nà / nǐ zài shuì ba
+
+## 4-15b | Their usual walk after dinner: he wants to lie on the sofa, she talks him into it, and it starts raining
+Q: What do they usually do after dinner? | 散步
+Q: Why doesn't he want to go? | 工作太累了
+Q: Why can't they go in the end? | 外面下雨了
+A | [吃完饭了]，[去散步吧]？ | chī wán fàn le / qù sànbù ba
+B | [今天][不想外出]。[我想][躺着][看电视]。 | jīntiān / bù xiǎng wàichū / wǒ xiǎng / tǎng zhe / kàn diànshì
+A | [平常][你][每天都去]！[今天][怎么了]？ | píngcháng / nǐ / měi tiān dōu qù / jīntiān / zěnme le
+B | [今天][工作][太累了]。 | jīntiān / gōngzuò / tài lèi le
+A | [散步][才能][休息好]。[夜晚的公园][很安静]，[很舒服]。 | sànbù / cái néng / xiūxi hǎo / yèwǎn de gōngyuán / hěn ānjìng / hěn shūfu
+B | [好吧]，[走]。……[等等]，[外面][下雨了]！ | hǎo ba / zǒu / děngdeng / wàimiàn / xià yǔ le
+A | [哎呀]……[那][在家][走走吧]？ | āiyā / nà / zài jiā / zǒuzou ba
+B | [哈哈]，[我躺着][就行了]。[晚安]！ | hāha / wǒ tǎng zhe / jiù xíng le / wǎn'ān
+
+## 4-15c | Sharing a hotel room: he wiped the table with her towel, right after she dried her face with it
+Q: What did he wipe with the towel? | 桌子
+Q: What did she wipe with it? | 脸
+Q: What else of hers has he used? | 牙膏
+B | [这是][谁的毛巾]？ | zhè shì / shéi de máojīn
+A | [我的]。[怎么了]？ | wǒ de / zěnme le
+B | [我刚才][用它][擦了桌子]…… | wǒ gāngcái / yòng tā / cā le zhuōzi
+A | [什么]？[我刚才][用它][擦了脸]！ | shénme / wǒ gāngcái / yòng tā / cā le liǎn
+B | [哈哈]，[对不起]！[桌子][很干净的]！ | hāha / duìbuqǐ / zhuōzi / hěn gānjìng de
+A | [你啊]……[早晨][一起来][就这样]！ | nǐ a / zǎochen / yì qǐlai / jiù zhèyàng
+B | [我平常][一个人住]，[没想那么多]。[日常生活][都很简单]。 | wǒ píngcháng / yí ge rén zhù / méi xiǎng nàme duō / rìcháng shēnghuó / dōu hěn jiǎndān
+A | [好吧]。[那][牙膏][也是我的]，[你别用了]！ | hǎo ba / nà / yágāo / yě shì wǒ de / nǐ bié yòng le
+B | [哦]……[我已经][用了]。 | ò / wǒ yǐjīng / yòng le
+
+## 4-16a | They clean the messy flat for her mother's visit tomorrow; her mother turns up today
+Q: When is her mother supposed to come? | 明天
+Q: Where is the trash can? | 门后面
+Q: What does he find under the bed? | 去年的蛋糕
+Q: When does her mother actually come? | 今天
+A | [你看][整个房间]，[太乱了]！ | nǐ kàn / zhěnggè fángjiān / tài luàn le
+B | [明天][再收拾吧]。 | míngtiān / zài shōushi ba
+A | [不行]！[我妈妈][明天来]。[你去][扔垃圾]，[我整理][桌子]。 | bù xíng / wǒ māma / míngtiān lái / nǐ qù / rēng lājī / wǒ zhěnglǐ / zhuōzi
+B | [好吧]。[垃圾桶][在哪儿]？ | hǎo ba / lājī tǒng / zài nǎr
+A | [在门后面]。 | zài mén hòumiàn
+B | [床下面][还有][很多东西]……[这是什么]？[去年的蛋糕]？ | chuáng xiàmiàn / hái yǒu / hěn duō dōngxi / zhè shì shénme / qùnián de dàngāo
+A | [哎呀]！[快扔了]！ | āiyā / kuài rēng le
+B | [等等]，[有人来了]……[是你妈妈]！[她说][今天][就来了]！ | děngdeng / yǒu rén lái le / shì nǐ māma / tā shuō / jīntiān / jiù lái le
+A | [啊]？[我们][干活儿][太慢了]！ | á / wǒmen / gànhuór / tài màn le
+
+## 4-16b | She scolds her flatmate for wasting tissues, plastic and water; he points at her air conditioner
+Q: What does he use too much of? | 纸巾
+Q: How long are his showers? | 一个小时
+Q: What does she keep on from morning to night? | 空调
+A | [你又][用了][这么多纸巾]！[太浪费了]。 | nǐ yòu / yòng le / zhème duō zhǐjīn / tài làngfèi le
+B | [只是][几张]。 | zhǐ shì / jǐ zhāng
+A | [还有][这些][塑料的东西]，[很不环保]。 | hái yǒu / zhèxiē / sùliào de dōngxi / hěn bù huánbǎo
+B | [好吧好吧]，[我以后][节约]。 | hǎo ba hǎo ba / wǒ yǐhòu / jiéyuē
+A | [还有]，[洗澡][别洗][一个小时]，[要节约用水]。 | hái yǒu / xǐ zǎo / bié xǐ / yí ge xiǎoshí / yào jiéyuē yòng shuǐ
+B | [你呢]？[你的空调][从早开到晚]！[到了月底][要花多少钱]？ | nǐ ne / nǐ de kōngtiáo / cóng zǎo kāi dào wǎn / dào le yuèdǐ / yào huā duōshao qián
+A | [那][不一样]……[那是因为][我怕热]。 | nà / bù yíyàng / nà shì yīnwèi / wǒ pà rè
+B | [哈哈]，[那我][也是因为][我怕脏]！ | hāha / nà wǒ / yě shì yīnwèi / wǒ pà zāng
+
+## 4-16c | Cleaning day: her son says he has homework, then "cleans" his room by pushing everything under the bed
+Q: What was he doing? | 玩游戏
+Q: What does his mother ask him to clean? | 他的房间
+Q: Where did he put his things? | 床下面
+A | [儿子]，[你在干什么]？ | érzi / nǐ zài gàn shénme
+B | [玩游戏]。 | wán yóuxì
+A | [别玩了]，[来][帮我][干活儿]！[今天][打扫卫生]。 | bié wán le / lái / bāng wǒ / gànhuór / jīntiān / dǎsǎo wèishēng
+B | [我要][做作业]…… | wǒ yào / zuò zuòyè
+A | [你刚才][不是在][玩游戏吗]？[去][打扫][你的房间]。 | nǐ gāngcái / bú shì zài / wán yóuxì ma / qù / dǎsǎo / nǐ de fángjiān
+B | [妈妈]，[打扫完了]！[你看]，[多干净]！ | māma / dǎsǎo wán le / nǐ kàn / duō gānjìng
+A | [这么快]？[辛苦了]！[等等]……[你的东西][都在哪儿]？ | zhème kuài / xīnkǔ le / děngdeng / nǐ de dōngxi / dōu zài nǎr
+B | [都][在床下面]。 | dōu / zài chuáng xiàmiàn
+A | [哈哈]，[这不叫打扫]！ | hāha / zhè bú jiào dǎsǎo
+
+## 4-17a | He refuses the coat because it's warm out; a few minutes later he's back asking for the thick one
+Q: What was he wearing when he left? | 毛衣
+Q: Where is the thick coat? | 挂在门后面
+Q: Why did he come back? | 外面风很大
+A | [外面][很冷]，[穿上外套]！ | wàimiàn / hěn lěng / chuān shang wàitào
+B | [不用]，[今天][很暖和]。[我穿了][毛衣]。 | bú yòng / jīntiān / hěn nuǎnhuo / wǒ chuān le / máoyī
+A | [一件毛衣][不行]。[还有][帽子]，[戴上]！ | yí jiàn máoyī / bù xíng / hái yǒu / màozi / dài shang
+B | [妈妈]，[我不是][小孩子了]！ | māma / wǒ bú shì / xiǎo háizi le
+B | [妈妈]……[那件][厚外套][在哪儿]？ | māma / nà jiàn / hòu wàitào / zài nǎr
+A | [哈哈]，[挂在门后面]。[不是][很暖和吗]？ | hāha / guà zài mén hòumiàn / bú shì / hěn nuǎnhuo ma
+B | [外面][风很大]！ | wàimiàn / fēng hěn dà
+A | [帽子][也戴上吧]？ | màozi / yě dài shang ba
+B | [嗯]……[戴上]。 | ǹg / dài shang
+
+## 4-17b | She got a haircut and he can't tell what changed: he isn't wearing his glasses
+Q: What did she do today? | 理发
+Q: What does he guess first? | 新眼镜
+Q: Why can't he see well? | 他没戴眼镜
+A | [你看][我][有什么不一样]？ | nǐ kàn / wǒ / yǒu shénme bù yíyàng
+B | [嗯]……[新眼镜]？ | ǹg / xīn yǎnjìng
+A | [不对]！[我没戴眼镜]！ | bú duì / wǒ méi dài yǎnjìng
+B | [哦]……[新毛衣]？ | ò / xīn máoyī
+A | [我今天][去理发了]！ | wǒ jīntiān / qù lǐfà le
+B | [啊]，[对对对]！[很美]！[这个样子][很好看]！ | à / duì duì duì / hěn měi / zhège yàngzi / hěn hǎokàn
+A | [你刚才][一点儿][都没看出来]！ | nǐ gāngcái / yìdiǎnr / dōu méi kàn chūlai
+B | [不好意思]，[我今天][没戴眼镜]，[看不清楚]！ | bù hǎoyìsi / wǒ jīntiān / méi dài yǎnjìng / kàn bu qīngchu
+A | [哈哈]，[那你][去照照镜子]，[你也该][理发了]！ | hāha / nà nǐ / qù zhàozhao jìngzi / nǐ yě gāi / lǐfà le
+
+## 4-17c | He dresses for tomorrow's meeting with a new boss: leather shoes, holes in every sock; the meeting is online
+Q: Who is he meeting tomorrow? | 新公司的经理
+Q: What's wrong with his socks? | 都破了
+Q: Where will the meeting be? | 在网上
+B | [明天][我要见][新公司的经理]。[穿什么好]？ | míngtiān / wǒ yào jiàn / xīn gōngsī de jīnglǐ / chuān shénme hǎo
+A | [穿那双][新皮鞋]。 | chuān nà shuāng / xīn píxié
+B | [好]。[袜子呢]？[我的袜子][都破了]！ | hǎo / wàzi ne / wǒ de wàzi / dōu pò le
+A | [都破了]？[你看看][这双]。 | dōu pò le / nǐ kànkan / zhè shuāng
+B | [这双][太厚了]，[是冬天的]。 | zhè shuāng / tài hòu le / shì dōngtiān de
+A | [没关系]，[穿上皮鞋]，[别人][看不见]。 | méi guānxi / chuān shang píxié / biérén / kàn bu jiàn
+B | [哦]，[等等]……[明天][是在网上见]！ | ò / děngdeng / míngtiān / shì zài wǎng shang jiàn
+A | [哈哈]，[那][皮鞋][也不用穿了]！[脱了吧]，[把外套][挂好]。 | hāha / nà / píxié / yě bú yòng chuān le / tuō le ba / bǎ wàitào / guà hǎo
+
+## 4-18a | The soup is salty because they both salted it; water fixes the salt and kills the taste
+Q: Why is the soup salty? | 两个人都放了盐
+Q: How does it taste after the water? | 没有味道了
+Q: What do they decide in the end? | 出去吃
+A | [你喝一口]，[汤的味道][怎么样]？ | nǐ hē yì kǒu / tāng de wèidào / zěnmeyàng
+B | [嗯]……[有点儿咸]。 | ǹg / yǒudiǎnr xián
+A | [咸]？[我只放了][一次盐]。 | xián / wǒ zhǐ fàng le / yí cì yán
+B | [我刚才][也放了][一次]！ | wǒ gāngcái / yě fàng le / yí cì
+A | [哎呀]！[那][加一点儿水吧]。 | āiyā / nà / jiā yìdiǎnr shuǐ ba
+B | [现在][不咸了]，[可是][没有味道了]。 | xiànzài / bù xián le / kěshì / méi yǒu wèidào le
+A | [那][放一点儿辣的]？ | nà / fàng yìdiǎnr là de
+B | [好]……[哇]，[现在][又辣][又酸]！ | hǎo / wā / xiànzài / yòu là / yòu suān
+A | [哈哈]，[我们][还是][出去吃吧]。 | hāha / wǒmen / háishi / chūqu chī ba
+
+## 4-18b | On a snack street she makes him try something that smells sour; it's delicious, and far too spicy
+Q: What does the snack smell like? | 有点儿酸
+Q: What's the problem with it? | 太辣了
+Q: What does she give him to drink? | 鲜牛奶
+A | [这条街][有很多小吃]，[都是这儿的美食]。 | zhè tiáo jiē / yǒu hěn duō xiǎochī / dōu shì zhèr de měishí
+B | [那个][是什么]？[什么味]？ | nàge / shì shénme / shénme wèi
+A | [你闻闻]。 | nǐ wénwen
+B | [闻起来][有点儿酸]…… | wén qǐlai / yǒudiǎnr suān
+A | [吃起来][很好吃]！[你试试]。 | chī qǐlai / hěn hǎochī / nǐ shìshi
+B | [嗯]……[好吃]！[不过][太辣了]，[我要喝水]！ | ǹg / hǎochī / búguò / tài là le / wǒ yào hē shuǐ
+A | [喝这个]，[这是][鲜牛奶]。 | hē zhège / zhè shì / xiān niúnǎi
+B | [哇]，[好多了]。[下一个][吃什么]？ | wā / hǎo duō le / xià yí ge / chī shénme
+
+## 4-18c | A sick boy refuses bitter medicine; he bargains for candy, and his mother promises fish soup
+Q: Why doesn't he want the medicine? | 太苦了
+Q: How many sweets does he want? | 两块
+Q: What will his mother cook tonight? | 鱼汤
+B | [妈妈]，[这个药][太苦了]！[我不想吃]。 | māma / zhège yào / tài kǔ le / wǒ bù xiǎng chī
+A | [苦][也要吃]。[吃完了][给你][一块糖]。 | kǔ / yě yào chī / chī wán le / gěi nǐ / yí kuài táng
+B | [我要][两块]！ | wǒ yào / liǎng kuài
+A | [好吧]。[晚上][我给你][做鱼汤]，[很鲜的]。 | hǎo ba / wǎnshang / wǒ gěi nǐ / zuò yú tāng / hěn xiān de
+B | [鱼汤]？[我不喜欢][鱼的味]。 | yú tāng / wǒ bù xǐhuan / yú de wèi
+A | [你闻闻]，[一点儿][都没有]。 | nǐ wénwen / yìdiǎnr / dōu méi yǒu
+B | [嗯]……[真的][没有]。[好吧]，[我喝]。 | ǹg / zhēn de / méi yǒu / hǎo ba / wǒ hē
+A | [先吃药]！[别忘了]！ | xiān chī yào / bié wàng le
