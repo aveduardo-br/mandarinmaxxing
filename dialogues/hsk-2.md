@@ -163,7 +163,7 @@ Q: What is her surname? | 也姓陈
 Q: Who is with him, and what's her surname? | 他妻子，也姓陈
 Q: What does she tell them to do if they need something? | 找她
 B | [你好]！[我介绍一下自己]：[我姓陈]，[是新来的]。 | nǐ hǎo / wǒ jièshào yíxià zìjǐ / wǒ xìng Chén / shì xīn lái de
-A | [你也姓陈]？[我也姓陈]！[我介绍一下]，[我叫陈Ana]。 | nǐ yě xìng Chén / wǒ yě xìng Chén / wǒ jièshào yíxià / wǒ jiào Chén Ana
+A | [你也姓陈]？[我也姓陈]！ | nǐ yě xìng Chén / wǒ yě xìng Chén
 B | [哈哈]，[真的]？[这位是我妻子]，[她也姓陈]！ | hāha / zhēn de / zhè wèi shì wǒ qīzi / tā yě xìng Chén
 A | [你好]！[你们住在这儿]？ | nǐ hǎo / nǐmen zhù zài zhèr
 B | [是啊]，[住在那边]。 | shì a / zhù zài nàbiān
@@ -449,3 +449,260 @@ A | [我上去做什么]？ | wǒ shàngqù zuò shénme
 B | [我的电脑有问题]。 | wǒ de diànnǎo yǒu wèntí
 A | [吃完饭再看]！[快下来]！[菜都冷了]！ | chī wán fàn zài kàn / kuài xiàlái / cài dōu lěng le
 B | [好吧]，[我下去了]！ | hǎo ba / wǒ xiàqù le
+
+## 2-13a | He searches everywhere for his phone, and he's holding it
+Q: What is he looking for? | 手机
+Q: Where does he look? | 书包里面，桌子上面，椅子下面
+Q: Where was it? | 他正拿着
+B | [我的手机呢]？[你看见了吗]？ | wǒ de shǒujī ne / nǐ kànjiàn le ma
+A | [在你的书包里面吧]？ | zài nǐ de shūbāo lǐmiàn ba
+B | [书包里面没有]。[桌子上面也没有]。 | shūbāo lǐmiàn méiyǒu / zhuōzi shàngmiàn yě méiyǒu
+A | [椅子下面呢]？ | yǐzi xiàmiàn ne
+B | [也没有]！[哎呀]，[我的手机]…… | yě méiyǒu / āiyā / wǒ de shǒujī
+A | [哈哈]，[你看]，[你正拿着呢]！ | hāha / nǐ kàn / nǐ zhèng ná zhe ne
+B | [哦]……[不好意思]！ | ò / bù hǎoyìsi
+
+## 2-13b | Her pen is broken; he lends one, but his only notebook is already full
+Q: Why does she need a pen? | 她的笔坏了
+Q: Where is his pen? | 书包里
+Q: Does he have a notebook to spare? | 只有一个，上面都是他写的字
+Q: Where will she write? | 下面
+A | [你有笔吗]？[我的笔坏了]。 | nǐ yǒu bǐ ma / wǒ de bǐ huài le
+B | [有]，[在我的书包里]，[你拿吧]。 | yǒu / zài wǒ de shūbāo li / nǐ ná ba
+A | [谢谢]！[还有本子吗]？ | xièxie / hái yǒu běnzi ma
+B | [本子]？[我只有一个]，[上面都是我写的字]。 | běnzi / wǒ zhǐ yǒu yí ge / shàngmiàn dōu shì wǒ xiě de zì
+A | [没关系]，[我写在下面]！ | méi guānxi / wǒ xiě zài xiàmiàn
+B | [好吧]……[别写太多]！ | hǎo ba / bié xiě tài duō
+
+## 2-13c | His notebook isn't on the table: it's under it, and the dog has eaten it
+Q: Where does mom think the notebook is? | 桌子上面
+Q: Where was it? | 桌子下面
+Q: What happened to it? | 狗吃了，坏了
+Q: What does mom tell him to do? | 明天告诉老师
+B | [妈妈]，[我的本子在哪儿]？ | māma / wǒ de běnzi zài nǎr
+A | [在桌子上面]。 | zài zhuōzi shàngmiàn
+B | [没有啊]！ | méiyǒu a
+A | [你看看桌子下面]。 | nǐ kànkan zhuōzi xiàmiàn
+B | [哦]，[在下面]……[哎呀]！[坏了]！[狗吃了我的本子]！ | ò / zài xiàmiàn / āiyā / huài le / gǒu chī le wǒ de běnzi
+A | [哈哈]！[那你明天告诉老师吧]。 | hāha / nà nǐ míngtiān gàosu lǎoshī ba
+
+## 2-14a | She's going out without a coat; Dad tells her it's snowing outside
+Q: Where is she going? | 跟朋友去看电影
+Q: When will she be back? | 十点
+Q: What is the weather like? | 下雪了
+Q: What does she do? | 再穿一件
+A | [爸爸]，[我出去一下]！ | bàba / wǒ chūqù yíxià
+B | [你去哪儿]？[几点回来]？ | nǐ qù nǎr / jǐ diǎn huílái
+A | [跟朋友去看电影]，[十点回来]。 | gēn péngyou qù kàn diànyǐng / shí diǎn huílái
+B | [外面很冷]，[多穿一点儿衣服]！ | wàimiàn hěn lěng / duō chuān yìdiǎnr yīfu
+A | [不冷]，[不冷]！ | bù lěng / bù lěng
+B | [外面下雪了]！ | wàimiàn xià xuě le
+A | [下雪了]？[哦]……[等一会儿]，[我再穿一件]。 | xià xuě le / ò / děng yíhuìr / wǒ zài chuān yí jiàn
+
+## 2-14b | She tells him to get up for work, but it's Sunday
+Q: What time is it? | 八点
+Q: What time does he start work? | 九点
+Q: What day is it? | 星期天
+Q: What does he do? | 再睡一会儿
+A | [快起来]！[已经八点了]！ | kuài qǐlái / yǐjīng bā diǎn le
+B | [嗯]……[再睡一会儿]。 | ǹg / zài shuì yíhuìr
+A | [你九点上班]！[快起来]！ | nǐ jiǔ diǎn shàngbān / kuài qǐlái
+B | [今天星期几]？ | jīntiān xīngqī jǐ
+A | [星期]……[哦]，[今天星期天]！ | xīngqī / ò / jīntiān xīngqītiān
+B | [哈哈]，[那我再睡一会儿]！ | hāha / nà wǒ zài shuì yíhuìr
+A | [好吧]，[我出门了]，[一会儿回来]。 | hǎo ba / wǒ chūmén le / yíhuìr huílái
+
+## 2-14c | At eleven at night he's outside her place: she left her phone with him
+Q: Where is he? | 她家外面
+Q: What time is it? | 十一点
+Q: Why did he come? | 她的手机在他那儿
+Q: What does he do after? | 回去
+B | [喂]，[我在你家外面]，[你出来一下]！ | wéi / wǒ zài nǐ jiā wàimiàn / nǐ chūlái yíxià
+A | [现在]？[十一点了]！[你为什么来]？ | xiànzài / shíyī diǎn le / nǐ wèi shénme lái
+B | [你的手机][在我这儿]！ | nǐ de shǒujī / zài wǒ zhèr
+A | [哦]！[我的手机]！[我出来了]！ | ò / wǒ de shǒujī / wǒ chūlái le
+B | [给你]。[我回去了]。 | gěi nǐ / wǒ huíqù le
+A | [谢谢]！[回去慢一点儿]！ | xièxie / huíqù màn yìdiǎnr
+
+## 2-15a | Nobody knows what the word means: not her, not the absent teacher, not even her brother who teaches
+Q: What does he want to know? | 这个词的意思
+Q: Why can't they ask the teacher? | 老师今天不在
+Q: What does her brother do? | 在高中教汉语
+Q: Does her brother know? | 他也不懂
+B | [这个词是什么意思]？ | zhège cí shì shénme yìsi
+A | [哪个词]？[哦]，[我也不懂]。[问老师吧]。 | nǎge cí / ò / wǒ yě bù dǒng / wèn lǎoshī ba
+B | [老师今天不在]。 | lǎoshī jīntiān bú zài
+A | [那问我哥哥]！[他在高中教汉语]。 | nà wèn wǒ gēge / tā zài gāozhōng jiāo Hànyǔ
+B | [真的]？[那你给他打电话吧]！ | zhēn de / nà nǐ gěi tā dǎ diànhuà ba
+A | [好]……[哎呀]，[他说他也不懂]！ | hǎo / āiyā / tā shuō tā yě bù dǒng
+
+## 2-15b | He thinks the exam went badly for one wrong answer; he came first in the class
+Q: How many did he get wrong? | 一个
+Q: Which one? | 第三个题
+Q: What place did he get in the class? | 第一名
+A | [你考得怎么样]？ | nǐ kǎo de zěnmeyàng
+B | [不好]。[第三个题][我错了]。 | bù hǎo / dì sān ge tí / wǒ cuò le
+A | [就错了一个]？[那很好啊]！ | jiù cuò le yí ge / nà hěn hǎo a
+B | [嗯]……[可能吧]。 | ǹg / kěnéng ba
+A | [老师说]，[这次考试][你是我们班第一名]！ | lǎoshī shuō / zhè cì kǎoshì / nǐ shì wǒmen bān dì yī míng
+B | [第一名]？[哇]，[真的]？ | dì yī míng / wā / zhēn de
+
+## 2-15c | School starts Monday; they thought they were in the same class, but their rooms are next door
+Q: When does school start? | 下星期一
+Q: Which classroom is she in? | 三零五
+Q: Are they in the same class? | 不是
+Q: What will they do after class? | 一起吃饭
+A | [下星期一开学]！[开学就有考试]，[你准备好了吗]？ | xià xīngqīyī kāixué / kāixué jiù yǒu kǎoshì / nǐ zhǔnbèi hǎo le ma
+B | [准备好了]！[我们在哪个教室]？ | zhǔnbèi hǎo le / wǒmen zài nǎge jiàoshì
+A | [三零五教室]。 | sān líng wǔ jiàoshì
+B | [三零五]？[我在三零六]！[我们不是一个班]？ | sān líng wǔ / wǒ zài sān líng liù / wǒmen bú shì yí ge bān
+A | [哎呀]，[不是]……[那下课了一起吃饭吧]！ | āiyā / bú shì / nà xiàkè le yìqǐ chī fàn ba
+B | [好啊]！ | hǎo a
+
+## 2-16a | He wants basketball, she plays soccer; and she says she's faster than him
+Q: What does he want to play? | 篮球
+Q: What does she like to play? | 足球
+Q: Who says they are faster? | 她
+B | [下午我们去打篮球吧]！ | xiàwǔ wǒmen qù dǎ lánqiú ba
+A | [篮球]？[我不太会]。[我喜欢踢足球]。 | lánqiú / wǒ bú tài huì / wǒ xǐhuan tī zúqiú
+B | [你会踢足球]？[我也喜欢]！ | nǐ huì tī zúqiú / wǒ yě xǐhuan
+A | [我经常跟朋友踢]。 | wǒ jīngcháng gēn péngyou tī
+B | [好]，[那我们去踢足球]！[我跑得很快]！ | hǎo / nà wǒmen qù tī zúqiú / wǒ pǎo de hěn kuài
+A | [哈哈]，[我比你快]！ | hāha / wǒ bǐ nǐ kuài
+
+## 2-16b | He says he runs every morning; it turns out he has run once
+Q: What does he say he does every morning? | 跑步
+Q: Why didn't he run today? | 下雨了
+Q: How many times has he really run? | 一次
+Q: What does she invite him to do? | 游泳
+A | [你每天运动吗]？ | nǐ měi tiān yùndòng ma
+B | [运动]！[我每天早上跑步]。 | yùndòng / wǒ měi tiān zǎoshang pǎobù
+A | [每天]？[真的]？[今天跑了吗]？ | měi tiān / zhēn de / jīntiān pǎo le ma
+B | [今天]……[下雨了]，[没跑]。 | jīntiān / xià yǔ le / méi pǎo
+A | [昨天呢]？ | zuótiān ne
+B | [昨天太忙了]……[好吧]，[我跑过一次]。 | zuótiān tài máng le / hǎo ba / wǒ pǎo guo yí cì
+A | [哈哈]！[那明天跟我一起去游泳吧]！ | hāha / nà míngtiān gēn wǒ yìqǐ qù yóuyǒng ba
+
+## 2-16c | She swam for an hour; he can't swim, and is worried the water is cold
+Q: What did she do? | 游泳
+Q: For how long? | 一个小时
+Q: Can he swim? | 不会
+Q: When will they go together? | 星期六
+B | [你去哪儿了]？ | nǐ qù nǎr le
+A | [我去游泳了]！[游了一个小时]。 | wǒ qù yóuyǒng le / yóu le yí ge xiǎoshí
+B | [一个小时]？[你游得真好]！[我不会游泳]。 | yí ge xiǎoshí / nǐ yóu de zhēn hǎo / wǒ bú huì yóuyǒng
+A | [我帮你]！[星期六一起去吧]。 | wǒ bāng nǐ / xīngqīliù yìqǐ qù ba
+B | [好啊]……[但是]，[水冷吗]？ | hǎo a / dànshì / shuǐ lěng ma
+A | [不冷]！[你会喜欢的]。 | bù lěng / nǐ huì xǐhuan de
+
+## 2-17a | She dances; he only goes online, where he watches dancing all the time
+Q: What is his hobby? | 上网
+Q: What is her hobby? | 跳舞
+Q: What does he often watch online? | 跳舞
+Q: Does he agree to go? | 去看看
+A | [你有什么爱好]？ | nǐ yǒu shénme àihào
+B | [我]……[我喜欢上网]。 | wǒ / wǒ xǐhuan shàngwǎng
+A | [上网]？[没意思]！[我的爱好是跳舞]。 | shàngwǎng / méi yìsi / wǒ de àihào shì tiàowǔ
+B | [跳舞]？[我在网上][经常看跳舞]！ | tiàowǔ / wǒ zài wǎngshang / jīngcháng kàn tiàowǔ
+A | [哈哈]，[看跳舞][没意思]！[跟我一起去跳舞吧]！ | hāha / kàn tiàowǔ / méi yìsi / gēn wǒ yìqǐ qù tiàowǔ ba
+B | [我不会跳舞]……[好吧]，[去看看]！ | wǒ bú huì tiàowǔ / hǎo ba / qù kànkan
+
+## 2-17b | She wants to go draw birds on Saturday; it'll be cloudy, so Sunday, when it's sunny
+Q: What does she want to do? | 画鸟
+Q: What's the weather on Saturday? | 阴天
+Q: And on Sunday? | 晴天
+Q: What will he do? | 看鸟
+B | [星期六你做什么]？ | xīngqīliù nǐ zuò shénme
+A | [我想去画鸟]。 | wǒ xiǎng qù huà niǎo
+B | [画鸟]？[真有意思]！[但是星期六阴天]。 | huà niǎo / zhēn yǒu yìsi / dànshì xīngqīliù yīntiān
+A | [阴天]？[那星期天呢]？ | yīntiān / nà xīngqītiān ne
+B | [星期天晴天]！ | xīngqītiān qíngtiān
+A | [好]，[那就星期天]！[你也来吗]？ | hǎo / nà jiù xīngqītiān / nǐ yě lái ma
+B | [我不会画]……[我去看鸟]！ | wǒ bú huì huà / wǒ qù kàn niǎo
+
+## 2-17c | Great Wall tickets are cheaper online, but online they're sold out
+Q: Where are they going? | 长城
+Q: How much is a ticket at the gate? | 四十块
+Q: And online? | 三十五
+Q: Why don't they buy online? | 网上的门票没有了
+A | [星期天我们去长城吧]！ | xīngqītiān wǒmen qù Chángchéng ba
+B | [好啊]！[门票多少钱]？ | hǎo a / ménpiào duōshao qián
+A | [四十块]。[网上买][便宜一点儿]，[三十五]。 | sìshí kuài / wǎngshang mǎi / piányi yìdiǎnr / sānshíwǔ
+B | [那我们在网上买吧]！ | nà wǒmen zài wǎngshang mǎi ba
+A | [哎呀]，[网上的门票][没有了]！ | āiyā / wǎngshang de ménpiào / méiyǒu le
+B | [没事]，[多五块钱]，[去那儿买吧]。 | méishì / duō wǔ kuài qián / qù nàr mǎi ba
+
+## 2-18a | He has a headache and there's no medicine at home; she goes to the pharmacy
+Q: What's wrong with him? | 头疼，太累了
+Q: Did he take medicine? Why? | 没有，家里没有药
+Q: Where is she going? | 药店
+Q: Until when is it open? | 十点
+A | [你怎么了]？[不舒服吗]？ | nǐ zěnme le / bù shūfu ma
+B | [头疼]。[我太累了]。 | tóu téng / wǒ tài lèi le
+A | [吃药了吗]？ | chī yào le ma
+B | [没有]，[家里没有药]。 | méiyǒu / jiā li méiyǒu yào
+A | [我去药店给你买]！[你在家休息]。 | wǒ qù yàodiàn gěi nǐ mǎi / nǐ zài jiā xiūxi
+B | [谢谢]……[药店晚上开吗]？ | xièxie / yàodiàn wǎnshang kāi ma
+A | [开]，[开到十点]。 | kāi / kāi dào shí diǎn
+
+## 2-18b | At the doctor's: nothing's wrong, he's just tired, and he needs sleep, not medicine
+Q: Where does it hurt? | 那儿
+Q: What does the doctor say about his health? | 身体很好，就是太累了
+Q: Does he need medicine? | 不要
+Q: What should he do? | 每天睡八个小时
+A | [哪儿疼]？ | nǎr téng
+B | [这儿]……[哎呀]！ | zhèr / āiyā
+A | [别动]，[别动]。[这儿疼吗]？ | bié dòng / bié dòng / zhèr téng ma
+B | [不疼]。[那儿疼]。 | bù téng / nàr téng
+A | [没事]，[你身体很好]。[就是太累了]，[多休息]。 | méishì / nǐ shēntǐ hěn hǎo / jiù shì tài lèi le / duō xiūxi
+B | [要吃药吗]？ | yào chī yào ma
+A | [不要]。[每天睡八个小时]，[就好了]。 | bú yào / měi tiān shuì bā ge xiǎoshí / jiù hǎo le
+
+## 2-18c | Mom calls: he feels better after the medicine, but he's going to work anyway
+Q: Does it still hurt? | 不疼了
+Q: What did he do yesterday? | 吃了药
+Q: Is he working today? | 上班
+Q: What does mom tell him? | 别太累了，不舒服就回家
+A | [你身体怎么样]？[还疼吗]？ | nǐ shēntǐ zěnmeyàng / hái téng ma
+B | [好多了]！[昨天吃了药]，[今天不疼了]。 | hǎo duō le / zuótiān chī le yào / jīntiān bù téng le
+A | [那你今天上班吗]？ | nà nǐ jīntiān shàngbān ma
+B | [上班]……[今天很忙]。 | shàngbān / jīntiān hěn máng
+A | [别太累了]！[不舒服就回家]！ | bié tài lèi le / bù shūfu jiù huí jiā
+B | [知道了]，[知道了]！ | zhīdào le / zhīdào le
+
+## 2-19a | What to give mom tomorrow: he gave flowers last year, but his cooking is worse
+Q: Whose birthday is tomorrow? | 他妈妈的
+Q: What did he give her last year? | 花
+Q: Why shouldn't he cook for her? | 她会生病
+Q: What will he give in the end? | 花
+B | [明天是我妈妈的生日]，[我送她什么]？ | míngtiān shì wǒ māma de shēngrì / wǒ sòng tā shénme
+A | [送花吧]！[妈妈都喜欢花]。 | sòng huā ba / māma dōu xǐhuan huā
+B | [花]？[我去年送了花]。 | huā / wǒ qùnián sòng le huā
+A | [那]……[你给她做饭吧]！ | nà / nǐ gěi tā zuò fàn ba
+B | [我做的饭]？[她会生病的]！ | wǒ zuò de fàn / tā huì shēngbìng de
+A | [哈哈]！[好吧]，[还是送花吧]。 | hāha / hǎo ba / háishi sòng huā ba
+
+## 2-19b | She seems to have forgotten his birthday, but she had a present ready
+Q: What's the date today? | 十月八号
+Q: Whose birthday is it? | 他的
+Q: Did she forget? | 没有，她记得
+Q: What does she say as she gives the present? | 希望你喜欢
+A | [今天是几号]？ | jīntiān shì jǐ hào
+B | [十月八号]。[怎么了]？ | shí yuè bā hào / zěnme le
+A | [没事]……[你今天不忙吧]？ | méishì / nǐ jīntiān bù máng ba
+B | [不忙]。[哦]……[今天是我的生日]！[你不记得吗]？ | bù máng / ò / jīntiān shì wǒ de shēngrì / nǐ bú jìde ma
+A | [哈哈]，[我记得]！[生日快乐]！[这是送你的]！ | hāha / wǒ jìde / shēngrì kuàilè / zhè shì sòng nǐ de
+B | [哇]！[谢谢]！ | wā / xièxie
+A | [希望你喜欢]！ | xīwàng nǐ xǐhuan
+
+## 2-19c | Work keeps him from going home for New Year, so she invites him to her family's
+Q: Is he going home for New Year? Why? | 不回，公司很忙
+Q: What does he hope? | 明年能回家
+Q: Where will he spend New Year? | 她家
+Q: What is best at her home? | 她妈妈做的饺子
+A | [快要过年了]！[你回家过年吗]？ | kuàiyào guònián le / nǐ huí jiā guònián ma
+B | [想回家]，[但是公司很忙]。 | xiǎng huí jiā / dànshì gōngsī hěn máng
+A | [过年也上班]？ | guònián yě shàngbān
+B | [是啊]……[我希望][明年能回家]。 | shì a / wǒ xīwàng / míngnián néng huí jiā
+A | [那你来我家过年吧]！[我妈妈做的饺子][最好吃]！ | nà nǐ lái wǒ jiā guònián ba / wǒ māma zuò de jiǎozi / zuì hǎochī
+B | [真的]？[太好了]！[过年好]！ | zhēn de / tài hǎo le / guònián hǎo

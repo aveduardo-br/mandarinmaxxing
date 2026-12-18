@@ -198,3 +198,96 @@ Not yet read by a native speaker.
 2-12.4 | [我们进去吧]。 | wǒmen jìnqù ba | let's go in
 2-12.4 | [你上去吧]，[我等你]。 | nǐ shàngqù ba / wǒ děng nǐ | go on up / I'll wait for you
 2-12.4 | [我下去][买东西]。 | wǒ xiàqù / mǎi dōngxi | I'm going down / to buy something
+
+## 13
+2-13.1 | [我的书包呢]？ | wǒ de shūbāo ne | where's my schoolbag
+2-13.1 | [你拿了我的手机吗]？ | nǐ ná le wǒ de shǒujī ma | did you take my phone
+2-13.1 | [在书包里面]。 | zài shūbāo lǐmiàn | it's in the bag
+2-13.1 | [我帮你拿]！ | wǒ bāng nǐ ná | I'll carry it for you
+2-13.2 | [在桌子上面]。 | zài zhuōzi shàngmiàn | it's on the table
+2-13.2 | [上面写着什么]？ | shàngmiàn xiě zhe shénme | what does it say on it
+2-13.2 | [你的本子][在这儿]。 | nǐ de běnzi / zài zhèr | your notebook / is here
+2-13.3 | [我的手机坏了]！ | wǒ de shǒujī huài le | my phone is broken
+2-13.3 | [你有笔吗]？ | nǐ yǒu bǐ ma | do you have a pen
+2-13.3 | [在椅子下面]。 | zài yǐzi xiàmiàn | it's under the chair
+
+## 14
+2-14.1 | [我出门了]！ | wǒ chūmén le | I'm heading out
+2-14.1 | [你几点回来]？ | nǐ jǐ diǎn huílái | what time will you be back
+2-14.1 | [我回来了]！ | wǒ huílái le | I'm home
+2-14.1 | [早一点儿回来]！ | zǎo yìdiǎnr huílái | come back early
+2-14.2 | [我出去一下]。 | wǒ chūqù yíxià | I'm stepping out for a bit
+2-14.2 | [外面很冷]。 | wàimiàn hěn lěng | it's cold outside
+2-14.2 | [我们出去吃饭吧]！ | wǒmen chūqù chī fàn ba | let's eat out
+2-14.3 | [等一会儿]！ | děng yíhuìr | wait a moment
+2-14.3 | [快起来]！ | kuài qǐlái | get up
+2-14.3 | [我一会儿就来]。 | wǒ yíhuìr jiù lái | I'll be there in a moment
+2-14.4 | [你出来一下]。 | nǐ chūlái yíxià | come out for a sec
+2-14.4 | [我要回去了]。 | wǒ yào huíqù le | I have to go back
+2-14.4 | [你回去吧]。 | nǐ huíqù ba | you can go back
+
+## 15
+2-15.1 | [谁教你们汉语]？ | shéi jiāo nǐmen Hànyǔ | who teaches you Chinese
+2-15.1 | [我们班][有三十个人]。 | wǒmen bān / yǒu sānshí ge rén | our class / has thirty people
+2-15.1 | [你是第几名]？ | nǐ shì dì jǐ míng | what place did you get
+2-15.1 | [你教什么]？ | nǐ jiāo shénme | what do you teach
+2-15.2 | [什么时候开学]？ | shénme shíhou kāixué | when does school start
+2-15.2 | [我们在哪个教室]？ | wǒmen zài nǎge jiàoshì | which classroom are we in
+2-15.2 | [我妹妹上高中了]。 | wǒ mèimei shàng gāozhōng le | my sister is in high school now
+2-15.3 | [我懂了]！ | wǒ dǒng le | I get it
+2-15.3 | [你考得怎么样]？ | nǐ kǎo de zěnmeyàng | how did your exam go
+2-15.3 | [这个题][我错了]。 | zhège tí / wǒ cuò le | this question / I got wrong
+2-15.3 | [我不懂]。 | wǒ bù dǒng | I don't understand
+2-15.4 | [这个词][是什么意思]？ | zhège cí / shì shénme yìsi | this word / what does it mean
+2-15.4 | [明天有考试]。 | míngtiān yǒu kǎoshì | there's a test tomorrow
+2-15.4 | [你什么意思]？ | nǐ shénme yìsi | what do you mean
+
+## 16
+2-16.1 | [你喜欢什么运动]？ | nǐ xǐhuan shénme yùndòng | what sports do you like
+2-16.1 | [我们去打球吧]！ | wǒmen qù dǎ qiú ba | let's go play ball
+2-16.1 | [你每天运动吗]？ | nǐ měi tiān yùndòng ma | do you exercise every day
+2-16.2 | [你会踢足球吗]？ | nǐ huì tī zúqiú ma | can you play soccer
+2-16.2 | [我们踢足球吧]！ | wǒmen tī zúqiú ba | let's play soccer
+2-16.2 | [我喜欢看足球]。 | wǒ xǐhuan kàn zúqiú | I like watching soccer
+2-16.3 | [我经常打篮球]。 | wǒ jīngcháng dǎ lánqiú | I often play basketball
+2-16.3 | [他跑得很快]。 | tā pǎo de hěn kuài | he runs fast
+2-16.3 | [别跑]！ | bié pǎo | don't run
+2-16.4 | [我每天早上跑步]。 | wǒ měi tiān zǎoshang pǎobù | I go running every morning
+2-16.4 | [你会游泳吗]？ | nǐ huì yóuyǒng ma | can you swim
+2-16.4 | [我们去游泳吧]！ | wǒmen qù yóuyǒng ba | let's go swimming
+2-16.4 | [游了一个小时]。 | yóu le yí ge xiǎoshí | swam for an hour
+
+## 17
+2-17.1 | [你有什么爱好]？ | nǐ yǒu shénme àihào | what are your hobbies
+2-17.1 | [真有意思]！ | zhēn yǒu yìsi | that's really interesting
+2-17.1 | [我的爱好是跳舞]。 | wǒ de àihào shì tiàowǔ | my hobby is dancing
+2-17.1 | [我们去跳舞吧]！ | wǒmen qù tiàowǔ ba | let's go dancing
+2-17.2 | [这个电影][没意思]。 | zhège diànyǐng / méi yìsi | this movie / is boring
+2-17.2 | [我在家上网]。 | wǒ zài jiā shàngwǎng | I'm home online
+2-17.2 | [今天阴天]。 | jīntiān yīntiān | it's cloudy today
+2-17.3 | [明天晴天]。 | míngtiān qíngtiān | tomorrow will be sunny
+2-17.3 | [你画得真好]！ | nǐ huà de zhēn hǎo | you draw really well
+2-17.3 | [我喜欢画鸟]。 | wǒ xǐhuan huà niǎo | I like drawing birds
+2-17.4 | [门票多少钱]？ | ménpiào duōshao qián | how much is a ticket
+2-17.4 | [网上买]，[便宜一点儿]。 | wǎngshang mǎi / piányi yìdiǎnr | buy it online / it's a bit cheaper
+2-17.4 | [我在网上看见的]。 | wǒ zài wǎngshang kànjiàn de | I saw it online
+
+## 18
+2-18.1 | [我不舒服]。 | wǒ bù shūfu | I don't feel well
+2-18.1 | [我太累了]！ | wǒ tài lèi le | I'm so tired
+2-18.1 | [你身体怎么样]？ | nǐ shēntǐ zěnmeyàng | how's your health
+2-18.1 | [别动]！ | bié dòng | don't move
+2-18.2 | [我头疼]。 | wǒ tóu téng | I have a headache
+2-18.2 | [哪儿疼]？ | nǎr téng | where does it hurt
+2-18.2 | [你吃药了吗]？ | nǐ chī yào le ma | did you take your medicine
+2-18.2 | [我去药店][买药]。 | wǒ qù yàodiàn / mǎi yào | I'm going to the pharmacy / to buy medicine
+
+## 19
+2-19.1 | [生日快乐]！ | shēngrì kuàilè | happy birthday
+2-19.1 | [这是送你的]！ | zhè shì sòng nǐ de | this is for you
+2-19.1 | [你的生日][是几月几号]？ | nǐ de shēngrì / shì jǐ yuè jǐ hào | your birthday / what date is it
+2-19.1 | [我想送她花]。 | wǒ xiǎng sòng tā huā | I want to give her flowers
+2-19.2 | [快要过年了]！ | kuàiyào guònián le | New Year is almost here
+2-19.2 | [希望你喜欢]！ | xīwàng nǐ xǐhuan | hope you like it
+2-19.2 | [你回家过年吗]？ | nǐ huí jiā guònián ma | are you going home for New Year
+2-19.2 | [过年好]！ | guònián hǎo | happy New Year
