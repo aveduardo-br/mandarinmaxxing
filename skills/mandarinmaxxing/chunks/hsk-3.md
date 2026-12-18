@@ -488,3 +488,78 @@ Not yet read by a native speaker.
 3-31.3 | [这个故事][很有意思]。 | zhège gùshi / hěn yǒu yìsi | this story / is really interesting
 3-31.3 | [我喜欢看电子书]。 | wǒ xǐhuan kàn diànzǐshū | I like reading e-books
 3-31.3 | [他懂得很多]。 | tā dǒngde hěn duō | he knows a lot
+
+## 32
+3-32.1 | [我想去中国留学]。 | wǒ xiǎng qù Zhōngguó liúxué | I want to study in China
+3-32.1 | [这是一个好机会]！ | zhè shì yí ge hǎo jīhuì | this is a great chance
+3-32.1 | [我喜欢学语言]。 | wǒ xǐhuan xué yǔyán | I like learning languages
+3-32.2 | [我想了解][中国文化]。 | wǒ xiǎng liǎojiě / Zhōngguó wénhuà | I want to understand / Chinese culture
+3-32.2 | [他是留学生]。 | tā shì liúxuéshēng | he's an international student
+3-32.2 | [你了解他吗]？ | nǐ liǎojiě tā ma | do you know him well
+3-32.3 | [这儿的生活][怎么样]？ | zhèr de shēnghuó / zěnmeyàng | life here / how is it
+3-32.3 | [比如]，[饺子]。 | bǐrú / jiǎozi | for example / dumplings
+3-32.3 | [我是西方人]。 | wǒ shì xīfāng rén | I'm a Westerner
+3-32.4 | [不但便宜]，[而且好吃]。 | búdàn piányi / érqiě hǎochī | not only cheap / but also tasty
+3-32.4 | [我喜欢东方的茶]。 | wǒ xǐhuan dōngfāng de chá | I like Eastern tea
+
+## 33
+3-33.1 | [我想请假]。 | wǒ xiǎng qǐngjià | I'd like to take time off
+3-33.1 | [我在办公室]。 | wǒ zài bàngōngshì | I'm at the office
+3-33.1 | [他是我同事]。 | tā shì wǒ tóngshì | he's my coworker
+3-33.2 | [下午有个会]。 | xiàwǔ yǒu ge huì | there's a meeting this afternoon
+3-33.2 | [经理找你]。 | jīnglǐ zhǎo nǐ | the manager is looking for you
+3-33.2 | [这个很重要]。 | zhège hěn zhòngyào | this is important
+3-33.3 | [会议几点结束]？ | huìyì jǐ diǎn jiéshù | what time does the meeting end
+3-33.3 | [你参加会议吗]？ | nǐ cānjiā huìyì ma | are you going to the meeting
+3-33.4 | [我在开会]。 | wǒ zài kāihuì | I'm in a meeting
+3-33.4 | [工作日][我很忙]。 | gōngzuòrì / wǒ hěn máng | on workdays / I'm busy
+3-33.4 | [主要是][太忙了]。 | zhǔyào shì / tài máng le | mainly / it's too busy
+
+## 34
+3-34.1 | [谢谢你的帮助]。 | xièxie nǐ de bāngzhù | thanks for your help
+3-34.1 | [这件事我来办]。 | zhè jiàn shì wǒ lái bàn | I'll take care of this
+3-34.1 | [他的要求太多了]。 | tā de yāoqiú tài duō le | he asks for too much
+3-34.2 | [那怎么办]？ | nà zěnme bàn | so what do we do
+3-34.2 | [我有办法]！ | wǒ yǒu bànfǎ | I've got an idea
+3-34.2 | [问题解决了]。 | wèntí jiějué le | the problem's solved
+3-34.3 | [这个方法很有用]。 | zhège fāngfǎ hěn yǒuyòng | this method really works
+3-34.3 | [还有其他办法吗]？ | hái yǒu qítā bànfǎ ma | is there any other way
+3-34.4 | [我受不了了]！ | wǒ shòu bu liǎo le | I can't take it anymore
+3-34.4 | [别影响他学习]。 | bié yǐngxiǎng tā xuéxí | don't disturb his studying
+3-34.4 | [我们关系很好]。 | wǒmen guānxì hěn hǎo | we get along really well
+3-34.5 | [根据天气][再决定]。 | gēnjù tiānqì / zài juédìng | depending on the weather / we'll decide then
+3-34.5 | [我也受到了影响]。 | wǒ yě shòudàole yǐngxiǎng | it affected me too
+
+## 35
+3-35.1 | [今天有比赛]！ | jīntiān yǒu bǐsài | there's a match today
+3-35.1 | [他是运动员]。 | tā shì yùndòngyuán | he's an athlete
+3-35.1 | [我们得了第一]！ | wǒmen déle dì yī | we came first
+3-35.2 | [你会打网球吗]？ | nǐ huì dǎ wǎngqiú ma | can you play tennis
+3-35.2 | [他得分了]！ | tā défēn le | he scored
+3-35.2 | [我们在球场见]。 | wǒmen zài qiúchǎng jiàn | see you at the court
+3-35.3 | [去体育馆][打羽毛球吧]。 | qù tǐyùguǎn / dǎ yǔmáoqiú ba | let's go to the gym / and play badminton
+3-35.3 | [他跳得很高]。 | tā tiào de hěn gāo | he jumps really high
+3-35.4 | [学校开运动会]。 | xuéxiào kāi yùndònghuì | the school is holding a sports day
+3-35.4 | [你得到了什么]？ | nǐ dédàole shénme | what did you get
+
+## 36
+3-36.1 | [今天晚上有晚会]。 | jīntiān wǎnshang yǒu wǎnhuì | there's a party tonight
+3-36.1 | [你最喜欢哪个节目]？ | nǐ zuì xǐhuan nǎge jiémù | which act did you like best
+3-36.1 | [她的表演][很好看]。 | tā de biǎoyǎn / hěn hǎokàn | her performance / was great
+3-36.2 | [你在听什么音乐]？ | nǐ zài tīng shénme yīnyuè | what music are you listening to
+3-36.2 | [小声一点儿]！ | xiǎo shēng yìdiǎnr | keep it down
+3-36.2 | [用耳机听吧]。 | yòng ěrjī tīng ba | use your headphones
+3-36.3 | [他是一个有名的画家]。 | tā shì yí ge yǒumíng de huàjiā | he's a famous painter
+3-36.4 | [你的声音真好听]！ | nǐ de shēngyīn zhēn hǎotīng | you have a lovely voice
+3-36.4 | [太难听了]！ | tài nántīng le | that sounds awful
+3-36.4 | [他是名人]。 | tā shì míngrén | he's a celebrity
+
+## 37
+3-37.1 | [你的兴趣是什么]？ | nǐ de xìngqù shì shénme | what are you into
+3-37.1 | [我喜欢玩游戏]。 | wǒ xǐhuan wán yóuxì | I like playing games
+3-37.1 | [我忘记了]！ | wǒ wàngjì le | I forgot
+3-37.2 | [你对什么感兴趣]？ | nǐ duì shénme gǎn xìngqù | what are you interested in
+3-37.2 | [我对新闻][很感兴趣]。 | wǒ duì xīnwén / hěn gǎn xìngqù | news / interests me a lot
+3-37.2 | [这个网站很好]。 | zhège wǎngzhàn hěn hǎo | this website is good
+3-37.3 | [我关注了你]！ | wǒ guānzhùle nǐ | I followed you
+3-37.3 | [我每天看报纸]。 | wǒ měitiān kàn bàozhǐ | I read the paper every day

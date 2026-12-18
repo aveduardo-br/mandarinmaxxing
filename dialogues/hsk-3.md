@@ -1282,3 +1282,223 @@ B | [哈哈]，[我小时候][常常去图书馆]。 | hāha / wǒ xiǎoshíhou 
 A | [图书馆]？[我也想去]！ | túshūguǎn / wǒ yě xiǎng qù
 B | [好]，[明天我们去借书]。[你认得字吗]？ | hǎo / míngtiān wǒmen qù jiè shū / nǐ rènde zì ma
 A | [认得]！[一百个]！ | rènde / yìbǎi ge
+
+## 3-32a | She has a chance to study in China for a year but worries about her Chinese and the culture; he talks her into it
+Q: How long would she study in China? | 一年
+Q: What two things worry her? | 汉语不太好，不了解中国文化
+Q: What does she decide? | 去
+A | [我有机会去中国留学]！[一年]。 | wǒ yǒu jīhuì qù Zhōngguó liúxué / yì nián
+B | [太好了]！[你去吗]？ | tài hǎo le / nǐ qù ma
+A | [我不知道]……[我的汉语不太好]。 | wǒ bù zhīdào / wǒ de Hànyǔ bú tài hǎo
+B | [学语言][就要去那儿学]！ | xué yǔyán / jiù yào qù nàr xué
+A | [可是][我不了解中国文化]。 | kěshì / wǒ bù liǎojiě Zhōngguó wénhuà
+B | [去了就了解了]！[这么好的机会]！ | qùle jiù liǎojiě le / zhème hǎo de jīhuì
+A | [你说得对]。[我去]！ | nǐ shuō de duì / wǒ qù
+
+## 3-32b | An international student loves the food here, not only cheap but tasty; only one friend of his eats bread every day
+Q: What does he say about the food? | 不但便宜，而且很好吃
+Q: Give an example of what he likes. | 饺子，面条儿
+Q: Who eats bread every day? | 他的一个朋友
+A | [你在这儿的生活怎么样]？ | nǐ zài zhèr de shēnghuó zěnmeyàng
+B | [很好]！[这儿的饭不但便宜]，[而且很好吃]。 | hěn hǎo / zhèr de fàn búdàn piányi / érqiě hěn hǎochī
+A | [比如]？ | bǐrú
+B | [比如][饺子]，[面条儿]……[我每天都吃]！ | bǐrú / jiǎozi / miàntiáor / wǒ měitiān dōu chī
+A | [你们留学生][都喜欢中国菜吗]？ | nǐmen liúxuéshēng / dōu xǐhuan Zhōngguó cài ma
+B | [西方的留学生][都喜欢]！[只有我的一个朋友][每天吃面包]。 | xīfāng de liúxuéshēng / dōu xǐhuan / zhǐ yǒu wǒ de yí ge péngyou / měitiān chī miànbāo
+
+## 3-32c | He assumes the Westerner drinks coffee, but she loves Eastern tea, and he drinks coffee every day
+Q: What does she like to drink? | 东方的茶
+Q: What does he drink every day? | 咖啡
+Q: What do they plan to do? | 他去她家喝茶，她去他家喝咖啡
+B | [你是西方人]，[喜欢喝咖啡吧]？ | nǐ shì xīfāng rén / xǐhuan hē kāfēi ba
+A | [不]！[我喜欢东方的茶]。[你呢]？ | bù / wǒ xǐhuan dōngfāng de chá / nǐ ne
+B | [我是东方人]，[可是][我每天喝咖啡]！[哈哈]。 | wǒ shì dōngfāng rén / kěshì / wǒ měitiān hē kāfēi / hāha
+A | [哈哈]！[那你来我家喝茶]，[我去你家喝咖啡]！ | hāha / nà nǐ lái wǒ jiā hē chá / wǒ qù nǐ jiā hē kāfēi
+B | [好啊]！[不但能喝]，[而且能了解文化]！ | hǎo a / búdàn néng hē / érqiě néng liǎojiě wénhuà
+
+## 3-33a | She asks the manager for tomorrow off; there's an important meeting until noon, so she gets the afternoon
+Q: What does she want? | 明天请假
+Q: Why can't she take the whole day? | 明天有一个重要的会议
+Q: When does the meeting end? | 十二点
+Q: When will she be off? | 明天下午
+A | [经理]，[我明天想请假]。 | jīnglǐ / wǒ míngtiān xiǎng qǐngjià
+B | [明天]？[明天有一个重要的会议]，[你得参加]。 | míngtiān / míngtiān yǒu yí ge zhòngyào de huìyì / nǐ děi cānjiā
+A | [会议几点结束]？ | huìyì jǐ diǎn jiéshù
+B | [十二点]。 | shí'èr diǎn
+A | [那我下午请假]，[可以吗]？ | nà wǒ xiàwǔ qǐngjià / kěyǐ ma
+B | [好吧]，[下午可以]。 | hǎo ba / xiàwǔ kěyǐ
+A | [谢谢经理]！ | xièxie jīnglǐ
+
+## 3-33b | He calls her mid-meeting thinking it's over; it's running long, mainly because the manager talks too much
+Q: What is she doing? | 在开会
+Q: What did he think? | 会结束了
+Q: Why is the meeting so long? | 经理说得太多
+Q: Is she coming to the office today? | 来，开会以后就来
+Q: Who is looking for her this afternoon? | 经理
+A | [喂]？[我在开会]……[有什么事]？ | wéi / wǒ zài kāihuì / yǒu shénme shì
+B | [对不起]！[我觉得会已经结束了]。 | duìbuqǐ / wǒ juéde huì yǐjīng jiéshù le
+A | [还没有]。[主要是经理说得太多]……[哈哈]。 | hái méiyǒu / zhǔyào shì jīnglǐ shuō de tài duō / hāha
+B | [哈哈]。[就一个问题]：[你今天还来办公室吗]？ | hāha / jiù yí ge wèntí / nǐ jīntiān hái lái bàngōngshì ma
+A | [来]。[开会以后就来]。 | lái / kāihuì yǐhòu jiù lái
+B | [对了]，[同事说][经理下午还找你]，[有很重要的事]。 | duì le / tóngshì shuō / jīnglǐ xiàwǔ hái zhǎo nǐ / yǒu hěn zhòngyào de shì
+A | [哎呀]，[下午又要开会了]！ | āiyā / xiàwǔ yòu yào kāihuì le
+
+## 3-33c | The new coworker asks what the job is mainly about; the answer is meetings, every workday
+Q: What is the job mainly about? | 开会
+Q: How many meetings are there on Wednesday? | 两个
+Q: What does he ask? | 什么时候工作
+B | [你好]，[我是新来的同事]。[这儿的工作][主要做什么]？ | nǐ hǎo / wǒ shì xīn lái de tóngshì / zhèr de gōngzuò / zhǔyào zuò shénme
+A | [主要是开会]！[工作日][每天都有会]。 | zhǔyào shì kāihuì / gōngzuòrì / měitiān dōu yǒu huì
+B | [每天]？ | měitiān
+A | [对]。[星期一开一个]，[星期三开两个]…… | duì / xīngqīyī kāi yí ge / xīngqīsān kāi liǎng ge
+B | [哎呀]，[那什么时候工作]？ | āiyā / nà shénme shíhou gōngzuò
+A | [哈哈]，[开会就是工作]！[你会习惯的]。 | hāha / kāihuì jiù shì gōngzuò / nǐ huì xíguàn de
+
+## 3-34a | Upstairs sings until midnight and she can't study; he knows the neighbor well and sorts it out
+Q: What's the problem? | 楼上每天晚上唱歌唱到十二点
+Q: How does it affect her? | 影响她学习
+Q: Why can he help? | 楼上的人跟他关系很好
+Q: What did the neighbor agree to? | 十点以后不唱了
+A | [楼上每天晚上都唱歌]，[唱到十二点]！ | lóu shang měitiān wǎnshang dōu chàng gē / chàngdào shí'èr diǎn
+B | [这影响你学习吗]？ | zhè yǐngxiǎng nǐ xuéxí ma
+A | [当然]！[我每天都受到影响]，[我受不了了]！[怎么办]？ | dāngrán / wǒ měitiān dōu shòudào yǐngxiǎng / wǒ shòu bu liǎo le / zěnme bàn
+B | [我有办法]。[楼上的人][跟我关系很好]，[我去说]。 | wǒ yǒu bànfǎ / lóu shang de rén / gēn wǒ guānxì hěn hǎo / wǒ qù shuō
+A | [真的]？[快去吧]！ | zhēn de / kuài qù ba
+B | [解决了]！[他说十点以后][就不唱了]。 | jiějué le / tā shuō shí diǎn yǐhòu / jiù bú chàng le
+A | [你的办法真有用]！[谢谢你的帮助]！ | nǐ de bànfǎ zhēn yǒuyòng / xièxie nǐ de bāngzhù
+
+## 3-34b | His computer died and he needs it tomorrow; her first trick doesn't work, so she lends him hers
+Q: What's his problem? | 电脑坏了
+Q: Did her first method work? | 没有用
+Q: What other way does she offer? | 用她的电脑
+B | [我的电脑坏了]！[明天要用]！[怎么办]？ | wǒ de diànnǎo huài le / míngtiān yào yòng / zěnme bàn
+A | [你用一下这个方法]：[先休息一下]，[再开]。 | nǐ yòng yíxià zhège fāngfǎ / xiān xiūxi yíxià / zài kāi
+B | [用了]，[没有用]。 | yòng le / méiyǒu yòng
+A | [那还有其他办法]：[用我的电脑]。 | nà hái yǒu qítā bànfǎ / yòng wǒ de diànnǎo
+B | [你的]？[你不用吗]？ | nǐ de / nǐ bú yòng ma
+A | [我今天不用]，[你拿去吧]。 | wǒ jīntiān bú yòng / nǐ ná qù ba
+B | [太谢谢了]！[你真是好人]！ | tài xièxie le / nǐ zhēn shì hǎo rén
+
+## 3-34c | Her son wants a new phone; she agrees, with one condition: it depends on how his exams go
+Q: What does he want? | 一个新手机
+Q: What's mom's condition? | 考得好就买
+Q: What shouldn't he do? | 玩手机影响学习
+B | [妈妈]，[我想要一个新手机]。 | māma / wǒ xiǎng yào yí ge xīn shǒujī
+A | [可以]，[可是我有一个要求]。 | kěyǐ / kěshì wǒ yǒu yí ge yāoqiú
+B | [什么要求]？ | shénme yāoqiú
+A | [根据你的考试]：[考得好]，[就买]。 | gēnjù nǐ de kǎoshì / kǎo de hǎo / jiù mǎi
+B | [好]！[我一定好好学]！ | hǎo / wǒ yídìng hǎohǎo xué
+A | [还有]，[别玩手机][影响学习]。 | hái yǒu / bié wán shǒujī / yǐngxiǎng xuéxí
+B | [好]，[这件事][就这么办]！ | hǎo / zhè jiàn shì / jiù zhème bàn
+
+## 3-35a | They watched the tennis final: the Chinese player kept scoring and won; tomorrow he'll teach her on the court
+Q: What match did they watch? | 网球比赛
+Q: Who was great? | 那个中国运动员
+Q: Where did she finish? | 第一
+Q: What can she play? | 羽毛球
+Q: What will they do tomorrow? | 去球场打网球
+A | [今天的网球比赛][你看了吗]？ | jīntiān de wǎngqiú bǐsài / nǐ kàn le ma
+B | [看了]！[那个中国运动员][太好了]！ | kàn le / nàge Zhōngguó yùndòngyuán / tài hǎo le
+A | [是啊]，[她一直得分]！ | shì a / tā yìzhí défēn
+B | [最后][她得了第一]！ | zuìhòu / tā déle dì yī
+A | [我也想打网球]…… | wǒ yě xiǎng dǎ wǎngqiú
+B | [你会吗]？ | nǐ huì ma
+A | [不会]，[我只会打羽毛球]。 | bú huì / wǒ zhǐ huì dǎ yǔmáoqiú
+B | [没事]！[明天去球场吧]，[我教你]。 | méishì / míngtiān qù qiúchǎng ba / wǒ jiāo nǐ
+
+## 3-35b | Badminton at the gym: last time he jumped high and scored nothing; whoever scores less buys the tea
+Q: Where will they play? | 体育馆
+Q: What happened last time? | 他跳得很高，可是没得分
+Q: Who has to buy the tea? | 得分少的人
+B | [下午去体育馆打羽毛球吗]？ | xiàwǔ qù tǐyùguǎn dǎ yǔmáoqiú ma
+A | [好啊]！[上次你跳得很高]，[可是没得分]！[哈哈]。 | hǎo a / shàng cì nǐ tiào de hěn gāo / kěshì méi défēn / hāha
+B | [这次我一定得分]！ | zhè cì wǒ yídìng défēn
+A | [那我们比赛吧]？[谁得分少][谁请大家喝茶]。 | nà wǒmen bǐsài ba / shéi défēn shǎo / shéi qǐng dàjiā hē chá
+B | [好]！[就这样]！ | hǎo / jiù zhèyàng
+A | [那你今天要跳得更高]！ | nà nǐ jīntiān yào tiào de gèng gāo
+B | [哈哈]，[我还要得分]！ | hāha / wǒ hái yào défēn
+
+## 3-35c | School sports day: he ran for his class, came second, and won a book
+Q: What happened at school today? | 开运动会
+Q: Where did he finish? | 第二
+Q: What did he get? | 一本书
+Q: Who came first? | 一个女孩儿
+B | [妈妈]，[今天学校开运动会]！ | māma / jīntiān xuéxiào kāi yùndònghuì
+A | [你跑步了吗]？ | nǐ pǎobù le ma
+B | [跑了]！[我是我们班的运动员]！[我得了第二]！ | pǎo le / wǒ shì wǒmen bān de yùndòngyuán / wǒ déle dì èr
+A | [太好了]！[得到什么了]？ | tài hǎo le / dédào shénme le
+B | [得到了一本书]！ | dédàole yì běn shū
+A | [真不错]！[第一是谁]？ | zhēn búcuò / dì yī shì shéi
+B | [一个女孩儿]！[她跑得太快了]！[明年的运动会][我要得第一]！ | yí ge nǚháir / tā pǎo de tài kuài le / míngnián de yùndònghuì / wǒ yào dé dì yī
+
+## 3-36a | She's singing at tonight's party for the first time; he's doubtful, and then her voice is lovely
+Q: What is her act at the party? | 唱歌
+Q: Has she performed before? | 没有，这是第一次
+Q: What does he think of her voice? | 真好听
+Q: What does he say she must do from now on? | 每个晚会都表演
+B | [今天晚上的晚会][你有节目吗]？ | jīntiān wǎnshang de wǎnhuì / nǐ yǒu jiémù ma
+A | [有]！[我表演唱歌]。 | yǒu / wǒ biǎoyǎn chàng gē
+B | [你]？[你唱歌好听吗]？ | nǐ / nǐ chàng gē hǎotīng ma
+A | [不知道]……[这是我第一次表演]。 | bù zhīdào / zhè shì wǒ dì yī cì biǎoyǎn
+B | [哇]！[你的声音真好听]！ | wā / nǐ de shēngyīn zhēn hǎotīng
+A | [真的吗]？[大家都说我唱得好]！ | zhēn de ma / dàjiā dōu shuō wǒ chàng de hǎo
+B | [以后每个晚会][你都得表演]！ | yǐhòu měi ge wǎnhuì / nǐ dōu děi biǎoyǎn
+
+## 3-36b | On the train his music is too loud and he has no headphones; he offers to sing it instead
+Q: What's the problem? | 他听音乐，声音太大了
+Q: Why doesn't he use headphones? | 他没有耳机
+Q: What does she think of his singing? | 太难听了
+Q: How does it end? | 她给他用她的耳机
+A | [你在听什么音乐]？[声音太大了]！ | nǐ zài tīng shénme yīnyuè / shēngyīn tài dà le
+B | [对不起]！[我没有耳机]…… | duìbuqǐ / wǒ méiyǒu ěrjī
+A | [那你小声一点儿]。 | nà nǐ xiǎo shēng yìdiǎnr
+B | [好]……[可是][这个歌太好听了]！[我唱给你听]？ | hǎo / kěshì / zhège gē tài hǎotīng le / wǒ chàng gěi nǐ tīng
+A | [不要]！[你唱歌太难听了]！[哈哈]。 | bú yào / nǐ chàng gē tài nántīng le / hāha
+B | [难听]？[名人都是这样唱的]！ | nántīng / míngrén dōu shì zhèyàng chàng de
+A | [好了]，[好了]，[用我的耳机吧]！ | hǎo le / hǎo le / yòng wǒ de ěrjī ba
+
+## 3-36c | She spots a celebrity: a famous painter who paints cats; she painted cats as a kid, but nobody bought them
+Q: Who is the man? | 一个很有名的画家
+Q: What does he paint? | 猫
+Q: What did she do as a child? | 也画猫
+A | [你看]，[那个人是不是名人]？ | nǐ kàn / nàge rén shì bu shì míngrén
+B | [哪个]？[哦]！[他是一个很有名的画家]！ | nǎge / ò / tā shì yí ge hěn yǒumíng de huàjiā
+A | [画家]？[他画什么]？ | huàjiā / tā huà shénme
+B | [画猫]。[他的画很贵]。 | huà māo / tā de huà hěn guì
+A | [我小时候也画猫]！[哈哈]，[可是][没人买]。 | wǒ xiǎoshíhou yě huà māo / hāha / kěshì / méi rén mǎi
+B | [那你也可以做画家]！ | nà nǐ yě kěyǐ zuò huàjiā
+
+## 3-37a | Both of them love games, but his are football games and hers are cat games
+Q: What's his hobby? | 玩游戏
+Q: What happens when he plays? | 忘记时间
+Q: Is she interested in football? | 不太感兴趣
+Q: What game does she play? | 猫的游戏
+A | [你的兴趣是什么]？ | nǐ de xìngqù shì shénme
+B | [玩游戏]！[一玩就忘记时间]。 | wán yóuxì / yì wán jiù wàngjì shíjiān
+A | [我也喜欢]！[你玩什么游戏]？ | wǒ yě xǐhuan / nǐ wán shénme yóuxì
+B | [足球游戏]。[你对足球感兴趣吗]？ | zúqiú yóuxì / nǐ duì zúqiú gǎn xìngqù ma
+A | [不太感兴趣]……[我玩猫的游戏]！ | bú tài gǎn xìngqù / wǒ wán māo de yóuxì
+B | [哈哈]，[猫的游戏]？ | hāha / māo de yóuxì
+
+## 3-37b | Grandma still reads the paper, he reads news online, and it turns out she follows him on the internet
+Q: Where does grandma read the news? | 报纸
+Q: Where does he read the news? | 网站上
+Q: What surprise does grandma tell him? | 她关注了他
+B | [奶奶]，[您还看报纸]？ | nǎinai / nín hái kàn bàozhǐ
+A | [对]，[我每天看]。[你呢]？ | duì / wǒ měitiān kàn / nǐ ne
+B | [我在网站上看新闻]。 | wǒ zài wǎngzhàn shang kàn xīnwén
+A | [网站]？[我也会]！[我还关注了你]！ | wǎngzhàn / wǒ yě huì / wǒ hái guānzhùle nǐ
+B | [什么]？[奶奶]，[您也上网]？ | shénme / nǎinai / nín yě shàngwǎng
+A | [哈哈]，[我对你做的事][很感兴趣]！ | hāha / wǒ duì nǐ zuò de shì / hěn gǎn xìngqù
+
+## 3-37c | He forgot her birthday; she says all he pays attention to is his games, and he claims he was reading the news
+Q: What did he forget? | 她的生日
+Q: What does she say he pays attention to? | 他的游戏
+Q: What excuse does he give? | 他在看新闻
+Q: How does he make up for it? | 请她出去吃饭
+A | [你忘记了吧]？[今天是我的生日]！ | nǐ wàngjì le ba / jīntiān shì wǒ de shēngrì
+B | [哎呀]！[我忘记了]！[对不起]！ | āiyā / wǒ wàngjì le / duìbuqǐ
+A | [你每天只关注你的游戏]！ | nǐ měitiān zhǐ guānzhù nǐ de yóuxì
+B | [不是]，[不是]……[我今天在看新闻]…… | bú shì / bú shì / wǒ jīntiān zài kàn xīnwén
+A | [新闻]？[你对新闻感兴趣]？[哈哈]！ | xīnwén / nǐ duì xīnwén gǎn xìngqù / hāha
+B | [好吧]……[今天我们出去吃饭]，[我请你]！ | hǎo ba / jīntiān wǒmen chūqù chī fàn / wǒ qǐng nǐ
