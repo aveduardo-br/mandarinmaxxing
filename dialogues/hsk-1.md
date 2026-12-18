@@ -185,15 +185,15 @@ B | [嗯]，[你想去中国吗]？ | ǹg / nǐ xiǎng qù Zhōngguó ma
 A | [想]！[我明天去中国]！ | xiǎng / wǒ míngtiān qù Zhōngguó
 B | [明天]？[哇]！ | míngtiān / wā
 
-## 1-4c | A student looks for Teacher Wang; he isn't in today, he went to Shanghai
+## 1-4c | A student looks for Teacher Wang; he isn't in today, he's in Shanghai since yesterday
 Q: Is Teacher Wang here today? | 不在
-Q: Where did he go? | 上海
-Q: When did he go? | 昨天
+Q: Where is he? | 上海
+Q: Was he there yesterday too? | 昨天也在上海
 Q: Will he be here tomorrow? | 明天在
 A | [请问]，[王老师在哪儿]？ | qǐngwèn / Wáng lǎoshī zài nǎr
 B | [王老师]？[他今天不在]。 | Wáng lǎoshī / tā jīntiān bú zài
-A | [哦]？[他去哪儿]？ | ò / tā qù nǎr
-B | [他去上海]。[昨天去]。 | tā qù Shànghǎi / zuótiān qù
+A | [哦]？[他在哪儿]？ | ò / tā zài nǎr
+B | [他在上海]。[昨天也在上海]。 | tā zài Shànghǎi / zuótiān yě zài Shànghǎi
 A | [你说什么]？[上海]？ | nǐ shuō shénme / Shànghǎi
 B | [是]，[上海]。 | shì / Shànghǎi
 A | [他明天在吗]？ | tā míngtiān zài ma
@@ -251,7 +251,7 @@ B | [你想想]！ | nǐ xiǎngxiang
 A | [嗯]……[二十五]？ | ǹg / èrshíwǔ
 B | [不是]！[我今年三十二了]。 | bú shì / wǒ jīnnián sānshí'èr le
 A | [三十二]？[哦]，[对不起]！ | sānshí'èr / ò / duìbuqǐ
-B | [没事]！[你呢]？[你几岁]？ | méishì / nǐ ne / nǐ jǐ suì
+B | [没事]！[你呢]？[你多大了]？ | méishì / nǐ ne / nǐ duō dà le
 A | [我]？[我十八岁]！ | wǒ / wǒ shíbā suì
 B | [十八]？[哈哈]！ | shíbā / hāha
 A | [好吧]……[二十九]。 | hǎo ba / èrshíjiǔ
@@ -272,9 +272,9 @@ B | [是]！ | shì
 ## 1-6c | Fourteen or forty? The classic mix-up of 十 and 四
 Q: How old is he? | 十四
 Q: What did she hear? | 四十
-Q: How old is she? | 四十
+Q: How old is she? | 四十八
 Q: What did he hear? | 十四
-A | [你今年多大了]？ | nǐ jīnnián duō dà le
+A | [你今年几岁了]？ | nǐ jīnnián jǐ suì le
 B | [我十四岁]。 | wǒ shísì suì
 A | [四十]？ | sìshí
 B | [不是]，[不是]！[十四]！[十]，[四]！ | bú shì / bú shì / shísì / shí / sì
@@ -284,7 +284,7 @@ A | [我]？[我四十八了]！ | wǒ / wǒ sìshíbā le
 B | [十四]？ | shísì
 A | [哈哈]，[不是]！[四十八]！ | hāha / bú shì / sìshíbā
 
-## 1-8a | Mom calls: he didn't call her yesterday, but he's coming over tomorrow
+## 1-8a | He calls mom: he didn't call her yesterday, but he's coming over tomorrow
 Q: Did he call his mom yesterday? | 没有
 Q: Where was he yesterday? | 上海
 Q: When is he going to her place? | 明天
@@ -420,7 +420,7 @@ Q: How many hours did he sleep? | 六个小时
 Q: How much longer does he want to rest? | 十分钟
 A | [起床]，[起床]！[现在八点了]！ | qǐchuáng / qǐchuáng / xiànzài bā diǎn le
 B | [八点]？[嗯]……[我昨天晚上两点睡觉]。 | bā diǎn / ǹg / wǒ zuótiān wǎnshang liǎng diǎn shuìjiào
-A | [两点]？[很晚]！ | liǎng diǎn / hěn wǎn
+A | [两点]？[很晚了]！ | liǎng diǎn / hěn wǎn le
 B | [是啊]……[我睡了六个小时]。 | shì a / wǒ shuì le liù ge xiǎoshí
 A | [你上午有时间吗]？ | nǐ shàngwǔ yǒu shíjiān ma
 B | [有]……[我想休息]……[十分钟]！ | yǒu / wǒ xiǎng xiūxi / shí fēnzhōng
@@ -567,8 +567,7 @@ A | [这些衣服都很漂亮]！ | zhèxiē yīfu dōu hěn piàoliang
 B | [是啊]，[这些都是新的]。 | shì a / zhèxiē dōu shì xīn de
 A | [那个呢]？[那个很好看]。 | nàge ne / nàge hěn hǎokàn
 B | [那个]？[那个不是新的]。 | nàge / nàge bú shì xīn de
-A | [没关系]，[我喜欢那个]。 | méi guānxi / wǒ xǐhuan nàge
-A | [我要那件]，[也要这件]。 | wǒ yào nà jiàn / yě yào zhè jiàn
+A | [没关系]，[我喜欢那个]。[我要那件]，[也要这件]。 | méi guānxi / wǒ xǐhuan nàge / wǒ yào nà jiàn / yě yào zhè jiàn
 B | [好的]，[两件]！ | hǎo de / liǎng jiàn
 
 ## 1-14c | Packing for Beijing: those clothes aren't his, they're his brother's
@@ -663,7 +662,7 @@ Q: How does he go home? | 坐出租车
 A | [你今天回家吃饭吗]？ | nǐ jīntiān huí jiā chī fàn ma
 B | [不回]，[我在朋友家吃]。 | bù huí / wǒ zài péngyou jiā chī
 A | [哦]……[我做饭了]。 | ò / wǒ zuò fàn le
-B | [妈妈]……[好吧]，[我回来]！ | māma / hǎo ba / wǒ huílai
+B | [妈妈]……[好吧]，[我回家]！ | māma / hǎo ba / wǒ huí jiā
 A | [好啊]！[你怎么回来]？[你爸爸开车去]？ | hǎo a / nǐ zěnme huílai / nǐ bàba kāichē qù
 B | [不要]，[不要]！[我坐出租车]。 | bú yào / bú yào / wǒ zuò chūzūchē
 A | [好的]！[你爸爸也很想你]！ | hǎo de / nǐ bàba yě hěn xiǎng nǐ
@@ -748,7 +747,7 @@ A | [哈哈]，[好]！[我也要热茶]！ | hāha / hǎo / wǒ yě yào rè ch
 
 ## 1-19a | He asks how to write a character; she writes it, but he wanted a different one
 Q: What does he want to know? | 她会写这个字吗
-Q: Which character does she write? | 你的你
+Q: Which character does she write? | 你好的你
 Q: Which one did he mean? | 您
 Q: Does she know how to write it? | 知道
 B | [我问你一个问题]，[好吗]？ | wǒ wèn nǐ yí ge wèntí / hǎo ma
@@ -810,7 +809,7 @@ B | [清华大学]。[你妹妹呢]？ | Qīnghuá Dàxué / nǐ mèimei ne
 A | [她是小学生]，[今年八岁]。 | tā shì xiǎoxuéshēng / jīnnián bā suì
 B | [她喜欢上学吗]？ | tā xǐhuan shàngxué ma
 A | [喜欢]！[有些同学不喜欢]，[她很喜欢]！ | xǐhuan / yǒuxiē tóngxué bù xǐhuan / tā hěn xǐhuan
-B | [哈哈]，[我弟弟也很喜欢中学]！ | hāha / wǒ dìdi yě hěn xǐhuan zhōngxué
+B | [哈哈]，[我弟弟也很喜欢大学]！ | hāha / wǒ dìdi yě hěn xǐhuan dàxué
 
 ## 1-20c | Class is over; some classmates are going for tea, and even Teacher Wang is going
 Q: Is class over? | 下课了
