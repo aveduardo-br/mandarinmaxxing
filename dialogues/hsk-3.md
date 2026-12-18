@@ -11,14 +11,14 @@ man's; Hanzi with its blocks of meaning in brackets and the punctuation outside;
 ## 3-1a | Where to eat tonight: she wants the new restaurant, he says it's pricey, but he's been there and liked it
 Q: Where does she want to eat? | 那个新饭馆
 Q: Why doesn't he want to go at first? | 那里比较贵
-Q: Has he been there before? | 去过一次
+Q: Has he been there before? | 只去过一次
 Q: What did he think of the food? | 挺好吃的
 A | [今天晚上][去哪儿吃饭]？ | jīntiān wǎnshang / qù nǎr chī fàn
 B | [你认为呢]？ | nǐ rènwéi ne
 A | [我认为][应该去那个新饭馆]。 | wǒ rènwéi / yīnggāi qù nàge xīn fànguǎn
 B | [新饭馆]？[可是][那里比较贵]。 | xīn fànguǎn / kěshì / nàlǐ bǐjiào guì
 A | [其实][不太贵]。[你去过吗]？ | qíshí / bú tài guì / nǐ qùguo ma
-B | [嗯]……[去过一次]。[菜挺好吃的]。 | ǹg / qùguo yí cì / cài tǐng hǎochī de
+B | [嗯]……[只去过一次]。[菜挺好吃的]。 | ǹg / zhǐ qùguo yí cì / cài tǐng hǎochī de
 A | [看来][你也挺喜欢的]！ | kànlái / nǐ yě tǐng xǐhuan de
 B | [当然]！[好吧]，[我同意]。[就去那儿]！ | dāngrán / hǎo ba / wǒ tóngyì / jiù qù nàr
 
@@ -30,7 +30,7 @@ Q: What must she do first? | 问问她丈夫
 Q: What does he believe her husband will say? | 他一定不同意
 A | [我想][再买一只猫]。 | wǒ xiǎng / zài mǎi yì zhī māo
 B | [再买一只]？[你家已经有两只了]！ | zài mǎi yì zhī / nǐ jiā yǐjīng yǒu liǎng zhī le
-A | [三只][不多]！ | sān zhī / bù duō
+A | [三只][不多]！[我只想再要一只]！ | sān zhī / bù duō / wǒ zhǐ xiǎng zài yào yì zhī
 B | [你丈夫同意吗]？ | nǐ zhàngfu tóngyì ma
 A | [他]？[他不同意]……[可是][我非常喜欢猫]！ | tā / tā bù tóngyì / kěshì / wǒ fēicháng xǐhuan māo
 B | [你必须][问问他]。 | nǐ bìxū / wènwen tā
@@ -537,3 +537,325 @@ B | [鸡买了]。[香蕉太差了]，[不新鲜]。[我买了苹果]。 | jī m
 A | [苹果多少钱]？ | píngguǒ duōshao qián
 B | [上面写][五块五角一斤]，[就是五块五毛]。 | shàngmiàn xiě / wǔ kuài wǔ jiǎo yì jīn / jiù shì wǔ kuài wǔ máo
 A | [哦]，[不贵]。[好孩子]！ | ò / bú guì / hǎo háizi
+
+## 3-13a | Too late for takeout, tired of instant noodles; there's a cake in the fridge, but it's for dad's birthday
+Q: Why don't they order takeout? | 外卖太慢了，已经九点了
+Q: When did they last have instant noodles? | 昨天
+Q: What's in the fridge? | 一个蛋糕
+Q: Why can't they eat it? | 明天是爸爸的生日
+A | [晚饭吃什么]？ | wǎnfàn chī shénme
+B | [我不想做饭]。[咱们叫外卖吧]？ | wǒ bù xiǎng zuò fàn / zánmen jiào wàimài ba
+A | [外卖太慢了]，[已经九点了]。 | wàimài tài màn le / yǐjīng jiǔ diǎn le
+B | [那吃方便面]？[很方便]。 | nà chī fāngbiànmiàn / hěn fāngbiàn
+A | [方便面]？[昨天也吃了]……[冰箱里有什么]？ | fāngbiànmiàn / zuótiān yě chī le / bīngxiāng lǐ yǒu shénme
+B | [我看看]……[哇]！[有一个蛋糕]！ | wǒ kànkan / wā / yǒu yí ge dàngāo
+A | [哦]，[那是妈妈放的]。[明天是爸爸的生日]！ | ò / nà shì māma fàng de / míngtiān shì bàba de shēngrì
+B | [哎呀]……[那还是吃方便面吧]。 | āiyā / nà háishi chī fāngbiànmiàn ba
+
+## 3-13b | Hot day, she wants ice cream from the fridge, but he ate the last two last night
+Q: Why does she want ice cream? | 今天太热了
+Q: Is there ice cream in the fridge? | 没有了，他昨天晚上吃了
+Q: What does she drink instead? | 水，加很多冰
+Q: What will he do? | 再去买冰激凌
+A | [今天太热了]！[我想吃冰激凌]。 | jīntiān tài rè le / wǒ xiǎng chī bīngjīlíng
+B | [冰箱里有]，[我去拿]。 | bīngxiāng lǐ yǒu / wǒ qù ná
+A | [好的]！ | hǎo de
+B | [嗯]……[没有了]。 | ǹg / méiyǒu le
+A | [没有了]？[昨天还有两个]！ | méiyǒu le / zuótiān hái yǒu liǎng ge
+B | [哈哈]……[昨天晚上][我吃了]。 | hāha / zuótiān wǎnshang / wǒ chī le
+A | [你]！[那给我水]，[加很多冰]。 | nǐ / nà gěi wǒ shuǐ / jiā hěn duō bīng
+B | [好]。[我再去买冰激凌]，[好吗]？ | hǎo / wǒ zài qù mǎi bīngjīlíng / hǎo ma
+A | [好]！[买两个]！ | hǎo / mǎi liǎng ge
+
+## 3-13c | She's coming over with a cake, but the fridge is too full, so they eat the cake before dinner
+Q: What does she ask him on the phone? | 他方便吗
+Q: What does she bring? | 一个蛋糕
+Q: Why can't the cake go in the fridge? | 冰箱里东西太多了
+Q: What do they eat first? | 蛋糕
+A | [喂]，[今天晚上我去你家]，[你方便吗]？ | wéi / jīntiān wǎnshang wǒ qù nǐ jiā / nǐ fāngbiàn ma
+B | [方便]！[咱们一起吃饭]。 | fāngbiàn / zánmen yìqǐ chī fàn
+A | [我还买了一个蛋糕]。 | wǒ hái mǎile yí ge dàngāo
+B | [太好了]！[来了以后][放冰箱里]。 | tài hǎo le / lái le yǐhòu / fàng bīngxiāng lǐ
+A | [我到了]！[蛋糕放哪儿]？ | wǒ dào le / dàngāo fàng nǎr
+B | [放这儿吧]……[哎呀]，[冰箱里东西太多了]！ | fàng zhèr ba / āiyā / bīngxiāng lǐ dōngxi tài duō le
+A | [那咱们现在就吃吧]！ | nà zánmen xiànzài jiù chī ba
+B | [好]！[先吃蛋糕]，[再吃饭]！ | hǎo / xiān chī dàngāo / zài chī fàn
+
+## 3-14a | He calls the blue dress ugly; on her it looks great but too big, and she takes exactly that blue one in a smaller size
+Q: What did he say about the dress at first? | 有点儿难看
+Q: How does it look on her? | 很漂亮
+Q: What's the problem with it? | 有点儿大
+Q: Which color does she choose? | 蓝的
+A | [你看]，[这条蓝裙子怎样]？ | nǐ kàn / zhè tiáo lán qúnzi zěnyàng
+B | [嗯]……[有点儿难看]。 | ǹg / yǒudiǎnr nánkàn
+A | [难看]？[我去试试]。 | nánkàn / wǒ qù shìshi
+B | [好的]。 | hǎo de
+A | [怎么样]？ | zěnmeyàng
+B | [哦]！[你穿很漂亮]！[可是][有点儿大]。 | ò / nǐ chuān hěn piàoliang / kěshì / yǒudiǎnr dà
+A | [大小不合适]？[我去换一件小的]。 | dàxiǎo bù héshì / wǒ qù huàn yí jiàn xiǎo de
+B | [还有别的颜色]，[黄色的]……[你选吧]。 | hái yǒu biéde yánsè / huángsè de / nǐ xuǎn ba
+A | [我就要蓝的]！[你说难看的那种]！ | wǒ jiù yào lán de / nǐ shuō nánkàn de nà zhǒng
+B | [哈哈]，[好吧]！ | hāha / hǎo ba
+
+## 3-14b | His shoes are worn out and he loves them anyway; at the shop he picks a yellow pair himself
+Q: Why are they buying shoes? | 他的鞋太旧了
+Q: Does he want new shoes? | 不想，旧鞋很舒服
+Q: Who chooses the shoes? | 他自己
+Q: What color does he pick? | 黄色
+A | [你的鞋太旧了]！[我们去买一双新的吧]。 | nǐ de xié tài jiù le / wǒmen qù mǎi yì shuāng xīn de ba
+B | [旧鞋很舒服]！ | jiù xié hěn shūfu
+A | [你看]，[这种怎样]？ | nǐ kàn / zhè zhǒng zěnyàng
+B | [这种]？[我不喜欢]。[有别的吗]？ | zhè zhǒng / wǒ bù xǐhuan / yǒu biéde ma
+A | [你自己选择吧]。 | nǐ zìjǐ xuǎnzé ba
+B | [我选这双]！[黄色的]！ | wǒ xuǎn zhè shuāng / huángsè de
+A | [黄色]？[哈哈]，[好吧]，[你喜欢就行]。 | huángsè / hāha / hǎo ba / nǐ xǐhuan jiù xíng
+B | [我试试]……[合适]！ | wǒ shìshi / héshì
+
+## 3-14c | Packing for Hainan in winter: he only wants shorts and shirts; she makes him take a top for the plane
+Q: Where are they going? | 海南
+Q: What does he want to wear? | 短裤和衬衫
+Q: Why should he wear a top? | 飞机上很冷
+Q: What does she say about the top he picks? | 太旧了
+A | [下个星期去海南]，[你穿什么]？ | xià ge xīngqī qù Hǎinán / nǐ chuān shénme
+B | [短裤和衬衫]！[海南很热]。 | duǎnkù hé chènshān / Hǎinán hěn rè
+A | [大衣呢]？ | dàyī ne
+B | [大衣]？[不要]！ | dàyī / bú yào
+A | [飞机上很冷]，[你最好穿一件上衣]。 | fēijī shang hěn lěng / nǐ zuìhǎo chuān yí jiàn shàngyī
+B | [好吧]……[我选这件旧的]。 | hǎo ba / wǒ xuǎn zhè jiàn jiù de
+A | [那件太旧了]！[换一件吧]！ | nà jiàn tài jiù le / huàn yí jiàn ba
+B | [旧的舒服]！ | jiù de shūfu
+
+## 3-15a | He helps her move, but the sofa won't fit through the door, so she leaves it behind
+Q: When is she moving? | 明天
+Q: Which thing is big? | 沙发
+Q: What's the problem? | 门太小了
+Q: What does she decide? | 沙发不搬了，再买一个
+B | [你什么时候搬家]？ | nǐ shénme shíhou bānjiā
+A | [明天]！[你能来帮我吗]？ | míngtiān / nǐ néng lái bāng wǒ ma
+B | [当然]！[东西多吗]？ | dāngrán / dōngxi duō ma
+A | [不多]。[只有沙发比较大]。 | bù duō / zhǐ yǒu shāfā bǐjiào dà
+B | [这个沙发][怎么搬]？[太大了]！ | zhège shāfā / zěnme bān / tài dà le
+A | [我们一起搬]……[一]，[二]，[三]！ | wǒmen yìqǐ bān / yī / èr / sān
+B | [哎呀]，[门太小了]！ | āiyā / mén tài xiǎo le
+A | [那]……[沙发不搬了]。[新房子][我再买一个]。 | nà / shāfā bù bān le / xīn fángzi / wǒ zài mǎi yí ge
+
+## 3-15b | His new place is great, big complex with a supermarket, but there's no power until tomorrow
+Q: What is the housing complex like? | 很大，旁边有超市
+Q: How many rooms are there? | 三个
+Q: What's the problem? | 没电
+Q: When will the power be on? | 明天
+A | [你的新房子][怎么样]？ | nǐ de xīn fángzi / zěnmeyàng
+B | [挺好的]！[小区很大]，[旁边就有超市]。 | tǐng hǎo de / xiǎoqū hěn dà / pángbiān jiù yǒu chāoshì
+A | [几个屋子]？ | jǐ ge wūzi
+B | [三个]。[可是][现在没电]。 | sān ge / kěshì / xiànzài méi diàn
+A | [没电]？[灯也不能开]？ | méi diàn / dēng yě bù néng kāi
+B | [对]，[洗衣机也不能用]。[明天才有电]。 | duì / xǐyījī yě bù néng yòng / míngtiān cái yǒu diàn
+A | [那今天晚上][你来我家吧]！ | nà jīntiān wǎnshang / nǐ lái wǒ jiā ba
+B | [好啊]，[谢谢]！ | hǎo a / xièxie
+
+## 3-15c | Out the door, he swears the lights are off, but the washing machine is still on
+Q: Did he turn off the lights? | 关了
+Q: What did he forget? | 洗衣机
+Q: What does she tell him to do? | 快回去关
+Q: What else is still on? | 电脑
+A | [你出门以前][把灯关了吗]？ | nǐ chūmén yǐqián / bǎ dēng guān le ma
+B | [关了]，[都关了]。 | guān le / dōu guān le
+A | [洗衣机呢]？ | xǐyījī ne
+B | [洗衣机]？[哎呀]，[还开着]…… | xǐyījī / āiyā / hái kāizhe
+A | [快回去关]！ | kuài huíqù guān
+B | [好]，[好]，[我现在就回去]。 | hǎo / hǎo / wǒ xiànzài jiù huíqù
+A | [还有]，[电脑关了吗]？ | hái yǒu / diànnǎo guān le ma
+B | [电脑]……[也没关]！ | diànnǎo / yě méi guān
+A | [哈哈]，[你还是别出门了]！ | hāha / nǐ háishi bié chūmén le
+
+## 3-16a | She's been cleaning for hours while he's on his phone; her friends come at three, and it's already half past two
+Q: What is he doing? | 看手机
+Q: How long has she been cleaning? | 半天
+Q: What does he do to help? | 扫地
+Q: Why does she want him to hurry? | 三点她朋友来
+A | [你在干什么]？ | nǐ zài gàn shénme
+B | [没干什么]，[看手机]。 | méi gàn shénme / kàn shǒujī
+A | [你看]，[地多脏]！[我打扫了半天]，[你也来帮忙吧]。 | nǐ kàn / dì duō zāng / wǒ dǎsǎole bàntiān / nǐ yě lái bāngmáng ba
+B | [好吧]……[我扫地]。 | hǎo ba / wǒ sǎo dì
+A | [快一点儿]！[三点][我朋友来]！ | kuài yìdiǎnr / sān diǎn / wǒ péngyou lái
+B | [三点]？[现在已经两点半了]！ | sān diǎn / xiànzài yǐjīng liǎng diǎn bàn le
+A | [对啊]！[所以快一点儿]！ | duì a / suǒyǐ kuài yìdiǎnr
+
+## 3-16b | Seven a.m.: he says he's up and has brushed his teeth; she checks his toothbrush
+Q: What time is it? | 七点
+Q: Did he really brush his teeth? | 没刷
+Q: How does she find out? | 她看了他的牙刷
+Q: What should he do after brushing? | 吃早饭
+A | [起了吗]？[七点了]！ | qǐ le ma / qī diǎn le
+B | [起了]，[起了]…… | qǐ le / qǐ le
+A | [刷牙了吗]？ | shuā yá le ma
+B | [刷了]！ | shuā le
+A | [真的]？[我看看你的牙刷]……[哎呀]，[你没刷]！ | zhēn de / wǒ kànkan nǐ de yáshuā / āiyā / nǐ méi shuā
+B | [哈哈]……[我现在就去刷]。[可是][我的牙刷呢]？ | hāha / wǒ xiànzài jiù qù shuā / kěshì / wǒ de yáshuā ne
+A | [在洗手间]！[你每天都问]！ | zài xǐshǒujiān / nǐ měitiān dōu wèn
+A | [刷完牙][快来吃早饭]！ | shuāwán yá / kuài lái chī zǎofàn
+
+## 3-16c | He comes home filthy from football and wants to eat first; she sends him straight to the shower
+Q: Why is he so dirty? | 他踢了半天足球
+Q: What does he want to do first? | 吃饭
+Q: What must he do first? | 洗澡
+Q: What will he do after his shower? | 扫地
+B | [我回来了]！ | wǒ huílái le
+A | [哎呀]，[你怎么这么脏]？ | āiyā / nǐ zěnme zhème zāng
+B | [我们踢了半天足球]。 | wǒmen tīle bàntiān zúqiú
+A | [快去洗澡]！[别坐椅子]！ | kuài qù xǐzǎo / bié zuò yǐzi
+B | [我先吃饭]，[然后洗澡]，[行吗]？ | wǒ xiān chī fàn / ránhòu xǐzǎo / xíng ma
+A | [不行]！[先洗澡]！[你看]，[地都脏了]！ | bùxíng / xiān xǐzǎo / nǐ kàn / dì dōu zāng le
+B | [好吧]。[洗澡以后][我来扫地]。 | hǎo ba / xǐzǎo yǐhòu / wǒ lái sǎo dì
+
+## 3-17a | She has a cold and maybe a fever but wants to rest it off; he insists on taking her to get checked
+Q: What's wrong with her? | 感冒了，可能发烧了
+Q: What does he want her to do? | 去医院检查一下
+Q: Why doesn't she want to go? | 明天还要上课
+Q: What does he say comes first? | 身体健康
+B | [你怎么了]？ | nǐ zěnme le
+A | [我感冒了]，[可能还发烧了]。 | wǒ gǎnmào le / kěnéng hái fāshāo le
+B | [发烧]？[去医院检查一下吧]。 | fāshāo / qù yīyuàn jiǎnchá yíxià ba
+A | [不用]，[我休息一下就好]。 | búyòng / wǒ xiūxi yíxià jiù hǎo
+B | [不行]，[你要注意身体]！[我送你去]。 | bùxíng / nǐ yào zhùyì shēntǐ / wǒ sòng nǐ qù
+A | [可是][明天我还要上课]…… | kěshì / míngtiān wǒ hái yào shàngkè
+B | [身体健康][第一]！[走吧]。 | shēntǐ jiànkāng / dì yī / zǒu ba
+
+## 3-17b | Visiting him in the hospital with a hurt leg: he's out next week, and he already wants to play football again
+Q: What's hurt? | 他的腿
+Q: When can he leave the hospital? | 下星期
+Q: What does he do all day? | 只能睡觉
+Q: What does he want to do once he's out? | 还想踢足球
+A | [你的腿怎么样了]？ | nǐ de tuǐ zěnmeyàng le
+B | [好一点儿了]。[医生说][下星期可以出院]。 | hǎo yìdiǎnr le / yīshēng shuō / xià xīngqī kěyǐ chūyuàn
+A | [太好了]！[住院很没意思吧]？ | tài hǎo le / zhùyuàn hěn méi yìsi ba
+B | [是啊]。[这儿的病人][都比我大]，[我每天只能睡觉]。 | shì a / zhèr de bìngrén / dōu bǐ wǒ dà / wǒ měitiān zhǐ néng shuìjiào
+A | [以后踢足球][要注意]！ | yǐhòu tī zúqiú / yào zhùyì
+B | [我知道]……[可是][出院以后][我还想踢]！ | wǒ zhīdào / kěshì / chūyuàn yǐhòu / wǒ hái xiǎng tī
+A | [哎呀]，[你这个病人]！ | āiyā / nǐ zhège bìngrén
+
+## 3-17c | Grandpa is healthy from thirty years of daily walks; she gave up running after three days because her feet hurt
+Q: Why is grandpa so healthy? | 他每天锻炼
+Q: How long has he kept it up? | 三十年
+Q: How many days did she run? | 三天
+Q: Why did she stop? | 脚太疼了
+A | [爷爷]，[您身体真健康]！ | yéye / nín shēntǐ zhēn jiànkāng
+B | [我每天锻炼]，[走路一个小时]。 | wǒ měitiān duànliàn / zǒulù yí ge xiǎoshí
+A | [每天]？[您坚持了几年了]？ | měitiān / nín jiānchíle jǐ nián le
+B | [三十年了]！[你呢]？ | sānshí nián le / nǐ ne
+A | [我上个星期开始跑步]，[跑了三天]，[脚太疼了]，[就不跑了]。 | wǒ shàng ge xīngqī kāishǐ pǎobù / pǎole sān tiān / jiǎo tài téng le / jiù bù pǎo le
+B | [三天]？[哈哈]，[你要坚持]！ | sān tiān / hāha / nǐ yào jiānchí
+A | [好吧]，[明天再跑]。 | hǎo ba / míngtiān zài pǎo
+
+## 3-18a | His phone was off all evening; she thought he'd lost it, but she's the one who has his bank card
+Q: Why couldn't she reach him? | 他关机了
+Q: Why was his phone off? | 他在看电影
+Q: How many times did she call? | 十次
+Q: What does she have? | 他的银行卡
+A | [你怎么关机了]？[我以为你的手机丢了]！ | nǐ zěnme guānjī le / wǒ yǐwéi nǐ de shǒujī diū le
+B | [没丢]。[我在看电影]，[就关机了]。 | méi diū / wǒ zài kàn diànyǐng / jiù guānjī le
+A | [我给你打了十次电话]！ | wǒ gěi nǐ dǎle shí cì diànhuà
+B | [对不起]！[发生什么事了]？ | duìbuqǐ / fāshēng shénme shì le
+A | [你的银行卡在我这儿]！[你昨天丢在我家了]。 | nǐ de yínhángkǎ zài wǒ zhèr / nǐ zuótiān diū zài wǒ jiā le
+B | [哦]！[我还以为丢在路上了]！ | ò / wǒ hái yǐwéi diū zài lùshang le
+A | [以后][别关机了]！ | yǐhòu / bié guānjī le
+
+## 3-18b | At the checkout he finds his bank card is gone, and the shop doesn't take credit cards
+Q: How much is it? | 一百二十块
+Q: What does he discover? | 他的银行卡丢了
+Q: Can he pay by credit card? | 不能
+Q: How does he pay in the end? | 用手机
+B | [多少钱]？ | duōshao qián
+A | [一百二十块]。 | yìbǎi èrshí kuài
+B | [我用卡]……[哎呀]！[我的银行卡呢]？ | wǒ yòng kǎ / āiyā / wǒ de yínhángkǎ ne
+A | [没有吗]？ | méiyǒu ma
+B | [我发现][银行卡丢了]！[可以用信用卡吗]？ | wǒ fāxiàn / yínhángkǎ diū le / kěyǐ yòng xìnyòngkǎ ma
+A | [对不起]，[我们这儿不能用信用卡]。 | duìbuqǐ / wǒmen zhèr bù néng yòng xìnyòngkǎ
+B | [那]……[我用手机吧]。 | nà / wǒ yòng shǒujī ba
+A | [好的]。 | hǎo de
+
+## 3-18c | She can't find her phone; he calls it, it's off, and it turns out it's in her hand
+Q: What does he do to help? | 给她打电话
+Q: Is her phone on? | 关机了
+Q: Where is the phone? | 在她手里
+A | [我的手机丢了]！[我找不到了]！ | wǒ de shǒujī diū le / wǒ zhǎo bu dào le
+B | [没事]，[我给你打电话]。 | méishì / wǒ gěi nǐ dǎ diànhuà
+B | [嗯]……[关机了]。 | ǹg / guānjī le
+A | [关机了]？[我以为开机了]…… | guānjī le / wǒ yǐwéi kāijī le
+B | [你最后在哪儿用的]？ | nǐ zuìhòu zài nǎr yòng de
+A | [在家]……[哦]！[在我手里]！[刚才我关机了]！ | zài jiā / ò / zài wǒ shǒu lǐ / gāngcái wǒ guānjī le
+B | [哈哈]！[快开机吧]！ | hāha / kuài kāijī ba
+
+## 3-19a | She emailed him yesterday but sent it to his old address
+Q: Did he get the email? | 没收到
+Q: Why not? | 她发到他以前的邮箱了
+Q: What does he ask her? | 她有没有他的手机号码
+A | [我昨天给你发了邮件]，[你收到了吗]？ | wǒ zuótiān gěi nǐ fāle yóujiàn / nǐ shōudào le ma
+B | [没收到]。[你发到哪个邮箱了]？ | méi shōudào / nǐ fādào nǎge yóuxiāng le
+A | [这个]，[你看]。 | zhège / nǐ kàn
+B | [哎呀]，[这是我以前的邮箱]！[我现在不用了]。 | āiyā / zhè shì wǒ yǐqián de yóuxiāng / wǒ xiànzài bú yòng le
+A | [哦]！[那你的新邮箱是什么]？ | ò / nà nǐ de xīn yóuxiāng shì shénme
+B | [我发给你]。[你有我的手机号码吗]？ | wǒ fā gěi nǐ / nǐ yǒu wǒ de shǒujī hàomǎ ma
+A | [有]。[快发吧]！ | yǒu / kuài fā ba
+
+## 3-19b | Grandma gets a real letter, and it's from her granddaughter abroad, coming home next month
+Q: What did grandma get? | 一封信
+Q: Who wrote it? | 姐姐
+Q: When is the sister coming back? | 下个月
+Q: What will grandma do? | 也给她写一封信
+B | [奶奶]，[您收到一封信]！ | nǎinai / nín shōudào yì fēng xìn
+A | [信]？[现在谁还写信]？ | xìn / xiànzài shéi hái xiě xìn
+B | [我看看]……[是姐姐写的]！[从外国发来的]！ | wǒ kànkan / shì jiějie xiě de / cóng wàiguó fālái de
+A | [她在外国还好吗]？ | tā zài wàiguó hái hǎo ma
+B | [她说她很好]，[下个月回来]！ | tā shuō tā hěn hǎo / xià ge yuè huílái
+A | [太好了]！[我也给她写一封]！ | tài hǎo le / wǒ yě gěi tā xiě yì fēng
+
+## 3-19c | The teacher emailed that the exam moved to next Wednesday; he never got it
+Q: What was the email about? | 考试
+Q: When is the exam? | 下星期三
+Q: Did he get the email? | 没收到
+Q: What will he do? | 给老师发邮件
+A | [老师发了一个有关考试的邮件]，[你看了吗]？ | lǎoshī fāle yí ge yǒuguān kǎoshì de yóujiàn / nǐ kàn le ma
+B | [没有]，[我没收到]。[说什么]？ | méiyǒu / wǒ méi shōudào / shuō shénme
+A | [考试是下星期三]，[不是星期五]！ | kǎoshì shì xià xīngqīsān / bú shì xīngqīwǔ
+B | [什么]？[下星期三]？[哎呀]！ | shénme / xià xīngqīsān / āiyā
+A | [老师有你的邮箱吗]？ | lǎoshī yǒu nǐ de yóuxiāng ma
+B | [可能没有]……[我现在给老师发邮件]。 | kěnéng méiyǒu / wǒ xiànzài gěi lǎoshī fā yóujiàn
+
+## 3-20a | Favorite seasons: he likes cool autumn, she likes spring, but spring in the north is windy, so: winter in the south
+Q: What's his favorite season? Why? | 秋天，很凉快
+Q: Why does she like spring? | 春天开花，很漂亮
+Q: What's the problem with spring in the north? | 常常刮风
+Q: Where does she want to go in winter? | 南方
+A | [你最喜欢哪个季节]？ | nǐ zuì xǐhuan nǎge jìjié
+B | [秋天]。[秋天很凉快]。[你呢]？ | qiūtiān / qiūtiān hěn liángkuai / nǐ ne
+A | [我喜欢春天]。[春天开花]，[很漂亮]。 | wǒ xǐhuan chūntiān / chūntiān kāihuā / hěn piàoliang
+B | [可是][北方的春天][常常刮风]。 | kěshì / běifāng de chūntiān / chángcháng guā fēng
+A | [是啊]，[风很大]……[南方呢]？ | shì a / fēng hěn dà / nánfāng ne
+B | [南方][四季都不太冷]，[跟北方很不同]。 | nánfāng / sìjì dōu bú tài lěng / gēn běifāng hěn bù tóng
+A | [那我们冬天去南方吧]！ | nà wǒmen dōngtiān qù nánfāng ba
+
+## 3-20b | Mom says rain is coming; he points at the strong sun but takes a raincoat anyway, and later it pours
+Q: What did mom say about the weather? | 今天要下雨
+Q: Why does he say he doesn't need an umbrella? | 太阳很大
+Q: What does he take? | 雨衣
+Q: What happens later? | 下雨了
+A | [今天要下雨]，[你带伞了吗]？ | jīntiān yào xià yǔ / nǐ dài sǎn le ma
+B | [不用]！[你看]，[太阳这么大]！ | búyòng / nǐ kàn / tàiyáng zhème dà
+A | [带上雨衣吧]。[夏天的雨][说来就来]。 | dàishang yǔyī ba / xiàtiān de yǔ / shuō lái jiù lái
+B | [好吧]，[好吧]。 | hǎo ba / hǎo ba
+B | [喂]，[妈妈]！[下雨了]！ | wéi / māma / xià yǔ le
+A | [你带雨衣了吗]？ | nǐ dài yǔyī le ma
+B | [带了]！[还好你说了]！ | dài le / hái hǎo nǐ shuō le
+
+## 3-20c | A southerner moving to Beijing asks about the northern winter: he's never seen snow
+Q: Where is he going? | 北京
+Q: What is winter like there? | 非常冷
+Q: Has he ever seen snow? Why? | 没见过，他是南方人
+Q: When is it not so cold? | 太阳出来的时候
+B | [我下个月去北京]。[北方的冬天冷吗]？ | wǒ xià ge yuè qù Běijīng / běifāng de dōngtiān lěng ma
+A | [非常冷]！[你得带很多衣服]。 | fēicháng lěng / nǐ děi dài hěn duō yīfu
+B | [我是南方人]，[没见过雪]。 | wǒ shì nánfāng rén / méi jiànguo xuě
+A | [那你一定会喜欢]！[北京的冬天][跟南方很不同]。 | nà nǐ yídìng huì xǐhuan / Běijīng de dōngtiān / gēn nánfāng hěn bù tóng
+B | [下雪的时候][刮风吗]？ | xià xuě de shíhou / guā fēng ma
+A | [有时候刮]。[可是][太阳出来][就不太冷了]。 | yǒu shíhou guā / kěshì / tàiyáng chūlái / jiù bú tài lěng le

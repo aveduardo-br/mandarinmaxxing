@@ -20,7 +20,7 @@ Not yet read by a native speaker.
 3-1.2 | [好看]，[可是][太贵了]。 | hǎokàn / kěshì / tài guì le | it's nice / but / it's too expensive
 3-1.3 | [我同意]。 | wǒ tóngyì | I agree
 3-1.3 | [行吗]？— [行]！ | xíng ma / xíng | is that OK / OK
-3-1.3 | [我家有][两只猫]。 | wǒ jiā yǒu / liǎng zhī māo | at home I have / two cats
+3-1.3 | [我只喝茶]。 | wǒ zhǐ hē chá | I only drink tea
 3-1.4 | [相信我]！ | xiāngxìn wǒ | trust me
 3-1.4 | [挺好的]。 | tǐng hǎo de | it's pretty good
 3-1.4 | [你必须][去看医生]。 | nǐ bìxū / qù kàn yīshēng | you must / go see a doctor
@@ -222,3 +222,108 @@ Not yet read by a native speaker.
 3-12.3 | [还差五毛]。 | hái chà wǔ máo | still fifty cents short
 3-12.4 | [我要两斤香蕉]。 | wǒ yào liǎng jīn xiāngjiāo | I'll have two jin of bananas
 3-12.4 | [鸡肉][多少钱一斤]？ | jīròu / duōshao qián yì jīn | chicken / how much a jin
+
+## 13
+3-13.1 | [我们叫外卖吧]。 | wǒmen jiào wàimài ba | let's order takeout
+3-13.1 | [你方便吗]？ | nǐ fāngbiàn ma | is it a good time for you
+3-13.1 | [外卖][很方便]。 | wàimài / hěn fāngbiàn | takeout / is so convenient
+3-13.2 | [加冰吗]？ | jiā bīng ma | with ice
+3-13.2 | [我想吃冰激凌]！ | wǒ xiǎng chī bīngjīlíng | I want ice cream
+3-13.2 | [不要冰]，[谢谢]。 | bú yào bīng / xièxie | no ice / thanks
+3-13.3 | [冰箱里有什么]？ | bīngxiāng lǐ yǒu shénme | what's in the fridge
+3-13.3 | [把蛋糕][放在冰箱里]。 | bǎ dàngāo / fàng zài bīngxiāng lǐ | put the cake / in the fridge
+3-13.3 | [放这儿吧]。 | fàng zhèr ba | put it here
+3-13.4 | [咱们吃方便面吧]。 | zánmen chī fāngbiànmiàn ba | let's have instant noodles
+3-13.4 | [咱们走吧]！ | zánmen zǒu ba | let's go
+
+## 14
+3-14.1 | [我可以试试吗]？ | wǒ kěyǐ shìshi ma | can I try it on
+3-14.1 | [这件衬衫][很合适]。 | zhè jiàn chènshān / hěn héshì | this shirt / fits well
+3-14.1 | [不太合适]。 | bú tài héshì | it doesn't quite fit
+3-14.2 | [大小合适吗]？ | dàxiǎo héshì ma | is the size right
+3-14.2 | [能换一件吗]？ | néng huàn yí jiàn ma | can I swap it for another
+3-14.2 | [这条裙子][真漂亮]！ | zhè tiáo qúnzi / zhēn piàoliang | this skirt / is so pretty
+3-14.3 | [这双鞋][多少钱]？ | zhè shuāng xié / duōshao qián | these shoes / how much
+3-14.3 | [我的鞋太旧了]。 | wǒ de xié tài jiù le | my shoes are too old
+3-14.4 | [我喜欢蓝的]。 | wǒ xǐhuan lán de | I like the blue one
+3-14.4 | [这件上衣][有点儿难看]。 | zhè jiàn shàngyī / yǒudiǎnr nánkàn | this top / is a bit ugly
+3-14.5 | [有别的颜色吗]？ | yǒu biéde yánsè ma | do you have other colors
+3-14.5 | [你帮我选一件吧]。 | nǐ bāng wǒ xuǎn yí jiàn ba | help me pick one
+3-14.5 | [我要黄色的]。 | wǒ yào huángsè de | I'll take the yellow one
+3-14.6 | [这种大衣][怎样]？ | zhè zhǒng dàyī / zěnyàng | this kind of coat / how is it
+3-14.6 | [我喜欢这种]。 | wǒ xǐhuan zhè zhǒng | I like this kind
+3-14.7 | [你选择哪个]？ | nǐ xuǎnzé nǎge | which one do you choose
+3-14.7 | [我想买一条短裤]。 | wǒ xiǎng mǎi yì tiáo duǎnkù | I want to buy a pair of shorts
+
+## 15
+3-15.1 | [帮我搬一下]。 | bāng wǒ bān yíxià | help me carry this
+3-15.1 | [把沙发][搬到这边]。 | bǎ shāfā / bāndào zhèbiān | move the sofa / over here
+3-15.1 | [屋子里太热了]。 | wūzi lǐ tài rè le | it's too hot in the room
+3-15.2 | [我下个月搬家]。 | wǒ xià ge yuè bānjiā | I'm moving next month
+3-15.2 | [你的新房子][在哪儿]？ | nǐ de xīn fángzi / zài nǎr | your new place / where is it
+3-15.2 | [这个小区][很大]。 | zhège xiǎoqū / hěn dà | this housing complex / is big
+3-15.3 | [把灯关了]。 | bǎ dēng guān le | turn off the light
+3-15.3 | [没电了]。 | méi diàn le | the power's out
+3-15.3 | [洗衣机坏了]。 | xǐyījī huài le | the washing machine is broken
+
+## 16
+3-16.1 | [地太脏了]！ | dì tài zāng le | the floor is filthy
+3-16.1 | [我去扫地]。 | wǒ qù sǎo dì | I'll sweep the floor
+3-16.1 | [你的手好脏]！ | nǐ de shǒu hǎo zāng | your hands are so dirty
+3-16.2 | [你在干什么]？ | nǐ zài gàn shénme | what are you up to
+3-16.2 | [我打扫了半天]！ | wǒ dǎsǎole bàntiān | I've been cleaning for ages
+3-16.2 | [我们一起打扫吧]。 | wǒmen yìqǐ dǎsǎo ba | let's clean together
+3-16.3 | [刷牙了吗]？ | shuā yá le ma | did you brush your teeth
+3-16.3 | [你几点起]？ | nǐ jǐ diǎn qǐ | what time do you get up
+3-16.3 | [我先去刷牙]。 | wǒ xiān qù shuā yá | I'll brush my teeth first
+3-16.4 | [我去洗澡]。 | wǒ qù xǐzǎo | I'm going to take a shower
+3-16.4 | [我的牙刷呢]？ | wǒ de yáshuā ne | where's my toothbrush
+
+## 17
+3-17.1 | [我感冒了]。 | wǒ gǎnmào le | I've caught a cold
+3-17.1 | [你发烧了吗]？ | nǐ fāshāo le ma | do you have a fever
+3-17.1 | [注意身体]！ | zhùyì shēntǐ | take care of yourself
+3-17.2 | [去医院][检查一下]。 | qù yīyuàn / jiǎnchá yíxià | go to the hospital / get checked
+3-17.2 | [他住院了]。 | tā zhùyuàn le | he's in the hospital
+3-17.2 | [我的腿很疼]。 | wǒ de tuǐ hěn téng | my leg really hurts
+3-17.3 | [他什么时候出院]？ | tā shénme shíhou chūyuàn | when does he get out of the hospital
+3-17.3 | [健康第一]！ | jiànkāng dì yī | health comes first
+3-17.4 | [我每天锻炼]。 | wǒ měitiān duànliàn | I work out every day
+3-17.4 | [你要坚持]！ | nǐ yào jiānchí | keep at it
+3-17.4 | [我的脚很疼]。 | wǒ de jiǎo hěn téng | my foot really hurts
+
+## 18
+3-18.1 | [我的手机丢了]！ | wǒ de shǒujī diū le | I've lost my phone
+3-18.1 | [我以为][你不来了]。 | wǒ yǐwéi / nǐ bù lái le | I thought / you weren't coming
+3-18.1 | [可以用卡吗]？ | kěyǐ yòng kǎ ma | can I pay by card
+3-18.2 | [他的手机关机了]。 | tā de shǒujī guānjī le | his phone is off
+3-18.2 | [我的银行卡丢了]。 | wǒ de yínhángkǎ diū le | I've lost my bank card
+3-18.2 | [我发现][手机不在包里]。 | wǒ fāxiàn / shǒujī bú zài bāo lǐ | I noticed / the phone wasn't in my bag
+3-18.3 | [可以用信用卡吗]？ | kěyǐ yòng xìnyòngkǎ ma | can I use a credit card
+3-18.3 | [开机了吗]？ | kāijī le ma | is it on
+
+## 19
+3-19.1 | [我给你发邮件]。 | wǒ gěi nǐ fā yóujiàn | I'll email you
+3-19.1 | [你的手机号码][是多少]？ | nǐ de shǒujī hàomǎ / shì duōshao | your phone number / what is it
+3-19.1 | [发给我吧]。 | fā gěi wǒ ba | send it to me
+3-19.2 | [你的邮箱是什么]？ | nǐ de yóuxiāng shì shénme | what's your email address
+3-19.2 | [有关考试的事]，[我发邮件给你]。 | yǒuguān kǎoshì de shì / wǒ fā yóujiàn gěi nǐ | about the exam / I'll email you
+3-19.3 | [你收到了吗]？ | nǐ shōudào le ma | did you get it
+3-19.3 | [我收到一封信]。 | wǒ shōudào yì fēng xìn | I got a letter
+3-19.3 | [我给他写了一封信]。 | wǒ gěi tā xiěle yì fēng xìn | I wrote him a letter
+
+## 20
+3-20.1 | [你最喜欢哪个季节]？ | nǐ zuì xǐhuan nǎge jìjié | which season do you like best
+3-20.1 | [春天到了]！ | chūntiān dào le | spring is here
+3-20.1 | [春天开花]，[很漂亮]。 | chūntiān kāihuā / hěn piàoliang | flowers bloom in spring / it's lovely
+3-20.2 | [太阳太大了]。 | tàiyáng tài dà le | the sun is too strong
+3-20.2 | [你有伞吗]？ | nǐ yǒu sǎn ma | do you have an umbrella
+3-20.2 | [夏天太热了]。 | xiàtiān tài rè le | summer is too hot
+3-20.3 | [秋天很凉快]。 | qiūtiān hěn liángkuai | autumn is nice and cool
+3-20.3 | [今天刮风]。 | jīntiān guā fēng | it's windy today
+3-20.4 | [北方的冬天][很冷]。 | běifāng de dōngtiān / hěn lěng | winter in the north / is very cold
+3-20.4 | [每个人都不同]。 | měi ge rén dōu bù tóng | everyone is different
+3-20.5 | [别忘了带伞]！ | bié wàngle dài sǎn | don't forget your umbrella
+3-20.5 | [带上雨衣]。 | dàishang yǔyī | take a raincoat
+3-20.5 | [南方很热]。 | nánfāng hěn rè | the south is hot
+3-20.6 | [这里四季][都很舒服]。 | zhèlǐ sìjì / dōu hěn shūfu | here all four seasons / are pleasant
