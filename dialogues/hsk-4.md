@@ -1030,3 +1030,250 @@ B | [哈哈]，[我们班][大家][相互帮助]。 | hāha / wǒmen bān / dàj
 A | [他说][以后][想做老师]。[你觉得][适合他吗]？ | tā shuō / yǐhòu / xiǎng zuò lǎoshī / nǐ juéde / shìhé tā ma
 B | [很适合]！[让他][好好][学习]。 | hěn shìhé / ràng tā / hǎohǎo / xuéxí
 A | [好]，[我回家][也让他][帮我做饭]！ | hǎo / wǒ huí jiā / yě ràng tā / bāng wǒ zuò fàn
+
+## 4-25a | Two phones, one light and pricey, one heavy and cheap; the only real difference is the color
+Q: How much is the light one? | 三千
+Q: Which one is heavier? | 便宜的
+Q: What is the only real difference? | 颜色
+A | [这两个手机][有什么区别]？ | zhè liǎng ge shǒujī / yǒu shénme qūbié
+B | [这个][轻一点儿]，[那个][重一点儿]。 | zhège / qīng yìdiǎnr / nàge / zhòng yìdiǎnr
+A | [多少钱]？ | duōshao qián
+B | [轻的][三千]，[重的][两千五]。 | qīng de / sānqiān / zhòng de / liǎngqiān wǔ
+A | [它们的特点呢]？[哪个][拍照][更好]？ | tāmen de tèdiǎn ne / nǎge / pāi zhào / gèng hǎo
+B | [嗯]……[其实][完全相同]。[只是][颜色][不一样]，[这个颜色][很少见]。 | ǹg / qíshí / wánquán xiāngtóng / zhǐshì / yánsè / bù yíyàng / zhège yánsè / hěn shǎojiàn
+A | [什么]？[那][贵的][不如][便宜的]！ | shénme / nà / guì de / bùrú / piányi de
+B | [对]，[真正的区别][只是颜色]。 | duì / zhēnzhèng de qūbié / zhǐ shì yánsè
+
+## 4-25b | Same birthday, then the same hometown: too much of a coincidence, because the second one is made up
+Q: When is his birthday? | 三月八号
+Q: Which city is she from? | 重庆
+Q: What did he make up? | 他是重庆人
+A | [你的生日][是几月几号]？ | nǐ de shēngrì / shì jǐ yuè jǐ hào
+B | [三月八号]。 | sān yuè bā hào
+A | [真巧]！[我也是][三月八号]！ | zhēn qiǎo / wǒ yě shì / sān yuè bā hào
+B | [哇]！[我们][还有什么][共同点]？ | wā / wǒmen / hái yǒu shénme / gòngtóng diǎn
+A | [我是][重庆人]。 | wǒ shì / Chóngqìng rén
+B | [我也是]！ | wǒ yě shì
+A | [真的吗]？[这么巧]？ | zhēn de ma / zhème qiǎo
+B | [哈哈]，[不对]，[这是假的]，[我是北京人]。[我只是][想跟你][说话]。 | hāha / bú duì / zhè shì jiǎ de / wǒ shì Běijīng rén / wǒ zhǐshì / xiǎng gēn nǐ / shuō huà
+A | [哈哈]，[那][生日][也是假的]？ | hāha / nà / shēngrì / yě shì jiǎ de
+B | [生日][是真的]！ | shēngrì / shì zhēn de
+
+## 4-25c | Her phone clock is slow; at lunch they disagree on thick or thin noodles
+Q: What time is it? | 正好十二点
+Q: Whose clock is wrong? | 她的
+Q: Which noodles does she like? | 细的
+Q: Which does he like? | 粗的
+A | [你的手机][时间准吗]？[现在][几点]？ | nǐ de shǒujī / shíjiān zhǔn ma / xiànzài / jǐ diǎn
+B | [正好][十二点]。 | zhènghǎo / shí'èr diǎn
+A | [哦]，[我的][慢了五分钟]，[不准]。 | ò / wǒ de / màn le wǔ fēnzhōng / bù zhǔn
+B | [我们][去吃面吧]。[你喜欢][粗的][还是][细的]？ | wǒmen / qù chī miàn ba / nǐ xǐhuan / cū de / háishi / xì de
+A | [细的]。[粗面][不如][细面][好吃]。 | xì de / cū miàn / bùrú / xì miàn / hǎochī
+B | [我觉得][粗的][更好吃]。[普通人][都喜欢][细的]…… | wǒ juéde / cū de / gèng hǎochī / pǔtōng rén / dōu xǐhuan / xì de
+A | [那你][不普通]！[哈哈]。 | nà nǐ / bù pǔtōng / hāha
+
+## 4-26a | The flat is bright and furnished, with a yard; the yard comes with the landlord's dog
+Q: How much is the rent? | 三千
+Q: What is behind the house? | 一个院子
+Q: Why is she worried in the end? | 她最怕狗
+A | [这个房子][出租吗]？ | zhège fángzi / chūzū ma
+B | [对]。[你看]，[客厅][很大]，[窗][也大]，[很亮]。 | duì / nǐ kàn / kètīng / hěn dà / chuāng / yě dà / hěn liàng
+A | [有家具吗]？ | yǒu jiājù ma
+B | [都有]。[后面][还有][一个院子]。 | dōu yǒu / hòumiàn / hái yǒu / yí ge yuànzi
+A | [房租][多少钱]？ | fángzū / duōshao qián
+B | [一个月][三千]，[水电费][另外]。 | yí ge yuè / sānqiān / shuǐ diàn fèi / lìngwài
+A | [有点儿贵]……[院子][可以用吗]？ | yǒudiǎnr guì / yuànzi / kěyǐ yòng ma
+B | [可以]，[不过][我的狗][也在院子里]。 | kěyǐ / búguò / wǒ de gǒu / yě zài yuànzi li
+A | [狗]？[我最怕狗了]！ | gǒu / wǒ zuì pà gǒu le
+B | [哈哈]，[它很喜欢人]……[也许]。 | hāha / tā hěn xǐhuan rén / yěxǔ
+
+## 4-26b | She's locked out and knocks; she has called the landlord about the lost keys, which are in her bag
+Q: Where does she think she lost the keys? | 车上
+Q: When will the landlord come? | 一个小时以后
+Q: Where were the keys? | 她的包里
+A | [开门]！[是我]！[我的钥匙][掉了]。 | kāi mén / shì wǒ / wǒ de yàoshi / diào le
+B | [掉在哪儿了]？ | diào zài nǎr le
+A | [不知道]，[也许][在车上]。 | bù zhīdào / yěxǔ / zài chē shang
+B | [我们][只有一把钥匙]？ | wǒmen / zhǐ yǒu yì bǎ yàoshi
+A | [房东][有]。[他说][一个小时以后][来]。 | fángdōng / yǒu / tā shuō / yí ge xiǎoshí yǐhòu / lái
+B | [我刚才][听到敲门]，[还以为][是邻居]。 | wǒ gāngcái / tīng dào qiāo mén / hái yǐwéi / shì línjū
+A | [哎呀]，[你看]！[钥匙][在我的包里]！ | āiyā / nǐ kàn / yàoshi / zài wǒ de bāo li
+B | [哈哈]，[快给房东][打电话]！ | hāha / kuài gěi fángdōng / dǎ diànhuà
+
+## 4-26c | The toilet breaks again; she won't let him fix it, and the repairman fixes the window too
+Q: What is broken? | 厕所
+Q: What else needs fixing? | 窗户
+Q: How much is the repair? | 两百
+Q: Who pays for it? | 房东
+A | [厕所][又坏了]！ | cèsuǒ / yòu huài le
+B | [我来][弄一下]。 | wǒ lái / nòng yíxià
+A | [你别弄了]。[上次][你弄了半天]，[更坏了]。[找修理师傅吧]。 | nǐ bié nòng le / shàng cì / nǐ nòng le bàntiān / gèng huài le / zhǎo xiūlǐ shīfu ba
+B | [好吧]。[师傅][什么时候][能来]？ | hǎo ba / shīfu / shénme shíhou / néng lái
+A | [下午三点]。[还有][房间的窗户][也要修]。 | xiàwǔ sān diǎn / hái yǒu / fángjiān de chuānghu / yě yào xiū
+B | [窗户][怎么了]？ | chuānghu / zěnme le
+A | [关不上]，[晚上][很冷]。 | guān bu shàng / wǎnshang / hěn lěng
+B | [师傅][修好了吗]？ | shīfu / xiū hǎo le ma
+A | [修好了]。[一共两百]，[房东说][他给]。 | xiū hǎo le / yígòng liǎngbǎi / fángdōng shuō / tā gěi
+B | [太好了]！[我们的房东][真不错]。 | tài hǎo le / wǒmen de fángdōng / zhēn bú cuò
+
+## 4-27a | He skips the manual and assembles it fast; three little parts are left over
+Q: What should he read first? | 说明书
+Q: What is left over? | 三个小东西
+Q: What do they have to do now? | 重新装
+B | [这个][怎么装]？ | zhège / zěnme zhuāng
+A | [使用以前][先看说明书]。[说得][很详细]。 | shǐyòng yǐqián / xiān kàn shuōmíngshū / shuō de / hěn xiángxì
+B | [不用看]，[我直接装吧]。 | bú yòng kàn / wǒ zhíjiē zhuāng ba
+A | [不行]，[要按顺序]。[首先][把这两个][放在一起]。 | bù xíng / yào àn shùnxù / shǒuxiān / bǎ zhè liǎng ge / fàng zài yìqǐ
+B | [好]……[推进去]……[压一下]……[好了]！ | hǎo / tuī jìnqu / yā yíxià / hǎo le
+A | [哇]，[这么快]！[不过]……[这儿][还有][三个小东西]？ | wā / zhème kuài / búguò / zhèr / hái yǒu / sān ge xiǎo dōngxi
+B | [嗯]……[我们][重新装吧]。 | ǹg / wǒmen / chóngxīn zhuāng ba
+A | [哈哈]，[下次][仔细看][说明书]！ | hāha / xiàcì / zǐxì kàn / shuōmíngshū
+
+## 4-27b | The smoke alarm goes off; she thinks he was smoking, but he burned the dinner
+Q: What is making the noise? | 那个东西
+Q: Was he smoking? | 没有，他在做饭
+Q: How do they stop it? | 按上面的那个
+A | [什么声音]？[什么][在响]？ | shénme shēngyīn / shénme / zài xiǎng
+B | [是那个东西]……[房间里][有烟]！ | shì nàge dōngxi / fángjiān li / yǒu yān
+A | [你在里面][吸烟了]？ | nǐ zài lǐmiàn / xī yān le
+B | [没有]！[我在做饭]……[饭][做坏了]。 | méi yǒu / wǒ zài zuò fàn / fàn / zuò huài le
+A | [快][开门]！ | kuài / kāi mén
+B | [怎么][让它][停止]？ | zěnme / ràng tā / tíngzhǐ
+A | [按上面的那个]。 | àn shàngmiàn de nàge
+B | [好了]，[不响了]。 | hǎo le / bù xiǎng le
+A | [它发出的声音][太大了]！[邻居][肯定][听到了]。 | tā fāchū de shēngyīn / tài dà le / línjū / kěndìng / tīng dào le
+
+## 4-27c | They set a meeting with the manager, who can't on Wednesday; Thursday then, for half an hour
+Q: What time did they first set? | 星期三下午两点
+Q: Why do they have to change it? | 经理星期三有会
+Q: When is the meeting now? | 星期四
+Q: How long can the manager stay? | 半个小时
+A | [我们][什么时候][见面]？[定个时间吧]。 | wǒmen / shénme shíhou / jiàn miàn / dìng ge shíjiān ba
+B | [星期三][下午两点]？ | xīngqīsān / xiàwǔ liǎng diǎn
+A | [好]，[就这么定了]。[我给经理][留个电话]。 | hǎo / jiù zhème dìng le / wǒ gěi jīnglǐ / liú ge diànhuà
+B | [你直接][给他][打电话][更快]。 | nǐ zhíjiē / gěi tā / dǎ diànhuà / gèng kuài
+A | [经理说][星期三][他有会]，[要重新定]。 | jīnglǐ shuō / xīngqīsān / tā yǒu huì / yào chóngxīn dìng
+B | [那][星期四]？ | nà / xīngqīsì
+A | [他说][星期四][可以]，[不过][只有半个小时]。 | tā shuō / xīngqīsì / kěyǐ / búguò / zhǐ yǒu bàn ge xiǎoshí
+B | [好吧]。[那我们][说话][要直接]！ | hǎo ba / nà wǒmen / shuō huà / yào zhíjiē
+
+## 4-28a | Her first session with a trainer leaves her soaked and exhausted, and it was only the warm-up
+Q: How much weight does she want to lose? | 五公斤
+Q: How long does she run first? | 二十分钟
+Q: What does the trainer say when she wants to stop? | 这只是开始
+B | [你好]，[我是你的教练]。[今天][第一次健身]？ | nǐ hǎo / wǒ shì nǐ de jiàoliàn / jīntiān / dì yī cì jiànshēn
+A | [对]。[我想][减体重]，[减五公斤]。 | duì / wǒ xiǎng / jiǎn tǐzhòng / jiǎn wǔ gōngjīn
+B | [好]。[先跑二十分钟]，[然后][举一下这个]。 | hǎo / xiān pǎo èrshí fēnzhōng / ránhòu / jǔ yíxià zhège
+A | [我流了][这么多汗]，[全身][都没力气了]！ | wǒ liú le / zhème duō hàn / quánshēn / dōu méi lìqi le
+B | [不错]！[再坚持][十秒]！ | bú cuò / zài jiānchí / shí miǎo
+A | [好了吗]？[今天][结束了吧]？ | hǎo le ma / jīntiān / jiéshù le ba
+B | [结束]？[哈哈]，[这只是][开始]！ | jiéshù / hāha / zhè zhǐ shì / kāishǐ
+A | [啊]？[我的胳膊][都抬不起来了]！ | á / wǒ de gēbo / dōu tái bu qǐlai le
+
+## 4-28b | He walked twenty thousand steps today, not for fitness: he got lost, and then ate a lot
+Q: How many steps did he walk? | 两万步
+Q: Why did he walk so much? | 他走错路了
+Q: Did he lose weight? | 没有
+A | [你今天][走了多少步]？ | nǐ jīntiān / zǒu le duōshao bù
+B | [两万步]！ | liǎng wàn bù
+A | [哇]！[你在健身]？ | wā / nǐ zài jiànshēn
+B | [不是]……[我在一个新地方][走错路了]，[走了三个小时]。 | bú shì / wǒ zài yí ge xīn dìfang / zǒu cuò lù le / zǒu le sān ge xiǎoshí
+A | [哈哈]，[那][体重][减了吗]？ | hāha / nà / tǐzhòng / jiǎn le ma
+B | [没有]。[走完了]，[我吃了][很多东西]！ | méi yǒu / zǒu wán le / wǒ chī le / hěn duō dōngxi
+A | [你这样][不行啊]。 | nǐ zhèyàng / bù xíng a
+B | [不过][我的肚子][小了一点儿]……[也许]。 | búguò / wǒ de dùzi / xiǎo le yìdiǎnr / yěxǔ
+
+## 4-28c | She asks his secret for good skin: the gym; she only wants a flatter stomach, and gives up after ten seconds
+Q: Why is his skin so good, he says? | 他每天去健身房，出很多汗
+Q: What part does she want to work on? | 肚子
+Q: How long does she last? | 十秒
+A | [你的皮肤][怎么这么好]？ | nǐ de pífū / zěnme zhème hǎo
+B | [我每天][去健身房]，[出很多汗]。 | wǒ měi tiān / qù jiànshēnfáng / chū hěn duō hàn
+A | [出汗][对皮肤好吗]？ | chū hàn / duì pífū hǎo ma
+B | [我的教练][说好]。[你也来吧]！ | wǒ de jiàoliàn / shuō hǎo / nǐ yě lái ba
+A | [我只想][练肚子]，[我的肚子][太大了]。 | wǒ zhǐ xiǎng / liàn dùzi / wǒ de dùzi / tài dà le
+B | [那][你现在][试试]：[把腿][抬起来]，[别放下]。 | nà / nǐ xiànzài / shìshi / bǎ tuǐ / tái qǐlai / bié fàng xià
+A | [好]……[一]、[二]……[十]……[不行了]！ | hǎo / yī / èr / shí / bù xíng le
+B | [才十秒]！[哈哈]，[你的力气][太小了]。 | cái shí miǎo / hāha / nǐ de lìqi / tài xiǎo le
+
+## 4-29a | Three days of cough and headache: a slight fever, and she is relieved there's no injection
+Q: How long has she been coughing? | 三天
+Q: What is her temperature? | 三十八点五
+Q: Does she need an injection? | 不用
+A | [大夫]，[我咳嗽][三天了]，[还头痛]。 | dàifu / wǒ késou / sān tiān le / hái tóutòng
+B | [鼻子呢]？ | bízi ne
+A | [鼻子][也不舒服]。 | bízi / yě bù shūfu
+B | [先][让护士][给你][量一下体温]。 | xiān / ràng hùshi / gěi nǐ / liáng yíxià tǐwēn
+A | [三十八点五]。 | sānshíbā diǎn wǔ
+B | [有点儿发烧]。[不严重]，[吃一点儿药][就好了]。 | yǒudiǎnr fā shāo / bù yánzhòng / chī yìdiǎnr yào / jiù hǎo le
+A | [要打针吗]？[我最怕打针了]！ | yào dǎzhēn ma / wǒ zuì pà dǎzhēn le
+B | [不用打针]。[多喝水]，[多休息]。 | bú yòng dǎzhēn / duō hē shuǐ / duō xiūxi
+A | [太好了]！[谢谢大夫]！ | tài hǎo le / xièxie dàifu
+
+## 4-29b | He got hurt playing football and says it's nothing; at the hospital he gets the injection he wanted to avoid
+Q: How did he get hurt? | 踢球的时候
+Q: Where is he hurt? | 腿上
+Q: What did the nurse do? | 给他打针
+A | [你怎么了]？[腿上][有血]！ | nǐ zěnme le / tuǐ shang / yǒu xiě
+B | [踢球的时候][受伤了]。 | tī qiú de shíhou / shòushāng le
+A | [哎呀]，[出了很多血]！[严重吗]？ | āiyā / chū le hěn duō xiě / yánzhòng ma
+B | [不严重]，[没事]。 | bù yánzhòng / méishì
+A | [我们][去医院吧]，[让大夫][看看]。 | wǒmen / qù yīyuàn ba / ràng dàifu / kànkan
+B | [不用]……[啊]，[好痛]！ | bú yòng / à / hǎo tòng
+A | [你看]，[还说][不严重]！[快走]！ | nǐ kàn / hái shuō / bù yánzhòng / kuài zǒu
+A | [大夫][说什么]？ | dàifu / shuō shénme
+B | [没事]。[可是][护士][给我][打针了]…… | méishì / kěshì / hùshi / gěi wǒ / dǎzhēn le
+
+## 4-29c | His check-up is normal; his father's headaches eased after he quit drinking, and he still coughs now and then
+Q: How are his results? | 一切正常
+Q: What got better for his father? | 头痛减轻了很多
+Q: Why? | 他不喝酒了，每天去公园走走
+Q: What does the doctor tell him to cut down on? | 冰的
+A | [你的体检结果][怎么样]？ | nǐ de tǐjiǎn jiéguǒ / zěnmeyàng
+B | [一切正常]！[只是][有点儿胖]。 | yíqiè zhèngcháng / zhǐshì / yǒudiǎnr pàng
+A | [你爸爸的呢]？ | nǐ bàba de ne
+B | [他的][也正常]。[他以前][常常头痛]，[现在][减轻了很多]。 | tā de / yě zhèngcháng / tā yǐqián / chángcháng tóutòng / xiànzài / jiǎnqīng le hěn duō
+A | [为什么]？ | wèishénme
+B | [他不喝酒了]，[每天早上][去公园走走]。 | tā bù hē jiǔ le / měi tiān zǎoshang / qù gōngyuán zǒuzou
+A | [那你呢]？[你还咳嗽吗]？ | nà nǐ ne / nǐ hái késou ma
+B | [偶尔][咳]。[大夫说][要少喝冰的]。 | ǒu'ěr / ké / dàifu shuō / yào shǎo hē bīng de
+
+## 4-30a | She asks the way to the bank; it's across the bridge, about a kilometer, or right across the street
+Q: Where does she want to go? | 银行
+Q: How far does he say it is? | 一公里左右
+Q: Where is the bank, in the end? | 对面
+A | [请问]，[附近][有银行吗]？ | qǐngwèn / fùjìn / yǒu yínháng ma
+B | [有]。[往前走]，[在十字路口][右转]，[过了桥][就到了]。 | yǒu / wǎng qián zǒu / zài shízì lùkǒu / yòu zhuǎn / guò le qiáo / jiù dào le
+A | [远吗]？[多少公里]？ | yuǎn ma / duōshao gōnglǐ
+B | [不远]，[一公里左右]。 | bù yuǎn / yì gōnglǐ zuǒyòu
+A | [是][中国银行吗]？ | shì / Zhōngguó Yínháng ma
+B | [中国银行]？[等等]，[你看][我指的地方]。 | Zhōngguó Yínháng / děngdeng / nǐ kàn / wǒ zhǐ de dìfang
+A | [哪儿]？ | nǎr
+B | [对面]！[那个][不就是][中国银行吗]？ | duìmiàn / nàge / bú jiù shì / Zhōngguó Yínháng ma
+A | [哈哈]，[就在][我对面]！ | hāha / jiù zài / wǒ duìmiàn
+
+## 4-30b | He lives thirty kilometers out in the suburbs to get away from the city; he grew up in a village
+Q: Where does he live? | 郊区
+Q: How far is it from his company? | 三十公里
+Q: Where did he grow up? | 农村
+A | [你住在][市区吗]？ | nǐ zhù zài / shìqū ma
+B | [不]，[我住在郊区]，[距离公司][三十公里]。 | bù / wǒ zhù zài jiāoqū / jùlí gōngsī / sānshí gōnglǐ
+A | [那么远]？[为什么][不住在城里]？ | nàme yuǎn / wèishénme / bú zhù zài chéng li
+B | [市区][人太多]。[我想][远离城市]。 | shìqū / rén tài duō / wǒ xiǎng / yuǎnlí chéngshì
+A | [你是不是][在农村长大的]？ | nǐ shì bu shì / zài nóngcūn zhǎngdà de
+B | [对]！[我小时候][住在村里]，[道路上][都是土]。 | duì / wǒ xiǎo shíhou / zhù zài cūn li / dàolù shang / dōu shì tǔ
+A | [那][你每天][路过][那么多街道]，[不累吗]？ | nà / nǐ měi tiān / lùguò / nàme duō jiēdào / bú lèi ma
+B | [累]……[所以][我坐地铁]，[在地铁上][睡觉]。 | lèi / suǒyǐ / wǒ zuò dìtiě / zài dìtiě shang / shuì jiào
+
+## 4-30c | They miss each other at the subway: she is at the wrong exit, then walks back in through the entrance
+Q: Which exit is he at? | 二号出口
+Q: Where is he waiting? | 桥底下
+Q: What did she walk into by mistake? | 入口
+A | [我到地铁站了]。[你在哪儿]？ | wǒ dào dìtiě zhàn le / nǐ zài nǎr
+B | [我在][二号出口]。 | wǒ zài / èr hào chūkǒu
+A | [我在][一号出口]……[周围][什么都没有]。 | wǒ zài / yī hào chūkǒu / zhōuwéi / shénme dōu méi yǒu
+B | [你往前走]，[前方][有一个桥]，[我在桥底下]。 | nǐ wǎng qián zǒu / qiánfāng / yǒu yí ge qiáo / wǒ zài qiáo dǐxia
+A | [桥底下]？[好]……[哎呀]，[这是][入口]，[不是出口]！ | qiáo dǐxia / hǎo / āiyā / zhè shì / rùkǒu / bú shì chūkǒu
+B | [哈哈]，[你又][进去了]？ | hāha / nǐ yòu / jìnqu le
+A | [对]……[你别动]，[我从里面][转过去]。 | duì / nǐ bié dòng / wǒ cóng lǐmiàn / zhuǎn guòqu
+B | [好]，[我在这儿][等你]。[别再][走错了]！ | hǎo / wǒ zài zhèr / děng nǐ / bié zài / zǒu cuò le

@@ -492,3 +492,119 @@ Not yet read by a native speaker.
 4-24.6 | [这个工作][适合你]。 | zhège gōngzuò / shìhé nǐ | this job / suits you
 4-24.6 | [大家][相互][帮助]。 | dàjiā / xiānghù / bāngzhù | everyone / mutually / helps
 
+## 25
+4-25.1 | [有什么区别]？ | yǒu shénme qūbié | what's the difference
+4-25.1 | [坐车][不如][走路]。 | zuò chē / bùrú / zǒu lù | taking the bus / isn't as good as / walking
+4-25.1 | [它的特点][是什么]？ | tā de tèdiǎn / shì shénme | its main features / what are they
+4-25.1 | [这才是][真正的][朋友]。 | zhè cái shì / zhēnzhèng de / péngyou | that's / a real / friend
+4-25.2 | [真巧]！ | zhēn qiǎo | what a coincidence!
+4-25.2 | [这两个][完全相同]。 | zhè liǎng ge / wánquán xiāngtóng | these two / are exactly the same
+4-25.2 | [我只是][普通人]。 | wǒ zhǐ shì / pǔtōng rén | I'm just / an ordinary person
+4-25.3 | [这个][很轻]。 | zhège / hěn qīng | this / is light
+4-25.3 | [这种颜色][很少见]。 | zhè zhǒng yánsè / hěn shǎojiàn | this color / is rare
+4-25.3 | [这个笔][太粗了]。 | zhège bǐ / tài cū le | this pen / is too thick
+4-25.4 | [这个箱子][太重了]。 | zhège xiāngzi / tài zhòng le | this suitcase / is too heavy
+4-25.4 | [我们有][很多共同点]。 | wǒmen yǒu / hěn duō gòngtóng diǎn | we have / a lot in common
+4-25.4 | [面条][很细]。 | miàntiáo / hěn xì | the noodles / are thin
+4-25.5 | [你来得][正好]！ | nǐ lái de / zhènghǎo | you came / at just the right time!
+4-25.5 | [这是][假的]！ | zhè shì / jiǎ de | this is / fake!
+4-25.5 | [时间][准吗]？ | shíjiān / zhǔn ma | the time / is it right
+
+## 26
+4-26.1 | [我想][租房子]。 | wǒ xiǎng / zū fángzi | I'd like / to rent a place
+4-26.1 | [房租][多少钱]？ | fángzū / duōshao qián | the rent / how much
+4-26.1 | [房东][人很好]。 | fángdōng / rén hěn hǎo | the landlord / is very nice
+4-26.2 | [这个房子][出租吗]？ | zhège fángzi / chūzū ma | this place / is it for rent
+4-26.2 | [有家具吗]？ | yǒu jiājù ma | is it furnished
+4-26.2 | [客厅][很大]。 | kètīng / hěn dà | the living room / is big
+4-26.2 | [水电费][多少]？ | shuǐ diàn fèi / duōshao | water and power bills / how much
+4-26.3 | [房间][很亮]。 | fángjiān / hěn liàng | the room / is bright
+4-26.3 | [开一下窗]。 | kāi yíxià chuāng | open the window
+4-26.3 | [还有][一个小院子]。 | hái yǒu / yí ge xiǎo yuànzi | there's also / a little yard
+4-26.4 | [我的钥匙][掉了]！ | wǒ de yàoshi / diào le | my keys / I lost them!
+4-26.4 | [有人][敲门]。 | yǒu rén / qiāo mén | someone / is knocking
+4-26.5 | [厕所][在哪儿]？ | cèsuǒ / zài nǎr | the toilet / where is it
+4-26.5 | [灯坏了]，[能修吗]？ | dēng huài le / néng xiū ma | the light is broken / can you fix it
+4-26.5 | [别弄了]，[我来]。 | bié nòng le / wǒ lái | stop fiddling / let me
+4-26.6 | [师傅]，[能修理一下吗]？ | shīfu / néng xiūlǐ yíxià ma | excuse me (to a repairman) / can you fix it
+4-26.6 | [窗户][关不上了]。 | chuānghu / guān bu shàng le | the window / won't shut
+
+## 27
+4-27.1 | [先看][说明书]。 | xiān kàn / shuōmíngshū | read / the instructions first
+4-27.1 | [仔细看看]。 | zǐxì kànkan | take a careful look
+4-27.1 | [给我][留一个]。 | gěi wǒ / liú yí ge | for me / save one
+4-27.1 | [怎么使用]？ | zěnme shǐyòng | how do you use it
+4-27.2 | [按一下][这儿]。 | àn yíxià / zhèr | press / here
+4-27.2 | [门要推]。 | mén yào tuī | the door needs a push
+4-27.2 | [按顺序][来]。 | àn shùnxù / lái | in order / go ahead
+4-27.3 | [我来][装一下]。 | wǒ lái / zhuāng yíxià | let me / put it together
+4-27.3 | [说得][很详细]。 | shuō de / hěn xiángxì | it explains / in detail
+4-27.3 | [别压][我的书]！ | bié yā / wǒ de shū | don't squash / my book!
+4-27.4 | [直接][告诉我]。 | zhíjiē / gàosu wǒ | just / tell me
+4-27.4 | [重写][一遍]。 | chóng xiě / yí biàn | rewrite it / once more
+4-27.5 | [就这么定了]！ | jiù zhème dìng le | it's settled!
+4-27.5 | [重新][开始]。 | chóngxīn / kāishǐ | start / over
+4-27.5 | [我们][定个时间]。 | wǒmen / dìng ge shíjiān | let's / set a time
+4-27.6 | [这里][不能吸烟]。 | zhèlǐ / bù néng xī yān | here / no smoking
+4-27.6 | [手机][响了]。 | shǒujī / xiǎng le | the phone / is ringing
+4-27.6 | [它][发出][很大的声音]。 | tā / fāchū / hěn dà de shēngyīn | it / makes / a loud noise
+
+## 28
+4-28.1 | [我每天][健身]。 | wǒ měi tiān / jiànshēn | every day I / work out
+4-28.1 | [我没有力气了]。 | wǒ méi yǒu lìqi le | I've got no strength left
+4-28.1 | [教练说][再来一次]！ | jiàoliàn shuō / zài lái yí cì | the trainer says / one more time!
+4-28.2 | [一起去健身房吗]？ | yìqǐ qù jiànshēnfáng ma | want to go to the gym together
+4-28.2 | [流了][很多汗]。 | liú le / hěn duō hàn | I sweated / a lot
+4-28.2 | [身上][都是汗]。 | shēn shang / dōu shì hàn | I'm / covered in sweat
+4-28.3 | [我想][减五公斤]。 | wǒ xiǎng / jiǎn wǔ gōngjīn | I want / to lose five kilos
+4-28.3 | [每天][走一万步]。 | měi tiān / zǒu yí wàn bù | every day / walk ten thousand steps
+4-28.3 | [你的体重][是多少]？ | nǐ de tǐzhòng / shì duōshao | your weight / what is it
+4-28.4 | [还有][十秒]！ | hái yǒu / shí miǎo | ten more / seconds!
+4-28.4 | [举起][胳膊]。 | jǔ qǐ / gēbo | raise / your arms
+4-28.4 | [我的胳膊][好疼]。 | wǒ de gēbo / hǎo téng | my arms / really hurt
+4-28.5 | [把腿][抬起来]。 | bǎ tuǐ / tái qǐlai | your legs / lift them
+4-28.5 | [我全身][都疼]。 | wǒ quánshēn / dōu téng | my whole body / hurts
+4-28.5 | [她的皮肤][很好]。 | tā de pífū / hěn hǎo | her skin / is great
+4-28.5 | [我肚子][饿了]。 | wǒ dùzi / è le | my stomach / is hungry
+
+## 29
+4-29.1 | [我这儿][很痛]。 | wǒ zhèr / hěn tòng | right here / it hurts
+4-29.1 | [我的鼻子][不舒服]。 | wǒ de bízi / bù shūfu | my nose / feels bad
+4-29.1 | [他一直在咳]。 | tā yìzhí zài ké | he keeps coughing
+4-29.2 | [大夫]，[我咳嗽][好几天了]。 | dàifu / wǒ késou / hǎo jǐ tiān le | doctor / I've been coughing / for days
+4-29.2 | [我头痛]。 | wǒ tóutòng | I have a headache
+4-29.3 | [先量一下][体温]。 | xiān liáng yíxià / tǐwēn | first let's take / your temperature
+4-29.3 | [我怕打针]。 | wǒ pà dǎzhēn | I'm scared of injections
+4-29.3 | [护士][来了]。 | hùshi / lái le | the nurse / is here
+4-29.4 | [你受伤了吗]？ | nǐ shòushāng le ma | are you hurt
+4-29.4 | [严重吗]？ | yánzhòng ma | is it serious
+4-29.4 | [出血了]！ | chū xiě le | it's bleeding!
+4-29.5 | [一切][正常]。 | yíqiè / zhèngcháng | everything / is normal
+4-29.5 | [每年][体检一次]。 | měi nián / tǐjiǎn yí cì | every year / a check-up
+4-29.5 | [吃了药]，[头痛][减轻了]。 | chī le yào / tóutòng / jiǎnqīng le | after the medicine / the headache / eased
+
+## 30
+4-30.1 | [你住在][哪个区]？ | nǐ zhù zài / nǎge qū | you live / in which district
+4-30.1 | [离这儿][五公里]。 | lí zhèr / wǔ gōnglǐ | from here / five kilometers
+4-30.1 | [我在城里][工作]。 | wǒ zài chéng li / gōngzuò | I / work in town
+4-30.2 | [距离][不远]。 | jùlí / bù yuǎn | the distance / isn't far
+4-30.2 | [市区的房子][很贵]。 | shìqū de fángzi / hěn guì | homes downtown / are expensive
+4-30.2 | [这条街道][很干净]。 | zhè tiáo jiēdào / hěn gānjìng | this street / is clean
+4-30.3 | [我住在][郊区]。 | wǒ zhù zài / jiāoqū | I live / in the suburbs
+4-30.3 | [我奶奶][住在村里]。 | wǒ nǎinai / zhù zài cūn li | my grandma / lives in a village
+4-30.3 | [我想][远离城市]。 | wǒ xiǎng / yuǎnlí chéngshì | I want / to get away from the city
+4-30.4 | [我在农村][长大]。 | wǒ zài nóngcūn / zhǎngdà | in the countryside / I grew up
+4-30.4 | [鞋上][都是土]。 | xié shang / dōu shì tǔ | my shoes / are all dusty
+4-30.4 | [农村的道路][很好走]。 | nóngcūn de dàolù / hěn hǎo zǒu | country roads / are easy to drive
+4-30.5 | [就在][对面]。 | jiù zài / duìmiàn | it's right / across the street
+4-30.5 | [周围][有超市吗]？ | zhōuwéi / yǒu chāoshì ma | around here / is there a supermarket
+4-30.5 | [你看][我指的地方]。 | nǐ kàn / wǒ zhǐ de dìfang | look / where I'm pointing
+4-30.6 | [在十字路口][左转]。 | zài shízì lùkǒu / zuǒ zhuǎn | at the crossroads / turn left
+4-30.6 | [往右转]。 | wǎng yòu zhuǎn | turn right
+4-30.6 | [前方][就是]。 | qiánfāng / jiù shì | straight ahead / there it is
+4-30.7 | [过了桥][就到了]。 | guò le qiáo / jiù dào le | once you cross the bridge / you're there
+4-30.7 | [我路过][你家]。 | wǒ lùguò / nǐ jiā | I'm passing by / your place
+4-30.7 | [入口][在哪儿]？ | rùkǒu / zài nǎr | the entrance / where is it
+4-30.8 | [出口][在那边]。 | chūkǒu / zài nàbiān | the exit / is over there
+4-30.8 | [我在桥底下]。 | wǒ zài qiáo dǐxia | I'm under the bridge
+
