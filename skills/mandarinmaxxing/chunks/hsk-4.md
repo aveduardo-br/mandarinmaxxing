@@ -925,3 +925,127 @@ Not yet read by a native speaker.
 4-48.4 | [请][进入大厅]。 | qǐng / jìnrù dàtīng | please / go into the hall
 4-48.4 | [大家][抬头][看这儿]！ | dàjiā / táitóu / kàn zhèr | everyone / look up / over here!
 4-48.4 | [我给你们][拍一张]。 | wǒ gěi nǐmen / pāi yì zhāng | let me / take one of you
+
+## 49
+4-49.1 | [这个信息][不对]。 | zhège xìnxī / bú duì | this information / is wrong
+4-49.1 | [他是][做技术的]。 | tā shì / zuò jìshù de | he / works in tech
+4-49.1 | [没有互联网][怎么办]？ | méiyǒu hùliánwǎng / zěnme bàn | without the internet / what would we do
+4-49.2 | [打开][这个网页]。 | dǎkāi / zhège wǎngyè | open / this web page
+4-49.2 | [你查看一下]。 | nǐ chákàn yíxià | take a look
+4-49.2 | [这张图片][很好看]。 | zhè zhāng túpiàn / hěn hǎokàn | this picture / looks nice
+4-49.3 | [看视频]。 | kàn shìpín | watch videos
+4-49.3 | [暂停一下]！ | zàntíng yíxià | pause it!
+4-49.4 | [他还没回复]。 | tā hái méi huífù | he hasn't replied yet
+4-49.4 | [给我][发短信]。 | gěi wǒ / fā duǎnxìn | send me / a text
+4-49.4 | [网址][是什么]？ | wǎngzhǐ / shì shénme | the web address / what is it
+4-49.5 | [有消息吗]？ | yǒu xiāoxi ma | any news
+4-49.5 | [这儿][没有信号]。 | zhèr / méiyǒu xìnhào | here / there's no signal
+4-49.5 | [电话][打不通]。 | diànhuà / dǎ bu tōng | the call / won't go through
+4-49.5 | [转发给我]。 | zhuǎnfā gěi wǒ | forward it to me
+4-49.6 | [线上][还是线下]？ | xiànshàng / háishi xiànxià | online / or in person
+4-49.6 | [周末][有一个活动]。 | zhōumò / yǒu yí ge huódòng | this weekend / there's an event
+
+## 50
+4-50.1 | [我们][去看话剧吧]。 | wǒmen / qù kàn huàjù ba | let's / go see a play
+4-50.1 | [他是演员]。 | tā shì yǎnyuán | he's an actor
+4-50.1 | [他演得][很好]。 | tā yǎn de / hěn hǎo | he acts / really well
+4-50.2 | [演出][几点开始]？ | yǎnchū / jǐ diǎn kāishǐ | the show / what time does it start
+4-50.2 | [太精彩了]！ | tài jīngcǎi le | that was amazing!
+4-50.2 | [剧院门口][见]。 | jùyuàn ménkǒu / jiàn | at the theater entrance / see you
+4-50.3 | [你看过京剧吗]？ | nǐ kàn guo jīngjù ma | have you ever seen Peking opera
+4-50.3 | [观众][很多]。 | guānzhòng / hěn duō | there's / a big audience
+4-50.4 | [这部电视剧][很感人]。 | zhè bù diànshìjù / hěn gǎnrén | this TV series / is moving
+4-50.4 | [这部电影][我看哭了]。 | zhè bù diànyǐng / wǒ kàn kū le | this movie / made me cry
+
+## 51
+4-51.1 | [我喜欢][这个歌手]。 | wǒ xǐhuan / zhège gēshǒu | I like / this singer
+4-51.1 | [唱一首歌]！ | chàng yì shǒu gē | sing a song!
+4-51.1 | [这首歌][很好听]。 | zhè shǒu gē / hěn hǎotīng | this song / sounds great
+4-51.1 | [去听演唱会]。 | qù tīng yǎnchàng huì | go to a concert
+4-51.2 | [你会弹琴吗]？ | nǐ huì tán qín ma | can you play an instrument
+4-51.2 | [他的歌声][很好听]。 | tā de gēshēng / hěn hǎotīng | his singing voice / is lovely
+4-51.3 | [我开车的时候][听广播]。 | wǒ kāi chē de shíhou / tīng guǎngbō | when I drive / I listen to the radio
+4-51.4 | [我会弹][一点儿钢琴]。 | wǒ huì tán / yìdiǎnr gāngqín | I can play / a little piano
+4-51.4 | [现在][流行什么]？ | xiànzài / liúxíng shénme | these days / what's popular
+4-51.4 | [这首歌][很流行]。 | zhè shǒu gē / hěn liúxíng | this song / is really popular
+
+## 52
+4-52.1 | [你在看][什么小说]？ | nǐ zài kàn / shénme xiǎoshuō | what novel / are you reading
+4-52.1 | [他是][很著名的作家]。 | tā shì / hěn zhùmíng de zuòjiā | he's / a very famous writer
+4-52.2 | [内容][是什么]？ | nèiróng / shì shénme | what's it / about
+4-52.2 | [我在看杂志]。 | wǒ zài kàn zázhì | I'm reading a magazine
+4-52.3 | [作者][是谁]？ | zuòzhě / shì shéi | the author / who is it
+4-52.3 | [很有趣]！ | hěn yǒuqù | it's really fun!
+4-52.4 | [你猜]！ | nǐ cāi | guess!
+4-52.4 | [我每天][写日记]。 | wǒ měi tiān / xiě rìjì | every day I / write in my diary
+4-52.4 | [讲一个笑话]。 | jiǎng yí ge xiàohua | tell a joke
+4-52.5 | [他是记者]。 | tā shì jìzhě | he's a journalist
+
+## 53
+4-53.1 | [我们队][赢了]！ | wǒmen duì / yíng le | our team / won!
+4-53.1 | [我是][球迷]。 | wǒ shì / qiúmí | I'm / a big fan
+4-53.1 | [你想][加入我们吗]？ | nǐ xiǎng / jiārù wǒmen ma | do you want / to join us
+4-53.2 | [我们][输了]。 | wǒmen / shū le | we / lost
+4-53.2 | [他是队长]。 | tā shì duìzhǎng | he's the captain
+4-53.2 | [周末][打排球]。 | zhōumò / dǎ páiqiú | on weekends / play volleyball
+4-53.3 | [打乒乓球]。 | dǎ pīngpāngqiú | play ping-pong
+4-53.3 | [我们][打败了他们]！ | wǒmen / dǎbài le tāmen | we / beat them!
+4-53.4 | [他得了][一个奖]。 | tā dé le / yí ge jiǎng | he won / a prize
+4-53.4 | [最终][我们赢了]。 | zuìzhōng / wǒmen yíng le | in the end / we won
+4-53.4 | [奖金][多少]？ | jiǎngjīn / duōshao | the prize money / how much
+4-53.5 | [他获奖了]！ | tā huòjiǎng le | he won an award!
+4-53.5 | [你参赛吗]？ | nǐ cānsài ma | are you competing
+4-53.6 | [我们的球队][很好]。 | wǒmen de qiúduì / hěn hǎo | our team / is good
+4-53.6 | [失败了][也没关系]。 | shībài le / yě méi guānxi | if we lose / it's fine
+4-53.7 | [他会功夫]！ | tā huì gōngfu | he knows kung fu!
+4-53.7 | [这个动作][很难]。 | zhège dòngzuò / hěn nán | this move / is hard
+4-53.7 | [他们][很强]。 | tāmen / hěn qiáng | they're / really strong
+
+## 54
+4-54.1 | [你的理想][是什么]？ | nǐ de lǐxiǎng / shì shénme | your dream / what is it
+4-54.1 | [将来][你想做什么]？ | jiānglái / nǐ xiǎng zuò shénme | in the future / what do you want to do
+4-54.1 | [我有信心]！ | wǒ yǒu xìnxīn | I'm confident!
+4-54.2 | [我的目标][是]…… | wǒ de mùbiāo / shì | my goal / is
+4-54.2 | [继续努力]！ | jìxù nǔlì | keep it up!
+4-54.2 | [达到目标了]！ | dádào mùbiāo le | goal reached!
+4-54.3 | [别放弃]！ | bié fàngqì | don't give up!
+4-54.3 | [有什么困难]？ | yǒu shénme kùnnan | what's the difficulty
+4-54.3 | [我的梦想][是]…… | wǒ de mèngxiǎng / shì | my dream / is
+4-54.4 | [养成][好习惯]。 | yǎngchéng / hǎo xíguàn | build / good habits
+4-54.4 | [我改了]。 | wǒ gǎi le | I've changed it
+4-54.4 | [今后][我会注意]。 | jīnhòu / wǒ huì zhùyì | from now on / I'll be careful
+4-54.5 | [你的目的][是什么]？ | nǐ de mùdì / shì shénme | your purpose / what is it
+4-54.5 | [我想][改变自己]。 | wǒ xiǎng / gǎibiàn zìjǐ | I want / to change myself
+4-54.5 | [取得了][好成绩]。 | qǔdé le / hǎo chéngjì | got / good results
+
+## 55
+4-55.1 | [我们][找一个律师]。 | wǒmen / zhǎo yí ge lǜshī | let's / get a lawyer
+4-55.1 | [法律][不允许]。 | fǎlǜ / bù yǔnxǔ | the law / doesn't allow it
+4-55.2 | [我保证]！ | wǒ bǎozhèng | I promise!
+4-55.2 | [公司][有规定]。 | gōngsī / yǒu guīdìng | the company / has rules
+4-55.2 | [按照规定]…… | ànzhào guīdìng | according to the rules
+4-55.3 | [这是][你的责任]。 | zhè shì / nǐ de zérèn | this is / your responsibility
+4-55.3 | [坐公共汽车]。 | zuò gōnggòng qìchē | take the bus
+4-55.3 | [现在的社会]…… | xiànzài de shèhuì | today's society
+4-55.4 | [你需要][一个证明]。 | nǐ xūyào / yí ge zhèngmíng | you need / a certificate
+4-55.4 | [还有效吗]？ | hái yǒuxiào ma | is it still valid
+4-55.4 | [明天][正式开始]。 | míngtiān / zhèngshì kāishǐ | tomorrow / it officially starts
+
+## 56
+4-56.1 | [会议][将在三点][开始]。 | huìyì / jiāng zài sān diǎn / kāishǐ | the meeting / will at three / begin
+4-56.1 | [由经理][介绍]。 | yóu jīnglǐ / jièshào | by the manager / presented
+4-56.2 | [自明天起]…… | zì míngtiān qǐ | starting tomorrow
+4-56.2 | [三天内]。 | sān tiān nèi | within three days
+4-56.2 | [禁止入内]。 | jìnzhǐ rùnèi | no entry
+4-56.3 | [共五个人]。 | gòng wǔ ge rén | five people in total
+4-56.3 | [分为][两天]。 | fēnwéi / liǎng tiān | split into / two days
+4-56.3 | [为大家][服务]。 | wèi dàjiā / fúwù | for everyone / at your service
+4-56.4 | [仅][一天]。 | jǐn / yì tiān | only / one day
+4-56.4 | [用于学习]。 | yòngyú xuéxí | for study use
+4-56.5 | [这是][最好的饭店之一]。 | zhè shì / zuì hǎo de fàndiàn zhī yī | this is / one of the best restaurants
+4-56.5 | [作为学生]…… | zuòwéi xuésheng | as a student
+4-56.6 | [这是][用来做什么的]？ | zhè shì / yònglái zuò shénme de | this is / used for what
+4-56.6 | [既好看][又便宜]。 | jì hǎokàn / yòu piányi | both nice-looking / and cheap
+4-56.7 | [这叫作][什么]？ | zhè jiàozuò / shénme | this is called / what
+4-56.8 | [仅仅][一天]！ | jǐnjǐn / yì tiān | just / one day!
+4-56.8 | [低于][六十分]。 | dīyú / liùshí fēn | below / sixty points

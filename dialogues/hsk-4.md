@@ -1973,3 +1973,305 @@ B | [对不起]，[我妈妈][在给我][打电话]。 | duìbuqǐ / wǒ māma /
 A | [那][你先接]。 | nà / nǐ xiān jiē
 B | [她说][她也想][看照片]。 | tā shuō / tā yě xiǎng / kàn zhàopiàn
 A | [哈哈]，[那][我们][再拍一张]，[这次][都抬头]！ | hāha / nà / wǒmen / zài pāi yì zhāng / zhè cì / dōu táitóu
+
+## 4-49a | On a mountain with no signal, her worried mother can't be reached; when the signal returns, mom was just watching videos
+Q: Why can't he call? | 没有信号
+Q: What happened to the text? | 发送了，可是她没回复
+Q: What was her mother doing? | 看视频
+A | [你给我妈妈][打电话了吗]？ | nǐ gěi wǒ māma / dǎ diànhuà le ma
+B | [打了]，[打不通]。[这儿][没有信号]。 | dǎ le / dǎ bu tōng / zhèr / méiyǒu xìnhào
+A | [那][发短信呢]？ | nà / fā duǎnxìn ne
+B | [发送了]，[可是][她还没回复]。 | fāsòng le / kěshì / tā hái méi huífù
+A | [她一定][很着急]。[我们][去山下吧]。 | tā yídìng / hěn zháojí / wǒmen / qù shān xià ba
+B | [等等]……[有信号了]！[你妈妈][回复了]。 | děngdeng / yǒu xìnhào le / nǐ māma / huífù le
+A | [她说什么]？ | tā shuō shénme
+B | [她说]：[别打电话了]，[我在看视频]。 | tā shuō / bié dǎ diànhuà le / wǒ zài kàn shìpín
+A | [哈哈]，[她一点儿][都不着急]！ | hāha / tā yìdiǎnr / dōu bù zháojí
+
+## 4-49b | She taught her grandfather to use the internet; now he forwards her ten links a day
+Q: What did her grandfather want to do online? | 看视频，查看以前的图片
+Q: What did she tell him when it went too fast? | 点暂停
+Q: What does he do now? | 每天给她转发十个网址
+A | [爷爷][让我][教他][用互联网]。 | yéye / ràng wǒ / jiāo tā / yòng hùliánwǎng
+B | [他想][做什么]？ | tā xiǎng / zuò shénme
+A | [他想][看视频]，[还想][查看][以前的图片]。 | tā xiǎng / kàn shìpín / hái xiǎng / chákàn / yǐqián de túpiàn
+B | [你教了吗]？ | nǐ jiāo le ma
+A | [教了]。[打开网页]，[点播放]……[他说][太快了]，[我说][那就点暂停]。 | jiāo le / dǎkāi wǎngyè / diǎn bōfàng / tā shuō / tài kuài le / wǒ shuō / nà jiù diǎn zàntíng
+B | [哈哈]，[现在][他会了吗]？ | hāha / xiànzài / tā huì le ma
+A | [会了]！[他现在][每天][给我][转发][十个网址]。 | huì le / tā xiànzài / měi tiān / gěi wǒ / zhuǎnfā / shí ge wǎngzhǐ
+B | [现在的科技][老人][也很喜欢]。 | xiànzài de kējì / lǎorén / yě hěn xǐhuan
+
+## 4-49c | A company event this weekend, in person: he prefers online until he hears there will be food
+Q: Is the event online or in person? | 线下
+Q: Why does he prefer online? | 在家就可以参加
+Q: What changes his mind? | 可以吃饭
+A | [你收到消息了吗]？[公司][周末][有一个活动]。 | nǐ shōu dào xiāoxi le ma / gōngsī / zhōumò / yǒu yí ge huódòng
+B | [线上][还是线下]？ | xiànshàng / háishi xiànxià
+A | [线下]。[在一家][做技术的公司]。 | xiànxià / zài yì jiā / zuò jìshù de gōngsī
+B | [我喜欢线上的]，[在家][就可以参加]。 | wǒ xǐhuan xiànshàng de / zài jiā / jiù kěyǐ cānjiā
+A | [可是][线下][可以吃饭]，[还可以][认识很多人]。 | kěshì / xiànxià / kěyǐ chī fàn / hái kěyǐ / rènshi hěn duō rén
+B | [吃饭]？[那我去]！[你把信息][发给我]。 | chī fàn / nà wǒ qù / nǐ bǎ xìnxī / fā gěi wǒ
+A | [哈哈]，[我早就知道][你会去]。 | hāha / wǒ zǎo jiù zhīdào / nǐ huì qù
+
+## 4-50a | They see a play because her old classmate is in it; he plays a dog and never says a word
+Q: Why does she want to see the play? | 她的老同学是演员
+Q: Who does her classmate play? | 一只狗
+Q: Does he say anything? | 什么都没说
+A | [今天晚上][我们][去看话剧吧]！ | jīntiān wǎnshang / wǒmen / qù kàn huàjù ba
+B | [好啊]。[怎么][想看话剧了]？ | hǎo a / zěnme / xiǎng kàn huàjù le
+A | [我的老同学][是里面的演员]。 | wǒ de lǎo tóngxué / shì lǐmiàn de yǎnyuán
+B | [他演什么]？ | tā yǎn shénme
+A | [不知道]，[他说][看了][就知道了]。 | bù zhīdào / tā shuō / kàn le / jiù zhīdào le
+B | [演出][太精彩了]！[你的同学][是哪个]？ | yǎnchū / tài jīngcǎi le / nǐ de tóngxué / shì nǎge
+A | [他]……[他演的][是一只狗]。 | tā / tā yǎn de / shì yì zhī gǒu
+B | [哈哈]，[他什么][都没说]！ | hāha / tā shénme / dōu méi shuō
+A | [可是][他演得很好]，[很像狗]！ | kěshì / tā yǎn de hěn hǎo / hěn xiàng gǒu
+
+## 4-50b | Her grandmother has two tickets to Peking opera; she can't follow it and fell asleep last time
+Q: Who has the tickets? | 她奶奶
+Q: Who is in the audience? | 老人
+Q: What happened last time? | 她睡着了，奶奶生气了
+A | [你看过京剧吗]？ | nǐ kàn guo jīngjù ma
+B | [没有]，[听不懂]。 | méiyǒu / tīng bu dǒng
+A | [我奶奶][有两张票]，[明天][在剧院]。[她让我][跟她][一起去观看]。 | wǒ nǎinai / yǒu liǎng zhāng piào / míngtiān / zài jùyuàn / tā ràng wǒ / gēn tā / yìqǐ qù guānkàn
+B | [你能听懂吗]？ | nǐ néng tīng dǒng ma
+A | [我也听不懂]。[观众][都是老人]，[他们][都会唱]。 | wǒ yě tīng bu dǒng / guānzhòng / dōu shì lǎorén / tāmen / dōu huì chàng
+B | [那][你去][睡觉吧]。 | nà / nǐ qù / shuì jiào ba
+A | [哈哈]，[上次][我就睡着了]，[奶奶][很生气]。 | hāha / shàng cì / wǒ jiù shuì zháo le / nǎinai / hěn shēngqì
+
+## 4-50c | He's crying over a TV series about an old man and his dog, three days into a long one
+Q: What is the series about? | 一个老人和他的狗
+Q: Did he cry at last week's series too? | 哭了
+Q: How long has he been watching this one? | 三天
+A | [你在看什么]？[怎么哭了]？ | nǐ zài kàn shénme / zěnme kū le
+B | [一部电视剧]，[太感人了]。 | yí bù diànshìjù / tài gǎnrén le
+A | [讲什么的]？ | jiǎng shénme de
+B | [一个老人][和他的狗]…… | yí ge lǎorén / hé tā de gǒu
+A | [你又看哭了]？[上个星期][那部][你也哭了]。 | nǐ yòu kàn kū le / shàng ge xīngqī / nà bù / nǐ yě kū le
+B | [我就喜欢][感人的]。[这部][很长]，[我已经][看了三天了]。 | wǒ jiù xǐhuan / gǎnrén de / zhè bù / hěn cháng / wǒ yǐjīng / kàn le sān tiān le
+A | [那][别看了]，[去睡觉]！ | nà / bié kàn le / qù shuì jiào
+
+## 4-51a | A voice on the radio is her university classmate, now a singer with a concert next month in Beijing
+Q: Who is singing on the radio? | 她的大学同学
+Q: Where and when is the concert? | 下个月，在北京
+Q: What does she want to do? | 给广播打电话
+A | [你听]！[广播里的歌声]……[我听过]！ | nǐ tīng / guǎngbō li de gēshēng / wǒ tīng guo
+B | [是谁]？ | shì shéi
+A | [是我的大学同学]！[她现在][是歌手了]！ | shì wǒ de dàxué tóngxué / tā xiànzài / shì gēshǒu le
+B | [哇]，[她唱得][真好]。 | wa / tā chàng de / zhēn hǎo
+A | [广播说][她下个月][在北京演唱]。 | guǎngbō shuō / tā xià ge yuè / zài Běijīng yǎnchàng
+B | [我们][去听吧]！ | wǒmen / qù tīng ba
+A | [好]！[我还要][给广播][打电话]，[说我是][她的同学]。 | hǎo / wǒ hái yào / gěi guǎngbō / dǎ diànhuà / shuō wǒ shì / tā de tóngxué
+B | [哈哈]，[收听的人][很多]，[听众][都会知道]！ | hāha / shōutīng de rén / hěn duō / tīngzhòng / dōu huì zhīdào
+
+## 4-51b | He studied piano for five years as a child and can play exactly one song; the piano is his sister's
+Q: How long did he study piano? | 五年
+Q: How many songs can he play now? | 一首
+Q: Whose piano is it? | 他妹妹的
+A | [你家][有钢琴]？[你会弹吗]？ | nǐ jiā / yǒu gāngqín / nǐ huì tán ma
+B | [小时候][学过][五年]。[现在][只会弹][一首了]。 | xiǎo shíhou / xué guo / wǔ nián / xiànzài / zhǐ huì tán / yì shǒu le
+A | [哪一首]？[弹给我听听]！ | nǎ yì shǒu / tán gěi wǒ tīngting
+B | [好]……[就这些]。 | hǎo / jiù zhèxiē
+A | [哈哈]，[这么短]！[那][这钢琴][是谁的]？ | hāha / zhème duǎn / nà / zhè gāngqín / shì shéi de
+B | [我妹妹的]。[她学艺术]，[弹琴][弹得很好]。 | wǒ mèimei de / tā xué yìshù / tán qín / tán de hěn hǎo
+
+## 4-51c | Asked what's popular now, he only knows songs from twenty years ago; his favorite singer is over sixty and still sings
+Q: What songs does he listen to? | 二十年前的歌
+Q: Does his favorite singer still perform? | 还在演唱
+Q: How old is that singer? | 六十多了
+A | [现在][流行什么歌]？ | xiànzài / liúxíng shénme gē
+B | [你问我]？[我只听][二十年前的歌]。 | nǐ wèn wǒ / wǒ zhǐ tīng / èrshí nián qián de gē
+A | [哈哈]，[那时候][流行的歌手][是谁]？ | hāha / nà shíhou / liúxíng de gēshǒu / shì shéi
+B | [太多了]……[我最喜欢的][现在][还在演唱]。 | tài duō le / wǒ zuì xǐhuan de / xiànzài / hái zài yǎnchàng
+A | [他多大了]？ | tā duō dà le
+B | [六十多了]，[可是][他的歌声][还是很好听]。 | liùshí duō le / kěshì / tā de gēshēng / hái shì hěn hǎotīng
+A | [那][给我][听一首吧]。 | nà / gěi wǒ / tīng yì shǒu ba
+
+## 4-52a | He's reading a fun new novel; she has to guess the author, and it's her own mother's first book
+Q: Who wrote the novel? | 她妈妈
+Q: Is the author famous? | 不著名
+Q: Which book of hers is it? | 第一个作品
+A | [你在看][什么小说]？ | nǐ zài kàn / shénme xiǎoshuō
+B | [一本新的]，[很有趣]。 | yì běn xīn de / hěn yǒuqù
+A | [作者][是谁]？ | zuòzhě / shì shéi
+B | [你猜]！[你认识]。 | nǐ cāi / nǐ rènshi
+A | [我认识]？[是著名的作家吗]？ | wǒ rènshi / shì zhùmíng de zuòjiā ma
+B | [不著名]……[是你妈妈]！ | bú zhùmíng / shì nǐ māma
+A | [什么]？[我妈妈][写小说]？ | shénme / wǒ māma / xiě xiǎoshuō
+B | [对]，[这是][她的第一个作品]。[她没告诉你吗]？ | duì / zhè shì / tā de dì yī ge zuòpǐn / tā méi gàosu nǐ ma
+
+## 4-52b | His brother is a food magazine journalist who eats out every day, even at places readers hate, and gained ten kilos
+Q: What does his brother do? | 记者
+Q: What is the magazine about? | 吃的
+Q: What is the downside? | 他胖了十公斤
+A | [你哥哥][是做什么的]？ | nǐ gēge / shì zuò shénme de
+B | [他是记者]，[在一家杂志][工作]。 | tā shì jìzhě / zài yì jiā zázhì / gōngzuò
+A | [什么杂志]？[内容][是什么]？ | shénme zázhì / nèiróng / shì shénme
+B | [吃的]。[他每天][去饭店吃饭]，[然后][写]。 | chī de / tā měi tiān / qù fàndiàn chī fàn / ránhòu / xiě
+A | [哇]，[这个工作][太好了]！ | wa / zhège gōngzuò / tài hǎo le
+B | [可是][读者][不喜欢的饭店][他也要去]……[而且][他胖了十公斤]。 | kěshì / dúzhě / bù xǐhuan de fàndiàn / tā yě yào qù / érqiě / tā pàng le shí gōngjīn
+
+## 4-52c | He has kept a diary for ten years; she can't read it, but he tells her what he wrote on day one
+Q: How long has he kept a diary? | 十年
+Q: Can she read it? | 不能
+Q: What did he write on the first day? | 我不想写日记
+A | [你每天][写日记吗]？ | nǐ měi tiān / xiě rìjì ma
+B | [写]，[已经][写了十年了]。 | xiě / yǐjīng / xiě le shí nián le
+A | [我能看看吗]？ | wǒ néng kànkan ma
+B | [不能]！ | bù néng
+A | [那][你讲一个][日记里的笑话]？ | nà / nǐ jiǎng yí ge / rìjì li de xiàohua
+B | [好]。[你猜][第一天][我写了什么]？ | hǎo / nǐ cāi / dì yī tiān / wǒ xiě le shénme
+A | [什么]？ | shénme
+B | [我写]：[我不想写日记]。 | wǒ xiě / wǒ bù xiǎng xiě rìjì
+A | [哈哈]！[那][你为什么][写了十年]？ | hāha / nà / nǐ wèishénme / xiě le shí nián
+B | [写着写着][就习惯了]。 | xiě zhe xiě zhe / jiù xíguàn le
+
+## 4-53a | His team was down two goals, then won three to two against the strong side that beat them last year
+Q: What was the final score? | 三比二
+Q: Who won last year? | 那个队
+Q: How did the game start? | 我们输了两个球
+A | [昨天的比赛][你看了吗]？ | zuótiān de bǐsài / nǐ kàn le ma
+B | [看了]！[我是][他们的球迷]。 | kàn le / wǒ shì / tāmen de qiúmí
+A | [谁赢了]？ | shéi yíng le
+B | [一开始][我们][输了两个球]……[最终][三比二][赢了]！ | yì kāishǐ / wǒmen / shū le liǎng ge qiú / zuìzhōng / sān bǐ èr / yíng le
+A | [哇]！[那个队][很强吧]？ | wa / nàge duì / hěn qiáng ba
+B | [很强]。[去年][他们][打败了][我们的球队]。 | hěn qiáng / qùnián / tāmen / dǎbài le / wǒmen de qiúduì
+A | [这次][再次见面]，[你们][赢得了比赛]！ | zhè cì / zàicì jiànmiàn / nǐmen / yíngdé le bǐsài
+B | [对]！[我太高兴了]，[一个晚上][没睡觉]。 | duì / wǒ tài gāoxìng le / yí ge wǎnshang / méi shuì jiào
+
+## 4-53b | Her volleyball team needs one more player for a big competition; he hesitates until he hears about the prize money
+Q: Why do they need him? | 少一个队员
+Q: Have they won anything before? | 没有，每次都输
+Q: What does first place get? | 一万块
+A | [你想][加入][我们的排球队吗]？ | nǐ xiǎng / jiārù / wǒmen de páiqiú duì ma
+B | [我]？[我打得][不好]。 | wǒ / wǒ dǎ de / bù hǎo
+A | [没关系]，[我们][少一个队员]。[下个月][有一个大赛]。 | méi guānxi / wǒmen / shǎo yí ge duìyuán / xià ge yuè / yǒu yí ge dàsài
+B | [你们][以前][得过奖吗]？ | nǐmen / yǐqián / dé guo jiǎng ma
+A | [没有]，[每次][都输]。[可是][队长说]：[失败了][也没关系]，[参赛][就很好]。 | méiyǒu / měi cì / dōu shū / kěshì / duìzhǎng shuō / shībài le / yě méi guānxi / cānsài / jiù hěn hǎo
+B | [有奖金吗]？ | yǒu jiǎngjīn ma
+A | [第一名][获得][一万块]。 | dì yī míng / huòdé / yíwàn kuài
+B | [一万]？[那我][加入]！ | yíwàn / nà wǒ / jiārù
+
+## 4-53c | Her brother is fast at kung fu and won a prize, but keeps losing at ping-pong and blames the small ball
+Q: How long has the brother studied kung fu? | 三年
+Q: How is he at ping-pong? | 老是输
+Q: What does he blame? | 球太小了
+A | [你弟弟][会功夫吗]？[他的动作][好快]！ | nǐ dìdi / huì gōngfu ma / tā de dòngzuò / hǎo kuài
+B | [他学了][三年功夫]，[上个月][还获奖了]。 | tā xué le / sān nián gōngfu / shàng ge yuè / hái huòjiǎng le
+A | [他打乒乓球][也很强吧]？ | tā dǎ pīngpāngqiú / yě hěn qiáng ba
+B | [哈哈]，[不]。[他打乒乓球][老是输]，[他说][球太小了]。 | hāha / bù / tā dǎ pīngpāngqiú / lǎoshì shū / tā shuō / qiú tài xiǎo le
+A | [我们学校的乒乓球队][需要队员]…… | wǒmen xuéxiào de pīngpāngqiú duì / xūyào duìyuán
+B | [别找他]！[他会把桌子][打坏]！ | bié zhǎo tā / tā huì bǎ zhuōzi / dǎ huài
+
+## 4-54a | As a boy he wanted to be a doctor but gave up; now he dreams of opening a restaurant, though he can't cook
+Q: What was his childhood dream? | 做医生
+Q: Why did he give up? | 要学很多年，太难了
+Q: What is his dream now? | 开一个小饭店
+A | [你小时候的理想][是什么]？ | nǐ xiǎo shíhou de lǐxiǎng / shì shénme
+B | [做医生]。 | zuò yīshēng
+A | [可是][你现在][在银行工作]。 | kěshì / nǐ xiànzài / zài yínháng gōngzuò
+B | [是啊]……[要学很多年]，[太难了]，[我放弃了]。 | shì a / yào xué hěn duō nián / tài nán le / wǒ fàngqì le
+A | [那][你现在的梦想][是什么]？ | nà / nǐ xiànzài de mèngxiǎng / shì shénme
+B | [将来][开一个小饭店]。 | jiānglái / kāi yí ge xiǎo fàndiàn
+A | [你会做饭吗]？ | nǐ huì zuò fàn ma
+B | [不会]……[可是][我有信心]！ | bú huì / kěshì / wǒ yǒu xìnxīn
+
+## 4-54b | Her goal is to run for an hour; she manages twenty minutes, has no time in the mornings, and he promises to wake her
+Q: What is her goal? | 跑一个小时
+Q: How long can she run now? | 二十分钟
+Q: What is her biggest difficulty? | 缺少时间，早上起不来
+A | [我今年的目标][是][跑一个小时]。 | wǒ jīnnián de mùbiāo / shì / pǎo yí ge xiǎoshí
+B | [现在][能跑多久]？ | xiànzài / néng pǎo duō jiǔ
+A | [二十分钟]……[最大的困难][是][缺少时间]。 | èrshí fēnzhōng / zuì dà de kùnnan / shì / quēshǎo shíjiān
+B | [每天早上][跑半个小时]，[继续跑三个月]，[就能达到]。 | měi tiān zǎoshang / pǎo bàn ge xiǎoshí / jìxù pǎo sān ge yuè / jiù néng dádào
+A | [可是][早上][我起不来]…… | kěshì / zǎoshang / wǒ qǐ bu lái
+B | [别放弃]！[明天][我叫你]。 | bié fàngqì / míngtiān / wǒ jiào nǐ
+A | [几点]？ | jǐ diǎn
+B | [六点]！ | liù diǎn
+
+## 4-54c | He now goes to bed at ten to do well in next month's exam and swears off his phone, which is in his hand
+Q: Why is he changing? | 下个月考试，想取得好成绩
+Q: When did he used to go to bed? | 两点
+Q: What is in his hand? | 手机
+A | [你最近][怎么][十点][就睡觉了]？ | nǐ zuìjìn / zěnme / shí diǎn / jiù shuì jiào le
+B | [我想][改变自己]，[养成好习惯]。 | wǒ xiǎng / gǎibiàn zìjǐ / yǎngchéng hǎo xíguàn
+A | [有什么目的吗]？ | yǒu shénme mùdì ma
+B | [下个月][考试]，[我想][取得好成绩]。 | xià ge yuè / kǎoshì / wǒ xiǎng / qǔdé hǎo chéngjì
+A | [以前][你两点][才睡]！ | yǐqián / nǐ liǎng diǎn / cái shuì
+B | [对]，[我改了]。[今后][我也不玩手机了]。 | duì / wǒ gǎi le / jīnhòu / wǒ yě bù wán shǒujī le
+A | [真的]？[那][你手里的][是什么]？ | zhēn de / nà / nǐ shǒu li de / shì shénme
+B | [哈哈]……[这是][最后一次]。 | hāha / zhè shì / zuìhòu yí cì
+
+## 4-55a | Her company hasn't paid her in three months; a lawyer seems too expensive, but his brother is one
+Q: What is her problem? | 公司三个月没给她钱
+Q: Why can't she get a lawyer? | 找律师要很多钱
+Q: Can she use last year's certificate? | 不行，要今年的
+A | [我的公司][三个月][没给我钱了]。 | wǒ de gōngsī / sān ge yuè / méi gěi wǒ qián le
+B | [那][你找一个律师吧]。[法律][不允许][这样]。 | nà / nǐ zhǎo yí ge lǜshī ba / fǎlǜ / bù yǔnxǔ / zhèyàng
+A | [找律师][要很多钱]……[我没法找]。 | zhǎo lǜshī / yào hěn duō qián / wǒ méi fǎ zhǎo
+B | [我哥哥][是律师]，[我问问他]。 | wǒ gēge / shì lǜshī / wǒ wènwen tā
+A | [真的吗]？[太好了]！ | zhēn de ma / tài hǎo le
+B | [他说][你先准备][工作的证明]。 | tā shuō / nǐ xiān zhǔnbèi / gōngzuò de zhèngmíng
+A | [我有一个][去年的]，[还有效吗]？ | wǒ yǒu yí ge / qùnián de / hái yǒuxiào ma
+B | [他说][不行]，[要今年的]。 | tā shuō / bù xíng / yào jīnnián de
+
+## 4-55b | First official day at a company with a dress code; he promises never to be late, at ten past eight
+Q: Why is he dressed so formally? | 公司规定
+Q: What time does work start? | 八点
+Q: Is he on time? | 不是，已经八点十分了
+A | [你今天][怎么][穿得这么正式]？ | nǐ jīntiān / zěnme / chuān de zhème zhèngshì
+B | [今天][正式上班]，[公司][有规定]。 | jīntiān / zhèngshì shàngbān / gōngsī / yǒu guīdìng
+A | [按照规定][几点上班]？ | ànzhào guīdìng / jǐ diǎn shàngbān
+B | [八点]。[我保证][以后][每天][都不迟到]。 | bā diǎn / wǒ bǎozhèng / yǐhòu / měi tiān / dōu bù chídào
+A | [那][今天呢]？[已经][八点十分了]！ | nà / jīntiān ne / yǐjīng / bā diǎn shí fēn le
+B | [什么]？[我的手表][还是七点五十]！ | shénme / wǒ de shǒubiǎo / hái shì qī diǎn wǔshí
+A | [你的手表][坏了吧]？[快走吧]！ | nǐ de shǒubiǎo / huài le ba / kuài zǒu ba
+
+## 4-55c | A man has his feet on a bus seat; she says it's everyone's responsibility, but sends him to speak up
+Q: What was the man doing? | 把脚放在椅子上
+Q: Who spoke to him? | 他
+Q: What did the man say? | 对不起
+A | [你看]，[公共汽车上][有人][把脚][放在椅子上]。 | nǐ kàn / gōnggòng qìchē shang / yǒu rén / bǎ jiǎo / fàng zài yǐzi shang
+B | [现在的社会]，[很多人][不注意]。 | xiànzài de shèhuì / hěn duō rén / bú zhùyì
+A | [公共的地方]，[每个人][都有责任]。 | gōnggòng de dìfang / měi ge rén / dōu yǒu zérèn
+B | [那][你去说吧]。 | nà / nǐ qù shuō ba
+A | [我]？[我不敢]……[你去]！ | wǒ / wǒ bù gǎn / nǐ qù
+B | [好吧]……[先生]，[请把脚][拿下来]。……[他说][对不起]。 | hǎo ba / xiānsheng / qǐng bǎ jiǎo / ná xiàlái / tā shuō / duìbuqǐ
+A | [你看]，[说了][就有用]！ | nǐ kàn / shuō le / jiù yǒu yòng
+
+## 4-56a | She reads a formal notice on the door aloud: no water for three days from tomorrow; he wants it in plain words
+Q: When does it start? | 明天
+Q: How long will there be no water? | 三天
+Q: Where can they get water? | 在门口拿
+A | [门上写着]：[自明天起]，[三天内][将无水]。 | mén shang xiě zhe / zì míngtiān qǐ / sān tiān nèi / jiāng wú shuǐ
+B | [什么意思]？[说][简单一点儿]。 | shénme yìsi / shuō / jiǎndān yìdiǎnr
+A | [就是]：[从明天开始]，[三天][没有水]！ | jiù shì / cóng míngtiān kāishǐ / sān tiān / méiyǒu shuǐ
+B | [三天]？[那我][怎么洗澡]？ | sān tiān / nà wǒ / zěnme xǐzǎo
+A | [还写着]：[由公司][为大家][准备水]，[在门口拿]。 | hái xiě zhe / yóu gōngsī / wèi dàjiā / zhǔnbèi shuǐ / zài ménkǒu ná
+B | [好吧]。[那][我与你][一起去拿]。 | hǎo ba / nà / wǒ yǔ nǐ / yìqǐ qù ná
+A | [哈哈]，[你怎么][也这么说话了]？ | hāha / nǐ zěnme / yě zhème shuō huà le
+B | [我读了][这个][就会了]！ | wǒ dú le / zhège / jiù huì le
+
+## 4-56b | At a park gate, the sign says student tickets are only ten yuan, but only for those twenty-two and under; he is twenty-five
+Q: How much is a student ticket? | 十块
+Q: Who can use it? | 二十二岁以下的学生
+Q: Can he use it? | 不能，他二十五岁
+A | [门口的介绍][写着]：[这个公园][有着][很长的历史]，[是北京][最有名的公园之一]。 | ménkǒu de jièshào / xiě zhe / zhège gōngyuán / yǒuzhe / hěn cháng de lìshǐ / shì Běijīng / zuì yǒumíng de gōngyuán zhī yī
+B | [门票][多少钱]？ | ménpiào / duōshao qián
+A | [门票][共两种]，[分为][大人票][和学生票]。[学生票][仅十块]。 | ménpiào / gòng liǎng zhǒng / fēnwéi / dàrén piào / hé xuésheng piào / xuésheng piào / jǐn shí kuài
+B | [太好了]！[作为学生]，[我们][只要十块]！ | tài hǎo le / zuòwéi xuésheng / wǒmen / zhǐ yào shí kuài
+A | [等等]：[学生票][仅用于][二十二岁以下的学生]。 | děngdeng / xuésheng piào / jǐn yòngyú / èrshí'èr suì yǐxià de xuésheng
+B | [我二十五了]……[高于][二十二]。 | wǒ èrshíwǔ le / gāoyú / èrshí'èr
+A | [哈哈]，[那你][买大人票吧]！[还有]，[那边][写着][禁止入内]，[别进去]。 | hāha / nà nǐ / mǎi dàrén piào ba / hái yǒu / nàbiān / xiě zhe / jìnzhǐ rùnèi / bié jìnqu
+
+## 4-56c | A gadget that makes coffee and tea, easy to carry, only ninety-nine yuan; she likes it, but nothing says it's safe
+Q: What can the gadget do? | 做咖啡，也能做茶
+Q: How much is it? | 九十九块
+Q: Why doesn't she buy it? | 不知道它的安全性
+A | [这是什么]？[用来做什么的]？ | zhè shì shénme / yònglái zuò shénme de
+B | [这叫作][小咖啡]。[上面写着]：[既能做咖啡]，[又能做茶]，[便于][带着出门]。 | zhè jiàozuò / xiǎo kāfēi / shàngmiàn xiě zhe / jì néng zuò kāfēi / yòu néng zuò chá / biànyú / dài zhe chū mén
+A | [多少钱]？ | duōshao qián
+B | [仅仅][九十九块]，[低于一百]！ | jǐnjǐn / jiǔshíjiǔ kuài / dīyú yìbǎi
+A | [我对它][很有好感]……[可是][它的安全性][怎么样]？ | wǒ duì tā / hěn yǒu hǎogǎn / kěshì / tā de ānquánxìng / zěnmeyàng
+B | [不知道]，[上面][没写]。 | bù zhīdào / shàngmiàn / méi xiě
+A | [那][我先不买了]。 | nà / wǒ xiān bù mǎi le
