@@ -82,7 +82,7 @@ Not yet read by a native speaker.
 4-4.1 | [这儿有][各种][水果]。 | zhèr yǒu / gèzhǒng / shuǐguǒ | there are / all kinds of / fruit here
 4-4.2 | [至少][要一个小时]。 | zhìshǎo / yào yí ge xiǎoshí | at least / it takes an hour
 4-4.2 | [三点左右][见]。 | sān diǎn zuǒyòu / jiàn | around three / see you
-4-4.2 | [全部][多少钱]？ | quánbù / duōshao qián | all of it / how much
+4-4.2 | [这些][我全部要了]。 | zhèxiē / wǒ quánbù yào le | these / I'll take them all
 4-4.3 | [我从来][不喝咖啡]。 | wǒ cónglái / bù hē kāfēi | I never / drink coffee
 4-4.3 | [我从来没][去过]。 | wǒ cónglái méi / qù guo | I've never / been there
 4-4.3 | [周末][他往往][在家]。 | zhōumò / tā wǎngwǎng / zài jiā | on weekends / he's usually / at home
@@ -162,7 +162,7 @@ Not yet read by a native speaker.
 4-7.5 | [年龄][不是问题]。 | niánlíng / bú shì wèntí | age / isn't a problem
 4-7.5 | [那个姑娘][是谁]？ | nàge gūniang / shì shéi | that girl / who is she
 4-7.6 | [他经历了][很多事]。 | tā jīnglì le / hěn duō shì | he's been through / a lot
-4-7.6 | [那段日子][很难]。 | nà duàn rìzi / hěn nán | those days / were hard
+4-7.6 | [那段日子][不好过]。 | nà duàn rìzi / bù hǎo guò | those days / were hard
 4-7.6 | [好日子][来了]！ | hǎo rìzi / lái le | good times / are here
 4-7.7 | [我想][活到一百岁]。 | wǒ xiǎng / huó dào yìbǎi suì | I want / to live to a hundred
 4-7.7 | [美好的][一天]！ | měihǎo de / yì tiān | a wonderful / day
@@ -290,7 +290,7 @@ Not yet read by a native speaker.
 4-13.4 | [我去过][亚洲的][很多国家]。 | wǒ qù guo / Yàzhōu de / hěn duō guójiā | I've been / to Asia's / many countries
 4-13.4 | [全球][都有]。 | quánqiú / dōu yǒu | all over the world / you find it
 4-13.4 | [西部][人比较少]。 | xībù / rén bǐjiào shǎo | the west / has fewer people
-4-13.5 | [这里的文化][很多样]。 | zhèlǐ de wénhuà / hěn duōyàng | the culture here / is very diverse
+4-13.5 | [这里的文化][多种多样]。 | zhèlǐ de wénhuà / duōzhǒng duōyàng | the culture here / is very varied
 4-13.5 | [中国有][五十六个民族]。 | Zhōngguó yǒu / wǔshíliù ge mínzú | China has / fifty-six ethnic groups
 
 ## 14
@@ -328,7 +328,7 @@ Not yet read by a native speaker.
 4-15.2 | [他躺着][看手机]。 | tā tǎng zhe / kàn shǒujī | he's lying down / looking at his phone
 4-15.2 | [我梦到][你了]。 | wǒ mèng dào / nǐ le | I dreamed / of you
 4-15.3 | [晚安]，[早一点儿睡]。 | wǎn'ān / zǎo yìdiǎnr shuì | good night / go to bed early
-4-15.3 | [昨天][我做梦了]。 | zuótiān / wǒ zuòmèng le | last night / I had a dream
+4-15.3 | [昨天晚上][我又做梦了]。 | zuótiān wǎnshang / wǒ yòu zuòmèng le | last night / I was dreaming again
 4-15.3 | [夜晚][很安静]。 | yèwǎn / hěn ānjìng | the night / is quiet
 4-15.4 | [牙膏][用完了]。 | yágāo / yòng wán le | the toothpaste / is finished
 4-15.4 | [给我][一条毛巾]。 | gěi wǒ / yì tiáo máojīn | give me / a towel
@@ -490,7 +490,7 @@ Not yet read by a native speaker.
 4-24.5 | [你今天][表现][很好]。 | nǐ jīntiān / biǎoxiàn / hěn hǎo | today you / did / great
 4-24.6 | [我对这儿][不熟悉]。 | wǒ duì zhèr / bù shúxi | I don't / know this place well
 4-24.6 | [这个工作][适合你]。 | zhège gōngzuò / shìhé nǐ | this job / suits you
-4-24.6 | [大家][相互][帮助]。 | dàjiā / xiānghù / bāngzhù | everyone / mutually / helps
+4-24.6 | [大家][相互][帮助]。 | dàjiā / xiānghù / bāngzhù | everyone / each other / helps
 
 ## 25
 4-25.1 | [有什么区别]？ | yǒu shénme qūbié | what's the difference
@@ -565,7 +565,7 @@ Not yet read by a native speaker.
 4-28.5 | [把腿][抬起来]。 | bǎ tuǐ / tái qǐlai | your legs / lift them
 4-28.5 | [我全身][都疼]。 | wǒ quánshēn / dōu téng | my whole body / hurts
 4-28.5 | [她的皮肤][很好]。 | tā de pífū / hěn hǎo | her skin / is great
-4-28.5 | [我肚子][饿了]。 | wǒ dùzi / è le | my stomach / is hungry
+4-28.5 | [我肚子][饿了]。 | wǒ dùzi / è le | I'm / hungry
 
 ## 29
 4-29.1 | [我这儿][很痛]。 | wǒ zhèr / hěn tòng | right here / it hurts
@@ -766,7 +766,7 @@ Not yet read by a native speaker.
 4-39.4 | [看图][说话]。 | kàn tú / shuō huà | look at the picture / and talk
 4-39.4 | [这幅图][很有意思]。 | zhè fú tú / hěn yǒu yìsi | this picture / is interesting
 4-39.5 | [他的普通话][很标准]。 | tā de pǔtōnghuà / hěn biāozhǔn | his Mandarin / is standard
-4-39.5 | [你说得][很正确]。 | nǐ shuō de / hěn zhèngquè | what you said / is correct
+4-39.5 | [这个句子][语法正确吗]？ | zhège jùzi / yǔfǎ zhèngquè ma | this sentence / is the grammar right
 4-39.5 | [这篇文章][太长了]。 | zhè piān wénzhāng / tài cháng le | this article / is too long
 
 ## 40
@@ -903,7 +903,7 @@ Not yet read by a native speaker.
 4-47.3 | [算了]。 | suàn le | forget it
 4-47.4 | [增长了][两倍]。 | zēngzhǎng le / liǎng bèi | it grew / by 200% (it tripled)
 4-47.4 | [经济][不太好]。 | jīngjì / bú tài hǎo | the economy / isn't great
-4-47.5 | [人][增加了]。 | rén / zēngjiā le | the number of people / went up
+4-47.5 | [来的人][增加了]。 | lái de rén / zēngjiā le | the people coming / went up
 4-47.5 | [数量][太多了]。 | shùliàng / tài duō le | the quantity / is too large
 4-47.6 | [人数][减少了]。 | rénshù / jiǎnshǎo le | the number of people / dropped
 4-47.6 | [只有少数人][知道]。 | zhǐ yǒu shǎoshù rén / zhīdào | only a few people / know
@@ -962,7 +962,7 @@ Not yet read by a native speaker.
 4-51.1 | [唱一首歌]！ | chàng yì shǒu gē | sing a song!
 4-51.1 | [这首歌][很好听]。 | zhè shǒu gē / hěn hǎotīng | this song / sounds great
 4-51.1 | [去听演唱会]。 | qù tīng yǎnchàng huì | go to a concert
-4-51.2 | [你会弹琴吗]？ | nǐ huì tán qín ma | can you play an instrument
+4-51.2 | [你会弹琴吗]？ | nǐ huì tán qín ma | can you play (the piano)
 4-51.2 | [他的歌声][很好听]。 | tā de gēshēng / hěn hǎotīng | his singing voice / is lovely
 4-51.3 | [我开车的时候][听广播]。 | wǒ kāi chē de shíhou / tīng guǎngbō | when I drive / I listen to the radio
 4-51.4 | [我会弹][一点儿钢琴]。 | wǒ huì tán / yìdiǎnr gāngqín | I can play / a little piano
