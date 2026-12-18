@@ -1277,3 +1277,233 @@ A | [桥底下]？[好]……[哎呀]，[这是][入口]，[不是出口]！ | q
 B | [哈哈]，[你又][进去了]？ | hāha / nǐ yòu / jìnqu le
 A | [对]……[你别动]，[我从里面][转过去]。 | duì / nǐ bié dòng / wǒ cóng lǐmiàn / zhuǎn guòqu
 B | [好]，[我在这儿][等你]。[别再][走错了]！ | hǎo / wǒ zài zhèr / děng nǐ / bié zài / zǒu cuò le
+
+## 4-31a | Stuck in a jam on the way to catch a plane; he wants to switch to e-bikes, she says it's too dangerous
+Q: Why are they in a hurry? | 要赶飞机
+Q: How long have they been stuck? | 一个小时
+Q: Why doesn't she want the e-bike? | 太危险了，车也没地方停
+A | [路上][堵车了]，[一个小时][都没动]。 | lù shang / dǔchē le / yí ge xiǎoshí / dōu méi dòng
+B | [我们][要赶飞机啊]！[来得及吗]？ | wǒmen / yào gǎn fēijī a / lái de jí ma
+A | [恐怕][来不及]。[这儿的交通][太不好了]。 | kǒngpà / lái bu jí / zhèr de jiāotōng / tài bù hǎo le
+B | [你看]，[那边][有很多电动车]。[我们][骑电动车去吧]！ | nǐ kàn / nàbiān / yǒu hěn duō diàndòngchē / wǒmen / qí diàndòngchē qù ba
+A | [太危险了]！[而且][我们的车][停在哪儿]？ | tài wēixiǎn le / érqiě / wǒmen de chē / tíng zài nǎr
+B | [前面][有个停车场]……[哎呀]，[满了]。 | qiánmiàn / yǒu ge tíngchēchǎng / āiyā / mǎn le
+A | [嗯]……[等等]，[前面的车][动了]！ | ńg / děngdeng / qiánmiàn de chē / dòng le
+B | [太好了]！[加油]，[还有两个小时]！ | tài hǎo le / jiāyóu / hái yǒu liǎng ge xiǎoshí
+
+## 4-31b | No parking spots; he stops where he shouldn't and a police officer shouts, then a spot frees up
+Q: Why can't they use the spot over there? | 是电动车的车位
+Q: Who shouts at them? | 警察
+Q: What happens in the end? | 有人走了，有空车位了
+A | [停车场][满了]，[一个空车位][都没有]。 | tíngchēchǎng / mǎn le / yí ge kōng chēwèi / dōu méi yǒu
+B | [那边呢]？[那边][好像有一个]。 | nàbiān ne / nàbiān / hǎoxiàng yǒu yí ge
+A | [那是][电动车的车位]。 | nà shì / diàndòngchē de chēwèi
+B | [那我][先停在这儿]，[我去买咖啡]，[五分钟]。 | nà wǒ / xiān tíng zài zhèr / wǒ qù mǎi kāfēi / wǔ fēnzhōng
+A | [我拉着你]，[别下车]！[这儿][不能停车]！[你看]，[警察][在喊我们]。 | wǒ lā zhe nǐ / bié xià chē / zhèr / bù néng tíngchē / nǐ kàn / jǐngchá / zài hǎn wǒmen
+B | [啊]？[他喊什么]？ | á / tā hǎn shénme
+A | [他说]：[这儿不能停]，[快走]！ | tā shuō / zhèr bù néng tíng / kuài zǒu
+B | [好]，[好]……[哇]，[前面][有人走了]，[有空车位了]！ | hǎo / hǎo / wa / qiánmiàn / yǒu rén zǒu le / yǒu kōng chēwèi le
+A | [快]！[别让][别人][停了]！ | kuài / bié ràng / biérén / tíng le
+
+## 4-31c | He speeds on a new highway and a traffic cop pulls him over; she takes the wheel and wants the coach next time
+Q: How fast was he going? | 一百五
+Q: Who pulled him over? | 交警
+Q: What does she want to do next time? | 坐大巴
+A | [你开得太快了]！[车速][一百五]！ | nǐ kāi de tài kuài le / chēsù / yìbǎi wǔ
+B | [这是高速]，[公路][这么新]，[没事]。 | zhè shì gāosù / gōnglù / zhème xīn / méishì
+A | [太危险了]！[你看]，[那辆车][超过我们了]……[是交警]！ | tài wēixiǎn le / nǐ kàn / nà liàng chē / chāoguò wǒmen le / shì jiāojǐng
+B | [哎呀]，[交警][让我停车]。 | āiyā / jiāojǐng / ràng wǒ tíngchē
+A | [交警][说什么了]？ | jiāojǐng / shuō shénme le
+B | [他说][速度太快]，[下次][再这样]，[就不能开车了]。 | tā shuō / sùdù tài kuài / xià cì / zài zhèyàng / jiù bù néng kāi chē le
+A | [那][现在][我来开]。[车][也要加油了]。 | nà / xiànzài / wǒ lái kāi / chē / yě yào jiāyóu le
+B | [前面][有加油站]。[加油的时候]，[我们][快速吃个饭]？ | qiánmiàn / yǒu jiāyóuzhàn / jiāyóu de shíhou / wǒmen / kuàisù chī ge fàn
+A | [好]。[下次][我们][坐大巴吧]，[又便宜][又不累]。 | hǎo / xià cì / wǒmen / zuò dàbā ba / yòu piányi / yòu bú lèi
+
+## 4-32a | She forgot to buy tickets online; a long line, the ten o'clock train is sold out, they catch the next one
+Q: Why do they have to stand in line? | 她忘了在网上买票
+Q: What did the ticket seller say? | 十点的没票了
+Q: Which train do they take? | 十点半的
+A | [快点]！[动车][十点][开]。 | kuài diǎn / dòngchē / shí diǎn / kāi
+B | [还有][二十分钟]，[来得及]。[我们][不是在网上][买了票吗]？ | hái yǒu / èrshí fēnzhōng / lái de jí / wǒmen / bú shì zài wǎng shang / mǎi le piào ma
+A | [没有]，[我忘了]……[只好][排队买票]。 | méiyǒu / wǒ wàng le / zhǐhǎo / páiduì mǎi piào
+B | [你看]，[前面][还有三十个人]！ | nǐ kàn / qiánmiàn / hái yǒu sānshí ge rén
+A | [我去问问][售票员]……[她说][十点的][没票了]。 | wǒ qù wènwen / shòupiàoyuán / tā shuō / shí diǎn de / méi piào le
+B | [下一趟车][几点]？ | xià yí tàng chē / jǐ diǎn
+A | [十点半]。[还有][两个座位]。 | shí diǎn bàn / hái yǒu / liǎng ge zuòwèi
+B | [好吧]。[下次][我们][提前买票]，[好不好]？ | hǎo ba / xià cì / wǒmen / tíqián mǎi piào / hǎo bu hǎo
+A | [好]……[对不起]！ | hǎo / duìbuqǐ
+
+## 4-32b | Someone is in her seat on the train; they have the same seat, but his ticket is for tomorrow
+Q: Which row are they in? | 五排
+Q: What's wrong with his ticket? | 是明天的
+Q: Where can he sit for now? | 那边那个座
+A | [不好意思]，[这好像是][我的座位]。 | bù hǎoyìsi / zhè hǎoxiàng shì / wǒ de zuòwèi
+B | [是吗]？[我的座位][在五排]，[二号]。 | shì ma / wǒ de zuòwèi / zài wǔ pái / èr hào
+A | [我的][也是][五排二号]……[你看看][你的票]。 | wǒ de / yě shì / wǔ pái èr hào / nǐ kànkan / nǐ de piào
+B | [哦]！[我的是][明天的票]！ | ò / wǒ de shì / míngtiān de piào
+A | [哈哈]，[那你][今天][是怎么上车的]？ | hāha / nà nǐ / jīntiān / shì zěnme shàng chē de
+B | [我也不知道]……[怎么办]？ | wǒ yě bù zhīdào / zěnme bàn
+A | [别急]，[今天][乘客][不多]。[那边][那个座][没有人]，[你先坐那儿]。 | bié jí / jīntiān / chéngkè / bù duō / nàbiān / nàge zuò / méiyǒu rén / nǐ xiān zuò nàr
+B | [谢谢]！[我得去问问][明天的票][怎么办]。 | xièxie / wǒ děi qù wènwen / míngtiān de piào / zěnme bàn
+
+## 4-32c | His train is delayed, then on time after all; she has to change lines and arrives late anyway
+Q: When was his train supposed to arrive? | 三点
+Q: What changed twice? | 先说推迟了，后来又说准时到
+Q: Who was late in the end? | 她
+A | [你的车][几点到]？ | nǐ de chē / jǐ diǎn dào
+B | [时间表上][是三点]，[可是][推迟了][半个小时]。 | shíjiānbiǎo shang / shì sān diǎn / kěshì / tuīchí le / bàn ge xiǎoshí
+A | [那][我][不用提前去了]。 | nà / wǒ / bú yòng tíqián qù le
+B | [等等]……[现在][又说][准时到]！ | děngdeng / xiànzài / yòu shuō / zhǔnshí dào
+A | [啊]？[那我][得赶快走了]，[我还要换乘]！ | á / nà wǒ / děi gǎnkuài zǒu le / wǒ hái yào huànchéng
+A | [对不起]，[我来迟了]！ | duìbuqǐ / wǒ lái chí le
+B | [没事]，[我也][刚下车]。[这列动车][很舒服]。 | méishì / wǒ yě / gāng xià chē / zhè liè dòngchē / hěn shūfu
+A | [我差点儿][没赶上地铁]……[还好][你在这儿][等我]。 | wǒ chàdiǎnr / méi gǎnshàng dìtiě / hái hǎo / nǐ zài zhèr / děng wǒ
+B | [没事]，[你来得][很及时]。[下次][你也][乘坐动车][来一趟]。 | méishì / nǐ lái de / hěn jíshí / xià cì / nǐ yě / chéngzuò dòngchē / lái yí tàng
+
+## 4-33a | Long line at security, he has to drink his water, then panics about his ID, which is in his hand
+Q: When does boarding start? | 七点半
+Q: What can't he take through security? | 水
+Q: Where was his ID? | 在他手里
+A | [你的航班][几点]？ | nǐ de hángbān / jǐ diǎn
+B | [八点]。[七点半][开始登机]。 | bā diǎn / qī diǎn bàn / kāishǐ dēngjī
+A | [现在][已经七点了]！[过安检的旅客][这么多]！ | xiànzài / yǐjīng qī diǎn le / guò ānjiǎn de lǚkè / zhème duō
+B | [来得及]，[别急]。 | lái de jí / bié jí
+A | [你的包里][有水吗]？[水][不能带]。 | nǐ de bāo li / yǒu shuǐ ma / shuǐ / bù néng dài
+B | [哦]，[我忘了]。[那我][现在][喝了它]。 | ò / wǒ wàng le / nà wǒ / xiànzài / hē le tā
+A | [快点]，[开始登机了]！ | kuài diǎn / kāishǐ dēngjī le
+B | [等等]……[我的证件呢]？[在哪儿]？ | děngdeng / wǒ de zhèngjiàn ne / zài nǎr
+A | [在你手里]！ | zài nǐ shǒu li
+
+## 4-33b | Their plane lands an hour late with a tight connection; he doesn't even know where they're flying
+Q: How late did they land? | 一个小时
+Q: How far is the connection? | 走十分钟
+Q: Where are they going? | 西安
+A | [飞机][降落了]！ | fēijī / jiàngluò le
+B | [晚了][一个小时]。[我们][还要转机]，[来得及吗]？ | wǎn le / yí ge xiǎoshí / wǒmen / hái yào zhuǎnjī / lái de jí ma
+A | [下一个航班][几点]？ | xià yí ge hángbān / jǐ diǎn
+B | [十点]，[现在][九点二十]。 | shí diǎn / xiànzài / jiǔ diǎn èrshí
+A | [转机的地方][远不远]？[我去问问]。 | zhuǎnjī de dìfang / yuǎn bu yuǎn / wǒ qù wènwen
+A | [他说][很近]，[走十分钟]。 | tā shuō / hěn jìn / zǒu shí fēnzhōng
+B | [太好了]。[对了]，[我们的目的地][是上海吧]？ | tài hǎo le / duì le / wǒmen de mùdìdì / shì Shànghǎi ba
+A | [不是]！[是西安]！[你连目的地][都不知道]？ | bú shì / shì Xī'ān / nǐ lián mùdìdì / dōu bù zhīdào
+B | [哈哈]，[你去哪儿][我就去哪儿]。 | hāha / nǐ qù nǎr / wǒ jiù qù nǎr
+
+## 4-33c | Getting a visa at the embassy: she went once without her passport; the student card isn't needed
+Q: Where does he apply? | 使馆
+Q: What did she forget the first time? | 护照
+Q: Does he need his student card? | 不用
+A | [你下个月][去中国]，[签证][办了吗]？ | nǐ xià ge yuè / qù Zhōngguó / qiānzhèng / bàn le ma
+B | [还没有]。[要去使馆][办理吗]？ | hái méiyǒu / yào qù shǐguǎn / bànlǐ ma
+A | [对]。[带好证件]，[护照][一定要带]。 | duì / dài hǎo zhèngjiàn / hùzhào / yídìng yào dài
+B | [学生证][要带吗]？ | xuéshengzhèng / yào dài ma
+A | [不用]。[我上次去][没带护照]，[只好][第二天][再去]。 | bú yòng / wǒ shàng cì qù / méi dài hùzhào / zhǐhǎo / dì èr tiān / zài qù
+B | [哈哈]，[出行][真不容易]。 | hāha / chūxíng / zhēn bù róngyì
+A | [没事]。[有了签证]，[在中国][出行][很方便]。 | méishì / yǒu le qiānzhèng / zài Zhōngguó / chūxíng / hěn fāngbiàn
+B | [好]，[我明天][就去使馆]。 | hǎo / wǒ míngtiān / jiù qù shǐguǎn
+
+## 4-34a | At a front desk a foreign man fills in a form; he uses his passport and writes his country in the name field
+Q: What does he use instead of an ID card? | 护照
+Q: Where is he from? | 日本
+Q: What did he get wrong? | 在名字那一项写了日本
+A | [你好]，[请先][填写一下][这个表]。 | nǐ hǎo / qǐng xiān / tiánxiě yíxià / zhège biǎo
+B | [好]。[这一项][是什么]？ | hǎo / zhè yí xiàng / shì shénme
+A | [是性别]。[男士][写男]，[女士][写女]。 | shì xìngbié / nánshì / xiě nán / nǚshì / xiě nǚ
+B | [哦]。[国籍][写什么]？[我是外国人]。 | ò / guójí / xiě shénme / wǒ shì wàiguó rén
+A | [写你是][哪国人]。[你有身份证吗]？ | xiě nǐ shì / nǎ guó rén / nǐ yǒu shēnfènzhèng ma
+B | [我没有身份证]，[用护照][可以吗]？ | wǒ méiyǒu shēnfènzhèng / yòng hùzhào / kěyǐ ma
+A | [可以]……[你看]，[这一项][是名字]，[你写的][是日本]！ | kěyǐ / nǐ kàn / zhè yí xiàng / shì míngzi / nǐ xiě de / shì Rìběn
+B | [哈哈]，[对不起]，[我写错了]。 | hāha / duìbuqǐ / wǒ xiě cuò le
+
+## 4-34b | He fills in a thirty-field job form; the last field is the hardest one
+Q: How many fields are there? | 三十项
+Q: What is the form for? | 找工作
+Q: Which field is the hardest? | 你为什么想来我们公司
+A | [你在干什么]？ | nǐ zài gàn shénme
+B | [填写一个表]。[每一项][都要写]，[有三十项]！ | tiánxiě yí ge biǎo / měi yí xiàng / dōu yào xiě / yǒu sānshí xiàng
+A | [什么表][这么长]？ | shénme biǎo / zhème cháng
+B | [找工作的]。[名字]，[性别]，[国籍]，[身份证号码]…… | zhǎo gōngzuò de / míngzi / xìngbié / guójí / shēnfènzhèng hàomǎ
+A | [性别][还要写]？[男性][女性][都能做][这个工作吧]？ | xìngbié / hái yào xiě / nánxìng / nǚxìng / dōu néng zuò / zhège gōngzuò ba
+B | [我也不知道]。[哎呀]，[最后一项]：[你为什么][想来我们公司]？ | wǒ yě bù zhīdào / āiyā / zuìhòu yí xiàng / nǐ wèishénme / xiǎng lái wǒmen gōngsī
+A | [哈哈]，[这一项][最难写]。 | hāha / zhè yí xiàng / zuì nán xiě
+B | [我就写]：[因为][我需要钱]。 | wǒ jiù xiě / yīnwèi / wǒ xūyào qián
+
+## 4-35a | Both booked the beach hotel without telling each other, so the trip becomes five nights
+Q: How many nights did she book? | 两个晚上
+Q: How many did he book? | 三个晚上
+Q: How long will they stay in the end? | 五个晚上
+A | [下个月][我们][去海边度假吧]！ | xià ge yuè / wǒmen / qù hǎibiān dùjià ba
+B | [好啊]！[我去订旅馆]。 | hǎo a / wǒ qù dìng lǚguǎn
+A | [我昨天][已经订了]，[两个晚上]。 | wǒ zuótiān / yǐjīng dìng le / liǎng ge wǎnshang
+B | [啊]？[我刚才][也订了]……[三个晚上]。 | á / wǒ gāngcái / yě dìng le / sān ge wǎnshang
+A | [那怎么办]？ | nà zěnme bàn
+B | [那我们][就玩五个晚上]！ | nà wǒmen / jiù wán wǔ ge wǎnshang
+A | [好啊]！[先住我订的]，[再住你订的]。 | hǎo a / xiān zhù wǒ dìng de / zài zhù nǐ dìng de
+B | [第一天][几点][可以入住]？ | dì yī tiān / jǐ diǎn / kěyǐ rùzhù
+A | [下午两点]。[这次旅行][一定很好玩]！ | xiàwǔ liǎng diǎn / zhè cì lǚxíng / yídìng hěn hǎowán
+
+## 4-35b | On a tour they have an hour free, skip the crowded spot for the mountain, and forget the time
+Q: When must they be back? | 三点
+Q: Why do they go up the mountain? | 景点人太多了
+Q: What time is it when they notice? | 三点十分
+A | [导游说][三点][在这儿][等]。 | dǎoyóu shuō / sān diǎn / zài zhèr / děng
+B | [还有一个小时]！[我们][去哪儿游玩]？ | hái yǒu yí ge xiǎoshí / wǒmen / qù nǎr yóuwán
+A | [景区][很大]。[前面][有一个景点]，[去参观一下]？ | jǐngqū / hěn dà / qiánmiàn / yǒu yí ge jǐngdiǎn / qù cānguān yíxià
+B | [好]。[你的背包][给我]，[我来背]。 | hǎo / nǐ de bēibāo / gěi wǒ / wǒ lái bēi
+A | [谢谢]！[哇]，[这个景点][人太多了]。 | xièxie / wa / zhège jǐngdiǎn / rén tài duō le
+B | [那我们][去山上吧]，[那儿][人少]。 | nà wǒmen / qù shān shang ba / nàr / rén shǎo
+A | [山上的风景][太美丽了]！[对了]，[几点了]？ | shān shang de fēngjǐng / tài měilì le / duì le / jǐ diǎn le
+B | [哎呀]，[三点十分了]！ | āiyā / sān diǎn shí fēn le
+A | [快走]！[导游][不会][已经走了吧]？ | kuài zǒu / dǎoyóu / bú huì / yǐjīng zǒu le ba
+
+## 4-35c | Back from the trip, the sea view from his window left the strongest impression; he took no photos
+Q: What impressed him most? | 早上起床，眼前就是大海
+Q: Did he take photos? | 没有
+Q: Why not? | 他只想看
+A | [你的旅行][怎么样]？ | nǐ de lǚxíng / zěnmeyàng
+B | [太好了]！[那儿的景色][给我][留下了][很好的印象]。 | tài hǎo le / nàr de jǐngsè / gěi wǒ / liúxia le / hěn hǎo de yìnxiàng
+A | [什么][最吸引你]？ | shénme / zuì xīyǐn nǐ
+B | [早上][起床]，[眼前][就是大海]。 | zǎoshang / qǐ chuáng / yǎnqián / jiù shì dàhǎi
+A | [哇]，[真是美景]！[有照片吗]？ | wa / zhēn shì měijǐng / yǒu zhàopiàn ma
+B | [没有]。[美景][在眼前]，[我只想看]，[不想拍照]。 | méiyǒu / měijǐng / zài yǎnqián / wǒ zhǐ xiǎng kàn / bù xiǎng pāizhào
+A | [那][下次][我们][一起去]，[我来拍照]！ | nà / xià cì / wǒmen / yìqǐ qù / wǒ lái pāizhào
+B | [好]，[你拍照]，[我看大海]。 | hǎo / nǐ pāizhào / wǒ kàn dàhǎi
+
+## 4-36a | A walk in the woods: fresh air and a huge tree, then a sign warns of bears and she wants to sing
+Q: How is the air in the forest? | 很新鲜
+Q: What does the sign say? | 森林里有熊
+Q: Why does she want to sing? | 让熊知道他们来了
+A | [森林里的空气][真新鲜]！ | sēnlín li de kōngqì / zhēn xīnxiān
+B | [是啊]。[城市的空气][污染了]，[这儿][很不一样]。 | shì a / chéngshì de kōngqì / wūrǎn le / zhèr / hěn bù yíyàng
+A | [你看]，[这棵树][好大]！[是什么树]？ | nǐ kàn / zhè kē shù / hǎo dà / shì shénme shù
+B | [不知道]，[这种植物][我没见过]。 | bù zhīdào / zhè zhǒng zhíwù / wǒ méi jiàn guo
+A | [树林里][好凉快]，[阳光][也不热]。 | shùlín li / hǎo liángkuai / yángguāng / yě bú rè
+B | [等等]，[那儿写着]：[森林里][有熊]！ | děngdeng / nàr xiě zhe / sēnlín li / yǒu xióng
+A | [啊]？[那我们][快回去吧]！ | á / nà wǒmen / kuài huíqu ba
+B | [别怕]，[熊][也怕人]。 | bié pà / xióng / yě pà rén
+A | [那我们][唱歌吧]，[让熊][知道][我们来了]。 | nà wǒmen / chàng gē ba / ràng xióng / zhīdào / wǒmen lái le
+
+## 4-36b | By the river in autumn he wants to swim, but the water is deep and cold, and clouds may hide the stars
+Q: What season is it? | 秋天
+Q: Why can't he swim? | 水很深，太冷了
+Q: Why might they not see the stars? | 云很多
+A | [秋天了]，[叶子][都落了]。 | qiūtiān le / yèzi / dōu luò le
+B | [你看]，[叶子][落在江里]，[走得好快]。 | nǐ kàn / yèzi / luò zài jiāng li / zǒu de hǎo kuài
+A | [这条江][很长]，[一直到大海]。 | zhè tiáo jiāng / hěn cháng / yìzhí dào dàhǎi
+B | [我想][下去][游泳]！ | wǒ xiǎng / xiàqu / yóuyǒng
+A | [别]！[这儿的水][很深]，[而且][太冷了]。 | bié / zhèr de shuǐ / hěn shēn / érqiě / tài lěng le
+B | [好吧]。[那我们][晚上][在这儿][看星星]？ | hǎo ba / nà wǒmen / wǎnshang / zài zhèr / kàn xīngxing
+A | [好]。[可是][今天云很多]，[恐怕][看不见]。 | hǎo / kěshì / jīntiān yún hěn duō / kǒngpà / kàn bu jiàn
+B | [没关系]，[看不见星星]，[就听江水]。 | méi guānxi / kàn bu jiàn xīngxing / jiù tīng jiāng shuǐ
+
+## 4-36c | She shouts that the forest is on fire, but it's the sunset; last year a real fire killed many trees
+Q: What did she think was a fire? | 太阳要落山了
+Q: What happened there last year? | 着火了，很多树都死了
+Q: Are there tigers there? | 没有
+A | [着火了]！[你看][山那边]！ | zháohuǒ le / nǐ kàn / shān nàbiān
+B | [哪儿]？……[哈哈]，[那不是火]，[是太阳][要落山了]。 | nǎr / hāha / nà bú shì huǒ / shì tàiyáng / yào luò shān le
+A | [哦]……[太漂亮了]。[我以为][森林][着火了]。 | ò / tài piàoliang le / wǒ yǐwéi / sēnlín / zháohuǒ le
+B | [去年][那边][真的][着过一次火]，[火很大]，[很多树][都死了]。 | qùnián / nàbiān / zhēn de / zháo guo yí cì huǒ / huǒ hěn dà / hěn duō shù / dōu sǐ le
+A | [是吗]？[那][老虎][和熊呢]？ | shì ma / nà / lǎohǔ / hé xióng ne
+B | [那儿][没有老虎]……[可是][很多小动物][死了]。 | nàr / méiyǒu lǎohǔ / kěshì / hěn duō xiǎo dòngwù / sǐ le
+A | [我们][一定要][保护大自然]。 | wǒmen / yídìng yào / bǎohù dàzìrán
+B | [对]，[森林][海洋][都要保护]，[我们][只有一个地球]。 | duì / sēnlín / hǎiyáng / dōu yào bǎohù / wǒmen / zhǐ yǒu yí ge dìqiú

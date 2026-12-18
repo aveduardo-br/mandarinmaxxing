@@ -608,3 +608,116 @@ Not yet read by a native speaker.
 4-30.8 | [出口][在那边]。 | chūkǒu / zài nàbiān | the exit / is over there
 4-30.8 | [我在桥底下]。 | wǒ zài qiáo dǐxia | I'm under the bridge
 
+
+## 31
+4-31.1 | [路上][堵车了]。 | lù shang / dǔchē le | on the road / there's a traffic jam
+4-31.1 | [这儿的交通][很不好]。 | zhèr de jiāotōng / hěn bù hǎo | traffic here / is really bad
+4-31.1 | [我在赶时间]。 | wǒ zài gǎn shíjiān | I'm in a hurry
+4-31.1 | [我要][赶飞机]。 | wǒ yào / gǎn fēijī | I have / to catch a plane
+4-31.2 | [车位][都满了]。 | chēwèi / dōu mǎn le | the parking spots / are all full
+4-31.2 | [这儿][能停吗]？ | zhèr / néng tíng ma | here / can I stop
+4-31.2 | [车][停在哪儿]？ | chē / tíng zài nǎr | the car / where is it parked
+4-31.3 | [这儿][不能停车]。 | zhèr / bù néng tíngchē | here / no parking
+4-31.3 | [警察][在喊你]。 | jǐngchá / zài hǎn nǐ | the police officer / is calling you
+4-31.3 | [你别喊]！ | nǐ bié hǎn | stop shouting
+4-31.4 | [停车场][满了]。 | tíngchēchǎng / mǎn le | the parking lot / is full
+4-31.4 | [那边][有一个空车位]。 | nàbiān / yǒu yí ge kōng chēwèi | over there / there's a free spot
+4-31.4 | [我骑电动车][上班]。 | wǒ qí diàndòngchē / shàngbān | I ride an e-bike / to work
+4-31.4 | [电动车][没电了]。 | diàndòngchē / méi diàn le | the e-bike / is out of battery
+4-31.5 | [速度][太快了]！ | sùdù / tài kuài le | the speed / is too fast
+4-31.5 | [这条公路][很新]。 | zhè tiáo gōnglù / hěn xīn | this road / is new
+4-31.5 | [他超过了][我们]。 | tā chāoguò le / wǒmen | he passed / us
+4-31.6 | [太危险了]！ | tài wēixiǎn le | that's too dangerous!
+4-31.6 | [在高速上][别开太快]。 | zài gāosù shang / bié kāi tài kuài | on the highway / don't drive too fast
+4-31.6 | [交警][让我停车]。 | jiāojǐng / ràng wǒ tíngchē | the traffic cop / told me to pull over
+4-31.7 | [车][要加油了]。 | chē / yào jiāyóu le | the car / needs gas
+4-31.7 | [加油]，[你可以的]！ | jiāyóu / nǐ kěyǐ de | go for it / you can do it
+4-31.7 | [车速][太快]。 | chēsù / tài kuài | the car's speed / is too high
+4-31.7 | [你拉我一下]。 | nǐ lā wǒ yíxià | give me a pull
+4-31.8 | [前面][有加油站]。 | qiánmiàn / yǒu jiāyóuzhàn | up ahead / there's a gas station
+4-31.8 | [我们][坐大巴去]。 | wǒmen / zuò dàbā qù | we'll / take the coach
+
+## 32
+4-32.1 | [我们][乘动车去]。 | wǒmen / chéng dòngchē qù | we'll / take the bullet train
+4-32.1 | [这列动车][去哪儿]？ | zhè liè dòngchē / qù nǎr | this train / where does it go
+4-32.2 | [在这儿][换乘]。 | zài zhèr / huànchéng | here / you change lines
+4-32.2 | [下一趟车][几点]？ | xià yí tàng chē / jǐ diǎn | the next train / what time
+4-32.2 | [我去了][一趟]。 | wǒ qù le / yí tàng | I went / once, on a trip
+4-32.3 | [乘客][很多]。 | chéngkè / hěn duō | there are / lots of passengers
+4-32.3 | [你坐][几排]？ | nǐ zuò / jǐ pái | which row / are you in
+4-32.3 | [他排在][我后面]。 | tā pái zài / wǒ hòumiàn | he's in line / behind me
+4-32.4 | [这是][我的座位]。 | zhè shì / wǒ de zuòwèi | this is / my seat
+4-32.4 | [排队][买票]。 | páiduì / mǎi piào | line up / to buy tickets
+4-32.4 | [售票员说][没票了]。 | shòupiàoyuán shuō / méi piào le | the ticket seller said / it's sold out
+4-32.5 | [车][准时到了]。 | chē / zhǔnshí dào le | the train / arrived on time
+4-32.5 | [我们][提前走吧]。 | wǒmen / tíqián zǒu ba | let's / leave early
+4-32.5 | [时间表][在哪儿]？ | shíjiānbiǎo / zài nǎr | the timetable / where is it
+4-32.6 | [我们][赶上了]！ | wǒmen / gǎnshàng le | we / made it!
+4-32.6 | [飞机][推迟了]。 | fēijī / tuīchí le | the flight / is delayed
+4-32.6 | [你来得][真及时]！ | nǐ lái de / zhēn jíshí | you came / just in time!
+
+## 33
+4-33.1 | [你的航班][几点]？ | nǐ de hángbān / jǐ diǎn | your flight / what time
+4-33.1 | [开始登机了]。 | kāishǐ dēngjī le | boarding has started
+4-33.1 | [过安检的人][很多]。 | guò ānjiǎn de rén / hěn duō | the line at security / is long
+4-33.1 | [航班][晚点了]。 | hángbān / wǎndiǎn le | the flight / is delayed
+4-33.2 | [飞机][降落了]。 | fēijī / jiàngluò le | the plane / has landed
+4-33.2 | [我们][要转机]。 | wǒmen / yào zhuǎnjī | we / have a connection
+4-33.2 | [你的目的地][是哪儿]？ | nǐ de mùdìdì / shì nǎr | your destination / where is it
+4-33.3 | [你带证了吗]？ | nǐ dài zhèng le ma | did you bring your ID
+4-33.3 | [这是][我的学生证]。 | zhè shì / wǒ de xuéshengzhèng | this is / my student card
+4-33.3 | [现在][出行][很方便]。 | xiànzài / chūxíng / hěn fāngbiàn | these days / getting around / is easy
+4-33.4 | [你办签证了吗]？ | nǐ bàn qiānzhèng le ma | did you get your visa
+4-33.4 | [带好证件]。 | dài hǎo zhèngjiàn | bring your documents
+4-33.4 | [去使馆][办理]。 | qù shǐguǎn / bànlǐ | go to the embassy / to apply
+
+## 34
+4-34.1 | [请][填写][这个表]。 | qǐng / tiánxiě / zhège biǎo | please / fill in / this form
+4-34.1 | [这一项][不用写]。 | zhè yí xiàng / bú yòng xiě | this field / you can skip
+4-34.1 | [每一项][都要填写]。 | měi yí xiàng / dōu yào tiánxiě | every field / must be filled in
+4-34.1 | [男士][这边请]。 | nánshì / zhèbiān qǐng | gentlemen / this way please
+4-34.2 | [性别][写男]。 | xìngbié / xiě nán | for sex / put male
+4-34.2 | [你的国籍][是什么]？ | nǐ de guójí / shì shénme | your nationality / what is it
+4-34.3 | [你带身份证了吗]？ | nǐ dài shēnfènzhèng le ma | did you bring your ID card
+4-34.3 | [我没有身份证]，[用护照][可以吗]？ | wǒ méiyǒu shēnfènzhèng / yòng hùzhào / kěyǐ ma | I don't have an ID card / with my passport / is that OK
+
+## 35
+4-35.1 | [我们][去旅行吧]！ | wǒmen / qù lǚxíng ba | let's / go on a trip!
+4-35.1 | [你订旅馆了吗]？ | nǐ dìng lǚguǎn le ma | did you book a hotel
+4-35.1 | [几点][可以入住]？ | jǐ diǎn / kěyǐ rùzhù | what time / is check-in
+4-35.1 | [我订了][两个晚上]。 | wǒ dìng le / liǎng ge wǎnshang | I booked / two nights
+4-35.2 | [导游说][在这儿][等]。 | dǎoyóu shuō / zài zhèr / děng | the guide said / here / to wait
+4-35.2 | [这个景点][人太多了]。 | zhège jǐngdiǎn / rén tài duō le | this spot / is too crowded
+4-35.2 | [我们][去参观][一下]。 | wǒmen / qù cānguān / yíxià | let's / go and see it / for a bit
+4-35.3 | [去海边][度假]。 | qù hǎibiān / dùjià | to the beach / on vacation
+4-35.3 | [景区][很大]。 | jǐngqū / hěn dà | the park / is huge
+4-35.4 | [这儿的风景][很美丽]。 | zhèr de fēngjǐng / hěn měilì | the scenery here / is beautiful
+4-35.4 | [什么][吸引你]？ | shénme / xīyǐn nǐ | what / draws you
+4-35.5 | [他背着][一个大背包]。 | tā bēi zhe / yí ge dà bēibāo | he's carrying / a big backpack
+4-35.5 | [我背不动了]。 | wǒ bēi bu dòng le | I can't carry it anymore
+4-35.6 | [景色][真好]！ | jǐngsè / zhēn hǎo | the view / is great!
+4-35.6 | [给我][留下了][很好的印象]。 | gěi wǒ / liúxia le / hěn hǎo de yìnxiàng | on me / it left / a great impression
+4-35.6 | [眼前][就是大海]。 | yǎnqián / jiù shì dàhǎi | right in front of you / is the sea
+
+## 36
+4-36.1 | [森林里][很安静]。 | sēnlín li / hěn ānjìng | in the forest / it's quiet
+4-36.1 | [我们][要保护森林]。 | wǒmen / yào bǎohù sēnlín | we / must protect the forests
+4-36.1 | [很自然]。 | hěn zìrán | it's natural
+4-36.2 | [这是][什么植物]？ | zhè shì / shénme zhíwù | what / plant is this
+4-36.2 | [这棵树][很老了]。 | zhè kē shù / hěn lǎo le | this tree / is very old
+4-36.2 | [这种植物][很少]。 | zhè zhǒng zhíwù / hěn shǎo | this kind of plant / is rare
+4-36.3 | [叶子][都落了]。 | yèzi / dōu luò le | the leaves / have all fallen
+4-36.3 | [树林里][很凉快]。 | shùlín li / hěn liángkuai | in the woods / it's cool
+4-36.4 | [这儿的水][很深]。 | zhèr de shuǐ / hěn shēn | the water here / is deep
+4-36.4 | [这条江][很长]。 | zhè tiáo jiāng / hěn cháng | this river / is long
+4-36.5 | [阳光][真好]！ | yángguāng / zhēn hǎo | the sunshine / is lovely!
+4-36.5 | [空气][很新鲜]。 | kōngqì / hěn xīnxiān | the air / is fresh
+4-36.5 | [城市的空气][污染了]。 | chéngshì de kōngqì / wūrǎn le | the city air / is polluted
+4-36.6 | [天上][有很多星星]。 | tiān shang / yǒu hěn duō xīngxing | in the sky / there are lots of stars
+4-36.6 | [今天][云很多]。 | jīntiān / yún hěn duō | today / it's very cloudy
+4-36.6 | [我们][要保护地球]。 | wǒmen / yào bǎohù dìqiú | we / must protect the planet
+4-36.7 | [我喜欢][大自然]。 | wǒ xǐhuan / dàzìrán | I love / nature
+4-36.7 | [森林里][有熊]！ | sēnlín li / yǒu xióng | in the forest / there are bears!
+4-36.7 | [花][死了]。 | huā / sǐ le | the flowers / died
+4-36.8 | [着火了]！ | zháohuǒ le | fire!
+4-36.8 | [火][很大]。 | huǒ / hěn dà | the fire / is big
