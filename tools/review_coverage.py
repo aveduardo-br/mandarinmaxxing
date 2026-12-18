@@ -2,7 +2,7 @@
 
 Usage: python3 tools/review_coverage.py LEVEL [PACE]
 
-Walks a level part by part at a pace (3, 5 or 7, default 5), in map order, and asks
+Walks a level part by part at a pace (1 to 10, default 5), in map order, and asks
 skills/mandarinmaxxing/course.py for the older words each part would be offered
 (`older_candidates`: two candidates from the lines 3, 7, 14, 30 and 60 back). It reports
 the share of words that are offered at least once, and the share that come back when the
@@ -21,10 +21,9 @@ spec.loader.exec_module(course)
 
 
 def main(level, pace=5):
-    idx = course.PACES.index(pace)
     done, offered, first, second, loads = [], set(), set(), set(), []
     for lesson in course.read_map(level):
-        for k, blocks in enumerate(course.split_parts(lesson, idx), 1):
+        for k, blocks in enumerate(course.split_parts(lesson, pace), 1):
             picks = course.older_candidates(done)
             loads.append(len(picks))
             for back, line, pick in picks:

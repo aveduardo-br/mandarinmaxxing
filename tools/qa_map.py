@@ -1,6 +1,6 @@
 """Extra checks on a level map, beyond check_map.py. Prints things to read, not errors.
 usage: python3 tools/qa_map.py skills/mandarinmaxxing/maps/hsk-2.md
-- words per lesson, and the size of every part at paces 3 / 5 / 7
+- words per lesson, and the size of every part at paces 1 to 10
 - pairs of words in one block that share a character (possible look-alikes)
 - compounds taught before the shorter word they contain, in the same lesson"""
 import re, sys, collections
@@ -13,7 +13,8 @@ for l in open(sys.argv[1], encoding='utf-8'):
     elif l.startswith('- '): cur['blocks'].append([bare(w) for w in l[2:].split()])
 sizes = [(l['num'], sum(map(len, l['blocks']))) for l in lessons]
 print('lessons:', len(lessons), '| words per lesson: min', min(s for _, s in sizes), 'max', max(s for _, s in sizes))
-for i, (pace, hi) in enumerate([(3, 4), (5, 7), (7, 10)]):
+for i, pace in enumerate(range(1, 11)):
+    hi = max(4, pace * 29 // 20)
     parts = []
     for l in lessons:
         if not l['split'] or sum(l['split'][i]) != len(l['blocks']): print('  Split line does not match the blocks: lesson', l['num']); continue
