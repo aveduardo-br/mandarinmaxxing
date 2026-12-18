@@ -107,7 +107,7 @@ def read_chunks(level):
 
 def chunk_words(text, level):
     """A chunk cut into course words (longest first, from this level and the ones below), letters kept whole."""
-    vocab = {'没'}
+    vocab = {'没'} | set(expressions())
     for n in range(1, level + 1):
         vocab |= level_words(n)
     out = []
@@ -141,6 +141,18 @@ def split_parts(lesson, pace):
     for count in lesson['split'][pace]:
         out.append(lesson['blocks'][i:i + count])
         i += count
+    return out
+
+
+def expressions():
+    """chunks/expressions.md: {Hanzi: meaning}, the spoken expressions a chunk may use before the map teaches them."""
+    path = os.path.join(HERE, 'chunks', 'expressions.md')
+    out = {}
+    if os.path.exists(path):
+        for line in open(path, encoding='utf-8'):
+            cols = [c.strip() for c in line.split('|')]
+            if len(cols) >= 3 and re.fullmatch(r'[㐀-鿿]+', cols[0]):
+                out[cols[0]] = cols[2]
     return out
 
 
@@ -630,7 +642,10 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     print(f'TABLE: <div data-mmx="vocab" data-blocks="{ids}" data-cols="Hanzi|Pinyin|Meaning">')
     ready = read_chunks(level).get(num)
     if ready is not None:
-        chunks = [c for i in ids.split() for c in ready.get(i, [])]
+        # at most 4 a part: each block's first chunk, then each block's second, and so on (a block lists its best first)
+        lists = [ready.get(i, []) for i in ids.split()]
+        picked = [(j, k) for k in range(max(map(len, lists), default=0)) for j, x in enumerate(lists) if k < len(x)][:4]
+        chunks = [lists[j][k] for j, k in sorted(picked)]  # shown in map order
         if chunks:
             print("CHUNKS, ready and checked: this part's useful phrases are these, and no others. Brackets mark their blocks of meaning:")
             for zh, py, gloss in chunks:

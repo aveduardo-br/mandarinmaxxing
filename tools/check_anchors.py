@@ -75,13 +75,14 @@ for l in lessons:
             print(f"{l['num']} {' '.join(b)} | {s}" + (f"  << block word not used: {' '.join(missing)}" if missing else '') + (f"  << not taught yet: {' '.join(bad)}" if bad else ''))
 for (num, w) in anchors: print(f'{num} anchor for a block that is not in the map: {w}'); problems += 1
 # The ready-made chunks of skills/mandarinmaxxing/chunks/hsk-N.md, where the level has them: each one has a block of
-# meaning with a word of its map block, uses only taught words (same worst case), is more than a table word or a line
+# meaning with a word of its map block, uses only taught words (same worst case) or spoken expressions, is more than a table word or a line
 # said back, and has one pinyin syllable per Hanzi (儿 joins the syllable before it).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import chunks as ready
 found = ready.by_block(n)
+import check_dialogues; spoken = set(check_dialogues.extras())  # chunks/expressions.md: allowed in chunks, never names
 chunk_total = 0
 for l in lessons:
-    known = set(lower)
+    known = set(lower) | spoken
     for num, ws in jump.items():
         if not l['jump'] or num < l['num']: known |= ws
     for i, b in enumerate(l['blocks']):
