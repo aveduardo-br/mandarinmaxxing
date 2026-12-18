@@ -121,15 +121,22 @@ def chunk_words(text, level):
 
 
 def read_listening(level):
-    """listening/hsk-N.md: {lesson number: (recording id, [(speaker, Hanzi with brackets)])}, the lessons that have one."""
+    """listening/hsk-N.md: {lesson number: [(recording id, [(speaker, Hanzi with brackets)], [(question, answer)])]},
+    the lessons that have recordings, in file order. A recording's id is level-lesson (1-7) or that plus a letter
+    (1-7a, 1-7b, 1-7c: the lesson's dialogues); any other id (1-example) belongs to no lesson."""
     path = os.path.join(HERE, 'listening', f'hsk-{level}.md')
     out, cur = {}, None
     if not os.path.exists(path):
         return out
     for line in open(path, encoding='utf-8'):
-        m = re.match(r'## (\d+)-(\d+) \|', line)
+        m = re.match(r'## (\d+)-(\d+)([a-z]?) \|', line)
+        if line.startswith('## '):
+            cur = None
         if m:
-            cur = out[m[2].zfill(2)] = (f'{m[1]}-{m[2]}', [])
+            cur = (f'{m[1]}-{m[2]}{m[3]}', [], [])
+            out.setdefault(m[2].zfill(2), []).append(cur)
+        elif cur and line.startswith('Q:') and line.count('|') == 1:
+            cur[2].append(tuple(x.strip() for x in line[2:].split('|')))
         elif cur and line.count('|') == 2:
             cur[1].append(tuple(x.strip() for x in line.split('|')[:2]))
     return out
@@ -690,20 +697,28 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         more = '' if first == 7 else ' (round 1 can go up to 7 when the words have that many different sentences)' if per == 5 else ' (round 1 can go up to 7, and round 2 up to 5, when the words have that many different sentences)'
         print(f'ROUNDS, at most, and fewer when exercises would repeat a move: round 1, {first} translation{"s" if first != 1 else ""}, with every new word in one of them; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} exercise{"s" if last != 1 else ""}, {talks}{more}; every new word in at least ' + ('two round lines of the plan, three where it stays natural' if n >= 8 else 'three round lines of the plan'))
         print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without audio, the part ends after round 3, whose last conversation is the long one')
-    heard = read_listening(level).get(num)
+    heard = read_listening(level).get(num, [])[:3]
     if heard and k == len(parts):
-        rid, lines = heard
-        print(f'AUDIO, a ready recording of this lesson ({len(lines)} lines). It is the last step of this part, after the last round, in place of any dictation or narration: generate no audio with any tool, whatever the Audio line of the course says.')
-        for who, zh in lines:
-            print(f'  {who}: {zh}')
-        print(f'  draw it with the inline HTML tool like the table, in its own block: <div data-mmx="audio" data-id="{rid}" data-head="Audio|Listen and answer in Chinese|Transcript"> with the three names in the learner\'s language; one hidden line per spoken line, its blocks joined by " | ", "=", and each block\'s meaning in the same order: <p hidden>对不起 | 我来晚了 = sorry | I\'m late</p>')
-        others = []
-        for _, zh in lines:
-            for w in chunk_words(zh.replace('[', '').replace(']', ''), level):
-                if re.match(r'[㐀-鿿]', w) and w not in others:
-                    others.append(w)
-        print('  then one hidden line with the meaning of each word, shown on hover: <p hidden>' + ' · '.join(f'{w} = …' for w in others) + '</p>')
-        print('  then two or three questions on what was said, in an <ol>, in the learner\'s language, that the learner answers in Mandarin; close the block with </div> and the table\'s <script> line, copied the same. Then ask the learner to answer the questions in the chat, and correct the answers as in round 2.')
+        n_rec = len(heard)
+        print(f'AUDIO, {n_rec} ready recording{"s" if n_rec > 1 else ""} of this lesson. {"They are" if n_rec > 1 else "It is"} the last step of this part, after the last round, in place of any dictation or narration: generate no audio with any tool, whatever the Audio line of the course says.')
+        print(f'  draw {"them" if n_rec > 1 else "it"} with the inline HTML tool like the table, all in one block, one <div data-mmx="audio" data-id="…" data-head="Audio 1 of {n_rec}|Listen and answer in Chinese|Transcript"> per recording, the three names in the learner\'s language; inside each, one hidden line per spoken line, its blocks joined by " | ", "=", and each block\'s meaning in the same order (<p hidden>对不起 | 我来晚了 = sorry | I\'m late</p>), then one hidden line with the meaning of each word, shown on hover, then its questions in an <ol>, in the learner\'s language; close each with </div>. After the last one, the table\'s <script> line, copied the same.')
+        for i, (rid, lines, asks) in enumerate(heard, 1):
+            print(f'  recording {i} of {n_rec}: data-id="{rid}"')
+            for who, zh in lines:
+                print(f'    {who}: {zh}')
+            others = []
+            for _, zh in lines:
+                for w in chunk_words(zh.replace('[', '').replace(']', ''), level):
+                    if re.match(r'[㐀-鿿]', w) and w not in others:
+                        others.append(w)
+            print('    its words: <p hidden>' + ' · '.join(f'{w} = …' for w in others) + '</p>')
+            if asks:
+                print('    its questions (translate them; the expected answer, for you only, after the arrow):')
+                for q, a in asks:
+                    print(f'      {q} -> {a}')
+            else:
+                print('    its questions: write two or three on what was said')
+        print('  then ask the learner to listen and answer each recording\'s questions in Mandarin in the chat, and correct the answers as in round 2.')
     if practice:
         print('AT THE CLOSE: nothing to save')
     else:

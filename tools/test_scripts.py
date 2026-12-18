@@ -35,7 +35,7 @@ COURSE = [
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
     ('the example recording is tied to no lesson',
-     course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!AUDIO'),
+     course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!1-example'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
     ('the brief gives each new word its pinyin', course(), ['part'], 0, 'their pinyin in the official list: 你好 nǐ hǎo'),
     ('a word the list holds with two readings says which one the lesson teaches',
@@ -160,20 +160,20 @@ def main():
         if got != code or want not in out:
             failed += 1
             print(f'FAIL check_plan.py: {name}\n  wanted exit {code} and "{want}"\n  got exit {got}:\n    ' + out.strip().replace('\n', '\n    '))
-    # in a copy of the skill whose lesson 1 has a recording and whose HSK 4 chunks stop before lesson 56:
-    # a recorded lesson gets the player in its last part only, and a lesson with no chunks leaves them to the tutor
+    # in a copy of the skill whose HSK 4 chunks stop before lesson 56:
+    # a recorded lesson gets its dialogues in its last part only, and a lesson with no chunks leaves them to the tutor
     with tempfile.TemporaryDirectory() as tmp:
         copy = os.path.join(tmp, 'skill')
         shutil.copytree(SKILL, copy, ignore=shutil.ignore_patterns('*.mp3', '*.woff', 'web'))
-        heard = os.path.join(copy, 'listening', 'hsk-1.md')
-        open(heard, 'a', encoding='utf-8').write('\n## 1-1 | hsk-1/1-1.mp3 | 0.0 2.0 | 4.0\nA | [你好]！ | nǐ hǎo\nB | [再见]！ | zàijiàn\n')
         ready = os.path.join(copy, 'chunks', 'hsk-4.md')
         if os.path.exists(ready):
             text = open(ready, encoding='utf-8').read()
             open(ready, 'w', encoding='utf-8').write(text.split('\n## 56')[0] + '\n')
         for name, text, want in (('a recorded lesson gives no audio before its last part', course(), '!AUDIO'),
-                                 ('the last part of a recorded lesson gives the player',
-                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), '<div data-mmx="audio" data-id="1-1"'),
+                                 ('the last part of a recorded lesson gives its three dialogues',
+                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), 'recording 3 of 3: data-id="1-1c"'),
+                                 ('a recorded dialogue comes with its questions',
+                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), 'Who did she bump into? -> 王老师'),
                                  ('a lesson the chunks file does not cover leaves the chunks to the tutor',
                                   course('Lesson 56, part 1 of 2', level=4, route='01–56'), '!CHUNKS')):
             with tempfile.NamedTemporaryFile('w', suffix='.md', delete=False, encoding='utf-8') as f:
