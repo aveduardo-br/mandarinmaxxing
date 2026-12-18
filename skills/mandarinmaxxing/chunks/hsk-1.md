@@ -112,7 +112,7 @@ Not yet read by a native speaker.
 1-11.1 | [现在][几点]？ | xiànzài / jǐ diǎn | now / what time is it
 1-11.1 | [现在][三点半]。 | xiànzài / sān diǎn bàn | it's now / half past three
 1-11.2 | [你几点][起床]？ | nǐ jǐ diǎn / qǐchuáng | what time do you / get up
-1-11.2 | [你今天][很早]！ | nǐ jīntiān / hěn zǎo | today you're / early
+1-11.2 | [你今天][很早啊]！ | nǐ jīntiān / hěn zǎo a | today you're / so early!
 1-11.2 | [上午][你在家吗]？ | shàngwǔ / nǐ zài jiā ma | in the morning / are you home
 1-11.3 | [你什么时候][去中国]？ | nǐ shénme shíhou / qù Zhōngguó | when are you / going to China
 1-11.3 | [很晚了]。 | hěn wǎn le | it's late
@@ -165,7 +165,7 @@ Not yet read by a native speaker.
 1-13.6 | [我们][一人一半]。 | wǒmen / yì rén yíbàn | let's / go halves
 1-13.7 | [我去超市]，[你要什么]？ | wǒ qù chāoshì / nǐ yào shénme | I'm going to the supermarket / what do you need
 1-13.7 | [书店][在哪儿]？ | shūdiàn / zài nǎr | the bookstore / where is it
-1-13.7 | [我的钱][太少了]。 | wǒ de qián / tài shǎo le | my money / is too little
+1-13.7 | [这个][太少了]！ | zhège / tài shǎo le | this / is too little
 
 ## 14
 1-14.1 | [我要][这件衣服]。 | wǒ yào / zhè jiàn yīfu | I'll take / this piece of clothing
@@ -179,7 +179,7 @@ Not yet read by a native speaker.
 1-14.3 | [那些][都很好看]。 | nàxiē / dōu hěn hǎokàn | those / all look good
 1-14.4 | [这是新的吗]？ | zhè shì xīn de ma | is this new
 1-14.4 | [你今天][很漂亮]！ | nǐ jīntiān / hěn piàoliang | today you / look beautiful
-1-14.4 | [我要][一些新衣服]。 | wǒ yào / yìxiē xīn yīfu | I need / some new clothes
+1-14.4 | [我想要][一些新衣服]。 | wǒ xiǎng yào / yìxiē xīn yīfu | I'd like / some new clothes
 1-14.5 | [你要哪个]？ | nǐ yào nǎge | which one do you want
 1-14.5 | [哪个好看]？ | nǎge hǎokàn | which one looks better
 1-14.5 | [哪些是你的]？ | nǎxiē shì nǐ de | which ones are yours

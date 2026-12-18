@@ -148,13 +148,13 @@ B | [是啊]！[我爱我家人]。 | shì a / wǒ ài wǒ jiārén
 Q: What is his apartment number? | 三零二
 Q: And Aunt Li's? | 四零二
 Q: Who is at his place today? | 爸爸妈妈、哥哥姐姐
-Q: How many people are there in all? | 九个人
+Q: How many people are there in all? | 五个人
 A | [你好]！[你家在几零几]？ | nǐ hǎo / nǐ jiā zài jǐ líng jǐ
 B | [三零二]。[李阿姨]，[您呢]？ | sān líng èr / Lǐ āyí / nín ne
 A | [四零二]！[今天你家人很多啊]！ | sì líng èr / jīntiān nǐ jiā rén hěn duō a
 B | [是啊]！[我爸爸妈妈]、[哥哥姐姐都在]。 | shì a / wǒ bàba māma / gēge jiějie dōu zài
 A | [你们家有多少人]？ | nǐmen jiā yǒu duōshao rén
-B | [九个人]！[我妈妈很高兴]！ | jiǔ ge rén / wǒ māma hěn gāoxìng
+B | [五个人]！[我妈妈很高兴]！ | wǔ ge rén / wǒ māma hěn gāoxìng
 A | [很好]！[你妈妈很爱你们]！ | hěn hǎo / nǐ māma hěn ài nǐmen
 B | [谢谢李阿姨]！[再见]！ | xièxie Lǐ āyí / zàijiàn
 
@@ -185,34 +185,33 @@ B | [嗯]，[你想去中国吗]？ | ǹg / nǐ xiǎng qù Zhōngguó ma
 A | [想]！[我明天去中国]！ | xiǎng / wǒ míngtiān qù Zhōngguó
 B | [明天]？[哇]！ | míngtiān / wā
 
-## 1-4c | A student looks for Teacher Wang; he isn't in today, he's in Shanghai since yesterday
-Q: Is Teacher Wang here today? | 不在
-Q: Where is he? | 上海
-Q: Was he there yesterday too? | 昨天也在上海
-Q: Will he be here tomorrow? | 明天在
-A | [请问]，[王老师在哪儿]？ | qǐngwèn / Wáng lǎoshī zài nǎr
-B | [王老师]？[他今天不在]。 | Wáng lǎoshī / tā jīntiān bú zài
-A | [哦]？[他在哪儿]？ | ò / tā zài nǎr
-B | [他在上海]。[昨天也在上海]。 | tā zài Shànghǎi / zuótiān yě zài Shànghǎi
-A | [你说什么]？[上海]？ | nǐ shuō shénme / Shànghǎi
-B | [是]，[上海]。 | shì / Shànghǎi
-A | [他明天在吗]？ | tā míngtiān zài ma
-B | [明天在]！ | míngtiān zài
-A | [好的]，[谢谢]！ | hǎo de / xièxie
+## 1-4c | He says he speaks Chinese; she tests him, and all he has is "hello" and "thanks"
+Q: Does he say he can speak Chinese? | 会
+Q: What can he really say? | 你好，谢谢
+Q: Where is he going tomorrow? | 中国
+Q: What could he say yesterday? | 你好
+A | [你会说中文吗]？ | nǐ huì shuō Zhōngwén ma
+B | [会]！[我会说汉语]！ | huì / wǒ huì shuō Hànyǔ
+A | [哦]？[你说]！ | ò / nǐ shuō
+B | [你好]！[谢谢]！ | nǐ hǎo / xièxie
+A | [哈哈]！[你今天去哪儿]？ | hāha / nǐ jīntiān qù nǎr
+B | [嗯]……[你说什么]？ | ǹg / nǐ shuō shénme
+A | [你今天][去哪儿]？ | nǐ jīntiān / qù nǎr
+B | [哦]！[今天不去]，[明天去中国]！ | ò / jīntiān bú qù / míngtiān qù Zhōngguó
+A | [明天]？[你会说汉语吗]？ | míngtiān / nǐ huì shuō Hànyǔ ma
+B | [昨天会说你好]，[今天会说谢谢]！ | zuótiān huì shuō nǐ hǎo / jīntiān huì shuō xièxie
 
 ## 1-5a | She introduces her friend Leo to Lao Zhang, but the two already know each other
 Q: Does Lao Zhang know Leo? | 认识
 Q: How does he know him? | 他是他朋友的朋友
-Q: Where is Lao Zhang from? | 上海
-Q: Who pays for the tea? | 老张
+Q: What does Lao Zhang suggest? | 我们去吃饭
 A | [老张]，[这是我朋友]，[Leo]。 | Lǎo Zhāng / zhè shì wǒ péngyou / Leo
 B | [Leo]？[哦]！[我认识他]！ | Leo / ò / wǒ rènshi tā
 A | [你们认识]？ | nǐmen rènshi
 B | [认识]！[他是我朋友的朋友]。 | rènshi / tā shì wǒ péngyou de péngyou
-A | [那你们都是北京人]？ | nà nǐmen dōu shì Běijīng rén
-B | [不]，[我是上海人]，[他是北京人]。 | bù / wǒ shì Shànghǎi rén / tā shì Běijīng rén
 A | [哦]！[那我们都是朋友]！ | ò / nà wǒmen dōu shì péngyou
-B | [是啊]！[我请你们喝茶]！ | shì a / wǒ qǐng nǐmen hē chá
+B | [是啊]！[我们去吃饭]？[我很高兴]！ | shì a / wǒmen qù chī fàn / wǒ hěn gāoxìng
+A | [好啊]！ | hǎo a
 
 ## 1-5b | At a hotel bar the waiter takes her for Ms Chen; Ms Chen is the other lady
 Q: What does she want to drink? | 水
@@ -264,7 +263,7 @@ A | [王老师今年多大了]？ | Wáng lǎoshī jīnnián duō dà le
 B | [王老师]？[他今年七十一了]。 | Wáng lǎoshī / tā jīnnián qīshíyī le
 A | [七十一]？[不是六十吗]？ | qīshíyī / bú shì liùshí ma
 B | [不是]，[他七十一岁了]！ | bú shì / tā qīshíyī suì le
-A | [哇]！[他很好]！ | wā / tā hěn hǎo
+A | [哇]！ | wā
 B | [是啊]。[陈先生也七十一]。[他们都七十一岁]！ | shì a / Chén xiānsheng yě qīshíyī / tāmen dōu qīshíyī suì
 A | [哦]！[他们是朋友]？ | ò / tāmen shì péngyou
 B | [是]！ | shì
@@ -298,19 +297,19 @@ B | [今天在北京]。[明天我去你家]！ | jīntiān zài Běijīng / mí
 A | [好啊]！[我给你做饭]！ | hǎo a / wǒ gěi nǐ zuò fàn
 B | [好的]！[我很想吃妈妈做的饭]！ | hǎo de / wǒ hěn xiǎng chī māma zuò de fàn
 
-## 1-8b | She can't find her phone; he calls it, and it rings in his hand
+## 1-8b | She can't find her phone; he takes out "his" to call it, and it's hers, so now his is missing
 Q: What is she looking for? | 手机
-Q: What does he do to help? | 给她打电话
-Q: Who has her phone? | 他
-Q: And where is his own phone? | 在家
+Q: What does he want to do to help? | 给她打电话
+Q: Whose phone is he holding? | 她的
+Q: Whose phone is missing at the end? | 他的
 A | [哎呀]，[我的手机]！[我的手机在哪儿]？ | āiyā / wǒ de shǒujī / wǒ de shǒujī zài nǎr
 B | [你的手机]？[我给你打电话]。 | nǐ de shǒujī / wǒ gěi nǐ dǎ diànhuà
 A | [好]，[谢谢]！ | hǎo / xièxie
 B | [嗯]……[哦]？[这是你的手机吗]？ | ǹg / ò / zhè shì nǐ de shǒujī ma
 A | [是]！[哈哈]，[我的手机]！ | shì / hāha / wǒ de shǒujī
 B | [对不起]，[对不起]！[我也有这个手机]！ | duìbuqǐ / duìbuqǐ / wǒ yě yǒu zhège shǒujī
-A | [没关系]！[那你的电话呢]？ | méi guānxi / nà nǐ de diànhuà ne
-B | [我的]？[哦]……[在家]！ | wǒ de / ò / zài jiā
+A | [没关系]！[那你的手机呢]？ | méi guānxi / nà nǐ de shǒujī ne
+B | [我的]？[哦]……[我的手机在哪儿]？ | wǒ de / ò / wǒ de shǒujī zài nǎr
 
 ## 1-8c | Wrong number: she wants Mr Chen, but it's Lao Zhang's phone, and he knows Chen
 Q: Who does she want to talk to? | 陈先生
@@ -389,29 +388,30 @@ A | [哦]？[她没说]！ | ò / tā méi shuō
 Q: Where was he last year? | 上海
 Q: Where does he want to go next year? | 南京
 Q: Whose family lives in Nanjing? | 她家
-Q: When will she treat him to tea? | 一月一号
+Q: When is he going to her family's? | 一月一号
+Q: Who will cook? | 她妈妈
 A | [你去年在哪儿]？ | nǐ qùnián zài nǎr
 B | [去年]？[我在上海]。 | qùnián / wǒ zài Shànghǎi
 A | [今年在北京]，[明年呢]？ | jīnnián zài Běijīng / míngnián ne
 B | [明年]……[我想去南京]。 | míngnián / wǒ xiǎng qù Nánjīng
 A | [南京]？[我家在南京]！ | Nánjīng / wǒ jiā zài Nánjīng
-B | [是吗]？[那明年你请我喝茶]！ | shì ma / nà míngnián nǐ qǐng wǒ hē chá
-A | [好啊]！[一月一号]，[我请你]！ | hǎo a / yī yuè yī hào / wǒ qǐng nǐ
+B | [是吗]？[那明年我去你家]！ | shì ma / nà míngnián wǒ qù nǐ jiā
+A | [好啊]！[一月一号]，[我妈妈做饭]！ | hǎo a / yī yuè yī hào / wǒ māma zuò fàn
 B | [一月一号]？[好的]！ | yī yuè yī hào / hǎo de
 
-## 1-10c | Her first day in Beijing; he has lived there two years and she invites him on Sunday
+## 1-10c | Her first day in Beijing; he has lived there two years and she invites him to eat on Sunday
 Q: How long has he been in Beijing? | 两年
 Q: Which day is today for her? | 第一天
-Q: When does she invite him? | 星期日
+Q: When does she invite him? | 星期天
 Q: Is he home on Sunday? | 在
 A | [你在北京几年了]？ | nǐ zài Běijīng jǐ nián le
 B | [两年了]。[你呢]？ | liǎng nián le / nǐ ne
 A | [我]？[今天是我的第一天]！ | wǒ / jīntiān shì wǒ de dì yī tiān
 B | [第一天]？[哇]！[你好]，[你好]！ | dì yī tiān / wā / nǐ hǎo / nǐ hǎo
 A | [哈哈]，[你好]！[你星期日在家吗]？ | hāha / nǐ hǎo / nǐ xīngqīrì zài jiā ma
-B | [星期日]？[在]。 | xīngqīrì / zài
-A | [我请你喝茶]，[好吗]？ | wǒ qǐng nǐ hē chá / hǎo ma
-B | [好啊]！[九月一号]，[星期日]！ | hǎo a / jiǔ yuè yī hào / xīngqīrì
+B | [星期天]？[在]。 | xīngqītiān / zài
+A | [我们去吃饭]，[好吗]？ | wǒmen qù chī fàn / hǎo ma
+B | [好啊]！[九月一号]，[星期天]！ | hǎo a / jiǔ yuè yī hào / xīngqītiān
 
 ## 1-11a | She wakes him at eight; he went to bed at two and wants ten more minutes
 Q: What time is it? | 八点
@@ -419,7 +419,7 @@ Q: When did he go to sleep? | 两点
 Q: How many hours did he sleep? | 六个小时
 Q: How much longer does he want to rest? | 十分钟
 A | [起床]，[起床]！[现在八点了]！ | qǐchuáng / qǐchuáng / xiànzài bā diǎn le
-B | [八点]？[嗯]……[我昨天晚上两点睡觉]。 | bā diǎn / ǹg / wǒ zuótiān wǎnshang liǎng diǎn shuìjiào
+B | [八点]？[嗯]……[我昨天晚上两点睡的]。 | bā diǎn / ǹg / wǒ zuótiān wǎnshang liǎng diǎn shuì de
 A | [两点]？[很晚了]！ | liǎng diǎn / hěn wǎn le
 B | [是啊]……[我睡了六个小时]。 | shì a / wǒ shuì le liù ge xiǎoshí
 A | [你上午有时间吗]？ | nǐ shàngwǔ yǒu shíjiān ma
@@ -534,13 +534,13 @@ A | [好的]！ | hǎo de
 ## 1-13c | Something for their mom costs two thousand; they go halves, then go to the supermarket instead
 Q: How much is the thing in the shop? | 两千元
 Q: What does she suggest? | 一人一半
-Q: Why can't he pay? | 他的钱太少了
+Q: Why can't he pay? | 他没有一千块
 Q: Where do they go? | 超市
 A | [那个商店的东西很好]。 | nàge shāngdiàn de dōngxi hěn hǎo
 B | [是]，[也很贵]。[这个]……[两千元]！ | shì / yě hěn guì / zhège / liǎngqiān yuán
 A | [两千块]？[我们一人一半]？ | liǎngqiān kuài / wǒmen yì rén yíbàn
-B | [一半]？[一千块]……[我的钱太少了]。 | yíbàn / yìqiān kuài / wǒ de qián tài shǎo le
-A | [哈哈]，[我的钱也很少]。 | hāha / wǒ de qián yě hěn shǎo
+B | [一半]？[一千块]……[我没有一千块]。 | yíbàn / yìqiān kuài / wǒ méiyǒu yìqiān kuài
+A | [哈哈]，[我也没有]。[我的钱也很少]。 | hāha / wǒ yě méiyǒu / wǒ de qián yě hěn shǎo
 B | [我们去超市]？[超市的东西便宜]。 | wǒmen qù chāoshì / chāoshì de dōngxi piányi
 A | [好啊]！[妈妈也喜欢超市的东西]！ | hǎo a / māma yě xǐhuan chāoshì de dōngxi
 
@@ -584,19 +584,17 @@ B | [是啊]！[他穿我的]，[我穿他的]！ | shì a / tā chuān wǒ de /
 A | [哈哈]！[那件好看]，[你穿那件]！ | hāha / nà jiàn hǎokàn / nǐ chuān nà jiàn
 B | [这个]？[哪个]？[哦]，[那个]！[好]！ | zhège / nǎge / ò / nàge / hǎo
 
-## 1-15a | She looks for Teacher Wang at his building; he lives over there and is out, but then he's right behind her
-Q: Does Teacher Wang live here? | 不住这儿
-Q: Where does he live? | 那边，前边
-Q: Is he home now? | 不在，他在外边
-Q: Where is he at the end? | 在她后边
-A | [请问]，[王老师住这儿吗]？ | qǐngwèn / Wáng lǎoshī zhù zhèr ma
-B | [王老师]？[他不住这儿]。[他住那边]。 | Wáng lǎoshī / tā bú zhù zhèr / tā zhù nàbiān
-A | [那边]？[哪里]？ | nàbiān / nǎlǐ
-B | [那里]，[前边]！ | nàlǐ / qiánbian
-A | [哦]，[谢谢]！ | ò / xièxie
-B | [你找他]？[他不在家]。[他在外边]。 | nǐ zhǎo tā / tā bú zài jiā / tā zài wàibian
-A | [外边]？[哎呀]…… | wàibian / āiyā
-B | [哦]！[他在那儿]！[在你后边]！ | ò / tā zài nàr / zài nǐ hòubian
+## 1-15a | Meeting at a café: he's outside looking for her table, and she's right behind him
+Q: Where is he? | 外边
+Q: Where does she say she is? | 前边
+Q: Where does he look for her? | 那边
+Q: Where is she really? | 在他后边
+A | [你在哪里]？ | nǐ zài nǎlǐ
+B | [我在外边]。[你呢]？ | wǒ zài wàibian / nǐ ne
+A | [我在这儿]，[在前边]！ | wǒ zài zhèr / zài qiánbian
+B | [前边]？[我找一找]……[在那边吗]？ | qiánbian / wǒ zhǎo yi zhǎo / zài nàbiān ma
+A | [不在那边]！[我在你后边]！ | bú zài nàbiān / wǒ zài nǐ hòubian
+B | [后边]？[哦]！[哈哈]，[你在这里]！ | hòubian / ò / hāha / nǐ zài zhèlǐ
 
 ## 1-15b | She can't find her tea; it's not on the table, it's under her chair
 Q: What is she looking for? | 她的茶
@@ -848,19 +846,19 @@ A | [什么事]？[你今天不上班]！ | shénme shì / nǐ jīntiān bú sh�
 B | [嗯]……[我的电脑在公司]，[我要去公司]。 | ǹg / wǒ de diànnǎo zài gōngsī / wǒ yào qù gōngsī
 A | [哦]……[那明天呢]？[明天能去吗]？ | ò / nà míngtiān ne / míngtiān néng qù ma
 B | [能]！[明天没事]。 | néng / míngtiān méishì
-A | [好的]，[妈妈很想你]！ | hǎo de / māma hěn xiǎng nǐ
+A | [好的]！[明天我们都去]！ | hǎo de / míngtiān wǒmen dōu qù
 
-## 1-21c | Late at the office: he hasn't eaten, she made dinner, and suddenly he can leave
+## 1-21c | Late at the office: he hasn't eaten, then she says she's at his company, and suddenly he can leave
 Q: Is he off work? | 没有
 Q: Has he eaten? | 没吃
-Q: What did she do? | 做饭了
+Q: Where is she? | 在他的公司
 Q: What does he do in the end? | 下班了
 A | [你下班了吗]？ | nǐ xiàbān le ma
 B | [没有]。[今天很忙]。 | méiyǒu / jīntiān hěn máng
 A | [你吃饭了吗]？ | nǐ chī fàn le ma
 B | [没吃]。[我在工作]。 | méi chī / wǒ zài gōngzuò
-A | [哎呀]！[我做饭了]，[你能下班吗]？ | āiyā / wǒ zuò fàn le / nǐ néng xiàbān ma
-B | [能]，[能]！[我下班了]！ | néng / néng / wǒ xiàbān le
+A | [哎呀]！[我在你们公司]！[我们去吃饭]？ | āiyā / wǒ zài nǐmen gōngsī / wǒmen qù chī fàn
+B | [你在公司]？[好]，[好]！[我能下班]！[我下班了]！ | nǐ zài gōngsī / hǎo / hǎo / wǒ néng xiàbān / wǒ xiàbān le
 A | [哈哈]！[好的]！ | hāha / hǎo de
 
 ## 1-22a | He thinks he's sick but won't go to the hospital; his friend is a doctor
@@ -886,8 +884,8 @@ B | [不是]，[我也看病]。 | bú shì / wǒ yě kànbìng
 A | [哦]！[对不起]！[您也生病了]？ | ò / duìbuqǐ / nín yě shēngbìng le
 B | [是啊]。[医生今天不在医院]！ | shì a / yīshēng jīntiān bú zài yīyuàn
 A | [不在]？[哎呀]…… | bú zài / āiyā
-B | [明天在]。[你觉得很不好吗]？ | míngtiān zài / nǐ juéde hěn bù hǎo ma
-A | [不]，[我觉得没事]。[我明天去]。 | bù / wǒ juéde méishì / wǒ míngtiān qù
+B | [明天在]。[你呢]？[你病了吗]？ | míngtiān zài / nǐ ne / nǐ bìng le ma
+A | [嗯]……[我觉得没事]。[我明天去]。 | ǹg / wǒ juéde méishì / wǒ míngtiān qù
 
 ## 1-22c | His mom is better: the doctor says she's fine, and she's already cooking
 Q: Is his mom better? | 好了
