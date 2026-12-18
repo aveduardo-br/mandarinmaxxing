@@ -34,7 +34,7 @@ COURSE = [
     ('a part gives at most 4 chunks, the first of each block before a second', course('Lesson 01, part 1 of 1', pace=7), ['part'], 0, '![对不起]！— [没事]。'),
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
-    ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 13, part 1 of 3', route='13'), ['part'], 0, '!CHUNKS'),
+    ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 01, part 1 of 2', level=2, route='01–19'), ['part'], 0, '!CHUNKS'),
     ('the example recording is tied to no lesson',
      course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!AUDIO'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
