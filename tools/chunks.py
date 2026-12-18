@@ -26,7 +26,7 @@ def splits(word, first=True):
     out = [[word]] if first and plain(word) in ('ng', 'n', 'm', 'hm') else []  # 嗯, 呣, 哼: a whole word only
     for i in range(1, len(word) + 1):
         piece = word[:i]
-        if SYLLABLE.match(plain(piece)) and (first or plain(piece)[0] not in 'aeiouv') and len(re.findall(r'[̀-̌]', unicodedata.normalize('NFD', piece))) <= 1:
+        if SYLLABLE.match(plain(piece)) and (first or plain(piece)[0] not in 'aeiouv') and len(re.findall('[\u0300\u0301\u0304\u030c]', unicodedata.normalize('NFD', piece))) <= 1:
             out += [[piece] + rest for rest in splits(word[i:], False)]
     return out
 
@@ -35,8 +35,8 @@ def syllables(zh, py):
     """One syllable per Hanzi of a block of meaning ('' for an r-ending 儿 and for letters), or None if they
     don't line up."""
     units = re.findall(r'[A-Za-z]+|.', zh)
-    words = [w for w in re.split(r'[\s,.?!]+', py) if w]
-    need = sum(1 for i, u in enumerate(units) if HAN.match(u) and not (u == '儿' and i and HAN.match(units[i - 1])))
+    words = [w for w in re.split(r"[\s,.?!'’]+", py) if w]
+    need = sum(1 for u in units if HAN.match(u))  # an upper bound: 儿 is an r-ending or a syllable (儿子)
 
     def walk(ws, us, left):
         if not ws:

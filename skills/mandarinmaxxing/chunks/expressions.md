@@ -11,3 +11,6 @@ tools/check_anchors.py and tools/check_dialogues.py accept them. Add one when a 
 好的 | hǎo de | okay, sure | agreeing to a request or a plan, willingly
 好吧 | hǎo ba | okay then | giving in, a little reluctantly
 啊 | a | (softens a short reply) | after a short answer, to sound warm: 好啊 sure!, 是啊 yes, right
+哈哈 | hāha | haha | laughing, or taking a joke well
+哇 | wā | wow! | surprised or impressed
+哎呀 | āiyā | oh no!; oops | when something goes wrong, or you notice a small mistake
