@@ -123,7 +123,7 @@ Not yet read by a native speaker.
 2-7.3 | [我去一下洗手间]。 | wǒ qù yíxià xǐshǒujiān | I'm going to the restroom
 2-7.3 | [吃饭前][洗手]！ | chī fàn qián / xǐ shǒu | before eating / wash your hands
 2-7.4 | [我不吃肉]。 | wǒ bù chī ròu | I don't eat meat
-2-7.4 | [我想喝奶茶]！ | wǒ xiǎng hē nǎichá | I want bubble tea
+2-7.4 | [我想喝奶茶]！ | wǒ xiǎng hē nǎichá | I want milk tea
 2-7.4 | [你吃肉吗]？ | nǐ chī ròu ma | do you eat meat
 
 ## 08
@@ -236,7 +236,7 @@ Not yet read by a native speaker.
 2-15.2 | [我妹妹上高中了]。 | wǒ mèimei shàng gāozhōng le | my sister is in high school now
 2-15.3 | [我懂了]！ | wǒ dǒng le | I get it
 2-15.3 | [你考得怎么样]？ | nǐ kǎo de zěnmeyàng | how did your exam go
-2-15.3 | [这个题][我错了]。 | zhège tí / wǒ cuò le | this question / I got wrong
+2-15.3 | [这个题][我做错了]。 | zhège tí / wǒ zuò cuò le | this question / I got wrong
 2-15.3 | [我不懂]。 | wǒ bù dǒng | I don't understand
 2-15.4 | [这个词][是什么意思]？ | zhège cí / shì shénme yìsi | this word / what does it mean
 2-15.4 | [明天有考试]。 | míngtiān yǒu kǎoshì | there's a test tomorrow

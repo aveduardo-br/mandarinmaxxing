@@ -122,13 +122,13 @@ B | [有时在家]，[有时在学校]。[你呢]？ | yǒushí zài jiā / yǒu
 A | [我经常跟中国朋友说话]！[这个比在家学好]。 | wǒ jīngcháng gēn Zhōngguó péngyou shuōhuà / zhège bǐ zài jiā xué hǎo
 B | [哦]！[那我也找中国朋友]！ | ò / nà wǒ yě zhǎo Zhōngguó péngyou
 
-## 2-4a | She was just about to call him: everyone is waiting, and the food is getting cold
-Q: What is she doing? | 吃饭
+## 2-4a | She's cooking and was just about to call him: everyone is waiting, and the food is getting cold
+Q: What is she doing? | 做饭
 Q: Where is he coming from? | 公司
 Q: Is he close? | 快到了
 Q: Why should he hurry? | 菜要冷了
 B | [喂]，[你在做什么]？ | wéi / nǐ zài zuò shénme
-A | [我正吃饭呢]。[哦]，[我正想给你打电话]！ | wǒ zhèng chī fàn ne / ò / wǒ zhèng xiǎng gěi nǐ dǎ diànhuà
+A | [我正做饭呢]。[哦]，[我正想给你打电话]！ | wǒ zhèng zuò fàn ne / ò / wǒ zhèng xiǎng gěi nǐ dǎ diànhuà
 B | [什么事情]？ | shénme shìqing
 A | [你什么时候来]？[我们都等着你呢]！ | nǐ shénme shíhou lái / wǒmen dōu děng zhe nǐ ne
 B | [我从公司来]，[快到了]！ | wǒ cóng gōngsī lái / kuài dào le
@@ -232,7 +232,7 @@ B | [六岁]？[还是个小孩儿]！[我小时候不会唱歌]。 | liù suì 
 A | [哈哈]，[你现在也不会]！ | hāha / nǐ xiànzài yě bú huì
 B | [别那么说]！ | bié nàme shuō
 
-## 2-7a | At the café there's no black tea today, so she takes bubble tea for her friend
+## 2-7a | At the café there's no black tea today, so she takes milk tea for her friend
 Q: What does she order first? | 咖啡
 Q: Do they have black tea? | 今天没有
 Q: What does she take instead? Why? | 奶茶，她朋友喜欢
@@ -518,7 +518,7 @@ Q: What time is it? | 十一点
 Q: Why did he come? | 她的手机在他那儿
 Q: What does he do after? | 回去
 B | [喂]，[我在你家外面]，[你出来一下]！ | wéi / wǒ zài nǐ jiā wàimiàn / nǐ chūlái yíxià
-A | [现在]？[十一点了]！[你为什么来]？ | xiànzài / shíyī diǎn le / nǐ wèi shénme lái
+A | [现在]？[十一点了]！[你怎么来了]？ | xiànzài / shíyī diǎn le / nǐ zěnme lái le
 B | [你的手机][在我这儿]！ | nǐ de shǒujī / zài wǒ zhèr
 A | [哦]！[我的手机]！[我出来了]！ | ò / wǒ de shǒujī / wǒ chūlái le
 B | [给你]。[我回去了]。 | gěi nǐ / wǒ huíqù le
@@ -538,10 +538,10 @@ A | [好]……[哎呀]，[他说他也不懂]！ | hǎo / āiyā / tā shuō t�
 
 ## 2-15b | He thinks the exam went badly for one wrong answer; he came first in the class
 Q: How many did he get wrong? | 一个
-Q: Which one? | 第三个题
+Q: Which one? | 第三题
 Q: What place did he get in the class? | 第一名
 A | [你考得怎么样]？ | nǐ kǎo de zěnmeyàng
-B | [不好]。[第三个题][我错了]。 | bù hǎo / dì sān ge tí / wǒ cuò le
+B | [不好]。[第三题][我做错了]。 | bù hǎo / dì sān tí / wǒ zuò cuò le
 A | [就错了一个]？[那很好啊]！ | jiù cuò le yí ge / nà hěn hǎo a
 B | [嗯]……[可能吧]。 | ǹg / kěnéng ba
 A | [老师说]，[这次考试][你是我们班第一名]！ | lǎoshī shuō / zhè cì kǎoshì / nǐ shì wǒmen bān dì yī míng
@@ -648,7 +648,7 @@ A | [开]，[开到十点]。 | kāi / kāi dào shí diǎn
 ## 2-18b | At the doctor's: nothing's wrong, he's just tired, and he needs sleep, not medicine
 Q: Where does it hurt? | 那儿
 Q: What does the doctor say about his health? | 身体很好，就是太累了
-Q: Does he need medicine? | 不要
+Q: Does he need to take medicine? | 不吃药
 Q: What should he do? | 每天睡八个小时
 A | [哪儿疼]？ | nǎr téng
 B | [这儿]……[哎呀]！ | zhèr / āiyā
@@ -656,7 +656,7 @@ A | [别动]，[别动]。[这儿疼吗]？ | bié dòng / bié dòng / zhèr t�
 B | [不疼]。[那儿疼]。 | bù téng / nàr téng
 A | [没事]，[你身体很好]。[就是太累了]，[多休息]。 | méishì / nǐ shēntǐ hěn hǎo / jiù shì tài lèi le / duō xiūxi
 B | [要吃药吗]？ | yào chī yào ma
-A | [不要]。[每天睡八个小时]，[就好了]。 | bú yào / měi tiān shuì bā ge xiǎoshí / jiù hǎo le
+A | [不吃药]。[每天睡八个小时]，[就好了]。 | bù chī yào / měi tiān shuì bā ge xiǎoshí / jiù hǎo le
 
 ## 2-18c | Mom calls: he feels better after the medicine, but he's going to work anyway
 Q: Does it still hurt? | 不疼了
