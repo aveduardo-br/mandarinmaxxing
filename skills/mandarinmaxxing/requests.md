@@ -24,9 +24,9 @@ Use the lesson's lines in the **Done** log: a review-style set of prompts for it
 
 Run `python3 course.py pace <course.md> 7`, with any pace from 1 to 10 (light is 3, intense is 7 or more; 1 and 2 give the same parts as 3, since a block is never cut). It takes effect at the next lesson: a lesson already begun finishes at the old pace. Tell the learner that, and the new number of parts it prints.
 
-## Change the audio
+## The audio
 
-Run `python3 course.py audio <course.md> none`, or with the provider and voice in place of `none`. Turning it on: the learner connects a text-to-speech provider to the chat themselves, usually ElevenLabs through its connector; until it appears, teach without the listening step. Turning it off takes effect at the next listening step.
+Listening is always on and there is nothing to turn on or off: every lesson ends, in its last part, with its recorded dialogues (two voices, with questions). Never generate audio with any tool, ElevenLabs or another, and never offer to. When the learner asks to hear the audio, or to skip to it, before the last part, run `python3 course.py audio <course.md>`: it gives the current lesson's dialogues the same way the brief's `AUDIO` does. Draw them as it says, then go back to where the part was; the lesson still ends with them.
 
 ## Change the level
 

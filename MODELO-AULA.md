@@ -108,5 +108,4 @@ O curso inteiro foi gravado em 18/12/2026 com as vozes A Yating Lin e B Evan Zha
 ## Em aberto
 
 - Um áudio por aula (hoje) ou um por parte.
-- Tirar da skill o ditado e a narração pelo conector do ElevenLabs (`audio.md`) quando todas as aulas tiverem gravação.
 - Da aula 8 em diante: frases prontas no repositório (como da 1 à 7) ou escritas pelo tutor.

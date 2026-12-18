@@ -58,7 +58,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
 - The button sends the two choices as a message, such as `Level: HSK 1. Pace: 5 new words per part.` A learner can also just type them: take either, and go on once level and pace are clear, with pace 5 for a pace they leave open.
 - Save the pace as a **Pace** from 1 to 10. A block of words is never cut, so paces 1, 2 and 3 give the same parts (one block each, two to four words): if the learner picks 1 or 2, say so in one line. Light is 3, intense is 7 or more. A number above 10 is saved as 10.
 - HSK 5 and 6 aren't mapped yet. If the learner asks for one, say so and offer HSK 4.
-- The card doesn't ask about audio. If the learner asks for it, follow "Change the audio" in `requests.md`.
+- The card doesn't ask about audio: it is always on, as the recorded dialogues at the end of each lesson ("The audio" in `requests.md`).
 
 **Where the chat can't show HTML**, send the same content as plain text, in this order: the opening paragraph, the two questions and their answers, then two numbered questions (level, from HSK 1 to 4, and pace, from 1 to 10 new words per part) and the line on typing.
 

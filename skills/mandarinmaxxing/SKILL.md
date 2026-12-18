@@ -26,7 +26,6 @@ Read only when the moment comes:
 
 - `setup.md`: there is no saved course yet, or the learner writes "setup".
 - `first-parts.md`: the brief says the part is an early one.
-- `audio.md`: **Audio** in the course file names a provider.
 - `levels.md`: the learner finishes a level.
 - `requests.md`: the learner asks for anything other than the next part (another lesson, lessons they already know, a review, a new pace or level, a role-play, an extra reading, flashcards).
 
@@ -65,8 +64,8 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 ```
 
 - **Language** is the language of everything outside the Mandarin. Keep it until the learner asks to switch.
-- **Labels** fixes the learner-language words for lesson, part, review, round, dictation, audio (the narration clip), reading (the extra reading a learner can ask for), useful phrases (the chunk list) and jump start. Use exactly these, never a synonym.
-- **Audio** is `none`, or the provider and the one voice of the course.
+- **Labels** fixes the learner-language words for lesson, part, review, round, dictation, audio (the recorded dialogues), reading (the extra reading a learner can ask for), useful phrases (the chunk list) and jump start. Use exactly these, never a synonym.
+- **Audio**, in older files: ignore it.
 - **Lessons** holds each lesson's map number and its name in the learner's language: use these names. A lesson that ends in `(known)` is one the learner already knew: it is off the route and its words count as met.
 - The script keeps the rest. **To reinforce** holds up to five items the learner still gets wrong. **Done** has one line per finished part; sense numbers such as 别1 stay there, and the learner sees 别.
 
@@ -116,10 +115,10 @@ The plan is a draft. When an answer needs a correction, rework an exercise still
 3. **Three rounds.** The learner goes from saying what you ask to deciding what to say. A word that is natural on its own is used on its own at least once (站 in 坐两站, not only in 地铁站).
    - **Round 1 · Translation.** Each prompt joins a new word or chunk to words met earlier, in a form the chunks didn't show: the negative, the question, another person or time. The first prompt for a new structure is one sentence of middling length; the last ones are a long sentence or two connected ones.
    - **Round 2 · The learner decides what to say.** Two kinds, mixed. *A question about the learner:* one question in Mandarin, and under it, in their language, what to add to the answer (when, how often, why). Ask what anyone can answer; if it assumes something about them (a job, a husband), say they can make it up. When the answer opens something, follow up once. *A situation with a goal,* in the learner's language: who they are talking to and what they want done ("Your friend wants to pick a restaurant for Saturday. Tell him about one you know"), never the sentence or the structure to use.
-   - **Round 3 · Putting it together.** Situations that take two or three linked pieces of information, and one or two conversations, the last one closing the round. You play the other person, open in Mandarin, and answer what the learner actually wrote, starting from a detail of it, for three or four turns; without audio the last conversation closes the part, with five or six. Plan them from the learner's side: in two turns the natural reply needs a new word your line doesn't already hold, and in one the learner has to ask you something. Plan your second line for the two likeliest replies. A line made up on the spot is short and built from words you are sure are met.
+   - **Round 3 · Putting it together.** Situations that take two or three linked pieces of information, and one or two conversations, the last one closing the round. You play the other person, open in Mandarin, and answer what the learner actually wrote, starting from a detail of it, for three or four turns; without `AUDIO` the last conversation closes the part, with five or six. Plan them from the learner's side: in two turns the natural reply needs a new word your line doesn't already hold, and in one the learner has to ask you something. Plan your second line for the two likeliest replies. A line made up on the spot is short and built from words you are sure are met.
 
    Build rounds 2 and 3 so the task needs this part's words, and mix in structures of earlier parts. Two forms close in meaning (过 and 了) go in separate exercises, never side by side. Your own lines there go in Hanzi and pinyin with no translation: the learner reads them to answer. Translate one when they ask. Give one more round only when the learner asks.
-4. **Listening**, only when **Audio** names a provider, as `audio.md` describes, with every new word that fits and without retelling an exercise. With `none`, the part ends after round 3.
+4. **Listening**, when the brief has `AUDIO`: its recorded dialogues and questions. Otherwise the part ends after round 3. Never generate audio with any tool.
 5. **Close**, as "Closing a part" says, then the closing message.
 
 **Older words.** The brief lists two candidates from each of a few earlier parts. Use one from each line in the review or the rounds, the one that fits a sentence naturally; skip a line when neither fits.
