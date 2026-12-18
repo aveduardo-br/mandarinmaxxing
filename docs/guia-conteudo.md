@@ -37,8 +37,10 @@ Ele **não** conhece as outras aulas de situação do mesmo nível, mesmo as de 
 
 O aluno vê as frases logo abaixo da tabela. Cada uma é um pedaço de fala que ele pode usar no dia seguinte.
 
-- **Só as naturais.** Sem número fixo por bloco: um bloco ganha as frases que as palavras dele formam com naturalidade, em geral uma ou duas, no máximo três. Um bloco pode ficar sem nenhuma (no HSK 1, os números e 多少 零 ficaram sem).
-- **Só palavras vistas**, também nos blocos de sentido apagados. Sem nomes próprios nem expressões de fala: isso é só nos diálogos. Um nome em letras, como Ana, pode, marcado como trocável.
+- **O máximo de frases úteis, mas só as naturais** (decisão do Eduardo, 18/12: "não quero perder se for útil"). Cada bloco do mapa ganha todas as frases úteis que as palavras dele formam com naturalidade, até 4, **a mais útil primeiro**. Um bloco pode ficar sem nenhuma (no HSK 1, os números e 多少 零 ficaram sem).
+- **O aluno vê até 4 por parte.** Uma parte junta de 1 a 3 blocos, conforme o ritmo, e o `course.py` mostra no máximo 4 frases: a primeira de cada bloco, depois a segunda, e assim por diante. Por isso a ordem dentro do bloco importa.
+- **Só palavras vistas**, também nos blocos de sentido apagados, **mais as expressões de fala** de `skills/mandarinmaxxing/chunks/expressions.md` (嗯 uhum, 哦 ah, 好的 tá bom, 好吧 então tá...). Elas se repetem o tempo todo na fala do dia a dia, e perder uma é perder uma parte da conversa real. Sem nomes próprios. Um nome em letras, como Ana, pode, marcado como trocável.
+- **Cada expressão explicada.** No arquivo de expressões, cada uma tem o significado e quando se diz (好吧: tá, então tá, ao ceder, meio a contragosto). Expressão nova entra lá antes de ser usada; o hover das frases mostra a expressão inteira, não pedaço por pedaço.
 - **Mais que uma palavra da tabela.** Uma frase que é só 爸爸 (pai) ou só repete a fala do outro (你好！— 你好！) não conta.
 - **Estrutura em duas formas.** Palavra que é estrutura (过, 了, 比, 把, 被, 得) aparece em duas frases com usos diferentes, para o aluno ver o molde.
 - **Blocos de sentido** são o que se diz junto e serve em outra situação: [我要][茶] (eu quero / chá), [你叫什么名字] (como você se chama).
@@ -59,13 +61,15 @@ O aluno vê as frases logo abaixo da tabela. Cada uma é um pedaço de fala que 
 
 Ao fim da aula, o aluno ouve conversas curtas do dia a dia entre duas pessoas, feitas só do que ele já estudou, e responde em chinês a perguntas sobre elas. Ele sai com **blocos que dá para repetir na vida real**: 不要，谢谢 (não, obrigado), 你家有几口人？ (quantas pessoas tem na sua família?), 今天不去，明天去 (hoje não vou, amanhã vou).
 
+**O objetivo vem antes das regras** (Eduardo, 18/12): diálogos interessantes, com o máximo de expressões do dia a dia e de frases comuns. Os números abaixo (3 diálogos, 3 perguntas, 20 a 25 s) são referência; o conferidor só trava no que o aluno não pode ouvir (palavra não vista, palavra da aula esquecida, pinyin errado, diálogo sem pergunta).
+
 1. **Três diálogos por aula.** Uma aula com poucas palavras pode ter menos. O conferidor avisa, sem travar, quando uma aula de 9 palavras ou mais tem menos de três.
 2. **Toda palavra nova da aula aparece em algum diálogo,** e a meta é cada uma aparecer pelo menos 2 vezes no conjunto. O conferidor trava quando falta palavra e avisa quando uma aparece uma vez só.
 3. **Tudo o que se ouve já foi visto** (pior caso, acima), com duas exceções, que o aluno recebe com o significado:
    - **nomes próprios oficiais** da faixa do nível (`syllabus/proper-nouns.csv`: a faixa básica no HSK 1 a 3, mais a intermediária no HSK 4), como 老张 (o Zhang), 陈 (Chen), 北京 (Pequim), e nomes em letras, como Ana ou Leo;
-   - **expressões de fala** de `dialogues/extras.md`: 嗯 (uhum), 哦 (ah, entendi), 好的 (tá bom), 好吧 (tá, então tá), 好啊 (bora!). São bem-vindas: use sempre que couber. Expressão nova entra no arquivo com o pinyin e o significado.
+   - **expressões de fala** de `skills/mandarinmaxxing/chunks/expressions.md`: 嗯 (uhum), 哦 (ah, entendi), 好的 (tá bom), 好吧 (tá, então tá), 好啊 (bora!). São bem-vindas: use sempre que couber. Expressão nova entra no arquivo com o pinyin, o significado e quando se diz.
 4. **Cena do dia a dia, uma diferente por diálogo,** dentro do tema da aula: café, casa de amigo, mensagem de voz, porta do prédio, mãe insistindo para comer. Nada de cena de livro didático, em que duas pessoas se apresentam sem motivo.
-5. **Elenco (plano, decidido depois):** amigos, num clima casual. A é uma voz feminina e B uma voz masculina; as vozes serão escolhidas pelo Eduardo ouvindo no ElevenLabs. Prefira amigos, colegas, quem divide a casa e família a professor e aluno. Nomes: em letras (Ana, Leo) ou nomes oficiais (老张, e 小陈 ou 小刘 depois que o aluno viu 小). O piloto do HSK 1 usa 王老师 (professor Wang), 李阿姨 (tia Li) e 高叔叔 (tio Gao); fica como está até o Eduardo decidir o elenco.
+5. **Duas vozes fixas, papéis livres** (Eduardo, 18/12). A é sempre a mesma voz feminina e B sempre a mesma voz masculina, do HSK 1 ao 4; as duas o Eduardo escolhe ouvindo no ElevenLabs. Não há personagens fixos: em cada cena, as duas vozes são quem a cena pedir (dois amigos, na maioria, mas também aluna e professor, mãe e filho, casal, cliente e atendente quando chegarem as profissões), e o aluno descobre quem é quem pelo diálogo. O clima é casual. Nomes, quando precisar: em letras (Ana, Leo) ou oficiais (老张, 王老师, 李阿姨, e 小陈 ou 小刘 depois que o aluno viu 小). O piloto do HSK 1 fica como está.
 6. **Mandarim solto, não duro.**
    - Resposta curta repetindo o verbo: 喜欢！ (gosto!), 想！ (quero!), 不吃，不吃 (não vou comer, não).
    - Sujeito omitido quando o contexto diz: 不喝茶？喝水吗？ (não quer chá? água?).
@@ -93,7 +97,7 @@ B | [没有]。[我妈妈昨天不在家]。 | méiyǒu / wǒ māma zuótiān b�
 ## A ordem dentro de uma aula
 
 1. `python3 tools/check_level.py N AA`.
-2. As frases úteis, bloco por bloco. `## AA` no arquivo, mesmo que nenhum bloco tenha frase.
+2. As frases úteis, bloco por bloco, a mais útil primeiro. `## AA` no arquivo, mesmo que nenhum bloco tenha frase.
 3. Três cenas no tema, cada uma com a sua virada. Distribua as palavras novas entre elas, cada palavra em duas cenas quando der.
 4. As falas: curtas, soltas, com expressões e com as frases úteis onde couberem.
 5. As perguntas, mirando a virada e os detalhes.

@@ -31,6 +31,7 @@ COURSE = [
     # name, file, command and arguments (the file's path is added after the command), exit code, text the output must hold (with !, must not)
     ('first part', course(), ['part'], 0, 'NEW WORDS, in blocks that work together: 你好 再见 谢谢 | 不客气 对不起 没关系'),
     ('a lesson with ready-made chunks gives them in the brief', course(), ['part'], 0, '[谢谢]！— [不客气]。 (thank you / you\'re welcome)'),
+    ('a part gives at most 4 chunks, the first of each block before a second', course('Lesson 01, part 1 of 1', pace=7), ['part'], 0, '![对不起]！— [没事]。'),
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
     ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 13, part 1 of 3', route='13'), ['part'], 0, '!CHUNKS'),
@@ -204,9 +205,10 @@ def main():
         if check_level.scoreboard(level, quiet=True):
             failed += 1
             print(f'FAIL level {level}: run python3 tools/check_level.py {level}')
-    if check_level.order_problems({1: {}, 2: {}}, {2: [], 3: []}) != [3] or '嗯' not in dia.extras() or any(not re.fullmatch(r'[㐀-鿿]+', e) for e in dia.extras()):
+    if check_level.order_problems({1: {}, 2: {}}, {2: [], 3: []}) != [3] or '嗯' not in dia.extras() or any(not re.fullmatch(r'[㐀-鿿]+', e) for e in dia.extras()) \
+            or '好的' not in subprocess.run([sys.executable, '-c', 'import course; print(course.chunk_words("好的，谢谢", 1))'], cwd=SKILL, capture_output=True, text=True).stdout:
         failed += 1
-        print('FAIL check_level: dialogues before the phrases, or the expressions list')
+        print('FAIL check_level: dialogues before the phrases, or the expressions list, or an expression cut in two by the hover')
     good = '## 1-1a | test\nQ: q | 再见\nA | [你好]！[谢谢]！[不客气]。 | nǐ hǎo / xièxie / bú kèqi\nB | [对不起]，[没关系]，[您好]，[没事]，[再见]。 | duìbuqǐ / méi guānxi / nín hǎo / méishì / zàijiàn\n'
     for name, text, want in (('a dialogue that keeps the rules', good, 0),
                               ('a word the learner has not met', good.replace('[再见]。', '[再见]，[老师]。').replace('zàijiàn\n', 'zàijiàn / lǎoshī\n'), 1),

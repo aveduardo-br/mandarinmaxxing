@@ -9,7 +9,7 @@ Fails (exit 1) when
 - a line uses a word the learner has not met by the end of the lesson: all lower levels, the jump start (for a
   jump-start lesson, only the lessons before it) and the whole lesson; the worst case, as in check_anchors.py.
   Also allowed: the official proper nouns of the level's band (syllabus/proper-nouns.csv) and the expressions
-  of dialogues/extras.md, both shown to the learner with their meaning;
+  of chunks/expressions.md, both shown to the learner with their meaning;
 - a new word of the lesson is in none of its dialogues;
 - the pinyin does not line up with the Hanzi, a speaker is not A or B, a dialogue has no question,
   or an answer uses a word not met.
@@ -50,7 +50,7 @@ def names(n):
 
 
 def extras():
-    path = os.path.join(ROOT, 'dialogues', 'extras.md')
+    path = os.path.join(SKILL, 'chunks', 'expressions.md')
     found = {}
     if os.path.exists(path):
         for l in open(path, encoding='utf-8'):
