@@ -617,7 +617,8 @@
     var sound = typeof Audio === 'undefined' ? null : new Audio();
     if (sound) {
       sound.preload = 'metadata';
-      sound.src = HERE.replace(/web\/mmx\.js.*$/, 'listening/' + clip.file);
+      // a full URL (the course's recordings, on jsDelivr) or a path under the skill's listening/
+      sound.src = /^https:\/\//.test(clip.file) ? clip.file : HERE.replace(/web\/mmx\.js.*$/, 'listening/' + clip.file);
     }
     var current = -1, ticking = false;
     function lineAt(t) {
