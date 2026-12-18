@@ -33,6 +33,10 @@ Vale o **pior caso**, o mesmo das âncoras: o aluno que pulou da largada direto 
 
 Ele **não** conhece as outras aulas de situação do mesmo nível, mesmo as de número menor. Uma palavra do nível que ainda não foi ensinada também não pode aparecer escondida em pedaços que ele conhece (国家 lido como 国 + 家): o conferidor pega.
 
+## Fala antes da escrita (vale para as duas peças)
+
+O foco é a conversa casual (Eduardo, 18/12/2026): frases e diálogos usam sempre a **forma falada**. Datas com 号 (九月一号), não 日 (九月一日); números como se dizem, não como em documento. Quando a palavra da aula é a forma escrita (日, 星期日), ela aparece onde soe natural e ganha um **adendo** curto na cópia de revisão, dizendo que é a forma escrita e qual é a falada. O mesmo vale para outras formas de escrita que surgirem nos níveis seguintes: um adendo para o aluno saber que existem, sem virar foco.
+
 ## 1. As frases úteis
 
 O aluno vê as frases logo abaixo da tabela. Cada uma é um pedaço de fala que ele pode usar no dia seguinte.

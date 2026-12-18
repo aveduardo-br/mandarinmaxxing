@@ -822,3 +822,81 @@ A | [有的同学去喝茶]，[你也去吗]？ | yǒude tóngxué qù hē chá 
 B | [喝茶]？[谁去]？ | hē chá / shéi qù
 A | [我们学校的大学生]，[也有王老师]！ | wǒmen xuéxiào de dàxuéshēng / yě yǒu Wáng lǎoshī
 B | [王老师也去]？[好啊]，[我也去]！ | Wáng lǎoshī yě qù / hǎo a / wǒ yě qù
+
+## 1-21a | He works at the Bank of China and works tomorrow too, so tea after work instead
+Q: Where does he work? | 中国银行
+Q: Is he busy? | 很忙
+Q: Can he go for tea tomorrow? | 不能，明天也上班
+Q: When will they go? | 下班了
+A | [你做什么工作]？ | nǐ zuò shénme gōngzuò
+B | [我在公司工作]。 | wǒ zài gōngsī gōngzuò
+A | [哪个公司]？ | nǎge gōngsī
+B | [中国银行]！ | Zhōngguó Yínháng
+A | [哇]！[你忙吗]？ | wā / nǐ máng ma
+B | [很忙]。[我今天上班]，[明天也上班]。 | hěn máng / wǒ jīntiān shàngbān / míngtiān yě shàngbān
+A | [明天也上班]？[你明天不能去喝茶吗]？ | míngtiān yě shàngbān / nǐ míngtiān bù néng qù hē chá ma
+B | [不能]……[对不起]！[下班了]，[我们去喝茶]？ | bù néng / duìbuqǐ / xiàbān le / wǒmen qù hē chá
+A | [好啊]！ | hǎo a
+
+## 1-21b | Her brother says he's busy today, though he's off work: his computer is at the office
+Q: Is he working today? | 不上班
+Q: Why can't he go to mom's today? | 他的电脑在公司
+Q: When can he go? | 明天
+A | [今天你去妈妈家吗]？ | jīntiān nǐ qù māma jiā ma
+B | [今天]？[我有事]。 | jīntiān / wǒ yǒu shì
+A | [什么事]？[你今天不上班]！ | shénme shì / nǐ jīntiān bú shàngbān
+B | [嗯]……[我的电脑在公司]，[我要去公司]。 | ǹg / wǒ de diànnǎo zài gōngsī / wǒ yào qù gōngsī
+A | [哦]……[那明天呢]？[明天能去吗]？ | ò / nà míngtiān ne / míngtiān néng qù ma
+B | [能]！[明天没事]。 | néng / míngtiān méishì
+A | [好的]，[妈妈很想你]！ | hǎo de / māma hěn xiǎng nǐ
+
+## 1-21c | Late at the office: he hasn't eaten, she made dinner, and suddenly he can leave
+Q: Is he off work? | 没有
+Q: Has he eaten? | 没吃
+Q: What did she do? | 做饭了
+Q: What does he do in the end? | 下班了
+A | [你下班了吗]？ | nǐ xiàbān le ma
+B | [没有]。[今天很忙]。 | méiyǒu / jīntiān hěn máng
+A | [你吃饭了吗]？ | nǐ chī fàn le ma
+B | [没吃]。[我在工作]。 | méi chī / wǒ zài gōngzuò
+A | [哎呀]！[我做饭了]，[你能下班吗]？ | āiyā / wǒ zuò fàn le / nǐ néng xiàbān ma
+B | [能]，[能]！[我下班了]！ | néng / néng / wǒ xiàbān le
+A | [哈哈]！[好的]！ | hāha / hǎo de
+
+## 1-22a | He thinks he's sick but won't go to the hospital; his friend is a doctor
+Q: Is he sick? | 他觉得他生病了
+Q: Does he want to go to the hospital? | 不想
+Q: Who is a doctor? | 他朋友
+Q: Where does he go in the end? | 他朋友家
+A | [你生病了吗]？ | nǐ shēngbìng le ma
+B | [嗯]……[我觉得我生病了]。 | ǹg / wǒ juéde wǒ shēngbìng le
+A | [我们去医院]，[好吗]？ | wǒmen qù yīyuàn / hǎo ma
+B | [不去]，[不去]。[我不想去医院]。 | bú qù / bú qù / wǒ bù xiǎng qù yīyuàn
+A | [你要去看病]！ | nǐ yào qù kànbìng
+B | [好吧]……[我朋友是医生]。[我去她家]。 | hǎo ba / wǒ péngyou shì yīshēng / wǒ qù tā jiā
+A | [她是医生]？[哦]，[好的]！ | tā shì yīshēng / ò / hǎo de
+
+## 1-22b | At the hospital she takes a man for the doctor; he's a patient too, and the doctor isn't in
+Q: Is B the doctor? | 不是
+Q: Why is he at the hospital? | 他也看病
+Q: Is the doctor in today? | 不在
+Q: When will she come back? | 明天
+A | [请问]，[您是医生吗]？ | qǐngwèn / nín shì yīshēng ma
+B | [不是]，[我也看病]。 | bú shì / wǒ yě kànbìng
+A | [哦]！[对不起]！[您也生病了]？ | ò / duìbuqǐ / nín yě shēngbìng le
+B | [是啊]。[医生今天不在医院]！ | shì a / yīshēng jīntiān bú zài yīyuàn
+A | [不在]？[哎呀]…… | bú zài / āiyā
+B | [明天在]。[你觉得很不好吗]？ | míngtiān zài / nǐ juéde hěn bù hǎo ma
+A | [不]，[我觉得没事]。[我明天去]。 | bù / wǒ juéde méishì / wǒ míngtiān qù
+
+## 1-22c | His mom is better: the doctor says she's fine, and she's already cooking
+Q: Is his mom better? | 好了
+Q: What did the doctor say? | 没事
+Q: Where is she now? | 在家
+Q: What did she do today? | 做饭了
+A | [你妈妈的病好了吗]？ | nǐ māma de bìng hǎo le ma
+B | [好了]！[医生说没事]。 | hǎo le / yīshēng shuō méishì
+A | [哦]，[很好]！[她在医院吗]？ | ò / hěn hǎo / tā zài yīyuàn ma
+B | [不在]，[她在家]。[她今天做饭了]！ | bú zài / tā zài jiā / tā jīntiān zuò fàn le
+A | [哈哈]！[她觉得很好]！ | hāha / tā juéde hěn hǎo
+B | [是啊]！[她说]：“[我没病]！” | shì a / tā shuō / wǒ méi bìng
