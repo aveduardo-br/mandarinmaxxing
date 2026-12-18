@@ -721,3 +721,99 @@ Not yet read by a native speaker.
 4-36.7 | [花][死了]。 | huā / sǐ le | the flowers / died
 4-36.8 | [着火了]！ | zháohuǒ le | fire!
 4-36.8 | [火][很大]。 | huǒ / hěn dà | the fire / is big
+
+## 37
+4-37.1 | [明天的气温][多少]？ | míngtiān de qìwēn / duōshao | tomorrow's temperature / what is it
+4-37.1 | [气温][降了]。 | qìwēn / jiàng le | the temperature / dropped
+4-37.1 | [晚上][会到零下]。 | wǎnshang / huì dào líng xià | tonight / it'll go below zero
+4-37.2 | [明天][要降温了]。 | míngtiān / yào jiàngwēn le | tomorrow / it's getting colder
+4-37.2 | [我还不适应][这儿的气候]。 | wǒ hái bú shìyìng / zhèr de qìhòu | I'm still not used / to the climate here
+4-37.3 | [今天的温度][很低]。 | jīntiān de wēndù / hěn dī | today's temperature / is low
+4-37.3 | [明天][零下五摄氏度]。 | míngtiān / líng xià wǔ shèshìdù | tomorrow / minus five degrees
+4-37.4 | [天凉了]。 | tiān liáng le | it's gotten chilly
+4-37.4 | [温度][下降了]。 | wēndù / xiàjiàng le | the temperature / has dropped
+4-37.4 | [明天][还是高温]。 | míngtiān / hái shì gāowēn | tomorrow / still a heat wave
+4-37.5 | [风][吹得][很冷]。 | fēng / chuī de / hěn lěng | the wind / blows / cold
+4-37.5 | [这儿的冬天][很寒冷]。 | zhèr de dōngtiān / hěn hánlěng | winters here / are bitter
+
+## 38
+4-38.1 | [老师][点名了]！ | lǎoshī / diǎnmíng le | the teacher / is taking roll!
+4-38.1 | [课堂上][不能玩手机]。 | kètáng shang / bù néng wán shǒujī | in class / no playing on your phone
+4-38.2 | [明天][要交作业]。 | míngtiān / yào jiāo zuòyè | tomorrow / homework is due
+4-38.2 | [我的功课][还没做]。 | wǒ de gōngkè / hái méi zuò | my homework / isn't done yet
+4-38.2 | [先][预习一下]。 | xiān / yùxí yíxià | first / go over it beforehand
+4-38.2 | [作业][交了吗]？ | zuòyè / jiāo le ma | the homework / did you hand it in
+4-38.3 | [晚上][在教室][自习]。 | wǎnshang / zài jiàoshì / zìxí | in the evening / in the classroom / self-study
+4-38.3 | [在操场上][跑步]。 | zài cāochǎng shang / pǎobù | on the sports field / go running
+4-38.4 | [我是][自学的]。 | wǒ shì / zìxué de | I / taught myself
+4-38.4 | [我的基础][不好]。 | wǒ de jīchǔ / bù hǎo | my foundation / is weak
+4-38.4 | [这门课程][很难]。 | zhè mén kèchéng / hěn nán | this course / is hard
+4-38.5 | [他的知识][很丰富]。 | tā de zhīshi / hěn fēngfù | he / knows a lot
+4-38.5 | [多看书][有好处]。 | duō kàn shū / yǒu hǎochù | reading a lot / is good for you
+4-38.5 | [这有什么好处]？ | zhè yǒu shénme hǎochù | what's the good of that
+4-38.5 | [每天][积累一点儿]。 | měi tiān / jīlěi yìdiǎnr | every day / build up a little
+
+## 39
+4-39.1 | [你的口语][很流利]！ | nǐ de kǒuyǔ / hěn liúlì | your spoken Chinese / is fluent!
+4-39.1 | [我们][说普通话吧]。 | wǒmen / shuō pǔtōnghuà ba | let's / speak Mandarin
+4-39.2 | [我的听力][不好]。 | wǒ de tīnglì / bù hǎo | my listening / is weak
+4-39.2 | [语法][不难]，[词][太多了]。 | yǔfǎ / bù nán / cí / tài duō le | the grammar / isn't hard / but the words / are too many
+4-39.2 | [阅读][比口语][容易]。 | yuèdú / bǐ kǒuyǔ / róngyì | reading / than speaking / is easier
+4-39.3 | [你帮我][翻译一下]。 | nǐ bāng wǒ / fānyì yíxià | can you / translate this for me
+4-39.3 | [这个词语][是什么意思]？ | zhège cíyǔ / shì shénme yìsi | this word / what does it mean
+4-39.3 | [翻译得][很准确]。 | fānyì de / hěn zhǔnquè | the translation / is spot on
+4-39.4 | [写一篇作文]。 | xiě yì piān zuòwén | write an essay
+4-39.4 | [看图][说话]。 | kàn tú / shuō huà | look at the picture / and talk
+4-39.4 | [这幅图][很有意思]。 | zhè fú tú / hěn yǒu yìsi | this picture / is interesting
+4-39.5 | [他的普通话][很标准]。 | tā de pǔtōnghuà / hěn biāozhǔn | his Mandarin / is standard
+4-39.5 | [你说得][很正确]。 | nǐ shuō de / hěn zhèngquè | what you said / is correct
+4-39.5 | [这篇文章][太长了]。 | zhè piān wénzhāng / tài cháng le | this article / is too long
+
+## 40
+4-40.1 | [下个星期][期末考试]。 | xià ge xīngqī / qīmò kǎoshì | next week / final exams
+4-40.1 | [试题][很难]。 | shìtí / hěn nán | the questions / were hard
+4-40.1 | [先笔试]，[再口试]。 | xiān bǐshì / zài kǒushì | first the written test / then the oral
+4-40.2 | [这道题][我答不出来]。 | zhè dào tí / wǒ dá bu chūlái | this question / I can't answer
+4-40.2 | [答案][是什么]？ | dá'àn / shì shénme | the answer / what is it
+4-40.2 | [期中考试][考得怎么样]？ | qīzhōng kǎoshì / kǎo de zěnmeyàng | the midterm / how did it go
+4-40.3 | [分数][出来了]。 | fēnshù / chūlái le | the scores / are out
+4-40.3 | [我合格了]！ | wǒ hégé le | I passed!
+4-40.3 | [错误][太多了]。 | cuòwù / tài duō le | too many / mistakes
+4-40.4 | [你报名了吗]？ | nǐ bàomíng le ma | did you sign up
+4-40.4 | [暑假][去哪儿玩]？ | shǔjià / qù nǎr wán | summer break / where are you going
+4-40.4 | [他今年][参加高考]。 | tā jīnnián / cānjiā gāokǎo | this year he / takes the college entrance exam
+4-40.5 | [寒假][快到了]。 | hánjià / kuài dào le | winter break / is almost here
+4-40.5 | [考生][很多]。 | kǎoshēng / hěn duō | there are / lots of candidates
+
+## 41
+4-41.1 | [你学][什么专业]？ | nǐ xué / shénme zhuānyè | what's your / major
+4-41.1 | [我在读本科]。 | wǒ zài dú běnkē | I'm an undergrad
+4-41.1 | [九月][入学]。 | jiǔ yuè / rùxué | in September / classes start
+4-41.2 | [我明年][毕业]。 | wǒ míngnián / bìyè | I graduate / next year
+4-41.2 | [毕业以后][你想做什么]？ | bìyè yǐhòu / nǐ xiǎng zuò shénme | after graduation / what do you want to do
+4-41.2 | [他在][哪个学院]？ | tā zài / nǎge xuéyuàn | which school / is he in
+4-41.3 | [我想][读硕士]。 | wǒ xiǎng / dú shuòshì | I want / to do a master's
+4-41.3 | [我拿到了][奖学金]！ | wǒ ná dào le / jiǎngxuéjīn | I got / the scholarship!
+4-41.3 | [你申请了吗]？ | nǐ shēnqǐng le ma | did you apply
+4-41.4 | [他在研究][中国历史]。 | tā zài yánjiū / Zhōngguó lìshǐ | he's researching / Chinese history
+4-41.4 | [她在读博士]。 | tā zài dú bóshì | she's doing a PhD
+4-41.4 | [我是研究生]。 | wǒ shì yánjiūshēng | I'm a grad student
+4-41.5 | [他是][我们的教授]。 | tā shì / wǒmen de jiàoshòu | he's / our professor
+4-41.5 | [院长][来了]。 | yuànzhǎng / lái le | the dean / is here
+4-41.6 | [学费][太贵了]。 | xuéfèi / tài guì le | tuition / is too expensive
+4-41.6 | [他们][很重视教育]。 | tāmen / hěn zhòngshì jiàoyù | they / value education a lot
+
+## 42
+4-42.1 | [那家公司][在招聘]。 | nà jiā gōngsī / zài zhāopìn | that company / is hiring
+4-42.1 | [有什么条件]？ | yǒu shénme tiáojiàn | what are the requirements
+4-42.1 | [我符合条件]。 | wǒ fúhé tiáojiàn | I meet the requirements
+4-42.2 | [明天][面试]。 | míngtiān / miànshì | tomorrow / the interview
+4-42.2 | [你去应聘吧]！ | nǐ qù yìngpìn ba | go apply for it!
+4-42.2 | [面试][怎么样]？ | miànshì / zěnmeyàng | the interview / how did it go
+4-42.2 | [他很有能力]。 | tā hěn yǒu nénglì | he's very capable
+4-42.3 | [工资][多少]？ | gōngzī / duōshao | the salary / how much
+4-42.3 | [赚得][不多]。 | zhuàn de / bù duō | it doesn't / pay much
+4-42.3 | [你的职业][是什么]？ | nǐ de zhíyè / shì shénme | your occupation / what is it
+4-42.4 | [我在打工]。 | wǒ zài dǎgōng | I have a part-time job
+4-42.4 | [我没有经验]。 | wǒ méiyǒu jīngyàn | I have no experience
+4-42.4 | [收入][不高]。 | shōurù / bù gāo | the income / isn't high

@@ -1507,3 +1507,238 @@ A | [是吗]？[那][老虎][和熊呢]？ | shì ma / nà / lǎohǔ / hé xión
 B | [那儿][没有老虎]……[可是][很多小动物][死了]。 | nàr / méiyǒu lǎohǔ / kěshì / hěn duō xiǎo dòngwù / sǐ le
 A | [我们][一定要][保护大自然]。 | wǒmen / yídìng yào / bǎohù dàzìrán
 B | [对]，[森林][海洋][都要保护]，[我们][只有一个地球]。 | duì / sēnlín / hǎiyáng / dōu yào bǎohù / wǒmen / zhǐ yǒu yí ge dìqiú
+
+## 4-37a | She just moved north: tomorrow drops ten degrees to minus five, and she only packed summer clothes
+Q: How much will the temperature drop? | 十摄氏度
+Q: How warm are winters where she's from? | 二十摄氏度
+Q: What clothes did she bring? | 只有夏天的衣服
+A | [手机上说][明天][要降温了]。 | shǒujī shang shuō / míngtiān / yào jiàngwēn le
+B | [降多少]？ | jiàng duōshao
+A | [气温][下降十摄氏度]，[晚上][会到零下五摄氏度]！ | qìwēn / xiàjiàng shí shèshìdù / wǎnshang / huì dào líng xià wǔ shèshìdù
+B | [这儿的冬天][就是这样]，[很寒冷]。 | zhèr de dōngtiān / jiù shì zhèyàng / hěn hánlěng
+A | [我还不适应][这儿的气候]。[我家那边][冬天][也有二十摄氏度]。 | wǒ hái bú shìyìng / zhèr de qìhòu / wǒ jiā nàbiān / dōngtiān / yě yǒu èrshí shèshìdù
+B | [你有][冬天的衣服吗]？ | nǐ yǒu / dōngtiān de yīfu ma
+A | [没有]……[我只带了][夏天的衣服]。 | méiyǒu / wǒ zhǐ dài le / xiàtiān de yīfu
+B | [那][我们][今天][就去买]！ | nà / wǒmen / jīntiān / jiù qù mǎi
+
+## 4-37b | A heat wave with a broken air conditioner; the evening breeze by the river is the only relief
+Q: What is today's temperature? | 三十八摄氏度
+Q: When will it cool down? | 下个星期
+Q: What is broken at his place? | 空调
+A | [今天][三十八摄氏度]！[热得][不想动]。 | jīntiān / sānshíbā shèshìdù / rè de / bù xiǎng dòng
+B | [手机上说][明天][还是高温]。 | shǒujī shang shuō / míngtiān / hái shì gāowēn
+A | [什么时候][降温]？ | shénme shíhou / jiàngwēn
+B | [下个星期]。[不过][晚上][会凉一点儿]。 | xià ge xīngqī / búguò / wǎnshang / huì liáng yìdiǎnr
+A | [那][晚上][我们][去河边走走吧]，[风][吹着][很舒服]。 | nà / wǎnshang / wǒmen / qù hébiān zǒuzou ba / fēng / chuī zhe / hěn shūfu
+B | [好]。[我家的空调][坏了]，[晚上][温度][也很高]。 | hǎo / wǒ jiā de kōngtiáo / huài le / wǎnshang / wēndù / yě hěn gāo
+A | [那][你来我家][吃晚饭吧]，[我家][凉快]。 | nà / nǐ lái wǒ jiā / chī wǎnfàn ba / wǒ jiā / liángkuai
+B | [太好了]！[我带][西瓜]！ | tài hǎo le / wǒ dài / xīguā
+
+## 4-37c | He wears one layer in the cold because back home it's minus twenty; she has lived here three years and still isn't used to it
+Q: How cold is it where he's from? | 零下二十摄氏度
+Q: How long has she lived here? | 三年
+Q: How many layers is she wearing? | 四件
+A | [你不冷吗]？[只穿][一件衣服]！ | nǐ bù lěng ma / zhǐ chuān / yí jiàn yīfu
+B | [不冷]。[我家那边][冬天][零下二十摄氏度]。 | bù lěng / wǒ jiā nàbiān / dōngtiān / líng xià èrshí shèshìdù
+A | [零下二十]？[那么寒冷]，[你怎么][适应的]？ | líng xià èrshí / nàme hánlěng / nǐ zěnme / shìyìng de
+B | [习惯了]。[这儿的温度][不低]。 | xíguàn le / zhèr de wēndù / bù dī
+A | [我在这儿][三年了]，[还是不适应]。[手机上说][这几天][都是低温]。 | wǒ zài zhèr / sān nián le / hái shì bú shìyìng / shǒujī shang shuō / zhè jǐ tiān / dōu shì dīwēn
+B | [那你][多穿一点儿]，[别感冒了]。 | nà nǐ / duō chuān yìdiǎnr / bié gǎnmào le
+A | [我已经穿了][四件了]！ | wǒ yǐjīng chuān le / sì jiàn le
+
+## 4-38a | He arrives late after the roll call, panics about homework, but it's due tomorrow
+Q: What did the teacher say about lateness? | 下次迟到要在操场上跑一个小时
+Q: When is the homework due? | 明天
+Q: Why didn't he prepare? | 昨天在操场上踢球
+A | [你怎么][才来]？[老师][已经点名了]。 | nǐ zěnme / cái lái / lǎoshī / yǐjīng diǎnmíng le
+B | [哎呀]！[老师][说什么了吗]？ | āiyā / lǎoshī / shuō shénme le ma
+A | [她说][下次][迟到]，[要在操场上][跑一个小时]。 | tā shuō / xià cì / chídào / yào zài cāochǎng shang / pǎo yí ge xiǎoshí
+B | [啊]？[还有]，[作业][今天交吗]？[我的功课][还没做]！ | á / hái yǒu / zuòyè / jīntiān jiāo ma / wǒ de gōngkè / hái méi zuò
+A | [别急]，[明天][才交]。 | bié jí / míngtiān / cái jiāo
+B | [太好了]……[今天][学什么]？ | tài hǎo le / jīntiān / xué shénme
+A | [第五课]。[你预习了吗]？ | dì wǔ kè / nǐ yùxí le ma
+B | [没有]……[我昨天][在操场上][踢球]。 | méiyǒu / wǒ zuótiān / zài cāochǎng shang / tī qiú
+A | [那][课堂上][好好听吧]。 | nà / kètáng shang / hǎohǎo tīng ba
+
+## 4-38b | He taught himself Chinese at first, but his base was weak, so he took a course with evening study rooms
+Q: How did he start learning? | 自学
+Q: Why did he take a course? | 基础不好
+Q: What can students do in the evening? | 在教室自习
+A | [你的汉语][是自学的吗]？ | nǐ de Hànyǔ / shì zìxué de ma
+B | [一开始][是自学的]。[可是][我的基础][不好]，[后来][上了一门课程]。 | yì kāishǐ / shì zìxué de / kěshì / wǒ de jīchǔ / bù hǎo / hòulái / shàng le yì mén kèchéng
+A | [那个课程][怎么样]？ | nàge kèchéng / zěnmeyàng
+B | [教师][都很好]，[师生关系][也很好]。 | jiàoshī / dōu hěn hǎo / shīshēng guānxi / yě hěn hǎo
+A | [我也想上]。[贵吗]？ | wǒ yě xiǎng shàng / guì ma
+B | [不贵]。[晚上][还可以][在教室][自习]。 | bú guì / wǎnshang / hái kěyǐ / zài jiàoshì / zìxí
+A | [太好了]。[我在家][老是][玩手机]，[学不了]。 | tài hǎo le / wǒ zài jiā / lǎoshì / wán shǒujī / xué bu liǎo
+B | [哈哈]，[我也是]，[所以][我去自习]。 | hāha / wǒ yě shì / suǒyǐ / wǒ qù zìxí
+
+## 4-38c | His grandfather has read every day for sixty years; he himself only reads his phone, even in class
+Q: How long has the grandfather been reading? | 六十年
+Q: What does the grandfather always say? | 多看书有好处
+Q: What does he read? | 手机
+A | [你爷爷的知识][真丰富]！[什么都知道]。 | nǐ yéye de zhīshi / zhēn fēngfù / shénme dōu zhīdào
+B | [他每天看书]，[看了][六十年了]。 | tā měi tiān kàn shū / kàn le / liùshí nián le
+A | [六十年]！[每天][积累一点儿]，[就这么多了]。 | liùshí nián / měi tiān / jīlěi yìdiǎnr / jiù zhème duō le
+B | [他老是说]：[多看书][有好处]。 | tā lǎoshì shuō / duō kàn shū / yǒu hǎochù
+A | [那你呢]？[你看书吗]？ | nà nǐ ne / nǐ kàn shū ma
+B | [我][只看手机]。[在课堂上][也看]。 | wǒ / zhǐ kàn shǒujī / zài kètáng shang / yě kàn
+A | [哈哈]，[那][你的知识][都是][手机上的]！ | hāha / nà / nǐ de zhīshi / dōu shì / shǒujī shang de
+B | [手机上的知识][也很丰富啊]！ | shǒujī shang de zhīshi / yě hěn fēngfù a
+
+## 4-39a | She praises his fluent Chinese; he admits he understood only half and kept saying "right" because it's easy
+Q: How long has he studied? | 两年
+Q: How much did he understand? | 一半
+Q: Why did he keep saying 对? | 因为这个字最容易
+A | [你的口语][很流利]！[学了多久]？ | nǐ de kǒuyǔ / hěn liúlì / xué le duō jiǔ
+B | [两年]。[可是][我的听力][不好]。 | liǎng nián / kěshì / wǒ de tīnglì / bù hǎo
+A | [是吗]？[刚才][我说的][你都懂了吗]？ | shì ma / gāngcái / wǒ shuō de / nǐ dōu dǒng le ma
+B | [嗯]……[懂了一半]。 | ńg / dǒng le yíbàn
+A | [一半]？[那你][为什么][一直说][对]？ | yíbàn / nà nǐ / wèishénme / yìzhí shuō / duì
+B | [哈哈]，[因为][这个字][最容易]。 | hāha / yīnwèi / zhège zì / zuì róngyì
+A | [那我][说慢一点儿]。[你听懂了][再说对]。 | nà wǒ / shuō màn yìdiǎnr / nǐ tīng dǒng le / zài shuō duì
+B | [对]，[对]……[啊]，[不是]，[好的]！ | duì / duì / à / bú shì / hǎo de
+
+## 4-39b | She asks him to translate an article for her homework; he reads it, then realizes she should write it herself
+Q: Why not use the phone? | 手机翻译得不准确
+Q: What is the article about? | 中国的文字
+Q: What did the teacher ask for? | 写一篇作文
+A | [你帮我][翻译一下][这篇文章]，[好吗]？ | nǐ bāng wǒ / fānyì yíxià / zhè piān wénzhāng / hǎo ma
+B | [好]……[这个词语][我也不认识]。 | hǎo / zhège cíyǔ / wǒ yě bú rènshi
+A | [我用手机][翻译了]，[可是][不准确]。 | wǒ yòng shǒujī / fānyì le / kěshì / bù zhǔnquè
+B | [手机翻译的][语法][常常不正确]。 | shǒujī fānyì de / yǔfǎ / chángcháng bú zhèngquè
+A | [你的阅读][比我好]，[你看看]。 | nǐ de yuèdú / bǐ wǒ hǎo / nǐ kànkan
+B | [嗯]……[这是][一篇][讲中国文字的文章]。[为什么][要翻译]？ | ńg / zhè shì / yì piān / jiǎng Zhōngguó wénzì de wénzhāng / wèishénme / yào fānyì
+A | [老师][让我们][看了以后][写一篇作文]。 | lǎoshī / ràng wǒmen / kàn le yǐhòu / xiě yì piān zuòwén
+B | [那][作文][你得自己写]，[我不帮了]！ | nà / zuòwén / nǐ děi zìjǐ xiě / wǒ bù bāng le
+
+## 4-39c | Practicing for a speaking test, describing a picture: her Mandarin is standard, but she runs out of words fast
+Q: What is the test? | 看图说话
+Q: How long must she speak? | 两分钟
+Q: How did the practice go? | 她说了一点儿就说不下去了
+A | [明天][口语考试]，[要看图说话]。 | míngtiān / kǒuyǔ kǎoshì / yào kàn tú shuō huà
+B | [看什么图]？ | kàn shénme tú
+A | [不知道]。[一幅图]，[说两分钟]。 | bù zhīdào / yì fú tú / shuō liǎng fēnzhōng
+B | [你的普通话][很标准]，[别担心]。 | nǐ de pǔtōnghuà / hěn biāozhǔn / bié dānxīn
+A | [可是][我一着急][就说不流利]。 | kěshì / wǒ yì zháojí / jiù shuō bu liúlì
+B | [那][现在][练习一下]。[你看][这幅图]，[上面][有什么]？ | nà / xiànzài / liànxí yíxià / nǐ kàn / zhè fú tú / shàngmiàn / yǒu shénme
+A | [一个人][在公园里][跑步]……[他很累]……[然后]……[然后]…… | yí ge rén / zài gōngyuán li / pǎobù / tā hěn lèi / ránhòu / ránhòu
+B | [两分钟][很长啊]！ | liǎng fēnzhōng / hěn cháng a
+A | [哈哈]，[你说得很正确]，[我得多练习]。 | hāha / nǐ shuō de hěn zhèngquè / wǒ děi duō liànxí
+
+## 4-40a | After the final, both wrote "three" for the hardest question: both right or both wrong
+Q: Which question was hard? | 最后一道题
+Q: What answer did both write? | 三
+Q: When will they know? | 分数出来的时候
+A | [期末考试][考完了]！ | qīmò kǎoshì / kǎo wán le
+B | [考得怎么样]？ | kǎo de zěnmeyàng
+A | [笔试][还行]，[可是][最后一道题][太难了]。 | bǐshì / hái xíng / kěshì / zuìhòu yí dào tí / tài nán le
+B | [你写的答案][是什么]？ | nǐ xiě de dá'àn / shì shénme
+A | [我不会]……[就写了][三]。 | wǒ bú huì / jiù xiě le / sān
+B | [我写的][也是三]！ | wǒ xiě de / yě shì sān
+A | [真的吗]？[那我们][都对了]，[或者][都错了]。 | zhēn de ma / nà wǒmen / dōu duì le / huòzhě / dōu cuò le
+B | [哈哈]，[等分数出来][就知道了]。 | hāha / děng fēnshù chūlái / jiù zhīdào le
+
+## 4-40b | He barely passed with sixty, much better than his midterm fifty; he didn't even finish reading the questions
+Q: What did he get? | 六十分
+Q: What did he get on the midterm? | 五十分
+Q: What didn't he finish? | 看试题
+A | [分数][出来了]！[你看了吗]？ | fēnshù / chūlái le / nǐ kàn le ma
+B | [看了]……[六十分]，[刚合格]。 | kàn le / liùshí fēn / gāng hégé
+A | [你期中考试][才五十分]，[这次][好多了]！ | nǐ qīzhōng kǎoshì / cái wǔshí fēn / zhè cì / hǎo duō le
+B | [是啊]。[可是][老师说][我的错误][还是太多]。 | shì a / kěshì / lǎoshī shuō / wǒ de cuòwù / hái shì tài duō
+A | [什么错误]？ | shénme cuòwù
+B | [我老是][写错字]，[而且][试题][我没看完]。 | wǒ lǎoshì / xiě cuò zì / érqiě / shìtí / wǒ méi kàn wán
+A | [下次][先看完试题][再答]。 | xià cì / xiān kàn wán shìtí / zài dá
+B | [好]，[下次][我要七十分]！ | hǎo / xià cì / wǒ yào qīshí fēn
+
+## 4-40c | Her brother signed up for the college entrance exam; he studied all winter break and plans to sleep three days after
+Q: Which university does he want? | 北京大学
+Q: What did he do over winter break? | 没休息，每天学到十二点
+Q: What will he do after the exam? | 睡三天
+A | [你弟弟][今年][参加高考吗]？ | nǐ dìdi / jīnnián / cānjiā gāokǎo ma
+B | [对]，[已经报名了]。[他想][报考北京大学]。 | duì / yǐjīng bàomíng le / tā xiǎng / bàokǎo Běijīng Dàxué
+A | [哇]！[考生][那么多]，[很难吧]？ | wa / kǎoshēng / nàme duō / hěn nán ba
+B | [很难]。[他寒假][都没休息]，[每天][学到十二点]。 | hěn nán / tā hánjià / dōu méi xiūxi / měi tiān / xué dào shí'èr diǎn
+A | [考完了]，[暑假][就可以][出去玩了]。 | kǎo wán le / shǔjià / jiù kěyǐ / chūqu wán le
+B | [他说][考完了][要睡三天]！ | tā shuō / kǎo wán le / yào shuì sān tiān
+A | [哈哈]，[我高考以后][也是]！ | hāha / wǒ gāokǎo yǐhòu / yě shì
+
+## 4-41a | Two new students on the first day: he studies education and is in the wrong school building
+Q: When did they start? | 九月
+Q: What is his major? | 教育
+Q: What is his mistake? | 走错学院了
+A | [你也是][新同学吗]？ | nǐ yě shì / xīn tóngxué ma
+B | [对]，[九月][刚入学]。[你学][什么专业]？ | duì / jiǔ yuè / gāng rùxué / nǐ xué / shénme zhuānyè
+A | [历史]。[你呢]？ | lìshǐ / nǐ ne
+B | [我学教育]。 | wǒ xué jiàoyù
+A | [教育学院][不在这儿]，[这是][历史学院]。 | jiàoyù xuéyuàn / bú zài zhèr / zhè shì / lìshǐ xuéyuàn
+B | [啊]？[我走错了]！[教育学院][在哪儿]？ | á / wǒ zǒu cuò le / jiàoyù xuéyuàn / zài nǎr
+A | [在旁边]。[快去吧]，[第一天][别迟到]。 | zài pángbiān / kuài qù ba / dì yī tiān / bié chídào
+B | [谢谢]！[以后][见]！ | xièxie / yǐhòu / jiàn
+
+## 4-41b | He wants a master's but tuition is too high; while they talk, an email says he got the scholarship
+Q: What does he want to do after graduating? | 读硕士
+Q: What's the problem? | 学费太贵了
+Q: What does the email say? | 他拿到了奖学金
+A | [你明年][毕业]，[以后][想做什么]？ | nǐ míngnián / bìyè / yǐhòu / xiǎng zuò shénme
+B | [现在][毕业生][找工作][很难]。[我想][读硕士]。 | xiànzài / bìyèshēng / zhǎo gōngzuò / hěn nán / wǒ xiǎng / dú shuòshì
+A | [读研究生][也不错]。 | dú yánjiūshēng / yě búcuò
+B | [可是][学费][太贵了]。 | kěshì / xuéfèi / tài guì le
+A | [你可以][申请奖学金啊]。 | nǐ kěyǐ / shēnqǐng jiǎngxuéjīn a
+B | [我申请了]，[还不知道结果]……[等等]，[学院][给我][发了一个邮件]。 | wǒ shēnqǐng le / hái bù zhīdào jiéguǒ / děngdeng / xuéyuàn / gěi wǒ / fā le yí ge yóujiàn
+A | [说什么]？ | shuō shénme
+B | [我拿到了][奖学金]！ | wǒ ná dào le / jiǎngxuéjīn
+A | [太好了]！[那你][请我吃饭]！ | tài hǎo le / nà nǐ / qǐng wǒ chī fàn
+
+## 4-41c | His sister is doing a PhD, his father is a dean, his mother a scientist; he hasn't finished his bachelor's
+Q: What is his sister researching? | 中国历史
+Q: What does his father do? | 院长
+Q: What about him? | 本科还没毕业
+A | [你姐姐][在读博士吗]？ | nǐ jiějie / zài dú bóshì ma
+B | [对]，[她在研究][中国历史]。[她的教授][很有名]。 | duì / tā zài yánjiū / Zhōngguó lìshǐ / tā de jiàoshòu / hěn yǒumíng
+A | [她以后][也想做教授吗]？ | tā yǐhòu / yě xiǎng zuò jiàoshòu ma
+B | [她想][做教学]，[也想][做研究]。 | tā xiǎng / zuò jiàoxué / yě xiǎng / zuò yánjiū
+A | [你们家][真重视教育]！ | nǐmen jiā / zhēn zhòngshì jiàoyù
+B | [是啊]。[我爸爸][是院长]，[我妈妈][是科学家]。 | shì a / wǒ bàba / shì yuànzhǎng / wǒ māma / shì kēxuéjiā
+A | [那你呢]？ | nà nǐ ne
+B | [我]……[本科][还没毕业]。[我是家里][最不爱学习的]。 | wǒ / běnkē / hái méi bìyè / wǒ shì jiā li / zuì bú ài xuéxí de
+
+## 4-42a | A company is hiring; she speaks Chinese but lacks the three years' experience, and he pushes her to apply
+Q: What are the requirements? | 会说汉语，三年工作经验
+Q: What is she missing? | 工作经验
+Q: How much is the salary? | 一个月一万
+A | [你看]，[这家公司][在招聘]！ | nǐ kàn / zhè jiā gōngsī / zài zhāopìn
+B | [有什么条件]？ | yǒu shénme tiáojiàn
+A | [要会说汉语]，[还要][三年工作经验]。 | yào huì shuō Hànyǔ / hái yào / sān nián gōngzuò jīngyàn
+B | [你符合条件吗]？ | nǐ fúhé tiáojiàn ma
+A | [汉语][没问题]，[可是][我没有经验]，[以前][只是打工]。 | Hànyǔ / méi wèntí / kěshì / wǒ méiyǒu jīngyàn / yǐqián / zhǐ shì dǎgōng
+B | [打工][也是经验啊]！[你去应聘吧]。 | dǎgōng / yě shì jīngyàn a / nǐ qù yìngpìn ba
+A | [工资][也不错]，[一个月][一万]。 | gōngzī / yě búcuò / yí ge yuè / yíwàn
+B | [那][更要去了]！ | nà / gèng yào qù le
+
+## 4-42b | At a driver interview he listed cooking, driving and singing; they liked the singing
+Q: What job did he apply for? | 司机
+Q: What abilities did he list? | 做饭，开车，唱歌
+Q: What did they say about singing? | 也很好，路上不会没意思
+A | [面试][怎么样]？ | miànshì / zěnmeyàng
+B | [不知道]。[他们问了][我的职业]，[又问]：[你有什么能力]？ | bù zhīdào / tāmen wèn le / wǒ de zhíyè / yòu wèn / nǐ yǒu shénme nénglì
+A | [你怎么说]？ | nǐ zěnme shuō
+B | [我说][我会做饭]，[会开车]，[还会唱歌]。 | wǒ shuō / wǒ huì zuò fàn / huì kāi chē / hái huì chàng gē
+A | [哈哈]！[你应聘的][是什么工作]？ | hāha / nǐ yìngpìn de / shì shénme gōngzuò
+B | [司机]。 | sījī
+A | [那][会开车][就行了]！[唱歌][没用]。 | nà / huì kāi chē / jiù xíng le / chàng gē / méi yòng
+B | [他们说][唱歌][也很好]，[路上][不会没意思]。 | tāmen shuō / chàng gē / yě hěn hǎo / lù shang / bú huì méi yìsi
+
+## 4-42c | He works weekends at a café for little money, but practices Chinese and drinks free coffee
+Q: Where does he work? | 咖啡店
+Q: How much does he make an hour? | 二十五块
+Q: Why does he keep going? | 可以练习说汉语，咖啡不要钱
+A | [你周末][在打工吗]？ | nǐ zhōumò / zài dǎgōng ma
+B | [对]，[在一家咖啡店]。 | duì / zài yì jiā kāfēi diàn
+A | [赚得多吗]？ | zhuàn de duō ma
+B | [不多]，[一个小时][二十五块]。 | bù duō / yí ge xiǎoshí / èrshíwǔ kuài
+A | [收入][不高]，[为什么][还去]？ | shōurù / bù gāo / wèishénme / hái qù
+B | [可以][练习说汉语]，[而且][咖啡][不要钱]！ | kěyǐ / liànxí shuō Hànyǔ / érqiě / kāfēi / bú yào qián
+A | [哈哈]，[那][你的工资][都喝了]。 | hāha / nà / nǐ de gōngzī / dōu hē le
+B | [对]，[我一天][喝五次]！ | duì / wǒ yì tiān / hē wǔ cì
