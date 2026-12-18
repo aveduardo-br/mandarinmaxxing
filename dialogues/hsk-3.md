@@ -1011,3 +1011,274 @@ B | [只去过一个]。[可是][我去过中国很多城市]。 | zhǐ qùguo y
 A | [哪些]？ | nǎxiē
 B | [东南的上海]，[西北的西安]，[还有南边的海南]。 | dōngnán de Shànghǎi / xīběi de Xī'ān / hái yǒu nánbian de Hǎinán
 A | [哇]，[我只去过市里]！[哈哈]。 | wā / wǒ zhǐ qùguo shì lǐ / hāha
+
+## 3-25a | Boarding has started and he's still on his way with a huge suitcase; he arrives just as they close the gate
+Q: What time does the train leave? | 九点
+Q: What time is it now? | 八点五十
+Q: Why is he so slow? | 他的箱子太大了
+Q: Can they get on in the end? | 不能进了
+A | [喂]？[你在哪儿]？[已经开始检票了]！ | wéi / nǐ zài nǎr / yǐjīng kāishǐ jiǎnpiào le
+B | [我马上到]！[还有五分钟]。 | wǒ mǎshàng dào / hái yǒu wǔ fēnzhōng
+A | [高铁九点出发]，[现在八点五十了]！ | gāotiě jiǔ diǎn chūfā / xiànzài bā diǎn wǔshí le
+B | [我知道]，[我知道]！[我的箱子太大了]，[走得很慢]。 | wǒ zhīdào / wǒ zhīdào / wǒ de xiāngzi tài dà le / zǒu de hěn màn
+A | [快一点儿]！ | kuài yìdiǎnr
+B | [到了]！[到了]！ | dào le / dào le
+A | [哎呀]……[检票的人说][已经不能进了]。 | āiyā / jiǎnpiào de rén shuō / yǐjīng bù néng jìn le
+B | [什么]？ | shénme
+
+## 3-25b | He wants to pick her up at the airport, but her flight is two hours late and a company driver is coming anyway
+Q: Who wants to pick her up? | 他
+Q: How late is her flight? | 两个小时
+Q: How will she get home? | 坐公司的汽车
+Q: What should he do? | 在家等她
+B | [你的飞机几点到]？[我去机场接你]。 | nǐ de fēijī jǐ diǎn dào / wǒ qù jīchǎng jiē nǐ
+A | [三点]，[可是晚点了]。 | sān diǎn / kěshì wǎndiǎn le
+B | [晚点几个小时]？ | wǎndiǎn jǐ ge xiǎoshí
+A | [两个小时]。[飞机还没起飞]。 | liǎng ge xiǎoshí / fēijī hái méi qǐfēi
+B | [好]，[那我五点去]。 | hǎo / nà wǒ wǔ diǎn qù
+A | [不用]，[我坐公司的汽车]，[司机会来接我]。 | búyòng / wǒ zuò gōngsī de qìchē / sījī huì lái jiē wǒ
+B | [那你的行李呢]？ | nà nǐ de xíngli ne
+A | [司机帮我拿]。[你在家等我吧]！ | sījī bāng wǒ ná / nǐ zài jiā děng wǒ ba
+
+## 3-25c | Leaving to fly abroad: passport ready, car at the door, and he still hasn't had breakfast
+Q: Where is his passport? | 在这儿
+Q: When do they leave home? | 六点
+Q: When does the plane take off? | 九点
+Q: What hasn't he done yet? | 吃早饭
+A | [护照呢]？[别忘了护照]！ | hùzhào ne / bié wàngle hùzhào
+B | [在这儿]。[行李也都好了]。 | zài zhèr / xíngli yě dōu hǎo le
+A | [我们几点离开家]？ | wǒmen jǐ diǎn líkāi jiā
+B | [六点出发]。[飞机九点起飞]。 | liù diǎn chūfā / fēijī jiǔ diǎn qǐfēi
+A | [你看]，[那辆汽车][是来接你的吗]？ | nǐ kàn / nà liàng qìchē / shì lái jiē nǐ de ma
+B | [对]！[司机到了]。 | duì / sījī dào le
+A | [你直到现在][还没吃早饭]！ | nǐ zhídào xiànzài / hái méi chī zǎofàn
+B | [我在机场吃]。[妈妈]，[我马上离开了]，[再见]！ | wǒ zài jīchǎng chī / māma / wǒ mǎshàng líkāi le / zàijiàn
+
+## 3-26a | Late check-in: the only room left is on the eighth floor, and the elevator is broken
+Q: Which floor is her room on? | 八层
+Q: What's the room number? | 八零二室
+Q: Why does she have to take the stairs? | 电梯坏了
+Q: Is there a room on the second floor? | 没有了
+A | [您好]，[今天晚上还有房间吗]？ | nín hǎo / jīntiān wǎnshang hái yǒu fángjiān ma
+B | [有]。[八层]，[八零二室]。 | yǒu / bā céng / bā líng èr shì
+A | [八层]？[电梯在哪儿]？ | bā céng / diàntī zài nǎr
+B | [对不起]，[电梯坏了]。[您得走楼梯]。 | duìbuqǐ / diàntī huài le / nín děi zǒu lóutī
+A | [走到八层]？[有二层的吗]？ | zǒudào bā céng / yǒu èr céng de ma
+B | [没有了]，[只有八层]。 | méiyǒu le / zhǐ yǒu bā céng
+A | [好吧]……[可是][我的东西很多]…… | hǎo ba / kěshì / wǒ de dōngxi hěn duō
+B | [没事]，[我帮您拿上去]。 | méishì / wǒ bāng nín ná shàngqù
+
+## 3-26b | The bathroom isn't clean and the AC won't turn on; she gets moved to a quiet room on the tenth floor
+Q: What's wrong with the bathroom? | 不太干净
+Q: What else doesn't work? | 空调
+Q: What is next to her room? | 电梯
+Q: Which floor is quiet? | 十层
+A | [您好]，[我的房间有一点儿问题]。 | nín hǎo / wǒ de fángjiān yǒu yìdiǎnr wèntí
+B | [什么问题]？ | shénme wèntí
+A | [卫生间不太干净]，[空调也不能开]。 | wèishēngjiān bú tài gānjìng / kōngtiáo yě bù néng kāi
+B | [对不起]！[我给您一个新的房间]。 | duìbuqǐ / wǒ gěi nín yí ge xīn de fángjiān
+A | [好]。[可以要一个安静的吗]？[我的房间旁边就是电梯]。 | hǎo / kěyǐ yào yí ge ānjìng de ma / wǒ de fángjiān pángbiān jiù shì diàntī
+B | [可以]。[十层的房间很安静]。 | kěyǐ / shí céng de fángjiān hěn ānjìng
+A | [太好了]，[谢谢]！ | tài hǎo le / xièxie
+
+## 3-26c | Her hotel was clean and quiet; she took the stairs to the fifteenth floor to exercise, for exactly one day
+Q: What was the hotel like? | 很干净，也很安静
+Q: Which floor was she on? | 十五层
+Q: Why did she take the stairs? | 她想运动
+Q: What did she do the next day? | 坐电梯
+B | [你住的宾馆怎么样]？ | nǐ zhù de bīnguǎn zěnmeyàng
+A | [很好]！[很干净]，[也很安静]。 | hěn hǎo / hěn gānjìng / yě hěn ānjìng
+B | [你住几层]？ | nǐ zhù jǐ céng
+A | [十五层]。[我每天走楼梯]。 | shíwǔ céng / wǒ měitiān zǒu lóutī
+B | [十五层]？[为什么不坐电梯]？ | shíwǔ céng / wèishénme bú zuò diàntī
+A | [我想运动运动]！[哈哈]，[可是][第二天就坐电梯了]。 | wǒ xiǎng yùndòng yùndòng / hāha / kěshì / dì èr tiān jiù zuò diàntī le
+
+## 3-27a | The ticket sign: under six free, over sixty half price; his son and his dad pay less, he pays full
+Q: How old is his son? | 五岁
+Q: Does his son need a ticket? | 不用
+Q: How old is his dad? | 六十五岁
+Q: Who pays full price? | 他
+A | [你看]，[上面写着]：[六岁以下][不用买票]。 | nǐ kàn / shàngmiàn xiězhe / liù suì yǐxià / búyòng mǎi piào
+B | [我儿子五岁]，[不用买]！ | wǒ érzi wǔ suì / búyòng mǎi
+A | [对]。[还有]，[六十岁以上][买半票]。 | duì / hái yǒu / liùshí suì yǐshàng / mǎi bàn piào
+B | [我爸爸六十五岁]！[那他买半票]。 | wǒ bàba liùshíwǔ suì / nà tā mǎi bàn piào
+A | [哈哈]，[除了你]，[大家都很便宜]！ | hāha / chúle nǐ / dàjiā dōu hěn piányi
+B | [好吧]…… | hǎo ba
+
+## 3-27b | He reads a sign and knows every character but one, an uncommon one, so he'll ask the teacher
+Q: How many characters doesn't he know? | 一个
+Q: Is that character common? | 不太常见
+Q: Which characters does he know? | 常用的字
+Q: What will he do? | 问老师
+A | [这上面写的是什么]？ | zhè shàngmiàn xiě de shì shénme
+B | [我看看]……[除了这个字以外]，[我都认识]。 | wǒ kànkan / chúle zhège zì yǐwài / wǒ dōu rènshi
+A | [这个字常见吗]？ | zhège zì cháng jiàn ma
+B | [不太常见]。[常用的字][我都认识]！ | bú tài cháng jiàn / cháng yòng de zì / wǒ dōu rènshi
+A | [那是什么意思]？ | nà shì shénme yìsi
+B | [嗯]……[我问问老师吧]！[哈哈]。 | ǹg / wǒ wènwen lǎoshī ba / hāha
+
+## 3-27c | The restaurant is open every day except Monday, and today is Monday; the other place only he likes
+Q: Which day is the restaurant closed? | 星期一
+Q: What day is it today? | 星期一
+Q: Of the three of them, who likes the other restaurant? | 只有他
+A | [这个饭馆][星期一开吗]？ | zhège fànguǎn / xīngqīyī kāi ma
+B | [你看门口]：[除了星期一以外]，[每天都开]。 | nǐ kàn ménkǒu / chúle xīngqīyī yǐwài / měitiān dōu kāi
+A | [哎呀]，[今天是星期一]！ | āiyā / jīntiān shì xīngqīyī
+B | [那我们去那个饭馆]，[那儿每天都开]。 | nà wǒmen qù nàge fànguǎn / nàr měitiān dōu kāi
+A | [那个饭馆]？[我们三个人中][只有你喜欢]！ | nàge fànguǎn / wǒmen sān ge rén zhōng / zhǐ yǒu nǐ xǐhuan
+B | [哈哈]，[那今天就听我的]！ | hāha / nà jīntiān jiù tīng wǒ de
+
+## 3-28a | His first day of junior high went great, except he was five minutes late and his name ended up on the board
+Q: How many boys are in his class? | 二十个
+Q: How long did the principal talk? | 一个小时
+Q: Was he late? | 迟到了五分钟
+Q: What did the teacher do? | 把他的名字写在黑板上了
+A | [今天在新学校怎么样]？ | jīntiān zài xīn xuéxiào zěnmeyàng
+B | [很好]！[我们班有二十个男生]，[十五个女生]。 | hěn hǎo / wǒmen bān yǒu èrshí ge nánshēng / shíwǔ ge nǚshēng
+A | [老师怎么样]？ | lǎoshī zěnmeyàng
+B | [很好]。[校长也来了]，[讲了一个小时]！ | hěn hǎo / xiàozhǎng yě lái le / jiǎngle yí ge xiǎoshí
+A | [一个小时]？[哈哈]。[你没迟到吧]？ | yí ge xiǎoshí / hāha / nǐ méi chídào ba
+B | [嗯]……[迟到了五分钟]。[老师把我的名字写在黑板上了]！ | ǹg / chídàole wǔ fēnzhōng / lǎoshī bǎ wǒ de míngzi xiě zài hēibǎn shang le
+A | [什么]？[第一天就迟到]！ | shénme / dì yī tiān jiù chídào
+
+## 3-28b | She can't find him on the new class lists, because she's reading the first-year list
+Q: What list is she looking at? | 新学期的班级名单
+Q: What grade is he in? | 初中二年级
+Q: Why can't she find his name? | 那是一年级的名单
+A | [你看]，[新学期的班级名单]！ | nǐ kàn / xīn xuéqī de bānjí míngdān
+B | [我在几班]？ | wǒ zài jǐ bān
+A | [我找找]……[三班没有你]……[五班也没有]…… | wǒ zhǎozhao / sān bān méiyǒu nǐ / wǔ bān yě méiyǒu
+B | [不会吧]？[我是初中二年级]…… | bú huì ba / wǒ shì chūzhōng èr niánjí
+A | [哦]！[这是一年级的名单]！ | ò / zhè shì yī niánjí de míngdān
+B | [哈哈]，[你看错了]！ | hāha / nǐ kàncuò le
+
+## 3-28c | After school they plan a walk around campus, but the principal wants to see her: she's top of her year
+Q: What time does school finish? | 四点
+Q: What does she suggest? | 放学以后在校园里走走
+Q: Who wants to see her? | 校长
+Q: Why? | 她是年级第一
+B | [几点放学]？ | jǐ diǎn fàngxué
+A | [四点]。[放学以后][我们在校园里走走]？ | sì diǎn / fàngxué yǐhòu / wǒmen zài xiàoyuán lǐ zǒuzou
+B | [好啊]！[我们的校园很漂亮]。 | hǎo a / wǒmen de xiàoyuán hěn piàoliang
+A | [可是][今天校长要见我]…… | kěshì / jīntiān xiàozhǎng yào jiàn wǒ
+B | [校长]？[你做了什么]？ | xiàozhǎng / nǐ zuòle shénme
+A | [没什么]！[校长说][我是年级第一]！ | méi shénme / xiàozhǎng shuō / wǒ shì niánjí dì yī
+B | [哇]！[太好了]！ | wā / tài hǎo le
+
+## 3-29a | He says his homework is done, fast, but what he did was last week's
+Q: Which pages did he do? | 第二十页到二十五页
+Q: What's the problem? | 这是上个星期的作业
+Q: What page is today's homework? | 第三十页
+Q: How many times must he review the text? | 三遍
+A | [作业完成了吗]？ | zuòyè wánchéng le ma
+B | [做完了]！[第二十页到二十五页]。 | zuòwán le / dì èrshí yè dào èrshíwǔ yè
+A | [这么快]？[我看看]……[这是上个星期的作业]！ | zhème kuài / wǒ kànkan / zhè shì shàng ge xīngqī de zuòyè
+B | [啊]？[哎呀]…… | á / āiyā
+A | [今天的是第三十页]，[还要复习课文]，[三遍]。 | jīntiān de shì dì sānshí yè / hái yào fùxí kèwén / sān biàn
+B | [三遍]？[好吧]…… | sān biàn / hǎo ba
+
+## 3-29b | Practicing the dialogue for class: he can't answer the first line because his notes are in his notebook
+Q: What does the teacher want them to do tomorrow? | 练习对话
+Q: Who answers the questions? | 他
+Q: Where did he write the answer? | 笔记本上
+Q: What does she give him? | 纸和铅笔
+A | [明天老师要我们练习对话]。[我们练一下吧]？ | míngtiān lǎoshī yào wǒmen liànxí duìhuà / wǒmen liàn yíxià ba
+B | [好]。[你问]，[我回答]。 | hǎo / nǐ wèn / wǒ huídá
+A | [第一句]：[你昨天做什么了]？ | dì yī jù / nǐ zuótiān zuò shénme le
+B | [嗯]……[我忘了]！[我记在笔记本上了]，[我的笔记本呢]？ | ǹg / wǒ wàng le / wǒ jì zài bǐjìběn shang le / wǒ de bǐjìběn ne
+A | [你没记住]？[那你再写一遍]。[这是纸]，[这是铅笔]。 | nǐ méi jìzhù / nà nǐ zài xiě yí biàn / zhè shì zhǐ / zhè shì qiānbǐ
+B | [谢谢]！[写一遍][我就记住了]。 | xièxie / xiě yí biàn / wǒ jiù jìzhù le
+
+## 3-29c | In class he left his textbook at home and lost the paper with his notes
+Q: What page do they open to? | 第十二页
+Q: Where is his textbook? | 在家里
+Q: Which paragraph does he read? | 第二段
+Q: What happened to his notes? | 纸找不到了
+A | [请打开课本]，[第十二页]。 | qǐng dǎkāi kèběn / dì shí'èr yè
+B | [老师]，[我的课本在家里]…… | lǎoshī / wǒ de kèběn zài jiā lǐ
+A | [那你看旁边同学的]。[读一下第二段]。 | nà nǐ kàn pángbiān tóngxué de / dú yíxià dì èr duàn
+B | [好]……[老师]，[这个句子][是什么意思]？ | hǎo / lǎoshī / zhège jùzi / shì shénme yìsi
+A | [我昨天说了]。[你没记笔记吗]？ | wǒ zuótiān shuō le / nǐ méi jì bǐjì ma
+B | [记了]……[可是][我记在纸上]，[纸找不到了]。 | jì le / kěshì / wǒ jì zài zhǐ shang / zhǐ zhǎo bu dào le
+A | [好吧]，[下课以后][你来问我]。[多做练习]！ | hǎo ba / xiàkè yǐhòu / nǐ lái wèn wǒ / duō zuò liànxí
+
+## 3-30a | His history grade went up to ninety, math is sixty, but the teacher says the math test was hard for everyone
+Q: Which subject went up? | 历史
+Q: What did he get in history? | 九十分
+Q: What did he get in math? | 六十分
+Q: What did the teacher say? | 这次考试很难，大家都不好
+Q: What did he get in his foreign language? | 八十五分
+A | [你的成绩怎么样]？ | nǐ de chéngjì zěnmeyàng
+B | [历史提高了]，[九十分]！ | lìshǐ tígāo le / jiǔshí fēn
+A | [数学呢]？ | shùxué ne
+B | [数学]……[六十分]。[数学太难了]。 | shùxué / liùshí fēn / shùxué tài nán le
+A | [六十分]？ | liùshí fēn
+B | [老师说][这次考试很难]，[大家都不好]。 | lǎoshī shuō / zhè cì kǎoshì hěn nán / dàjiā dōu bù hǎo
+A | [好吧]。[外语呢]？ | hǎo ba / wàiyǔ ne
+B | [外语不错]，[八十五分]。 | wàiyǔ búcuò / bāshíwǔ fēn
+A | [那数学下次要提高]！ | nà shùxué xià cì yào tígāo
+
+## 3-30b | Her Chinese has improved a lot and he understands everything, except he can't tell her "four" from her "ten"
+Q: How long has she studied Chinese? | 两年
+Q: How did she find it at first? | 很简单
+Q: Has her level gone up? | 提高了很多
+Q: What's her problem? | 四和十
+B | [你学汉语几年了]？ | nǐ xué Hànyǔ jǐ nián le
+A | [两年]。[开始觉得很简单]，[现在觉得越来越难]。 | liǎng nián / kāishǐ juéde hěn jiǎndān / xiànzài juéde yuè lái yuè nán
+B | [可是][你的水平提高了很多]！ | kěshì / nǐ de shuǐpíng tígāole hěn duō
+A | [真的吗]？[我说的你都明白]？ | zhēn de ma / wǒ shuō de nǐ dōu míngbai
+B | [都明白]！[只有一个问题]…… | dōu míngbai / zhǐ yǒu yí ge wèntí
+A | [什么问题]？ | shénme wèntí
+B | [你说四和十]，[我听不出来]！ | nǐ shuō sì hé shí / wǒ tīng bu chūlái
+A | [哈哈]！[这是我的难题]！ | hāha / zhè shì wǒ de nántí
+
+## 3-30c | She explains a math problem he thought was too hard; he's great at PE, and math is still his tough one
+Q: Does he understand the problem at first? | 不明白
+Q: What does she say about it? | 其实很简单
+Q: What is he good at? | 体育
+A | [这个数学题][你明白吗]？ | zhège shùxué tí / nǐ míngbai ma
+B | [不明白]。[太难了]。 | bù míngbai / tài nán le
+A | [其实很简单]。[我教你]。 | qíshí hěn jiǎndān / wǒ jiāo nǐ
+B | [好]……[哦]！[明白了]！[这么容易]！ | hǎo / ò / míngbai le / zhème róngyì
+A | [对吧]？[你体育那么好]，[数学也可以]！ | duì ba / nǐ tǐyù nàme hǎo / shùxué yě kěyǐ
+B | [体育很容易]，[数学是难题]！[哈哈]。 | tǐyù hěn róngyì / shùxué shì nántí / hāha
+
+## 3-31a | She wants two books, but she still hasn't returned the last one
+Q: What does she want to do? | 借两本书
+Q: What's the problem? | 上次借的书还没还
+Q: When does she first say she'll return it? | 明天
+Q: Will the two books still be there tomorrow? | 可能不在了
+Q: What does she decide at the end? | 现在就回家拿
+A | [您好]，[我想借这两本书]。 | nín hǎo / wǒ xiǎng jiè zhè liǎng běn shū
+B | [好]。[您上次借的书][还了吗]？ | hǎo / nín shàng cì jiè de shū / huán le ma
+A | [上次]？[哦]……[还没还]。 | shàng cì / ò / hái méi huán
+B | [对不起]，[还了以后][才能再借]。 | duìbuqǐ / huánle yǐhòu / cái néng zài jiè
+A | [哎呀]！[书在家里]……[我明天来还]。 | āiyā / shū zài jiā lǐ / wǒ míngtiān lái huán
+A | [这两本书][明天还在吗]？ | zhè liǎng běn shū / míngtiān hái zài ma
+B | [可能不在了]。[很多人借]。 | kěnéng bú zài le / hěn duō rén jiè
+A | [哎呀]！[我现在就回家拿]！ | āiyā / wǒ xiànzài jiù huí jiā ná
+
+## 3-31b | She'll return his dictionary tomorrow; she knows lots of characters now, and an e-book has its own dictionary
+Q: What did she borrow? | 他的词典
+Q: When will she give it back? | 明天
+Q: What can't she read yet? | 故事
+Q: What does he suggest? | 看电子书
+B | [我的词典][你用完了吗]？ | wǒ de cídiǎn / nǐ yòngwán le ma
+A | [用完了]！[明天还你]，[谢谢]！ | yòngwán le / míngtiān huán nǐ / xièxie
+B | [你现在认得很多字了吧]？ | nǐ xiànzài rènde hěn duō zì le ba
+A | [认得一些]。[可是][我还看不懂故事]。 | rènde yìxiē / kěshì / wǒ hái kàn bu dǒng gùshi
+B | [你可以看电子书]，[里面有字典]。 | nǐ kěyǐ kàn diànzǐshū / lǐmiàn yǒu zìdiǎn
+A | [真的]？[那我不用借你的词典了]！ | zhēn de / nà wǒ búyòng jiè nǐ de cídiǎn le
+
+## 3-31c | Grandpa tells her a story; he went to the library a lot as a kid, so tomorrow they'll go borrow books together
+Q: What does she ask grandpa for? | 说一个故事
+Q: Where did grandpa go a lot as a kid? | 图书馆
+Q: What will they do tomorrow? | 去图书馆借书
+Q: How many characters does she know? | 一百个
+A | [爷爷]，[给我说一个故事吧]！ | yéye / gěi wǒ shuō yí ge gùshi ba
+B | [好]。[今天说一个小猫的故事]。 | hǎo / jīntiān shuō yí ge xiǎo māo de gùshi
+A | [爷爷][懂得真多]！ | yéye / dǒngde zhēn duō
+B | [哈哈]，[我小时候][常常去图书馆]。 | hāha / wǒ xiǎoshíhou / chángcháng qù túshūguǎn
+A | [图书馆]？[我也想去]！ | túshūguǎn / wǒ yě xiǎng qù
+B | [好]，[明天我们去借书]。[你认得字吗]？ | hǎo / míngtiān wǒmen qù jiè shū / nǐ rènde zì ma
+A | [认得]！[一百个]！ | rènde / yìbǎi ge

@@ -392,3 +392,99 @@ Not yet read by a native speaker.
 3-24.7 | [东南][比较热]。 | dōngnán / bǐjiào rè | the southeast / is rather hot
 3-24.8 | [我住在市里]。 | wǒ zhù zài shì lǐ | I live in the city
 3-24.8 | [西北][很大]。 | xīběi / hěn dà | the northwest / is huge
+
+## 25
+3-25.1 | [我们几点出发]？ | wǒmen jǐ diǎn chūfā | what time do we leave
+3-25.1 | [坐高铁去]。 | zuò gāotiě qù | go by high-speed train
+3-25.1 | [开始检票了]！ | kāishǐ jiǎnpiào le | boarding has started
+3-25.2 | [我马上到]！ | wǒ mǎshàng dào | I'll be right there
+3-25.2 | [飞机晚点了]。 | fēijī wǎndiǎn le | the flight is delayed
+3-25.2 | [马上起飞了]。 | mǎshàng qǐfēi le | we're about to take off
+3-25.3 | [我去机场接你]。 | wǒ qù jīchǎng jiē nǐ | I'll pick you up at the airport
+3-25.3 | [你的行李多吗]？ | nǐ de xíngli duō ma | do you have a lot of luggage
+3-25.3 | [这个箱子太大了]。 | zhège xiāngzi tài dà le | this suitcase is too big
+3-25.4 | [司机在门口等]。 | sījī zài ménkǒu děng | the driver is waiting at the door
+3-25.4 | [那辆汽车][是谁的]？ | nà liàng qìchē / shì shéi de | that car / whose is it
+3-25.5 | [别忘了护照]！ | bié wàngle hùzhào | don't forget your passport
+3-25.5 | [你什么时候离开]？ | nǐ shénme shíhou líkāi | when are you leaving
+3-25.5 | [直到现在][他还没来]。 | zhídào xiànzài / tā hái méi lái | even now / he still hasn't come
+
+## 26
+3-26.1 | [我的房间在几层]？ | wǒ de fángjiān zài jǐ céng | which floor is my room on
+3-26.1 | [我住在宾馆]。 | wǒ zhù zài bīnguǎn | I'm staying at a hotel
+3-26.1 | [您的房间][是八零二室]。 | nín de fángjiān / shì bā líng èr shì | your room / is number 802
+3-26.2 | [卫生间在哪儿]？ | wèishēngjiān zài nǎr | where's the bathroom
+3-26.2 | [房间很干净]。 | fángjiān hěn gānjìng | the room is very clean
+3-26.2 | [电梯在那边]。 | diàntī zài nàbiān | the elevator is over there
+3-26.3 | [电梯坏了]，[走楼梯吧]。 | diàntī huài le / zǒu lóutī ba | the elevator's broken / let's take the stairs
+3-26.3 | [空调开了吗]？ | kōngtiáo kāi le ma | is the AC on
+3-26.3 | [这儿很安静]。 | zhèr hěn ānjìng | it's quiet here
+
+## 27
+3-27.1 | [十八岁以上]。 | shíbā suì yǐshàng | eighteen and over
+3-27.1 | [这是常用的字]。 | zhè shì cháng yòng de zì | this is a common character
+3-27.1 | [三个人中][他最高]。 | sān ge rén zhōng / tā zuì gāo | of the three / he's the tallest
+3-27.2 | [六岁以下][不用买票]。 | liù suì yǐxià / búyòng mǎi piào | under six / no ticket needed
+3-27.2 | [这个字很常见]。 | zhège zì hěn cháng jiàn | this character is very common
+3-27.3 | [除了他]，[大家都来了]。 | chúle tā / dàjiā dōu lái le | except him / everyone came
+3-27.3 | [除了茶以外]，[我还喜欢咖啡]。 | chúle chá yǐwài / wǒ hái xǐhuan kāfēi | besides tea / I also like coffee
+
+## 28
+3-28.1 | [你上几年级]？ | nǐ shàng jǐ niánjí | what grade are you in
+3-28.1 | [别迟到]！ | bié chídào | don't be late
+3-28.1 | [我上初中了]。 | wǒ shàng chūzhōng le | I'm in junior high now
+3-28.2 | [这个学期][很忙]。 | zhège xuéqī / hěn máng | this semester / is busy
+3-28.2 | [我们班男生多]。 | wǒmen bān nánshēng duō | our class has lots of boys
+3-28.2 | [我们班级][有三十个人]。 | wǒmen bānjí / yǒu sānshí ge rén | our class / has thirty people
+3-28.3 | [校长][在讲什么]？ | xiàozhǎng / zài jiǎng shénme | the principal / what is he talking about
+3-28.3 | [老师讲得很好]。 | lǎoshī jiǎng de hěn hǎo | the teacher explains really well
+3-28.3 | [校园很大]。 | xiàoyuán hěn dà | the campus is big
+3-28.4 | [几点放学]？ | jǐ diǎn fàngxué | what time does school finish
+3-28.4 | [看黑板]！ | kàn hēibǎn | look at the board
+3-28.4 | [名单上有你吗]？ | míngdān shang yǒu nǐ ma | are you on the list
+3-28.4 | [我们班女生多]。 | wǒmen bān nǚshēng duō | our class has lots of girls
+
+## 29
+3-29.1 | [作业做完了吗]？ | zuòyè zuòwán le ma | is your homework done
+3-29.1 | [我还没完成]。 | wǒ hái méi wánchéng | I haven't finished yet
+3-29.1 | [在第几页]？ | zài dì jǐ yè | what page is it on
+3-29.2 | [再复习一遍]。 | zài fùxí yí biàn | go over it once more
+3-29.2 | [课文][我看了三遍]。 | kèwén / wǒ kànle sān biàn | the text / I read it three times
+3-29.3 | [请回答]。 | qǐng huídá | please answer
+3-29.3 | [我再练练]。 | wǒ zài liànlian | let me practice some more
+3-29.3 | [一句一句地练]。 | yí jù yí jù de liàn | practice it sentence by sentence
+3-29.4 | [打开课本]。 | dǎkāi kèběn | open your textbooks
+3-29.4 | [读这一段]。 | dú zhè yí duàn | read this paragraph
+3-29.4 | [做练习]。 | zuò liànxí | do the exercises
+3-29.5 | [你记笔记了吗]？ | nǐ jì bǐjì le ma | did you take notes
+3-29.5 | [有铅笔吗]？ | yǒu qiānbǐ ma | do you have a pencil
+3-29.5 | [我记不住]。 | wǒ jì bu zhù | I can't remember it
+3-29.6 | [这个句子][什么意思]？ | zhège jùzi / shénme yìsi | this sentence / what does it mean
+3-29.6 | [我们练习对话吧]。 | wǒmen liànxí duìhuà ba | let's practice the dialogue
+3-29.6 | [有纸吗]？ | yǒu zhǐ ma | do you have any paper
+3-29.6 | [我的笔记本呢]？ | wǒ de bǐjìběn ne | where's my notebook
+
+## 30
+3-30.1 | [数学太难了]！ | shùxué tài nán le | math is too hard
+3-30.1 | [你的成绩怎么样]？ | nǐ de chéngjì zěnmeyàng | how are your grades
+3-30.1 | [这次成绩不错]。 | zhè cì chéngjì búcuò | the grades were good this time
+3-30.2 | [我的成绩提高了]。 | wǒ de chéngjì tígāo le | my grades went up
+3-30.2 | [历史很容易]。 | lìshǐ hěn róngyì | history is easy
+3-30.3 | [这个很简单]。 | zhège hěn jiǎndān | this is simple
+3-30.3 | [你的汉语水平很高]！ | nǐ de Hànyǔ shuǐpíng hěn gāo | your Chinese is really good
+3-30.3 | [你学什么外语]？ | nǐ xué shénme wàiyǔ | what foreign language are you learning
+3-30.4 | [我明白了]！ | wǒ míngbai le | I get it now
+3-30.4 | [你明白吗]？ | nǐ míngbai ma | do you understand
+3-30.4 | [我最喜欢体育课]。 | wǒ zuì xǐhuan tǐyù kè | PE is my favorite class
+3-30.4 | [这个难题][我不会]。 | zhège nántí / wǒ bú huì | this tough question / I can't do it
+
+## 31
+3-31.1 | [我可以借这本书吗]？ | wǒ kěyǐ jiè zhè běn shū ma | can I borrow this book
+3-31.1 | [我去图书馆]。 | wǒ qù túshūguǎn | I'm going to the library
+3-31.1 | [借我一下你的词典]。 | jiè wǒ yíxià nǐ de cídiǎn | lend me your dictionary for a bit
+3-31.2 | [我明天还你]。 | wǒ míngtiān huán nǐ | I'll give it back tomorrow
+3-31.2 | [这个字你认得吗]？ | zhège zì nǐ rènde ma | do you know this character
+3-31.2 | [什么时候还]？ | shénme shíhou huán | when is it due back
+3-31.3 | [这个故事][很有意思]。 | zhège gùshi / hěn yǒu yìsi | this story / is really interesting
+3-31.3 | [我喜欢看电子书]。 | wǒ xǐhuan kàn diànzǐshū | I like reading e-books
+3-31.3 | [他懂得很多]。 | tā dǒngde hěn duō | he knows a lot
