@@ -1742,3 +1742,234 @@ A | [收入][不高]，[为什么][还去]？ | shōurù / bù gāo / wèishénm
 B | [可以][练习说汉语]，[而且][咖啡][不要钱]！ | kěyǐ / liànxí shuō Hànyǔ / érqiě / kāfēi / bú yào qián
 A | [哈哈]，[那][你的工资][都喝了]。 | hāha / nà / nǐ de gōngzī / dōu hē le
 B | [对]，[我一天][喝五次]！ | duì / wǒ yì tiān / hē wǔ cì
+
+## 4-43a | She has to stay late again and cancel the movie; he brings dinner to her office for the whole team
+Q: Why does she have to stay late? | 任务太多了
+Q: What were they planning to do tonight? | 看电影
+Q: How much dinner will he buy? | 四个人的
+A | [今天][又要加班]。 | jīntiān / yòu yào jiābān
+B | [为什么]？[任务][很多吗]？ | wèishénme / rènwu / hěn duō ma
+A | [太多了]。[经理说][这个星期][一定要][按时完成]。 | tài duō le / jīnglǐ shuō / zhège xīngqī / yídìng yào / ànshí wánchéng
+B | [可是][我们][今天晚上][不是要去看电影吗]？ | kěshì / wǒmen / jīntiān wǎnshang / bú shì yào qù kàn diànyǐng ma
+A | [对不起]……[我们组][只有三个人]，[我走不了]。 | duìbuqǐ / wǒmen zǔ / zhǐ yǒu sān ge rén / wǒ zǒu bu liǎo
+B | [那][我去][你们单位][给你送晚饭吧]。 | nà / wǒ qù / nǐmen dānwèi / gěi nǐ sòng wǎnfàn ba
+A | [太好了]！[我们部门的人][都还没吃]。 | tài hǎo le / wǒmen bùmén de rén / dōu hái méi chī
+B | [那][我买][四个人的]。 | nà / wǒ mǎi / sì ge rén de
+
+## 4-43b | He is sent alone on a five-day business trip as the person in charge; she offers to look after his cat
+Q: Where is he going? | 上海
+Q: How long is the trip? | 五天
+Q: What will she do for him? | 管他的猫
+B | [下个星期][我要出差]。 | xià ge xīngqī / wǒ yào chūchāi
+A | [去哪儿]？ | qù nǎr
+B | [上海]。[去那儿的公司][办事]。 | Shànghǎi / qù nàr de gōngsī / bànshì
+A | [谁安排的]？ | shéi ānpái de
+B | [我们经理]。[他说][这件事][我负责]。 | wǒmen jīnglǐ / tā shuō / zhè jiàn shì / wǒ fùzé
+A | [你是负责人了]？[太好了]！ | nǐ shì fùzérén le / tài hǎo le
+B | [好什么]？[去五天]，[一个人]，[没人帮我]。 | hǎo shénme / qù wǔ tiān / yí ge rén / méi rén bāng wǒ
+A | [别担心]，[你的猫][我来管]。 | bié dānxīn / nǐ de māo / wǒ lái guǎn
+
+## 4-43c | A new colleague meets the man who manages the computers; he warns her not to ask too often
+Q: What does he manage? | 电脑
+Q: Why shouldn't she ask him too much? | 他也有很多任务
+Q: Who should she ask about the plan? | 小刘
+A | [你好]，[我是新来的]。[请问][你在哪个部门]？ | nǐ hǎo / wǒ shì xīn lái de / qǐngwèn / nǐ zài nǎge bùmén
+B | [我在第二组]，[负责管理]……[管理电脑]。 | wǒ zài dì èr zǔ / fùzé guǎnlǐ / guǎnlǐ diànnǎo
+A | [那][电脑有问题][可以找你吗]？ | nà / diànnǎo yǒu wèntí / kěyǐ zhǎo nǐ ma
+B | [可以]。[可是][别找我][太多]，[我也有][很多任务]。 | kěyǐ / kěshì / bié zhǎo wǒ / tài duō / wǒ yě yǒu / hěn duō rènwu
+A | [哈哈]，[好]。[我们组][这个月][有什么计划]？ | hāha / hǎo / wǒmen zǔ / zhège yuè / yǒu shénme jìhuà
+B | [你去问][工作人员][小刘吧]，[他什么都知道]。 | nǐ qù wèn / gōngzuò rényuán / xiǎo Liú ba / tā shénme dōu zhīdào
+A | [好的]，[谢谢]！ | hǎo de / xièxie
+
+## 4-44a | The printer is broken before a meeting and the one upstairs has no paper; he had a printer in his office all along
+Q: What does she need to print? | 下午开会的材料
+Q: What is wrong with the printer upstairs? | 没有纸了
+Q: Where will he print it? | 他的办公室
+A | [打印机][又坏了]！ | dǎyìnjī / yòu huài le
+B | [你要打印什么]？ | nǐ yào dǎyìn shénme
+A | [下午开会的材料]，[二十个人的]。 | xiàwǔ kāi huì de cáiliào / èrshí ge rén de
+B | [楼上][有一台]，[去那儿][打印吧]。 | lóu shang / yǒu yì tái / qù nàr / dǎyìn ba
+A | [我去了]，[那台][没有纸了]。 | wǒ qù le / nà tái / méiyǒu zhǐ le
+B | [那你][把文件][发给我]，[我在我的办公室][打印]。 | nà nǐ / bǎ wénjiàn / fā gěi wǒ / wǒ zài wǒ de bàngōngshì / dǎyìn
+A | [你办公室][也有打印机]？[你怎么][不早说]！ | nǐ bàngōngshì / yě yǒu dǎyìnjī / nǐ zěnme / bù zǎo shuō
+B | [你也没问我啊]。 | nǐ yě méi wèn wǒ a
+
+## 4-44b | He has to write his group's yearly summary; she offers to make the table, but his computer is too slow
+Q: What does his group have to write? | 这一年工作的总结
+Q: What does she offer to do? | 做表格
+Q: Why does she use her own computer? | 他的电脑太慢了
+A | [你在干什么]？ | nǐ zài gàn shénme
+B | [查找资料]。[经理][让我们小组][写一个总结]。 | cházhǎo zīliào / jīnglǐ / ràng wǒmen xiǎozǔ / xiě yí ge zǒngjié
+A | [总结][什么]？ | zǒngjié / shénme
+B | [这一年的工作]。[还要做][一个表格]。 | zhè yì nián de gōngzuò / hái yào zuò / yí ge biǎogé
+A | [我帮你][做表格吧]，[我做得很快]。 | wǒ bāng nǐ / zuò biǎogé ba / wǒ zuò de hěn kuài
+B | [真的]？[太好了]！[资料][都在][这台电脑里]。 | zhēn de / tài hǎo le / zīliào / dōu zài / zhè tái diànnǎo li
+A | [这台电脑][太慢了]……[我用我的吧]。 | zhè tái diànnǎo / tài màn le / wǒ yòng wǒ de ba
+B | [好]，[我把资料][发给你]。 | hǎo / wǒ bǎ zīliào / fā gěi nǐ
+
+## 4-44c | He missed the notice that tomorrow's meeting moved to the afternoon; she already copied the file for him
+Q: When is the meeting now? | 明天下午
+Q: Who sent the notice? | 经理
+Q: What did she give him? | 复印的文件
+A | [你收到通知了吗]？[明天的会][在下午开了]。 | nǐ shōu dào tōngzhī le ma / míngtiān de huì / zài xiàwǔ kāi le
+B | [没有]！[谁通知的]？ | méiyǒu / shéi tōngzhī de
+A | [经理]，[他发给][每一个人了]。 | jīnglǐ / tā fā gěi / měi yí ge rén le
+B | [我看看]……[哦]，[在这儿]。[还说][每个人][要带][这个文件]。 | wǒ kànkan / ò / zài zhèr / hái shuō / měi ge rén / yào dài / zhège wénjiàn
+A | [我已经][复印了]，[这是给你的]。 | wǒ yǐjīng / fùyìn le / zhè shì gěi nǐ de
+B | [谢谢]！[你是][我们办公室][最好的人]！ | xièxie / nǐ shì / wǒmen bàngōngshì / zuì hǎo de rén
+
+## 4-45a | Should work start at ten instead of nine? He objects, she proposes letting everyone choose
+Q: What are they discussing? | 九点上班还是十点上班
+Q: Why is he against ten? | 七点才能下班
+Q: What does she suggest? | 每个人自己选
+A | [经理][让我们][讨论一下]：[九点上班][还是十点上班]？ | jīnglǐ / ràng wǒmen / tǎolùn yíxià / jiǔ diǎn shàngbān / háishi shí diǎn shàngbān
+B | [我反对][十点]。[十点上班]，[就要][七点下班]。 | wǒ fǎnduì / shí diǎn / shí diǎn shàngbān / jiù yào / qī diǎn xiàbān
+A | [这个情况][我考虑了]。[可是][早上][路上的人][太多]。 | zhège qíngkuàng / wǒ kǎolǜ le / kěshì / zǎoshang / lù shang de rén / tài duō
+B | [晚上][回家][也晚]，[这就是坏处]。 | wǎnshang / huí jiā / yě wǎn / zhè jiù shì huàichù
+A | [我有一个想法]：[每个人][自己选]，[九点][或者十点]。 | wǒ yǒu yí ge xiǎngfǎ / měi ge rén / zìjǐ xuǎn / jiǔ diǎn / huòzhě shí diǎn
+B | [好主意]！[那我][选十点]。 | hǎo zhǔyi / nà wǒ / xuǎn shí diǎn
+A | [你刚才][不是反对吗]？ | nǐ gāngcái / bú shì fǎnduì ma
+B | [哈哈]，[十点上班][我就不会][迟到了]。 | hāha / shí diǎn shàngbān / wǒ jiù bú huì / chídào le
+
+## 4-45b | At a meeting he pointed out two problems and made a suggestion; the manager agreed, but he can't tell if he meant it
+Q: What did he do at the meeting? | 指出了两个问题，提了一个建议
+Q: What does the manager want him to do? | 下个星期说明一下
+Q: What is he unsure about? | 经理是不是真的同意
+A | [今天的会][怎么样]？ | jīntiān de huì / zěnmeyàng
+B | [经理][提出了][一个问题]：[对于这件事]，[大家][有什么看法]？ | jīnglǐ / tíchū le / yí ge wèntí / duìyú zhè jiàn shì / dàjiā / yǒu shénme kànfǎ
+A | [你说了吗]？ | nǐ shuō le ma
+B | [说了]。[我指出了][两个问题]，[还提了][一个建议]。 | shuō le / wǒ zhǐchū le / liǎng ge wèntí / hái tí le / yí ge jiànyì
+A | [经理][怎么说]？ | jīnglǐ / zěnme shuō
+B | [他表示同意]，[让我][下个星期][说明一下]。 | tā biǎoshì tóngyì / ràng wǒ / xià ge xīngqī / shuōmíng yíxià
+A | [那你][要准备好]，[把重点][说清楚]。 | nà nǐ / yào zhǔnbèi hǎo / bǎ zhòngdiǎn / shuō qīngchu
+B | [可是][我很难判断][他是不是][真的同意]……[他只笑了一下]。 | kěshì / wǒ hěn nán pànduàn / tā shì bu shì / zhēn de tóngyì / tā zhǐ xiào le yíxià
+A | [别想了]，[多跟他][交流交流]。 | bié xiǎng le / duō gēn tā / jiāoliú jiāoliú
+
+## 4-45c | She says coffee is good for you, the opposite of what people say, but two cups a day isn't her six
+Q: What do many people say? | 喝咖啡对身体不好
+Q: What did she read? | 相反，一天喝两次对身体好
+Q: How many does she drink a day? | 六次
+B | [你刚才][提到][喝咖啡]？ | nǐ gāngcái / tídào / hē kāfēi
+A | [对]。[很多人说][咖啡][对身体不好]。[这个说法][不对]。 | duì / hěn duō rén shuō / kāfēi / duì shēntǐ bù hǎo / zhège shuōfǎ / bú duì
+B | [是吗]？ | shì ma
+A | [我看到的][是相反的]：[一天喝两次][对身体好]。 | wǒ kàn dào de / shì xiāngfǎn de / yì tiān hē liǎng cì / duì shēntǐ hǎo
+B | [那][我们][谈谈][你的情况]：[你一天][喝几次]？ | nà / wǒmen / tántan / nǐ de qíngkuàng / nǐ yì tiān / hē jǐ cì
+A | [嗯]……[六次]。 | ńg / liù cì
+B | [哈哈]，[那][就不是两次了]！ | hāha / nà / jiù bú shì liǎng cì le
+A | [我的想法][是]：[两次][好]，[六次][更好]！ | wǒ de xiǎngfǎ / shì / liǎng cì / hǎo / liù cì / gèng hǎo
+
+## 4-46a | A hotel survey of two hundred guests finds breakfast is the key problem; a new approach works
+Q: How many guests did they ask? | 两百个
+Q: What was the biggest problem? | 早饭
+Q: Did the change work? | 效果很好
+A | [你们的调查][进行得怎么样]？ | nǐmen de diàochá / jìnxíng de zěnmeyàng
+B | [做完了]。[我们问了][两百个客人]。 | zuò wán le / wǒmen wèn le / liǎngbǎi ge kèrén
+A | [结果呢]？ | jiéguǒ ne
+B | [关键][是早饭]。[很多人说][早饭不好吃]。 | guānjiàn / shì zǎofàn / hěn duō rén shuō / zǎofàn bù hǎochī
+A | [只是早饭吗]？ | zhǐ shì zǎofàn ma
+B | [一部分人][也说][房间太小]。[可是][早饭][引起的问题][最多]。 | yí bùfen rén / yě shuō / fángjiān tài xiǎo / kěshì / zǎofàn / yǐnqǐ de wèntí / zuì duō
+A | [那][以后][提供][更好的早饭]？ | nà / yǐhòu / tígōng / gèng hǎo de zǎofàn
+B | [对]，[我们][已经换了做法]，[效果][很好]。 | duì / wǒmen / yǐjīng huàn le zuòfǎ / xiàoguǒ / hěn hǎo
+A | [太好了]，[调查][起到了作用]！ | tài hǎo le / diàochá / qǐdào le zuòyòng
+
+## 4-46b | His task keeps growing because every step brings a new problem; she tells him to do the main thing first
+Q: Why isn't the work done? | 过程太复杂了
+Q: What happened when he tried another way? | 又产生了别的问题
+Q: When does the manager want it? | 明天
+A | [这个工作][怎么][还没做完]？ | zhège gōngzuò / zěnme / hái méi zuò wán
+B | [过程][太复杂了]。[做一点儿][就出现][新问题]。 | guòchéng / tài fùzá le / zuò yìdiǎnr / jiù chūxiàn / xīn wèntí
+A | [换一个方式][试试]？ | huàn yí ge fāngshì / shìshi
+B | [试了]，[可是][又产生了][别的问题]。 | shì le / kěshì / yòu chǎnshēng le / biéde wèntí
+A | [实际上][你想得太多了]。[先做][最重要的]。 | shíjìshang / nǐ xiǎng de tài duō le / xiān zuò / zuì zhòngyào de
+B | [你说得对]……[你这么说][使我][舒服多了]。 | nǐ shuō de duì / nǐ zhème shuō / shǐ wǒ / shūfu duō le
+A | [那][加快一点儿]，[经理][明天][要看]。 | nà / jiākuài yìdiǎnr / jīnglǐ / míngtiān / yào kàn
+B | [好]，[我今天晚上][不断地][喝咖啡]！ | hǎo / wǒ jīntiān wǎnshang / búduàn de / hē kāfēi
+
+## 4-46c | He learns Chinese through Chinese shows on his phone; listening keeps improving, but writing needs work
+Q: How does he learn? | 通过手机看中国的节目
+Q: What does he get from it? | 很多书上没有的东西
+Q: What does he need to work on? | 写字
+A | [你的汉语][越来越好了]！ | nǐ de Hànyǔ / yuè lái yuè hǎo le
+B | [我每天][通过手机][看中国的节目]。 | wǒ měi tiān / tōngguò shǒujī / kàn Zhōngguó de jiémù
+A | [从中][学到了什么]？ | cóngzhōng / xué dào le shénme
+B | [很多][书上没有的东西]。[现在][获取][这些东西][很容易]。 | hěn duō / shū shang méiyǒu de dōngxi / xiànzài / huòqǔ / zhèxiē dōngxi / hěn róngyì
+A | [随着][时间]，[听][也越来越好了吧]？ | suízhe / shíjiān / tīng / yě yuè lái yuè hǎo le ba
+B | [对]。[可是][写字][这方面][我要加强]。 | duì / kěshì / xiě zì / zhè fāngmiàn / wǒ yào jiāqiáng
+A | [实际上][写字][没那么难]。[每天][写十个]。 | shíjìshang / xiě zì / méi nàme nán / měi tiān / xiě shí ge
+B | [十个]？[好]，[我试试]。 | shí ge / hǎo / wǒ shìshi
+
+## 4-47a | Three noodle shops opened next to his uncle's; a new dish and ads triple the customers, but not the money
+Q: Why is business harder now? | 旁边开了三家
+Q: What did the uncle do? | 推出了新的面，还做了广告
+Q: Did he make more money? | 没有，新的面太便宜了
+A | [你叔叔的面店][生意][怎么样]？ | nǐ shūshu de miàn diàn / shēngyi / zěnmeyàng
+B | [以前][很好]。[现在][竞争很大]，[旁边][开了三家]。 | yǐqián / hěn hǎo / xiànzài / jìngzhēng hěn dà / pángbiān / kāi le sān jiā
+A | [那][他怎么办]？ | nà / tā zěnme bàn
+B | [他推出了][一种新的面]，[还做了广告]。 | tā tuīchū le / yì zhǒng xīn de miàn / hái zuò le guǎnggào
+A | [广告的费用][很高吧]？ | guǎnggào de fèiyong / hěn gāo ba
+B | [很高]。[可是][来吃的人][增加了两倍]！ | hěn gāo / kěshì / lái chī de rén / zēngjiā le liǎng bèi
+A | [哇]，[那][钱][也大大增加了吧]？ | wa / nà / qián / yě dàdà zēngjiā le ba
+B | [没有]……[新的面][太便宜了]。[他算了一下]，[钱][一点儿][都没多]。 | méiyǒu / xīn de miàn / tài piányi le / tā suàn le yíxià / qián / yìdiǎnr / dōu méi duō
+
+## 4-47b | His factory is short of workers since most left for big cities; her brother can start if he can count
+Q: How many workers are there now? | 五十个
+Q: How many were there last year? | 八十个
+Q: Where did most of them go? | 大城市
+A | [你们工厂][缺人吗]？ | nǐmen gōngchǎng / quē rén ma
+B | [很缺]。[现有的工人][只有五十个]，[去年][有八十个]。 | hěn quē / xiànyǒu de gōngrén / zhǐ yǒu wǔshí ge / qùnián / yǒu bāshí ge
+A | [人数][减少了][这么多]？[为什么]？ | rénshù / jiǎnshǎo le / zhème duō / wèishénme
+B | [多数人][去了大城市]，[只有少数人][还在厂里]。 | duōshù rén / qù le dà chéngshì / zhǐ yǒu shǎoshù rén / hái zài chǎng li
+A | [我弟弟][在找工作]，[他能去吗]？ | wǒ dìdi / zài zhǎo gōngzuò / tā néng qù ma
+B | [能]！[他会数数吗]？ | néng / tā huì shǔ shù ma
+A | [哈哈]，[当然会]！ | hāha / dāngrán huì
+B | [那好]。[我们][需要一个人][每天][数一下][东西的数量]。 | nà hǎo / wǒmen / xūyào yí ge rén / měi tiān / shǔ yíxià / dōngxi de shùliàng
+
+## 4-47c | The news says the economy grew, but his monthly pay didn't; his company cuts costs by limiting the air conditioning
+Q: What does the news say? | 经济增长了
+Q: Why doesn't he believe the number? | 他的钱没有增长
+Q: How is the company cutting costs? | 少开空调
+A | [新闻说][经济][增长了]。 | xīnwén shuō / jīngjì / zēngzhǎng le
+B | [这个数字][我不信]。[我每个月的钱][没有增长]。 | zhège shùzì / wǒ bú xìn / wǒ měi ge yuè de qián / méiyǒu zēngzhǎng
+A | [哈哈]，[这样的事][很普遍]。 | hāha / zhèyàng de shì / hěn pǔbiàn
+B | [我们公司][还要降低费用]，[让我们][少开空调]。 | wǒmen gōngsī / hái yào jiàngdī fèiyong / ràng wǒmen / shǎo kāi kōngtiáo
+A | [那][夏天][多热啊]！ | nà / xiàtiān / duō rè a
+B | [经理说][只能][少量地开]。 | jīnglǐ shuō / zhǐ néng / shǎoliàng de kāi
+A | [你算一下]，[空调][一个月][多少钱]？ | nǐ suàn yíxià / kōngtiáo / yí ge yuè / duōshao qián
+B | [算了]，[我不想算]。[我买了][大量的冰水]。 | suàn le / wǒ bù xiǎng suàn / wǒ mǎi le / dàliàng de bīng shuǐ
+
+## 4-48a | Planning grandpa's birthday party for a hundred people, the same night as a football match he loves
+Q: Where will the party be held? | 饭店的大厅
+Q: Who is coming? | 爷爷的朋友和以前的学生
+Q: What else is on that evening? | 一场足球比赛
+A | [下个星期六][我们][给爷爷][举办一个生日晚会]。 | xià ge xīngqīliù / wǒmen / gěi yéye / jǔbàn yí ge shēngrì wǎnhuì
+B | [在哪儿][举行]？ | zài nǎr / jǔxíng
+A | [饭店的大厅]，[能坐][一百个人]。 | fàndiàn de dàtīng / néng zuò / yìbǎi ge rén
+B | [一百个]？[我们家][有那么多人吗]？ | yìbǎi ge / wǒmen jiā / yǒu nàme duō rén ma
+A | [爷爷的朋友][都来]，[还有][他以前的学生]。 | yéye de péngyou / dōu lái / hái yǒu / tā yǐqián de xuésheng
+B | [那天晚上][不是][有一场足球比赛吗]？[爷爷][最喜欢看了]。 | nà tiān wǎnshang / bú shì / yǒu yì chǎng zúqiú bǐsài ma / yéye / zuì xǐhuan kàn le
+A | [哎呀]，[我忘了]！ | āiyā / wǒ wàng le
+B | [没事]，[我们][在大厅里][一起看]！ | méishì / wǒmen / zài dàtīng li / yìqǐ kàn
+
+## 4-48b | Rain doesn't cancel the company party; he hosts it, nervous, staring at the floor while the manager nods
+Q: Was the party called off? | 没有，在里面举行
+Q: What did the manager do while he spoke? | 一直点头
+Q: Where was he looking? | 地上
+A | [下雨了]，[今天的晚会][会不会取消]？ | xià yǔ le / jīntiān de wǎnhuì / huì bu huì qǔxiāo
+B | [经理说][不取消]，[在里面举行]。 | jīnglǐ shuō / bù qǔxiāo / zài lǐmiàn jǔxíng
+B | [各位][晚上好]！[谢谢][大家的到来]！ | gèwèi / wǎnshang hǎo / xièxie / dàjiā de dàolái
+A | [你说得很好]！[经理][一直点头]。 | nǐ shuō de hěn hǎo / jīnglǐ / yìzhí diǎntóu
+B | [真的吗]？[我太着急了]，[一直][看着地上]。 | zhēn de ma / wǒ tài zháojí le / yìzhí / kàn zhe dì shang
+A | [哈哈]，[没事]，[一切][都很顺利]。 | hāha / méishì / yíqiè / dōu hěn shùnlì
+B | [太好了]。[下次][你来说吧]！ | tài hǎo le / xià cì / nǐ lái shuō ba
+
+## 4-48c | She takes a group photo before they go in; he keeps looking at his phone because his mother is calling
+Q: What does she want to do before they go in? | 给大家拍一张
+Q: What is he doing? | 看手机
+Q: Why? | 他妈妈在给他打电话
+A | [大家][先别进入大厅]，[我给你们][拍一张]！ | dàjiā / xiān bié jìnrù dàtīng / wǒ gěi nǐmen / pāi yì zhāng
+B | [好]！[大家][站好]。 | hǎo / dàjiā / zhàn hǎo
+A | [一]，[二]，[三]……[你]，[抬头]！[别看手机]！ | yī / èr / sān / nǐ / táitóu / bié kàn shǒujī
+B | [对不起]，[我妈妈][在给我][打电话]。 | duìbuqǐ / wǒ māma / zài gěi wǒ / dǎ diànhuà
+A | [那][你先接]。 | nà / nǐ xiān jiē
+B | [她说][她也想][看照片]。 | tā shuō / tā yě xiǎng / kàn zhàopiàn
+A | [哈哈]，[那][我们][再拍一张]，[这次][都抬头]！ | hāha / nà / wǒmen / zài pāi yì zhāng / zhè cì / dōu táitóu

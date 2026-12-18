@@ -817,3 +817,111 @@ Not yet read by a native speaker.
 4-42.4 | [我在打工]。 | wǒ zài dǎgōng | I have a part-time job
 4-42.4 | [我没有经验]。 | wǒ méiyǒu jīngyàn | I have no experience
 4-42.4 | [收入][不高]。 | shōurù / bù gāo | the income / isn't high
+
+## 43
+4-43.1 | [你在哪个单位][工作]？ | nǐ zài nǎge dānwèi / gōngzuò | which organization / do you work for
+4-43.1 | [这件事][谁负责]？ | zhè jiàn shì / shéi fùzé | this matter / who's in charge
+4-43.1 | [我们部门][人很少]。 | wǒmen bùmén / rén hěn shǎo | our department / is small
+4-43.2 | [今天][又要加班]。 | jīntiān / yòu yào jiābān | today / overtime again
+4-43.2 | [任务][太多了]。 | rènwu / tài duō le | too many / tasks
+4-43.2 | [一定要][按时完成]。 | yídìng yào / ànshí wánchéng | it must / be done on time
+4-43.3 | [我下个星期][出差]。 | wǒ xià ge xīngqī / chūchāi | next week I'm / on a business trip
+4-43.3 | [我来安排]。 | wǒ lái ānpái | I'll arrange it
+4-43.3 | [我去银行][办事]。 | wǒ qù yínháng / bànshì | I'm going to the bank / to take care of something
+4-43.4 | [你别管]。 | nǐ bié guǎn | stay out of it
+4-43.4 | [我们组][有五个人]。 | wǒmen zǔ / yǒu wǔ ge rén | our team / has five people
+4-43.4 | [这个月][有什么计划]？ | zhège yuè / yǒu shénme jìhuà | this month / what's the plan
+4-43.5 | [他是][负责人]。 | tā shì / fùzérén | he's / the person in charge
+4-43.5 | [问一下][工作人员]。 | wèn yíxià / gōngzuò rényuán | ask / the staff
+
+## 44
+4-44.1 | [帮我][打印一下][这个文件]。 | bāng wǒ / dǎyìn yíxià / zhège wénjiàn | can you / print / this file for me
+4-44.1 | [我在办公室]。 | wǒ zài bàngōngshì | I'm in the office
+4-44.2 | [打印机][坏了]。 | dǎyìnjī / huài le | the printer / is broken
+4-44.2 | [复印一下]。 | fùyìn yíxià | make a copy
+4-44.2 | [材料][准备好了吗]？ | cáiliào / zhǔnbèi hǎo le ma | the materials / are they ready
+4-44.2 | [这台电脑][太慢了]。 | zhè tái diànnǎo / tài màn le | this computer / is too slow
+4-44.3 | [我在查找资料]。 | wǒ zài cházhǎo zīliào | I'm looking up information
+4-44.3 | [这个表格][怎么写]？ | zhège biǎogé / zěnme xiě | this form / how do I fill it in
+4-44.4 | [我们小组][开个会]。 | wǒmen xiǎozǔ / kāi ge huì | our group / will have a meeting
+4-44.4 | [写一个总结]。 | xiě yí ge zǒngjié | write a summary
+4-44.4 | [你收到通知了吗]？ | nǐ shōu dào tōngzhī le ma | did you get the notice
+4-44.4 | [我来通知大家]。 | wǒ lái tōngzhī dàjiā | I'll let everyone know
+
+## 45
+4-45.1 | [我们][讨论一下]。 | wǒmen / tǎolùn yíxià | let's / talk it over
+4-45.1 | [你有什么建议]？ | nǐ yǒu shénme jiànyì | any suggestions
+4-45.1 | [我提一个建议]。 | wǒ tí yí ge jiànyì | let me make a suggestion
+4-45.2 | [你的看法呢]？ | nǐ de kànfǎ ne | what's your view
+4-45.2 | [我反对]。 | wǒ fǎnduì | I'm against it
+4-45.2 | [我们][多交流]。 | wǒmen / duō jiāoliú | let's / keep talking
+4-45.2 | [他表示同意]。 | tā biǎoshì tóngyì | he said he agrees
+4-45.3 | [我有一个想法]。 | wǒ yǒu yí ge xiǎngfǎ | I have an idea
+4-45.3 | [我考虑一下]。 | wǒ kǎolǜ yíxià | let me think about it
+4-45.3 | [我们][谈谈]。 | wǒmen / tántan | let's / talk
+4-45.3 | [很难判断]。 | hěn nán pànduàn | it's hard to say
+4-45.4 | [好主意]！ | hǎo zhǔyi | good idea!
+4-45.4 | [这个说法][不对]。 | zhège shuōfǎ / bú duì | that way of putting it / isn't right
+4-45.4 | [他指出了][一个问题]。 | tā zhǐchū le / yí ge wèntí | he pointed out / a problem
+4-45.5 | [重点][是什么]？ | zhòngdiǎn / shì shénme | the main point / what is it
+4-45.5 | [你说明一下]。 | nǐ shuōmíng yíxià | explain it
+4-45.5 | [他提出了][一个问题]。 | tā tíchū le / yí ge wèntí | he raised / a question
+4-45.6 | [情况][怎么样]？ | qíngkuàng / zěnmeyàng | how / are things
+4-45.6 | [你刚才][提到]…… | nǐ gāngcái / tídào | you just / mentioned
+4-45.6 | [有什么坏处]？ | yǒu shénme huàichù | what's the downside
+
+## 46
+4-46.1 | [我们][做了一个调查]。 | wǒmen / zuò le yí ge diàochá | we / ran a survey
+4-46.1 | [调查][进行得][怎么样]？ | diàochá / jìnxíng de / zěnmeyàng | the survey / is going / how
+4-46.1 | [过程][很长]。 | guòchéng / hěn cháng | the process / is long
+4-46.2 | [效果][很好]。 | xiàoguǒ / hěn hǎo | it / worked well
+4-46.2 | [没有效果]。 | méiyǒu xiàoguǒ | it didn't work
+4-46.2 | [换一个方式]。 | huàn yí ge fāngshì | try another way
+4-46.3 | [关键][是什么]？ | guānjiàn / shì shénme | the key / what is it
+4-46.3 | [一部分人][不同意]。 | yí bùfen rén / bù tóngyì | some people / disagree
+4-46.3 | [这方面][我不懂]。 | zhè fāngmiàn / wǒ bù dǒng | in this area / I don't know much
+4-46.4 | [出现了][一个问题]。 | chūxiàn le / yí ge wèntí | there's / a problem
+4-46.4 | [引起了][很多问题]。 | yǐnqǐ le / hěn duō wèntí | it caused / lots of problems
+4-46.5 | [我们][提供早饭]。 | wǒmen / tígōng zǎofàn | we / provide breakfast
+4-46.5 | [通过调查][我们知道了]…… | tōngguò diàochá / wǒmen zhīdào le | through the survey / we learned
+4-46.6 | [我们][不断努力]。 | wǒmen / búduàn nǔlì | we / keep working hard
+4-46.6 | [加快一点儿]！ | jiākuài yìdiǎnr | speed it up a bit!
+4-46.7 | [这个做法][很好]。 | zhège zuòfǎ / hěn hǎo | this approach / is good
+4-46.7 | [要][加强练习]。 | yào / jiāqiáng liànxí | you need / more practice
+4-46.8 | [实际上][很复杂]。 | shíjìshang / hěn fùzá | actually / it's complicated
+4-46.8 | [起到了][作用]。 | qǐdào le / zuòyòng | it / had an effect
+
+## 47
+4-47.1 | [生意][怎么样]？ | shēngyi / zěnmeyàng | how's / business
+4-47.1 | [竞争][很大]。 | jìngzhēng / hěn dà | the competition / is tough
+4-47.1 | [他们][推出了][新的]。 | tāmen / tuīchū le / xīn de | they / launched / a new one
+4-47.2 | [他在工厂][工作]。 | tā zài gōngchǎng / gōngzuò | he works / in a factory
+4-47.2 | [厂里][缺人]。 | chǎng li / quē rén | the factory / is short of workers
+4-47.2 | [我缺钱]。 | wǒ quē qián | I'm short of money
+4-47.3 | [这个数字][不对]。 | zhège shùzì / bú duì | this number / is wrong
+4-47.3 | [你][算一下]。 | nǐ / suàn yíxià | you / work it out
+4-47.3 | [算了]。 | suàn le | forget it
+4-47.4 | [增长了][两倍]。 | zēngzhǎng le / liǎng bèi | it grew / twofold
+4-47.4 | [经济][不太好]。 | jīngjì / bú tài hǎo | the economy / isn't great
+4-47.5 | [人][增加了]。 | rén / zēngjiā le | the number of people / went up
+4-47.5 | [数量][太多了]。 | shùliàng / tài duō le | the quantity / is too large
+4-47.6 | [人数][减少了]。 | rénshù / jiǎnshǎo le | the number of people / dropped
+4-47.6 | [只有少数人][知道]。 | zhǐ yǒu shǎoshù rén / zhīdào | only a few people / know
+4-47.7 | [广告][太多了]！ | guǎnggào / tài duō le | too many / ads!
+4-47.7 | [降低费用]。 | jiàngdī fèiyong | cut costs
+4-47.8 | [多数人][同意]。 | duōshù rén / tóngyì | most people / agree
+4-47.8 | [这样的事][很普遍]。 | zhèyàng de shì / hěn pǔbiàn | this kind of thing / is common
+
+## 48
+4-48.1 | [我们][举办一个晚会]。 | wǒmen / jǔbàn yí ge wǎnhuì | we're / throwing a party
+4-48.1 | [在大厅][等你]。 | zài dàtīng / děng nǐ | in the lobby / waiting for you
+4-48.1 | [这场比赛][很好看]。 | zhè chǎng bǐsài / hěn hǎokàn | this match / is great
+4-48.2 | [比赛][取消了]。 | bǐsài / qǔxiāo le | the match / was called off
+4-48.2 | [一切][都很顺利]。 | yíqiè / dōu hěn shùnlì | everything / went smoothly
+4-48.2 | [明天][在这儿举行]。 | míngtiān / zài zhèr jǔxíng | tomorrow / it's held here
+4-48.3 | [欢迎各位]！ | huānyíng gèwèi | welcome, everyone!
+4-48.3 | [谢谢][大家的到来]。 | xièxie / dàjiā de dàolái | thank you / all for coming
+4-48.3 | [他点了点头]。 | tā diǎn le diǎn tóu | he nodded
+4-48.4 | [请][进入大厅]。 | qǐng / jìnrù dàtīng | please / go into the hall
+4-48.4 | [大家][抬头][看这儿]！ | dàjiā / táitóu / kàn zhèr | everyone / look up / over here!
+4-48.4 | [我给你们][拍一张]。 | wǒ gěi nǐmen / pāi yì zhāng | let me / take one of you
