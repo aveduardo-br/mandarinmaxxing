@@ -10,7 +10,7 @@ sys.path.insert(0, SKILL)
 import course  # noqa: E402
 
 HAN = re.compile(r'[㐀-鿿]')
-SYLLABLE = re.compile(r'(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?[aeiouv]+(?:ng|n|r)?$')
+SYLLABLE = re.compile(r'(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?[aeiouv]+(?:ng|n)?r?$')
 
 
 def plain(s):

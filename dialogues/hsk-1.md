@@ -411,7 +411,7 @@ B | [第一天]？[哇]！[你好]，[你好]！ | dì yī tiān / wā / nǐ hǎ
 A | [哈哈]，[你好]！[你星期日在家吗]？ | hāha / nǐ hǎo / nǐ xīngqīrì zài jiā ma
 B | [星期日]？[在]。 | xīngqīrì / zài
 A | [我请你喝茶]，[好吗]？ | wǒ qǐng nǐ hē chá / hǎo ma
-B | [好啊]！[九月一日]，[星期日]！ | hǎo a / jiǔ yuè yī rì / xīngqīrì
+B | [好啊]！[九月一号]，[星期日]！ | hǎo a / jiǔ yuè yī hào / xīngqīrì
 
 ## 1-11a | She wakes him at eight; he went to bed at two and wants ten more minutes
 Q: What time is it? | 八点
@@ -500,3 +500,170 @@ A | [不是]，[那是我妹妹的杯子]。 | bú shì / nà shì wǒ mèimei d
 B | [哦]，[对不起]！ | ò / duìbuqǐ
 A | [没事]。[你想吃水果吗]？[有苹果]。 | méishì / nǐ xiǎng chī shuǐguǒ ma / yǒu píngguǒ
 B | [好啊]！[我午饭没吃]！ | hǎo a / wǒ wǔfàn méi chī
+
+## 1-13a | At a market stall she haggles: 120 asked, 80 offered, 90 in the end
+Q: How much did he ask at first? | 一百二十块
+Q: How much did she offer? | 八十
+Q: What is the final price? | 九十块
+Q: Does she buy anything else? | 不要了
+A | [这个多少钱]？ | zhège duōshao qián
+B | [一百二十块]。 | yìbǎi èrshí kuài
+A | [一百二十]？[太贵了]！[可以便宜一点儿吗]？ | yìbǎi èrshí / tài guì le / kěyǐ piányi yìdiǎnr ma
+B | [一百块]，[可以吗]？ | yìbǎi kuài / kěyǐ ma
+A | [八十]！ | bāshí
+B | [八十]？[不]，[不]……[九十]！ | bāshí / bù / bù / jiǔshí
+A | [好吧]，[九十块]。 | hǎo ba / jiǔshí kuài
+B | [好的]！[你还要什么]？ | hǎo de / nǐ hái yào shénme
+A | [不要了]，[谢谢]！ | bú yào le / xièxie
+
+## 1-13b | She's off to the supermarket; the tea there is too pricey, so he sends her to Lao Zhang's shop
+Q: What does he want to buy? | 茶
+Q: Why not at the supermarket? | 超市的茶有点儿贵
+Q: How much is the supermarket's tea? | 一百五十块
+Q: Where does she go in the end? | 老张的店
+A | [我去超市]，[还去书店]。[你想买什么]？ | wǒ qù chāoshì / hái qù shūdiàn / nǐ xiǎng mǎi shénme
+B | [我想买茶]。 | wǒ xiǎng mǎi chá
+A | [超市的茶有点儿贵]。 | chāoshì de chá yǒudiǎnr guì
+B | [贵]？[多少钱]？ | guì / duōshao qián
+A | [一百五十块]！ | yìbǎi wǔshí kuài
+B | [太贵了]！[老张的店也卖茶]，[很便宜]。 | tài guì le / Lǎo Zhāng de diàn yě mài chá / hěn piányi
+A | [老张的店]？[好]，[我去那个店]。 | Lǎo Zhāng de diàn / hǎo / wǒ qù nàge diàn
+B | [谢谢]！[这是钱]。 | xièxie / zhè shì qián
+A | [好的]！ | hǎo de
+
+## 1-13c | Something for their mom costs two thousand; they go halves, then go to the supermarket instead
+Q: How much is the thing in the shop? | 两千元
+Q: What does she suggest? | 一人一半
+Q: Why can't he pay? | 他的钱太少了
+Q: Where do they go? | 超市
+A | [那个商店的东西很好]。 | nàge shāngdiàn de dōngxi hěn hǎo
+B | [是]，[也很贵]。[这个]……[两千元]！ | shì / yě hěn guì / zhège / liǎngqiān yuán
+A | [两千块]？[我们一人一半]？ | liǎngqiān kuài / wǒmen yì rén yíbàn
+B | [一半]？[一千块]……[我的钱太少了]。 | yíbàn / yìqiān kuài / wǒ de qián tài shǎo le
+A | [哈哈]，[我的钱也很少]。 | hāha / wǒ de qián yě hěn shǎo
+B | [我们去超市]？[超市的东西便宜]。 | wǒmen qù chāoshì / chāoshì de dōngxi piányi
+A | [好啊]！[妈妈也喜欢超市的东西]！ | hǎo a / māma yě xǐhuan chāoshì de dōngxi
+
+## 1-14a | Getting dressed: she picks a shirt, but he wore it yesterday, so the new one
+Q: Which one does she like first? | 那件
+Q: Why not that one? | 他昨天穿了
+Q: Is the other one new? | 是新的
+Q: Which one does he wear? | 这件
+B | [我今天穿哪件]？[这件]？[那件]？ | wǒ jīntiān chuān nǎ jiàn / zhè jiàn / nà jiàn
+A | [那件很好看]！ | nà jiàn hěn hǎokàn
+B | [那件]？[我昨天穿了]。 | nà jiàn / wǒ zuótiān chuān le
+A | [哦]……[那这件呢]？[是新的吗]？ | ò / nà zhè jiàn ne / shì xīn de ma
+B | [是新的]！[漂亮吗]？ | shì xīn de / piàoliang ma
+A | [很漂亮]！[穿这件]！ | hěn piàoliang / chuān zhè jiàn
+B | [好的]！[你今天也很漂亮]！ | hǎo de / nǐ jīntiān yě hěn piàoliang
+A | [哈哈]，[谢谢]！ | hāha / xièxie
+
+## 1-14b | In a shop: all new clothes, but she likes the one that isn't new, and takes two
+Q: Are these clothes new? | 都是新的
+Q: Is the one she likes new? | 不是
+Q: How many does she take? | 两件
+B | [你好]！[你要哪个]？ | nǐ hǎo / nǐ yào nǎge
+A | [这些衣服都很漂亮]！ | zhèxiē yīfu dōu hěn piàoliang
+B | [是啊]，[这些都是新的]。 | shì a / zhèxiē dōu shì xīn de
+A | [那个呢]？[那个很好看]。 | nàge ne / nàge hěn hǎokàn
+B | [那个]？[那个不是新的]。 | nàge / nàge bú shì xīn de
+A | [没关系]，[我喜欢那个]。 | méi guānxi / wǒ xǐhuan nàge
+A | [我要那件]，[也要这件]。 | wǒ yào nà jiàn / yě yào zhè jiàn
+B | [好的]，[两件]！ | hǎo de / liǎng jiàn
+
+## 1-14c | Packing for Beijing: those clothes aren't his, they're his brother's
+Q: Where is he going tomorrow? | 北京
+Q: Which clothes is he taking? | 这些，一些新的
+Q: Whose are those clothes? | 他哥哥的
+Q: Why are they at his place? | 他哥哥穿他的，他穿他哥哥的
+A | [你明天去北京]，[穿哪些衣服]？ | nǐ míngtiān qù Běijīng / chuān nǎxiē yīfu
+B | [这些]。[一些新的]，[一些不是新的]。 | zhèxiē / yìxiē xīn de / yìxiē bú shì xīn de
+A | [那些呢]？[那些你不要吗]？ | nàxiē ne / nàxiē nǐ bú yào ma
+B | [那些]？[那些是我哥哥的]！ | nàxiē / nàxiē shì wǒ gēge de
+A | [哦]？[你哥哥的衣服在你家]？ | ò / nǐ gēge de yīfu zài nǐ jiā
+B | [是啊]！[他穿我的]，[我穿他的]！ | shì a / tā chuān wǒ de / wǒ chuān tā de
+A | [哈哈]！[那件好看]，[你穿那件]！ | hāha / nà jiàn hǎokàn / nǐ chuān nà jiàn
+B | [这个]？[哪个]？[哦]，[那个]！[好]！ | zhège / nǎge / ò / nàge / hǎo
+
+## 1-15a | She looks for Teacher Wang at his building; he lives over there and is out, but then he's right behind her
+Q: Does Teacher Wang live here? | 不住这儿
+Q: Where does he live? | 那边，前边
+Q: Is he home now? | 不在，他在外边
+Q: Where is he at the end? | 在她后边
+A | [请问]，[王老师住这儿吗]？ | qǐngwèn / Wáng lǎoshī zhù zhèr ma
+B | [王老师]？[他不住这儿]。[他住那边]。 | Wáng lǎoshī / tā bú zhù zhèr / tā zhù nàbiān
+A | [那边]？[哪里]？ | nàbiān / nǎlǐ
+B | [那里]，[前边]！ | nàlǐ / qiánbian
+A | [哦]，[谢谢]！ | ò / xièxie
+B | [你找他]？[他不在家]。[他在外边]。 | nǐ zhǎo tā / tā bú zài jiā / tā zài wàibian
+A | [外边]？[哎呀]…… | wàibian / āiyā
+B | [哦]！[他在那儿]！[在你后边]！ | ò / tā zài nàr / zài nǐ hòubian
+
+## 1-15b | She can't find her tea; it's not on the table, it's under her chair
+Q: What is she looking for? | 她的茶
+Q: Where does he say it is first? | 在桌子上
+Q: Where is it really? | 在椅子下边
+A | [我的茶在哪里]？ | wǒ de chá zài nǎlǐ
+B | [你的茶]？[在桌子上]。 | nǐ de chá / zài zhuōzi shang
+A | [桌子上]？[桌子上没有]！ | zhuōzi shang / zhuōzi shang méiyǒu
+B | [你找一找]。[在你房间里吗]？ | nǐ zhǎo yi zhǎo / zài nǐ fángjiān li ma
+A | [不在]。[这里没有]，[那里也没有]…… | bú zài / zhèlǐ méiyǒu / nàlǐ yě méiyǒu
+B | [哦]！[在这儿]！[在你的椅子下边]！ | ò / zài zhèr / zài nǐ de yǐzi xiàbian
+A | [椅子下边]？[哈哈]，[谢谢]！ | yǐzi xiàbian / hāha / xièxie
+
+## 1-15c | Showing her his new place: his room on this side, his brother's on that side, mom out back
+Q: Whose room is on this side? | 他的
+Q: Who lives on that side? | 他哥哥
+Q: Where does his mom live? | 后边
+Q: Is his mom home now? | 不在，在外边
+Q: What does she want to do? | 认识他妈妈
+B | [这边请]！[这是我的房间]。 | zhèbiān qǐng / zhè shì wǒ de fángjiān
+A | [哇]，[很大]！[那边呢]？ | wā / hěn dà / nàbiān ne
+B | [那边是我哥哥的房间]。 | nàbiān shì wǒ gēge de fángjiān
+A | [你们都住这里]？ | nǐmen dōu zhù zhèlǐ
+B | [是]。[我妈妈住后边]。 | shì / wǒ māma zhù hòubian
+A | [后边]？[她在家吗]？ | hòubian / tā zài jiā ma
+B | [不在]，[她在外边]，[在前边]。 | bú zài / tā zài wàibian / zài qiánbian
+A | [我们去那儿]？[我想认识你妈妈]！ | wǒmen qù nàr / wǒ xiǎng rènshi nǐ māma
+B | [好啊]！ | hǎo a
+
+## 1-16a | Going to Shanghai: plane or train? He picks the train, then they take a taxi to the station
+Q: Where is he going tomorrow? | 上海
+Q: How does she think he should go? | 坐飞机
+Q: How is he going? | 坐火车
+Q: Why? | 他喜欢坐火车
+Q: How do they get to the station? | 坐出租车
+A | [你明天去上海]？[怎么去]？ | nǐ míngtiān qù Shànghǎi / zěnme qù
+B | [坐火车]。 | zuò huǒchē
+A | [火车]？[坐飞机吧]！ | huǒchē / zuò fēijī ba
+B | [不]，[我喜欢坐火车]。 | bù / wǒ xǐhuan zuò huǒchē
+A | [好吧]。[你开车去北京西站吗]？ | hǎo ba / nǐ kāichē qù Běijīng Xīzhàn ma
+B | [我没有车]！[我们坐出租车吧]。 | wǒ méiyǒu chē / wǒmen zuò chūzūchē ba
+A | [我们]？[我也去]？ | wǒmen / wǒ yě qù
+B | [是啊]，[你也来吧]！ | shì a / nǐ yě lái ba
+
+## 1-16b | She has landed and calls him; he thought she was arriving tomorrow
+Q: Has she arrived? | 到了
+Q: When did he think she was arriving? | 明天
+Q: How did she come? | 坐飞机
+Q: How will she get to his place? | 坐出租车
+A | [我到了]！[你在哪儿]？ | wǒ dào le / nǐ zài nǎr
+B | [你到了]？[你不是明天到吗]？ | nǐ dào le / nǐ bú shì míngtiān dào ma
+A | [不是]！[今天]！[我坐飞机来的]。 | bú shì / jīntiān / wǒ zuò fēijī lái de
+B | [哎呀]，[对不起]！[我开车去]！ | āiyā / duìbuqǐ / wǒ kāichē qù
+A | [不要开车了]，[我坐出租车吧]。 | bú yào kāichē le / wǒ zuò chūzūchē ba
+B | [好吧]。[你来我家]，[我做饭]！ | hǎo ba / nǐ lái wǒ jiā / wǒ zuò fàn
+A | [哈哈]，[好的]！ | hāha / hǎo de
+
+## 1-16c | Mom wants him home for dinner; he says no, then gives in, and won't let dad drive to get him
+Q: Where was he going to eat? | 朋友家
+Q: Why does he change his mind? | 妈妈做饭了
+Q: Who offers to drive? | 他爸爸
+Q: How does he go home? | 坐出租车
+A | [你今天回家吃饭吗]？ | nǐ jīntiān huí jiā chī fàn ma
+B | [不回]，[我在朋友家吃]。 | bù huí / wǒ zài péngyou jiā chī
+A | [哦]……[我做饭了]。 | ò / wǒ zuò fàn le
+B | [妈妈]……[好吧]，[我回来]！ | māma / hǎo ba / wǒ huílai
+A | [好啊]！[你怎么回来]？[你爸爸开车去]？ | hǎo a / nǐ zěnme huílai / nǐ bàba kāichē qù
+B | [不要]，[不要]！[我坐出租车]。 | bú yào / bú yào / wǒ zuò chūzūchē
+A | [好的]！[你爸爸也很想你]！ | hǎo de / nǐ bàba yě hěn xiǎng nǐ
