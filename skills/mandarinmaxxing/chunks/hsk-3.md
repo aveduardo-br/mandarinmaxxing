@@ -150,7 +150,7 @@ Not yet read by a native speaker.
 3-8.3 | [别担心]。 | bié dānxīn | don't worry
 3-8.3 | [你满意吗]？ | nǐ mǎnyì ma | are you happy with it
 3-8.3 | [我很担心你]。 | wǒ hěn dānxīn nǐ | I'm worried about you
-3-8.3 | [路上安全吗]？ | lùshang ānquán ma | is it safe on the way
+3-8.3 | [晚上一个人走][不安全]。 | wǎnshang yí ge rén zǒu / bù ānquán | walking alone at night / isn't safe
 3-8.4 | [别着急]，[慢慢来]。 | bié zháojí / mànmàn lái | don't rush / take your time
 3-8.4 | [你放心吧]！ | nǐ fàngxīn ba | don't worry, really
 3-8.4 | [我怕狗]。 | wǒ pà gǒu | I'm scared of dogs
@@ -385,9 +385,9 @@ Not yet read by a native speaker.
 3-24.4 | [我是外地人]。 | wǒ shì wàidì rén | I'm not from around here
 3-24.4 | [我家在城市的西边]。 | wǒ jiā zài chéngshì de xībian | my home is on the west side of the city
 3-24.5 | [我是东北人]。 | wǒ shì dōngběi rén | I'm from the northeast
-3-24.5 | [关于这个城市]，[你知道什么]？ | guānyú zhège chéngshì / nǐ zhīdào shénme | about this city / what do you know
+3-24.5 | [关于这个城市]，[我知道得不多]。 | guānyú zhège chéngshì / wǒ zhīdào de bù duō | about this city / I don't know much
 3-24.6 | [你来自哪个国家]？ | nǐ láizì nǎge guójiā | which country are you from
-3-24.6 | [我来自西南]。 | wǒ láizì xīnán | I'm from the southwest
+3-24.6 | [我是西南人]。 | wǒ shì xīnán rén | I'm from the southwest
 3-24.7 | [这个城市][发展得很快]。 | zhège chéngshì / fāzhǎn de hěn kuài | this city / is growing fast
 3-24.7 | [东南][比较热]。 | dōngnán / bǐjiào rè | the southeast / is rather hot
 3-24.8 | [我住在市里]。 | wǒ zhù zài shì lǐ | I live in the city
@@ -500,7 +500,7 @@ Not yet read by a native speaker.
 3-32.3 | [比如]，[饺子]。 | bǐrú / jiǎozi | for example / dumplings
 3-32.3 | [我是西方人]。 | wǒ shì xīfāng rén | I'm a Westerner
 3-32.4 | [不但便宜]，[而且好吃]。 | búdàn piányi / érqiě hǎochī | not only cheap / but also tasty
-3-32.4 | [我喜欢东方的茶]。 | wǒ xǐhuan dōngfāng de chá | I like Eastern tea
+3-32.4 | [我喜欢东方文化]。 | wǒ xǐhuan dōngfāng wénhuà | I like Eastern culture
 
 ## 33
 3-33.1 | [我想请假]。 | wǒ xiǎng qǐngjià | I'd like to take time off

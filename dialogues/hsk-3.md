@@ -14,7 +14,7 @@ Q: Why doesn't he want to go at first? | 那里比较贵
 Q: Has he been there before? | 只去过一次
 Q: What did he think of the food? | 挺好吃的
 A | [今天晚上][去哪儿吃饭]？ | jīntiān wǎnshang / qù nǎr chī fàn
-B | [你认为呢]？ | nǐ rènwéi ne
+B | [你说呢]？ | nǐ shuō ne
 A | [我认为][应该去那个新饭馆]。 | wǒ rènwéi / yīnggāi qù nàge xīn fànguǎn
 B | [新饭馆]？[可是][那里比较贵]。 | xīn fànguǎn / kěshì / nàlǐ bǐjiào guì
 A | [其实][不太贵]。[你去过吗]？ | qíshí / bú tài guì / nǐ qùguo ma
@@ -45,7 +45,7 @@ Q: How will he get there? | 她开车送他去
 A | [你怎么了]？[看来][你不太舒服]。 | nǐ zěnme le / kànlái / nǐ bú tài shūfu
 B | [头有点儿疼]。[没事]。 | tóu yǒudiǎnr téng / méishì
 A | [你昨天也说头疼]！ | nǐ zuótiān yě shuō tóu téng
-B | [其实][不太疼]。[我相信][休息一下就好了]。 | qíshí / bú tài téng / wǒ xiāngxìn / xiūxi yíxià jiù hǎo le
+B | [其实][不太疼]。[我觉得][休息一下就好了]。 | qíshí / bú tài téng / wǒ juéde / xiūxi yíxià jiù hǎo le
 A | [你可别再说没事了]！[你应该去医院]。[你必须去]！ | nǐ kě bié zài shuō méishì le / nǐ yīnggāi qù yīyuàn / nǐ bìxū qù
 B | [医院]？[可是][医院比较远]…… | yīyuàn / kěshì / yīyuàn bǐjiào yuǎn
 A | [我开车][送你去]。 | wǒ kāichē / sòng nǐ qù
@@ -336,8 +336,8 @@ Q: Why is she almost angry? | 他不打电话
 Q: Where is he at the end? | 在门口
 A | [喂]？[你在哪儿]？[已经十一点了]！ | wéi / nǐ zài nǎr / yǐjīng shíyī diǎn le
 B | [妈妈]，[别着急]，[我在路上]。 | māma / bié zháojí / wǒ zài lùshang
-A | [我很担心你]！[路上安全吗]？ | wǒ hěn dānxīn nǐ / lùshang ānquán ma
-B | [很安全]，[你放心吧]。 | hěn ānquán / nǐ fàngxīn ba
+A | [我很担心你]！[这么晚了]，[路上不安全]！ | wǒ hěn dānxīn nǐ / zhème wǎn le / lùshang bù ānquán
+B | [没事]，[很安全]。[你放心吧]。 | méishì / hěn ānquán / nǐ fàngxīn ba
 A | [你为什么不打电话]？[我快生气了]！ | nǐ wèishénme bù dǎ diànhuà / wǒ kuài shēngqì le
 B | [别生气]，[别生气]……[你开门吧]！ | bié shēngqì / bié shēngqì / nǐ kāi mén ba
 A | [开门]？ | kāi mén
@@ -586,12 +586,12 @@ Q: What did he say about the dress at first? | 有点儿难看
 Q: How does it look on her? | 很漂亮
 Q: What's the problem with it? | 有点儿大
 Q: Which color does she choose? | 蓝的
-A | [你看]，[这条蓝裙子怎样]？ | nǐ kàn / zhè tiáo lán qúnzi zěnyàng
+A | [你看]，[这条蓝裙子怎么样]？ | nǐ kàn / zhè tiáo lán qúnzi zěnmeyàng
 B | [嗯]……[有点儿难看]。 | ǹg / yǒudiǎnr nánkàn
 A | [难看]？[我去试试]。 | nánkàn / wǒ qù shìshi
 B | [好的]。 | hǎo de
 A | [怎么样]？ | zěnmeyàng
-B | [哦]！[你穿很漂亮]！[可是][有点儿大]。 | ò / nǐ chuān hěn piàoliang / kěshì / yǒudiǎnr dà
+B | [哦]！[你穿着很漂亮]！[可是][有点儿大]。 | ò / nǐ chuānzhe hěn piàoliang / kěshì / yǒudiǎnr dà
 A | [大小不合适]？[我去换一条小的]。 | dàxiǎo bù héshì / wǒ qù huàn yì tiáo xiǎo de
 B | [还有别的颜色]，[黄色的]……[你选吧]。 | hái yǒu biéde yánsè / huángsè de / nǐ xuǎn ba
 A | [我就要蓝的]！[你说难看的那种]！ | wǒ jiù yào lán de / nǐ shuō nánkàn de nà zhǒng
@@ -904,7 +904,7 @@ Q: Can she see well? | 看不清楚
 Q: What is the panda doing? | 在睡觉
 Q: How long did they wait? | 一个小时
 A | [今天动物园的游客真多]！ | jīntiān dòngwùyuán de yóukè zhēn duō
-B | [大家都来看大熊猫]。 | dàjiā dōu lái kàn dàxióngmāo
+B | [大家都喜爱大熊猫]，[都来看它]。 | dàjiā dōu xǐ'ài dàxióngmāo / dōu lái kàn tā
 A | [我看不清楚]……[大熊猫在哪儿]？ | wǒ kàn bu qīngchu / dàxióngmāo zài nǎr
 B | [在那边]！[它在睡觉]！ | zài nàbiān / tā zài shuìjiào
 A | [睡觉]？[我们等了一个小时]，[它在睡觉]？ | shuìjiào / wǒmen děngle yí ge xiǎoshí / tā zài shuìjiào
@@ -922,7 +922,7 @@ B | [那养大熊猫]？ | nà yǎng dàxióngmāo
 A | [哈哈]！[大熊猫][只能在动物园看]。 | hāha / dàxióngmāo / zhǐ néng zài dòngwùyuán kàn
 B | [那]……[我们养一只猫吧]。 | nà / wǒmen yǎng yì zhī māo ba
 A | [猫可以]。[可是][你得每天给它吃东西]。 | māo kěyǐ / kěshì / nǐ děi měitiān gěi tā chī dōngxi
-B | [好]！[我最喜爱动物了]！ | hǎo / wǒ zuì xǐ'ài dòngwù le
+B | [好]！[我最喜欢动物了]！ | hǎo / wǒ zuì xǐhuan dòngwù le
 
 ## 3-22c | A visitor asks her to take a photo with his camera; the first one is blurry, and the second one gets the horse in too
 Q: What does he ask her? | 帮他们照一张照片
@@ -980,7 +980,7 @@ Q: Where is he from? | 东北
 Q: Is she from here? | 不是，她也是外地人
 Q: Where is she from? | 西南
 Q: What does he say about the northeast? | 非常冷，这几年发展得很快
-A | [你来自哪个城市]？ | nǐ láizì nǎge chéngshì
+A | [你是哪儿人]？ | nǐ shì nǎr rén
 B | [我是东北人]。[你呢]？[你是这儿的人吗]？ | wǒ shì dōngběi rén / nǐ ne / nǐ shì zhèr de rén ma
 A | [不是]，[我也是外地人]。[我来自西南]。 | bú shì / wǒ yě shì wàidì rén / wǒ láizì xīnán
 B | [西南]！[那儿的菜很好吃]。 | xīnán / nàr de cài hěn hǎochī
@@ -1052,7 +1052,7 @@ B | [六点出发]。[飞机九点起飞]。 | liù diǎn chūfā / fēijī jiǔ
 A | [你看]，[那辆汽车][是来接你的吗]？ | nǐ kàn / nà liàng qìchē / shì lái jiē nǐ de ma
 B | [对]！[司机到了]。 | duì / sījī dào le
 A | [你直到现在][还没吃早饭]！ | nǐ zhídào xiànzài / hái méi chī zǎofàn
-B | [我在机场吃]。[妈妈]，[我马上离开了]，[再见]！ | wǒ zài jīchǎng chī / māma / wǒ mǎshàng líkāi le / zàijiàn
+B | [我在机场吃]。[妈妈]，[我马上就走了]，[再见]！ | wǒ zài jīchǎng chī / māma / wǒ mǎshàng jiù zǒu le / zàijiàn
 
 ## 3-26a | Late check-in: the only room left is on the eighth floor, and the elevator is broken
 Q: Which floor is her room on? | 八层
@@ -1306,15 +1306,15 @@ B | [比如][饺子]，[面条儿]……[我每天都吃]！ | bǐrú / jiǎozi 
 A | [你们留学生][都喜欢中国菜吗]？ | nǐmen liúxuéshēng / dōu xǐhuan Zhōngguó cài ma
 B | [西方的留学生][都喜欢]！[只有我的一个朋友][每天吃面包]。 | xīfāng de liúxuéshēng / dōu xǐhuan / zhǐ yǒu wǒ de yí ge péngyou / měitiān chī miànbāo
 
-## 3-32c | He assumes the Westerner drinks coffee, but she loves Eastern tea, and he drinks coffee every day
-Q: What does she like to drink? | 东方的茶
+## 3-32c | He assumes the Westerner drinks coffee, but she loves Chinese tea, and he drinks coffee every day
+Q: What does she like to drink? | 中国茶
 Q: What does he drink every day? | 咖啡
 Q: What do they plan to do? | 他去她家喝茶，她去他家喝咖啡
 B | [你是西方人]，[喜欢喝咖啡吧]？ | nǐ shì xīfāng rén / xǐhuan hē kāfēi ba
-A | [不]！[我喜欢东方的茶]。[你呢]？ | bù / wǒ xǐhuan dōngfāng de chá / nǐ ne
+A | [不]！[我喜欢喝中国茶]。[你呢]？ | bù / wǒ xǐhuan hē Zhōngguó chá / nǐ ne
 B | [我是东方人]，[可是][我每天喝咖啡]！[哈哈]。 | wǒ shì dōngfāng rén / kěshì / wǒ měitiān hē kāfēi / hāha
 A | [哈哈]！[那你来我家喝茶]，[我去你家喝咖啡]！ | hāha / nà nǐ lái wǒ jiā hē chá / wǒ qù nǐ jiā hē kāfēi
-B | [好啊]！[不但能喝]，[而且能了解文化]！ | hǎo a / búdàn néng hē / érqiě néng liǎojiě wénhuà
+B | [好啊]！[就这么说]！ | hǎo a / jiù zhème shuō
 
 ## 3-33a | She asks the manager for tomorrow off; there's an important meeting until noon, so she gets the afternoon
 Q: What does she want? | 明天请假
@@ -1457,15 +1457,15 @@ A | [不要]！[你唱歌太难听了]！[哈哈]。 | bú yào / nǐ chàng gē
 B | [难听]？[名人都是这样唱的]！ | nántīng / míngrén dōu shì zhèyàng chàng de
 A | [好了]，[好了]，[用我的耳机吧]！ | hǎo le / hǎo le / yòng wǒ de ěrjī ba
 
-## 3-36c | She spots a celebrity: a famous painter who paints cats; she painted cats as a kid, but nobody bought them
+## 3-36c | She spots a celebrity: a famous painter who paints dogs; she painted dogs as a kid, but nobody bought them
 Q: Who is the man? | 一个很有名的画家
-Q: What does he paint? | 猫
-Q: What did she do as a child? | 也画猫
+Q: What does he paint? | 狗
+Q: What did she do as a child? | 也画狗
 A | [你看]，[那个人是不是名人]？ | nǐ kàn / nàge rén shì bu shì míngrén
 B | [哪个]？[哦]！[他是一个很有名的画家]！ | nǎge / ò / tā shì yí ge hěn yǒumíng de huàjiā
 A | [画家]？[他画什么]？ | huàjiā / tā huà shénme
-B | [画猫]。[他的画很贵]。 | huà māo / tā de huà hěn guì
-A | [我小时候也画猫]！[哈哈]，[可是][没人买]。 | wǒ xiǎoshíhou yě huà māo / hāha / kěshì / méi rén mǎi
+B | [画狗]。[他的画很贵]。 | huà gǒu / tā de huà hěn guì
+A | [我小时候也画狗]！[哈哈]，[可是][没人买]。 | wǒ xiǎoshíhou yě huà gǒu / hāha / kěshì / méi rén mǎi
 B | [那你也可以做画家]！ | nà nǐ yě kěyǐ zuò huàjiā
 
 ## 3-37a | Both of them love games, but his are football games and hers are cat games
