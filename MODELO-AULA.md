@@ -11,7 +11,7 @@ As cores saem da cor do texto do chat, então o tema claro e o escuro funcionam.
 ![Tabela e frases úteis](docs/modelo-aula/1-tabela-frases.png)
 
 - Um card com o título da parte e uma linha por palavra nova: hanzi (36 px; 28 px no celular), pinyin oficial e significado.
-- Passar o mouse num hanzi anima os traços; clicar toca a gravação da palavra (repositório `mandarinmaxxing-audio`).
+- Passar o mouse num hanzi anima os traços; clicar nele, ou no alto-falante pequeno à esquerda (18/12/2026, pedido do Eduardo: o clique no hanzi não é óbvio), toca a gravação da palavra (repositório `mandarinmaxxing-audio`).
 - O tutor escreve a linha `TABLE` que o `course.py part` dá, com os nomes das colunas traduzidos:
 
 ```html
@@ -73,7 +73,7 @@ B | [没关系]，[下次早点来]。 | méi guānxi / xià cì zǎo diǎn lái
 
 O id é `nível-aula` ou `nível-aula` + letra; o arquivo é um caminho em `listening/` ou uma URL completa (os diálogos do curso estão no jsDelivr, repositório `mandarinmaxxing-audio`, uma branch por nível); os números são o início de cada fala e a duração, em segundos; linhas `Q: pergunta | resposta` logo depois do título são as perguntas. Um id que não é `nível-aula` (como `1-example`, o diálogo de teste do Pa2) não aparece em aula nenhuma: serve para testar o player.
 - O MP3 fica em `skills/mandarinmaxxing/listening/hsk-N/` e é servido pelo jsDelivr; o ZIP da skill não leva os MP3.
-- Na última parte, o `course.py part` imprime a linha `AUDIO` com até 3 gravações, cada uma com as falas, as palavras e as perguntas. O tutor escreve, para cada uma:
+- Na última parte, o `course.py part` imprime a linha `AUDIO` com até 3 gravações, cada uma com as falas, as palavras e as perguntas. **Um por vez** (decisão do Eduardo, 18/12): o tutor manda o áudio 1 com as perguntas, o aluno responde, o tutor corrige e já manda o próximo; o fechamento vem depois do último. Se o aluno pede o áudio antes, `course.py audio <curso>` dá os mesmos diálogos. O tutor escreve, para cada um:
 
 ```html
 <div data-mmx="audio" data-id="1-7" data-head="Áudio|Ouça e responda em chinês|Transcrição">
@@ -86,26 +86,17 @@ O id é `nível-aula` ou `nível-aula` + letra; o arquivo é um caminho em `list
 
 ## Como fazer o áudio de uma aula
 
-O curso inteiro foi gravado em 18/12/2026 com as vozes A Yating Lin e B Evan Zhao; o caminho usado está em `tools/audio/README.md`. Os passos abaixo são o jeito antigo, fala por fala, que ainda serve para uma gravação avulsa.
-
-1. Escrever os diálogos seguindo o **guia** (`docs/guia-conteudo.md`): três por aula, cenas do dia a dia, só palavras já vistas (mais nomes próprios oficiais e expressões de fala), perguntas sobre os detalhes. Eles ficam em `dialogues/hsk-N.md` e passam pelo `python3 tools/check_dialogues.py N`.
-2. Gravar **fala por fala** no ElevenLabs, modelo `eleven_v4`: A com a Yun (`4AfodMgwXps9oZFhHzoj`, mulher) e B com a "Yun - Calm Mature Mandarin" (`t0rw9qQF814RSPRK0vm2`, homem).
-3. Juntar as falas com 0,6 s de pausa num MP3 só, em `listening/hsk-N/N-aula.mp3`.
-4. Escrever o diálogo em `listening/hsk-N.md`, com os blocos entre colchetes e o pinyin de cada bloco.
-5. `python3 tools/listening.py N N-aula` acha o início de cada fala pelas pausas (macOS, Python até 3.12).
-6. `python3 tools/build_data.py` e `python3 tools/test_scripts.py`.
-7. Ouvir e conferir num ZIP de teste (`sh tools/build.sh test`), dentro do chat do Claude.
+O curso inteiro foi gravado em 18/12/2026 (A Yating Lin, B Evan Zhao). Para gravar de novo um nível ou uma aula, siga `tools/audio/README.md`: escrever os diálogos em `dialogues/hsk-N.md` pelo guia (`docs/guia-conteudo.md`) e conferir com `python3 tools/check_dialogues.py N`; gerar por lotes no ElevenLabs (`eleven_v4`, uma geração por lote); cortar e montar com `tools/audio/`; publicar na branch do nível em `mandarinmaxxing-audio`; atualizar `listening/hsk-N.md` com `tools/audio/write_listening.py` e os commits em `PHRASES` (`mmx.js`); `python3 tools/build_data.py`, `python3 tools/test_scripts.py` e um ZIP de teste.
 
 ## Checklist para refazer uma aula
 
 - [ ] Mapa (`maps/hsk-N.md`): blocos de 2 a 4 palavras que formam frases juntas; `check_map.py` sem aviso.
 - [ ] Frases úteis (`chunks/hsk-N.md`): só palavras vistas, nenhuma frase que é só uma palavra da tabela; `check_anchors.py N` sem aviso.
-- [ ] Diálogo e MP3 (`listening/`), seguindo os passos acima.
+- [ ] Diálogos e MP3, seguindo os passos acima.
 - [ ] `build_data.py` e `test_scripts.py`.
 - [ ] Revisão por nativo das frases e do diálogo.
 - [ ] ZIP de teste e uma parte feita no chat.
 
 ## Em aberto
 
-- Um áudio por aula (hoje) ou um por parte.
 - Da aula 8 em diante: frases prontas no repositório (como da 1 à 7) ou escritas pelo tutor.

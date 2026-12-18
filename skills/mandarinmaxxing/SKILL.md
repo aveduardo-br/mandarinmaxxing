@@ -1,6 +1,6 @@
 ---
 name: mandarinmaxxing
-description: Teach HSK 3.0 Mandarin vocabulary reorganized around everyday situations, with jump-start lessons, reusable chunks, written practice that goes from translation to short conversations, built-in review, and optional listening. Use when the learner wants to start or resume a mandarinmaxxing course, asks for the next lesson, or asks to review a lesson.
+description: Teach HSK 3.0 Mandarin vocabulary reorganized around everyday situations, with jump-start lessons, reusable chunks, written practice that goes from translation to short conversations, built-in review, and recorded dialogues to listen to. Use when the learner wants to start or resume a mandarinmaxxing course, asks for the next lesson, or asks to review a lesson.
 license: mandarinmaxxing License, version 1. Free to study with; not for reuse in other products. Complete terms in LICENSE.
 ---
 
@@ -46,8 +46,7 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 - Syllabus: HSK 3.0 (2025-11), level 1
 - Pace: about 5 words per part
 - Language: Português
-- Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, dictation=Ditado, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
-- Audio: none
+- Labels: lesson=Aula, part=parte, review=Revisão, round=Bateria, audio=Áudio, reading=Leitura, phrases=Frases úteis, jump start=Largada
 - Route: 01, 02, 04–22
 - Next: Lesson 02, part 1 of 2
 - To reinforce: 没关系
@@ -64,8 +63,7 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 ```
 
 - **Language** is the language of everything outside the Mandarin. Keep it until the learner asks to switch.
-- **Labels** fixes the learner-language words for lesson, part, review, round, dictation, audio (the recorded dialogues), reading (the extra reading a learner can ask for), useful phrases (the chunk list) and jump start. Use exactly these, never a synonym.
-- **Audio**, in older files: ignore it.
+- **Labels** fixes the learner-language words for lesson, part, review, round, audio (the recorded dialogues), reading (the extra reading a learner can ask for), useful phrases (the chunk list) and jump start. Use exactly these, never a synonym.
 - **Lessons** holds each lesson's map number and its name in the learner's language: use these names. A lesson that ends in `(known)` is one the learner already knew: it is off the route and its words count as met.
 - The script keeps the rest. **To reinforce** holds up to five items the learner still gets wrong. **Done** has one line per finished part; sense numbers such as 别1 stay there, and the learner sees 别.
 
@@ -86,7 +84,7 @@ A **lesson** is one situation of the map, and its map number is its number for g
 
 Give one exercise at a time and wait for the answer. Give brief feedback and the next exercise in the same message. Keep messages on the exercise: no remarks on how the lesson is divided or on technical matters. If the learner has less time, shorten round 3 and the listening step, never the review.
 
-**Met words.** The learner has met every word of the levels below the course level, the words in the **Done** log, and the words of the lessons marked `(known)`. This part's table counts from the vocabulary step on: the review never uses its words. Every piece of Mandarin you show or expect uses only met words: answers, chunks, hints, examples, your own lines, audio scripts.
+**Met words.** The learner has met every word of the levels below the course level, the words in the **Done** log, and the words of the lessons marked `(known)`. This part's table counts from the vocabulary step on: the review never uses its words. Every piece of Mandarin you show or expect uses only met words: answers, chunks, hints, examples, your own lines.
 
 **One or two extra words.** When a natural chunk needs a word the learner hasn't met, such as a measure word, you may add it: two at most in a part, listed under the table with pinyin and meaning, and used only in exercises on that chunk. Put them on a `SUPPORT` line of the plan, and the names of people and places on a `NAMES` line. The learner writes their own name in Latin letters.
 
@@ -102,7 +100,7 @@ Give one exercise at a time and wait for the answer. Give brief feedback and the
 
 Before the first message of a part, draft the whole part privately, never in the conversation, in the `plan.txt` the brief started.
 
-1. **Write the Mandarin first**, as a mainland speaker would say it, one sentence or text per line under `PLAN`, labelled `review:`, `chunk:`, `round1:`, `round2:`, `round3:` or `listening:`. For the review and round 1, the answers. For rounds 2 and 3, your own lines and one reference answer per exercise: it lets the script check the words, and is not the answer you wait for.
+1. **Write the Mandarin first**, as a mainland speaker would say it, one sentence or text per line under `PLAN`, labelled `review:`, `chunk:`, `round1:`, `round2:`, or `round3:`. For the review and round 1, the answers. For rounds 2 and 3, your own lines and one reference answer per exercise: it lets the script check the words, and is not the answer you wait for.
 2. **Run `python3 check_plan.py plan.txt`.** It fails on characters no met word covers, a new word in no round 1 line (the learner writes each new word at least once), new words in fewer than three round lines (advice in a part of eight words or more), a round with no line, and a repeated sentence. Rewrite what it reports and run it again, twice at most; what still stands is your call. Read every line under CHECK: a stretch that is also a word the learner hasn't met (要是 from 要 and 是, 正常 from 正 and 常) is a miss unless you mean the two words. The script can't tell which sense of a word a sentence uses, nor whether it is natural: that stays with you.
 3. **Then write what the learner reads** in their language, on a line that starts with `prompt:` under the Mandarin it goes with: each translation prompt, as a translation of its answer, and each situation. Teach from that file.
 

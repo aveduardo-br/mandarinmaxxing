@@ -44,11 +44,10 @@ If you start the skill outside a project, it shows you these same steps and offe
 
 ## Set up your course
 
-The first message is a short card with three choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
+The first message is a short card with two choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
 
 - **Level.** New to Mandarin? Start with HSK 1, lesson 1. If you've studied before, name the level or the lesson you want to pick up from, and tell the skill which earlier lessons you already know: it counts their words as known and reminds you of them when they come up.
 - **Pace.** How many new words each part brings, from 1 to 10: light is about 3, 5 is the default, intense is 7 or more. Parts are built from whole groups of two to four words, so some come out a word or two shorter or longer, and paces 1 and 2 give the same parts as 3. When a part ends early, as in the first lessons, the skill offers the next part right away.
-- **Audio.** Optional. See below.
 
 Then the skill shows you the full list of lessons for your level and how long it should take. You can move lessons around before you start, for example to study food before phone calls.
 

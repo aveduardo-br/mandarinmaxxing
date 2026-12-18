@@ -6,7 +6,8 @@
      After the word lines, an <h3> (the useful-phrases label) and one <p> per chunk, "Hanzi = meaning": each is
      drawn as a block under the table, with the chunk's pinyin from the data when it is one of the ready-made ones.
      Without this file, or without the data, the block still reads: the title and one line per word.
-   - The lesson's audio (prototype, not yet in the lessons): <div data-mmx="audio" data-id="1-1">, see audio() below.
+   - The lesson's recorded dialogues, in its last part: <div data-mmx="audio" data-id="1-1a">, see audio() below.
+   - A small speaker plays each word of the table and each ready-made useful phrase.
    - The course index: <section data-mmx="index">, printed by course.py index, see courseIndex() below.
    - The setup card: <section id="mandarinmaxxing-setup"> in setup.md, drawn as the Paper design's Pa4. */
 (function () {
@@ -357,6 +358,7 @@
       '#mandarinmaxxing-vocab .mm-b.mm-lit{opacity:1}' +
       // the phrase's speaker, forced back from the chat's own button look like the player's
       '#mandarinmaxxing-vocab .mm-kplay{all:unset;' + ['width:26px', 'height:26px', 'margin:2px 10px 0 0', 'display:flex', 'align-items:center', 'justify-content:center', 'flex-shrink:0', 'border-radius:50%', 'cursor:pointer', 'color:var(--soft)', 'background:color-mix(in srgb,currentColor 10%,transparent)', 'border:0', 'padding:0', 'box-shadow:none'].map(function (x) { return x + ' !important'; }).join(';') + '}' +
+      '#mandarinmaxxing-vocab .mm-wplay{display:inline-flex !important;vertical-align:middle !important;margin:0 12px 0 0 !important}' + '#mandarinmaxxing-vocab .mm-wplay + span[lang]{vertical-align:middle}' +
       '#mandarinmaxxing-vocab .mm-kplay:hover,' + '#mandarinmaxxing-vocab .mm-kplay.mm-on{color:var(--strong) !important}' +
       '#mandarinmaxxing-vocab .mm-kplay:focus-visible{outline:1px solid var(--soft) !important;outline-offset:2px}' +
       '#mandarinmaxxing-vocab .mm-kplay:disabled{opacity:.35 !important;cursor:default !important}' +
@@ -428,9 +430,19 @@
     function speak(word) {
       if (!word.sound || typeof Audio === 'undefined') return;
       if (player) { player.pause(); }
+      // one sound at a time on the page: a phrase or a dialogue that is playing stops
+      if (phraseSound && !phraseSound.paused) phraseSound.pause();
+      players.forEach(function (other) { if (!other.paused) other.pause(); });
       player = new Audio(AUDIO + encodeURIComponent(word.sound) + '.mp3');
+      var button = word.button, done = function () { if (button) button.classList.remove('mm-on'); };
+      if (button) {
+        button.classList.add('mm-on');
+        player.addEventListener('ended', done);
+        player.addEventListener('pause', done);
+        player.addEventListener('error', done);
+      }
       var started = player.play();
-      if (started && started.catch) started.catch(function () {});
+      if (started && started.catch) started.catch(done);
     }
 
     var HAN = /[㐀-鿿]/;
@@ -455,6 +467,17 @@
       if (SILENT[text] && SILENT[text].indexOf(said) > -1) sound = '';
       var word = { el: w, cells: cells, busy: false, sound: HAN.test(text) ? sound : '' };
       words.push(word);
+      // a small speaker before the word plays it too (18/12/2026): clicking the Hanzi isn't obvious to everyone
+      if (word.sound && w.parentNode) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'mm-kplay mm-wplay';
+        b.setAttribute('aria-label', 'Play ' + text);
+        b.innerHTML = SPEAKER;
+        b.addEventListener('click', function (e) { e.stopPropagation(); speak(word); });
+        w.parentNode.insertBefore(b, w);
+        word.button = b;
+      }
       w.addEventListener('click', function () { speak(word); });
       w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') speak(word); });
     });
