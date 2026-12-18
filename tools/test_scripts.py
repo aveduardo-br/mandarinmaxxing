@@ -6,6 +6,7 @@ Each case is a small course file or plan with the result it must give: the exit 
 a piece of the output. Most come from defects found in the reviews of November 2026.
 """
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -184,10 +185,14 @@ def main():
         print('FAIL web/data: ' + stale.stdout.strip())
     # the written dialogues (dialogues/hsk-N.md) pass, and the checker catches a word not met and a lesson word left out
     sys.path.insert(0, os.path.join(ROOT, 'tools')); import check_dialogues as dia
-    for level in range(1, 5):
-        if dia.check(level, quiet=True):
+    import check_level
+    for level in range(1, 5):  # anchors, useful phrases and dialogues of each level (docs/guia-conteudo.md)
+        if check_level.scoreboard(level, quiet=True):
             failed += 1
-            print(f'FAIL dialogues/hsk-{level}.md: run python3 tools/check_dialogues.py {level}')
+            print(f'FAIL level {level}: run python3 tools/check_level.py {level}')
+    if check_level.order_problems({1: {}, 2: {}}, {2: [], 3: []}) != [3] or '嗯' not in dia.extras() or any(not re.fullmatch(r'[㐀-鿿]+', e) for e in dia.extras()):
+        failed += 1
+        print('FAIL check_level: dialogues before the phrases, or the expressions list')
     good = '## 1-1a | test\nQ: q | 再见\nA | [你好]！[谢谢]！[不客气]。 | nǐ hǎo / xièxie / bú kèqi\nB | [对不起]，[没关系]，[您好]，[没事]，[再见]。 | duìbuqǐ / méi guānxi / nín hǎo / méishì / zàijiàn\n'
     for name, text, want in (('a dialogue that keeps the rules', good, 0),
                               ('a word the learner has not met', good.replace('[再见]。', '[再见]，[老师]。').replace('zàijiàn\n', 'zàijiàn / lǎoshī\n'), 1),
@@ -202,7 +207,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 8 + 4 + 5
+    total = len(COURSE) + len(PLAN) + 8 + 4 + 5 + 1
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 

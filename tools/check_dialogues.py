@@ -1,7 +1,7 @@
 """Check the written dialogues of a level against its map, before they are recorded.
 usage: python3 tools/check_dialogues.py 1        (level number)
 
-dialogues/hsk-N.md holds the lessons' dialogues (the template is docs/molde-dialogos.md). One `## id | scene`
+dialogues/hsk-N.md holds the lessons' dialogues (the guide is docs/guia-conteudo.md). One `## id | scene`
 heading per dialogue, the id being level-lesson plus a letter (1-7a, 1-7b, 1-7c); then `Q: question | answer` lines
 and one line per spoken line, `A|B | Hanzi with [blocks] | pinyin per block, split by / `.
 
@@ -56,7 +56,8 @@ def extras():
         for l in open(path, encoding='utf-8'):
             if l.count('|') >= 2 and not l.startswith('#'):
                 zh, py, meaning = [x.strip() for x in l.split('|')[:3]]
-                found[zh] = meaning
+                if re.fullmatch(r'[㐀-鿿]+', zh):  # not the line that explains the format
+                    found[zh] = meaning
     return found
 
 

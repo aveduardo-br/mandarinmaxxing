@@ -85,7 +85,7 @@ O id é `nível-aula`; os números são o início de cada fala e a duração, em
 
 ## Como fazer o áudio de uma aula
 
-1. Escrever os diálogos seguindo o **molde** (`docs/molde-dialogos.md`): três por aula, cenas do dia a dia, só palavras já vistas (mais nomes próprios oficiais e expressões de fala), perguntas sobre os detalhes. Eles ficam em `dialogues/hsk-N.md` e passam pelo `python3 tools/check_dialogues.py N`.
+1. Escrever os diálogos seguindo o **guia** (`docs/guia-conteudo.md`): três por aula, cenas do dia a dia, só palavras já vistas (mais nomes próprios oficiais e expressões de fala), perguntas sobre os detalhes. Eles ficam em `dialogues/hsk-N.md` e passam pelo `python3 tools/check_dialogues.py N`.
 2. Gravar **fala por fala** no ElevenLabs, modelo `eleven_v4`: A com a Yun (`4AfodMgwXps9oZFhHzoj`, mulher) e B com a "Yun - Calm Mature Mandarin" (`t0rw9qQF814RSPRK0vm2`, homem).
 3. Juntar as falas com 0,6 s de pausa num MP3 só, em `listening/hsk-N/N-aula.mp3`.
 4. Escrever o diálogo em `listening/hsk-N.md`, com os blocos entre colchetes e o pinyin de cada bloco.

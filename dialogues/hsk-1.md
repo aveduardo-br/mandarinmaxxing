@@ -1,6 +1,6 @@
 # HSK 1 dialogues
 
-Written dialogues for the lessons' audio, before recording (template: docs/molde-dialogos.md). One
+Written dialogues for the lessons' audio, before recording (guide: docs/guia-conteudo.md). One
 `## id | scene` heading per dialogue, the id being level-lesson plus a letter (1-7a, 1-7b, 1-7c); `Q: question |
 expected answer` lines (in English; the tutor asks them in the learner's language, the learner answers in Chinese);
 then one line per spoken line, `speaker | Hanzi | pinyin`, as in listening/hsk-1.md: A is the woman's voice, B the
