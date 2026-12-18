@@ -66,7 +66,7 @@ Not yet read by a native speaker.
 4-3.3 | [另外]，[别忘了][带伞]。 | lìngwài / bié wàng le / dài sǎn | also / don't forget / to bring an umbrella
 4-3.3 | [我不能][同时][做两件事]。 | wǒ bù néng / tóngshí / zuò liǎng jiàn shì | I can't / at the same time / do two things
 4-3.3 | [天气不好]，[加上][我很累]，[就没去]。 | tiānqì bù hǎo / jiāshàng / wǒ hěn lèi / jiù méi qù | the weather was bad / plus / I was tired / so I didn't go
-4-3.4 | [你能][给我一个例子吗]？ | nǐ néng / gěi wǒ yí ge lìzi ma | can you / give me an example
+4-3.4 | [有没有][例子]？ | yǒu méiyǒu / lìzi | is there / an example
 4-3.4 | [很多水果]，[例如][苹果]、[香蕉][等]。 | hěn duō shuǐguǒ / lìrú / píngguǒ / xiāngjiāo / děng | lots of fruit / for example / apples / bananas / and so on
 4-3.5 | [这][并不难]。 | zhè / bìng bù nán | this / isn't hard at all
 4-3.5 | [不光][是我]，[大家都][这么想]。 | bùguāng / shì wǒ / dàjiā dōu / zhème xiǎng | not only / me / everyone / thinks so
@@ -216,7 +216,7 @@ Not yet read by a native speaker.
 ## 10
 4-10.1 | [别伤心了]。 | bié shāngxīn le | don't be sad
 4-10.1 | [我对他][很失望]。 | wǒ duì tā / hěn shīwàng | I'm / very disappointed in him
-4-10.1 | [他的心][很好]。 | tā de xīn / hěn hǎo | he has / a good heart
+4-10.1 | [他这个人][心很好]。 | tā zhège rén / xīn hěn hǎo | he's someone / with a good heart
 4-10.2 | [真可惜]！ | zhēn kěxī | what a pity!
 4-10.2 | [我好后悔]！ | wǒ hǎo hòuhuǐ | I really regret it!
 4-10.2 | [我错过了][最后一班车]。 | wǒ cuòguò le / zuìhòu yì bān chē | I missed / the last bus
@@ -367,7 +367,7 @@ Not yet read by a native speaker.
 4-17.4 | [袜子][破了]。 | wàzi / pò le | the sock / has a hole
 4-17.4 | [这双皮鞋][多少钱]？ | zhè shuāng píxié / duōshao qián | these leather shoes / how much
 4-17.5 | [我该][理发了]。 | wǒ gāi / lǐfà le | I need / a haircut
-4-17.5 | [你看][你的样子]！ | nǐ kàn / nǐ de yàngzi | look / at the state of you!
+4-17.5 | [你看你][这个样子]！ | nǐ kàn nǐ / zhège yàngzi | look at you / in this state!
 4-17.5 | [照照镜子]！ | zhàozhao jìngzi | look in the mirror!
 4-17.5 | [真美]！ | zhēn měi | so beautiful!
 
@@ -621,7 +621,7 @@ Not yet read by a native speaker.
 4-31.3 | [警察][在喊你]。 | jǐngchá / zài hǎn nǐ | the police officer / is calling you
 4-31.3 | [你别喊]！ | nǐ bié hǎn | stop shouting
 4-31.4 | [停车场][满了]。 | tíngchēchǎng / mǎn le | the parking lot / is full
-4-31.4 | [那边][有一个空车位]。 | nàbiān / yǒu yí ge kōng chēwèi | over there / there's a free spot
+4-31.4 | [那边][有一个车位][是空的]。 | nàbiān / yǒu yí ge chēwèi / shì kōng de | over there / there's a spot / that's free
 4-31.4 | [我骑电动车][上班]。 | wǒ qí diàndòngchē / shàngbān | I ride an e-bike / to work
 4-31.4 | [电动车][没电了]。 | diàndòngchē / méi diàn le | the e-bike / is out of battery
 4-31.5 | [速度][太快了]！ | sùdù / tài kuài le | the speed / is too fast
@@ -653,7 +653,7 @@ Not yet read by a native speaker.
 4-32.5 | [我们][提前走吧]。 | wǒmen / tíqián zǒu ba | let's / leave early
 4-32.5 | [时间表][在哪儿]？ | shíjiānbiǎo / zài nǎr | the timetable / where is it
 4-32.6 | [我们][赶上了]！ | wǒmen / gǎnshàng le | we / made it!
-4-32.6 | [飞机][推迟了]。 | fēijī / tuīchí le | the flight / is delayed
+4-32.6 | [会议][推迟了]。 | huìyì / tuīchí le | the meeting / was postponed
 4-32.6 | [你来得][真及时]！ | nǐ lái de / zhēn jíshí | you came / just in time!
 
 ## 33
@@ -692,7 +692,7 @@ Not yet read by a native speaker.
 4-35.3 | [去海边][度假]。 | qù hǎibiān / dùjià | to the beach / on vacation
 4-35.3 | [景区][很大]。 | jǐngqū / hěn dà | the park / is huge
 4-35.4 | [这儿的风景][很美丽]。 | zhèr de fēngjǐng / hěn měilì | the scenery here / is beautiful
-4-35.4 | [什么][吸引你]？ | shénme / xīyǐn nǐ | what / draws you
+4-35.4 | [这儿][什么最吸引你]？ | zhèr / shénme zuì xīyǐn nǐ | here / what draws you most
 4-35.5 | [他背着][一个大背包]。 | tā bēi zhe / yí ge dà bēibāo | he's carrying / a big backpack
 4-35.5 | [我背不动了]。 | wǒ bēi bu dòng le | I can't carry it anymore
 4-35.6 | [景色][真好]！ | jǐngsè / zhēn hǎo | the view / is great!
@@ -712,7 +712,7 @@ Not yet read by a native speaker.
 4-36.4 | [这条江][很长]。 | zhè tiáo jiāng / hěn cháng | this river / is long
 4-36.5 | [阳光][真好]！ | yángguāng / zhēn hǎo | the sunshine / is lovely!
 4-36.5 | [空气][很新鲜]。 | kōngqì / hěn xīnxiān | the air / is fresh
-4-36.5 | [城市的空气][污染了]。 | chéngshì de kōngqì / wūrǎn le | the city air / is polluted
+4-36.5 | [城市的空气][被污染了]。 | chéngshì de kōngqì / bèi wūrǎn le | the city air / has been polluted
 4-36.6 | [天上][有很多星星]。 | tiān shang / yǒu hěn duō xīngxing | in the sky / there are lots of stars
 4-36.6 | [今天][云很多]。 | jīntiān / yún hěn duō | today / it's very cloudy
 4-36.6 | [我们][要保护地球]。 | wǒmen / yào bǎohù dìqiú | we / must protect the planet
@@ -733,7 +733,7 @@ Not yet read by a native speaker.
 4-37.4 | [天凉了]。 | tiān liáng le | it's gotten chilly
 4-37.4 | [温度][下降了]。 | wēndù / xiàjiàng le | the temperature / has dropped
 4-37.4 | [明天][还是高温]。 | míngtiān / hái shì gāowēn | tomorrow / still a heat wave
-4-37.5 | [风][吹得][很冷]。 | fēng / chuī de / hěn lěng | the wind / blows / cold
+4-37.5 | [风][吹得][人很冷]。 | fēng / chuī de / rén hěn lěng | the wind / blows so / you feel cold
 4-37.5 | [这儿的冬天][很寒冷]。 | zhèr de dōngtiān / hěn hánlěng | winters here / are bitter
 
 ## 38
@@ -823,7 +823,7 @@ Not yet read by a native speaker.
 4-43.1 | [这件事][谁负责]？ | zhè jiàn shì / shéi fùzé | this matter / who's in charge
 4-43.1 | [我们部门][人很少]。 | wǒmen bùmén / rén hěn shǎo | our department / is small
 4-43.2 | [今天][又要加班]。 | jīntiān / yòu yào jiābān | today / overtime again
-4-43.2 | [任务][太多了]。 | rènwu / tài duō le | too many / tasks
+4-43.2 | [任务][太多了]。 | rènwu / tài duō le | tasks / way too many
 4-43.2 | [一定要][按时完成]。 | yídìng yào / ànshí wánchéng | it must / be done on time
 4-43.3 | [我下个星期][出差]。 | wǒ xià ge xīngqī / chūchāi | next week I'm / on a business trip
 4-43.3 | [我来安排]。 | wǒ lái ānpái | I'll arrange it
@@ -866,7 +866,7 @@ Not yet read by a native speaker.
 4-45.5 | [重点][是什么]？ | zhòngdiǎn / shì shénme | the main point / what is it
 4-45.5 | [你说明一下]。 | nǐ shuōmíng yíxià | explain it
 4-45.5 | [他提出了][一个问题]。 | tā tíchū le / yí ge wèntí | he raised / a question
-4-45.6 | [情况][怎么样]？ | qíngkuàng / zěnmeyàng | how / are things
+4-45.6 | [情况][怎么样]？ | qíngkuàng / zěnmeyàng | the situation / how is it
 4-45.6 | [你刚才][提到]…… | nǐ gāngcái / tídào | you just / mentioned
 4-45.6 | [有什么坏处]？ | yǒu shénme huàichù | what's the downside
 
@@ -885,14 +885,14 @@ Not yet read by a native speaker.
 4-46.5 | [我们][提供早饭]。 | wǒmen / tígōng zǎofàn | we / provide breakfast
 4-46.5 | [通过调查][我们知道了]…… | tōngguò diàochá / wǒmen zhīdào le | through the survey / we learned
 4-46.6 | [我们][不断努力]。 | wǒmen / búduàn nǔlì | we / keep working hard
-4-46.6 | [加快一点儿]！ | jiākuài yìdiǎnr | speed it up a bit!
+4-46.6 | [我们][得加快一点儿了]。 | wǒmen / děi jiākuài yìdiǎnr le | we / need to speed up a bit
 4-46.7 | [这个做法][很好]。 | zhège zuòfǎ / hěn hǎo | this approach / is good
 4-46.7 | [要][加强练习]。 | yào / jiāqiáng liànxí | you need / more practice
 4-46.8 | [实际上][很复杂]。 | shíjìshang / hěn fùzá | actually / it's complicated
 4-46.8 | [起到了][作用]。 | qǐdào le / zuòyòng | it / had an effect
 
 ## 47
-4-47.1 | [生意][怎么样]？ | shēngyi / zěnmeyàng | how's / business
+4-47.1 | [生意][怎么样]？ | shēngyi / zěnmeyàng | business / how's it going
 4-47.1 | [竞争][很大]。 | jìngzhēng / hěn dà | the competition / is tough
 4-47.1 | [他们][推出了][新的]。 | tāmen / tuīchū le / xīn de | they / launched / a new one
 4-47.2 | [他在工厂][工作]。 | tā zài gōngchǎng / gōngzuò | he works / in a factory
@@ -901,19 +901,19 @@ Not yet read by a native speaker.
 4-47.3 | [这个数字][不对]。 | zhège shùzì / bú duì | this number / is wrong
 4-47.3 | [你][算一下]。 | nǐ / suàn yíxià | you / work it out
 4-47.3 | [算了]。 | suàn le | forget it
-4-47.4 | [增长了][两倍]。 | zēngzhǎng le / liǎng bèi | it grew / twofold
+4-47.4 | [增长了][两倍]。 | zēngzhǎng le / liǎng bèi | it grew / by 200% (it tripled)
 4-47.4 | [经济][不太好]。 | jīngjì / bú tài hǎo | the economy / isn't great
 4-47.5 | [人][增加了]。 | rén / zēngjiā le | the number of people / went up
 4-47.5 | [数量][太多了]。 | shùliàng / tài duō le | the quantity / is too large
 4-47.6 | [人数][减少了]。 | rénshù / jiǎnshǎo le | the number of people / dropped
 4-47.6 | [只有少数人][知道]。 | zhǐ yǒu shǎoshù rén / zhīdào | only a few people / know
-4-47.7 | [广告][太多了]！ | guǎnggào / tài duō le | too many / ads!
+4-47.7 | [广告][太多了]！ | guǎnggào / tài duō le | ads / way too many!
 4-47.7 | [降低费用]。 | jiàngdī fèiyong | cut costs
 4-47.8 | [多数人][同意]。 | duōshù rén / tóngyì | most people / agree
 4-47.8 | [这样的事][很普遍]。 | zhèyàng de shì / hěn pǔbiàn | this kind of thing / is common
 
 ## 48
-4-48.1 | [我们][举办一个晚会]。 | wǒmen / jǔbàn yí ge wǎnhuì | we're / throwing a party
+4-48.1 | [我们要][举办一个晚会]。 | wǒmen yào / jǔbàn yí ge wǎnhuì | we're going to / throw a party
 4-48.1 | [在大厅][等你]。 | zài dàtīng / děng nǐ | in the lobby / waiting for you
 4-48.1 | [这场比赛][很好看]。 | zhè chǎng bǐsài / hěn hǎokàn | this match / is great
 4-48.2 | [比赛][取消了]。 | bǐsài / qǔxiāo le | the match / was called off
@@ -953,7 +953,7 @@ Not yet read by a native speaker.
 4-50.2 | [太精彩了]！ | tài jīngcǎi le | that was amazing!
 4-50.2 | [剧院门口][见]。 | jùyuàn ménkǒu / jiàn | at the theater entrance / see you
 4-50.3 | [你看过京剧吗]？ | nǐ kàn guo jīngjù ma | have you ever seen Peking opera
-4-50.3 | [观众][很多]。 | guānzhòng / hěn duō | there's / a big audience
+4-50.3 | [观众][很多]。 | guānzhòng / hěn duō | the audience / is big
 4-50.4 | [这部电视剧][很感人]。 | zhè bù diànshìjù / hěn gǎnrén | this TV series / is moving
 4-50.4 | [这部电影][我看哭了]。 | zhè bù diànyǐng / wǒ kàn kū le | this movie / made me cry
 
@@ -972,7 +972,7 @@ Not yet read by a native speaker.
 ## 52
 4-52.1 | [你在看][什么小说]？ | nǐ zài kàn / shénme xiǎoshuō | what novel / are you reading
 4-52.1 | [他是][很著名的作家]。 | tā shì / hěn zhùmíng de zuòjiā | he's / a very famous writer
-4-52.2 | [内容][是什么]？ | nèiróng / shì shénme | what's it / about
+4-52.2 | [内容][是什么]？ | nèiróng / shì shénme | the content / what is it (what's it about)
 4-52.2 | [我在看杂志]。 | wǒ zài kàn zázhì | I'm reading a magazine
 4-52.3 | [作者][是谁]？ | zuòzhě / shì shéi | the author / who is it
 4-52.3 | [很有趣]！ | hěn yǒuqù | it's really fun!
