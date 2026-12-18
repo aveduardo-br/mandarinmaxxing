@@ -667,3 +667,158 @@ B | [妈妈]……[好吧]，[我回来]！ | māma / hǎo ba / wǒ huílai
 A | [好啊]！[你怎么回来]？[你爸爸开车去]？ | hǎo a / nǐ zěnme huílai / nǐ bàba kāichē qù
 B | [不要]，[不要]！[我坐出租车]。 | bú yào / bú yào / wǒ zuò chūzūchē
 A | [好的]！[你爸爸也很想你]！ | hǎo de / nǐ bàba yě hěn xiǎng nǐ
+
+## 1-17a | He's watching TV; she wants to go to the movies with everyone, but the film is on TV right now
+Q: What is he doing? | 正在看电视
+Q: Where does she want to go? | 电影院
+Q: Who else is going? | 大家
+Q: Why don't they go out in the end? | 电视也有这个电影
+A | [你在做什么]？ | nǐ zài zuò shénme
+B | [我正在看电视]。 | wǒ zhèngzài kàn diànshì
+A | [不要看电视了]！[我们去电影院]！ | bú yào kàn diànshì le / wǒmen qù diànyǐngyuàn
+B | [电影院]？[看什么电影]？ | diànyǐngyuàn / kàn shénme diànyǐng
+A | [一个中国电影]！[大家都去]。 | yí ge Zhōngguó diànyǐng / dàjiā dōu qù
+B | [哈哈]，[我正在看]！[电视也有]。 | hāha / wǒ zhèngzài kàn / diànshì yě yǒu
+A | [哦]？[那]……[我们在家看]！ | ò / nà / wǒmen zài jiā kàn
+
+## 1-17b | Karaoke night: he loves the song, she sings, he didn't hear because he was talking
+Q: Does he like the song? | 喜欢，很好听
+Q: Who sings? | 她
+Q: Did he hear her sing? | 没听见
+Q: Why not? | 他在说话
+A | [你喜欢听歌吗]？ | nǐ xǐhuan tīng gē ma
+B | [喜欢]！[这个歌很好听]。 | xǐhuan / zhège gē hěn hǎotīng
+A | [我唱这个]！ | wǒ chàng zhège
+B | [好啊]！[大家听]！ | hǎo a / dàjiā tīng
+A | [好听吗]？ | hǎotīng ma
+B | [对不起]，[我没听见]。[我在说话]。 | duìbuqǐ / wǒ méi tīngjiàn / wǒ zài shuōhuà
+A | [你]……[不要说话了]！[听我唱]！ | nǐ / bú yào shuōhuà le / tīng wǒ chàng
+
+## 1-17c | He had fun at Beihai Park and saw Lao Zhang, who was supposed to be in Shanghai
+Q: Where did he go yesterday? | 北海公园
+Q: Was it fun? | 很好玩儿
+Q: Who did he see? | 老张
+Q: Where did she think Lao Zhang was? | 上海
+A | [你昨天去哪儿玩了]？ | nǐ zuótiān qù nǎr wán le
+B | [我去北海公园了]。 | wǒ qù Běihǎi Gōngyuán le
+A | [好玩儿吗]？ | hǎowánr ma
+B | [很好玩儿]！[我看见老张了]。 | hěn hǎowánr / wǒ kànjiàn Lǎo Zhāng le
+A | [老张]？[他昨天不是在上海吗]？ | Lǎo Zhāng / tā zuótiān bú shì zài Shànghǎi ma
+B | [不是]！[我看见他了]，[他也看见我了]！ | bú shì / wǒ kànjiàn tā le / tā yě kànjiàn wǒ le
+A | [哈哈]！[老张]……[很好玩儿]！ | hāha / Lǎo Zhāng / hěn hǎowánr
+
+## 1-18a | He's freezing in snowy Beijing; she's in Hainan, where it's very hot
+Q: How is the weather in Beijing? | 非常冷
+Q: What is there in Beijing today? | 雪
+Q: Where is she? | 海南
+Q: How is the weather there? | 非常热
+A | [北京天气怎么样]？ | Běijīng tiānqì zěnmeyàng
+B | [非常冷]！[今天有雪]。 | fēicháng lěng / jīntiān yǒu xuě
+A | [雪]？[真好]！ | xuě / zhēn hǎo
+B | [真好]？[真冷]！[你呢]？[天气怎么样]？ | zhēn hǎo / zhēn lěng / nǐ ne / tiānqì zěnmeyàng
+A | [我在海南]，[非常热]！[哈哈]！ | wǒ zài Hǎinán / fēicháng rè / hāha
+B | [哎呀]……[我也想去海南]！ | āiyā / wǒ yě xiǎng qù Hǎinán
+
+## 1-18b | A trip to the Great Wall tomorrow; she says the weather is fine, but Lao Zhang says heavy rain
+Q: Where do they want to go? | 长城
+Q: What does she say about tomorrow's weather? | 很好，不冷，不热
+Q: Who says it will rain? | 老张
+Q: When do they go in the end? | 今天
+A | [明天我们去长城]，[好吗]？ | míngtiān wǒmen qù Chángchéng / hǎo ma
+B | [明天天气怎么样]？ | míngtiān tiānqì zěnmeyàng
+A | [很好]！[不冷]，[不热]。 | hěn hǎo / bù lěng / bú rè
+B | [不下雨吗]？ | bú xià yǔ ma
+A | [不下雨]。 | bú xià yǔ
+B | [嗯]……[老张说明天有大雨]。 | ǹg / Lǎo Zhāng shuō míngtiān yǒu dà yǔ
+A | [大雨]？[哎呀]……[那我们今天去]！ | dà yǔ / āiyā / nà wǒmen jīntiān qù
+B | [今天]？[好啊]！ | jīntiān / hǎo a
+
+## 1-18c | A cold day: mom asks if he's cold; he's hot, because of all the hot tea
+Q: Is he cold? | 不冷
+Q: How is the weather today? | 非常冷
+Q: Why is he hot? | 他喝了很多热茶
+Q: What does mom want? | 热茶
+A | [你冷吗]？ | nǐ lěng ma
+B | [不冷]，[不冷]。 | bù lěng / bù lěng
+A | [真的]？[今天非常冷]。 | zhēn de / jīntiān fēicháng lěng
+B | [我不冷]！[我很热]！ | wǒ bù lěng / wǒ hěn rè
+A | [热]？[你喝了什么]？ | rè / nǐ hē le shénme
+B | [我喝了很多热茶]！ | wǒ hē le hěn duō rè chá
+A | [哈哈]，[好]！[我也要热茶]！ | hāha / hǎo / wǒ yě yào rè chá
+
+## 1-19a | He asks how to write a character; she writes it, but he wanted a different one
+Q: What does he want to know? | 这个字她会写吗
+Q: Which character does she write? | 你的你
+Q: Which one did he mean? | 您
+Q: Does she know how to write it? | 知道
+B | [我问你一个问题]，[好吗]？ | wǒ wèn nǐ yí ge wèntí / hǎo ma
+A | [好啊]！[什么问题]？ | hǎo a / shénme wèntí
+B | [这个字]……[你会写吗]？ | zhège zì / nǐ huì xiě ma
+A | [会]！[你]，[你好的你]。 | huì / nǐ / nǐ hǎo de nǐ
+B | [不对]，[不对]。[您好的您]！ | bú duì / bú duì / nín hǎo de nín
+A | [哦]！[您]！[我知道]。[我写一下]。 | ò / nín / wǒ zhīdào / wǒ xiě yíxià
+B | [对]！[谢谢]！[我再写一下]。 | duì / xièxie / wǒ zài xiě yíxià
+
+## 1-19b | Reading aloud from a book: he reads 汉语 instead of 汉字, she corrects him, and he reads it again
+Q: What is he reading? | 一本中文书
+Q: Did he read the character right? | 不对
+Q: What does she ask him to do? | 再读一下
+B | [这本书很好]！[我读一下]。 | zhè běn shū hěn hǎo / wǒ dú yíxià
+A | [好]。 | hǎo
+B | [我]……[喜欢]……[学习]……[汉语]！ | wǒ / xǐhuan / xuéxí / Hànyǔ
+A | [哈哈]，[不对]！[汉字]！[你再读一下]。 | hāha / bú duì / Hànzì / nǐ zài dú yíxià
+B | [我喜欢学习汉字]！ | wǒ xǐhuan xuéxí Hànzì
+A | [对了]！[很好]！[这本书你读一下]，[再读一下]！ | duì le / hěn hǎo / zhè běn shū nǐ dú yíxià / zài dú yíxià
+
+## 1-19c | His brother studies at Peking University; he has to ask what he studies, and it's Chinese
+Q: Where does his brother study? | 北京大学
+Q: Does B know what his brother studies? | 不知道
+Q: What does his brother study? | 中文
+Q: Why is A surprised? | 他是中国人，也学中文
+A | [你弟弟在哪儿读书]？ | nǐ dìdi zài nǎr dúshū
+B | [在北京大学]。 | zài Běijīng Dàxué
+A | [哇]！[他学什么]？ | wā / tā xué shénme
+B | [嗯]……[我不知道]。[我问一下]。 | ǹg / wǒ bù zhīdào / wǒ wèn yíxià
+A | [你不知道]？[哈哈]！ | nǐ bù zhīdào / hāha
+B | [我问了]：[他学中文]！ | wǒ wèn le / tā xué Zhōngwén
+A | [中文]？[他是中国人]，[也学中文]？ | Zhōngwén / tā shì Zhōngguó rén / yě xué Zhōngwén
+B | [是啊]！[中国人也要学习中文]！ | shì a / Zhōngguó rén yě yào xuéxí Zhōngwén
+
+## 1-20a | First day: she thinks he's a teacher; he's a student, a classmate
+Q: What does she think he is? | 老师
+Q: What is he really? | 学生，她的同学
+Q: Is there class today? | 有课
+A | [老师好]！ | lǎoshī hǎo
+B | [老师]？[我不是老师]，[我是学生]！ | lǎoshī / wǒ bú shì lǎoshī / wǒ shì xuésheng
+A | [哦]！[对不起]！[你也是这个学校的学生]？ | ò / duìbuqǐ / nǐ yě shì zhège xuéxiào de xuésheng
+B | [是啊]，[我们是同学]！ | shì a / wǒmen shì tóngxué
+A | [哈哈]，[同学好]！[今天上课吗]？ | hāha / tóngxué hǎo / jīntiān shàngkè ma
+B | [上课]。[王老师的课]。 | shàngkè / Wáng lǎoshī de kè
+A | [王老师]？[哪个是王老师]？ | Wáng lǎoshī / nǎge shì Wáng lǎoshī
+B | [嗯]……[我也不认识]！ | ǹg / wǒ yě bú rènshi
+
+## 1-20b | Catching up on younger siblings: his brother is already in college, her sister is in primary school
+Q: Is his brother a high school student? | 不是，是大学生
+Q: Which university? | 清华大学
+Q: What is her sister? | 小学生
+Q: Does her sister like school? | 喜欢
+A | [你弟弟是中学生吗]？ | nǐ dìdi shì zhōngxuéshēng ma
+B | [不是]，[他是大学生了]！ | bú shì / tā shì dàxuéshēng le
+A | [哇]！[哪个大学]？ | wā / nǎge dàxué
+B | [清华大学]。[你妹妹呢]？ | Qīnghuá Dàxué / nǐ mèimei ne
+A | [她是小学生]，[今年八岁]。 | tā shì xiǎoxuéshēng / jīnnián bā suì
+B | [她喜欢上学吗]？ | tā xǐhuan shàngxué ma
+A | [喜欢]！[有些同学不喜欢]，[她很喜欢]！ | xǐhuan / yǒuxiē tóngxué bù xǐhuan / tā hěn xǐhuan
+B | [哈哈]，[我弟弟也很喜欢中学]！ | hāha / wǒ dìdi yě hěn xǐhuan zhōngxué
+
+## 1-20c | Class is over; some classmates are going for tea, and even Teacher Wang is going
+Q: Is class over? | 下课了
+Q: Where was he going? | 朋友家
+Q: Who is going for tea? | 有的同学，王老师
+Q: Does he go in the end? | 去
+A | [下课了]！[你去哪儿]？ | xiàkè le / nǐ qù nǎr
+B | [我去朋友家]。 | wǒ qù péngyou jiā
+A | [有的同学去喝茶]，[你也去吗]？ | yǒude tóngxué qù hē chá / nǐ yě qù ma
+B | [喝茶]？[谁去]？ | hē chá / shéi qù
+A | [我们学校的大学生]，[也有王老师]！ | wǒmen xuéxiào de dàxuéshēng / yě yǒu Wáng lǎoshī
+B | [王老师也去]？[好啊]，[我也去]！ | Wáng lǎoshī yě qù / hǎo a / wǒ yě qù
