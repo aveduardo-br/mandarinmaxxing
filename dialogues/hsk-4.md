@@ -779,3 +779,254 @@ B | [鱼汤]？[我不喜欢][鱼的味]。 | yú tāng / wǒ bù xǐhuan / yú 
 A | [你闻闻]，[一点儿][都没有]。 | nǐ wénwen / yìdiǎnr / dōu méi yǒu
 B | [嗯]……[真的][没有]。[好吧]，[我喝]。 | ǹg / zhēn de / méi yǒu / hǎo ba / wǒ hē
 A | [先吃药]！[别忘了]！ | xiān chī yào / bié wàng le
+
+## 4-19a | He offers to cook and she worries about the oil; it turns out he used to be a chef
+Q: What does he cook? | 西红柿鸡蛋
+Q: What does she think he uses too much of? | 油
+Q: What was his job before? | 厨师
+Q: What does she decide at the end? | 以后每天他做饭
+B | [今天][我来做饭]！ | jīntiān / wǒ lái zuò fàn
+A | [你会吗]？[厨房][很小]，[你小心刀]。 | nǐ huì ma / chúfáng / hěn xiǎo / nǐ xiǎoxīn dāo
+B | [没问题]。[先做][西红柿鸡蛋]。 | méi wèntí / xiān zuò / xīhóngshì jīdàn
+A | [哇]，[你放了][这么多油]！ | wā / nǐ fàng le / zhème duō yóu
+B | [中餐][就是这样]。[相信我]。 | zhōngcān / jiù shì zhèyàng / xiāngxìn wǒ
+A | [好吧]……[嗯]！[真好吃]！[你怎么][这么厉害]？ | hǎo ba / ǹg / zhēn hǎochī / nǐ zěnme / zhème lìhai
+B | [哈哈]，[我以前][是厨师]！[在中国饭馆][工作了三年]。 | hāha / wǒ yǐqián / shì chúshī / zài Zhōngguó fànguǎn / gōngzuò le sān nián
+A | [什么]？[那][以后][每天][你做饭]！ | shénme / nà / yǐhòu / měi tiān / nǐ zuò fàn
+
+## 4-19b | A barbecue at home: he keeps saying the meat is still raw, and in the end it's overdone
+Q: What are they grilling? | 肉
+Q: What does she eat while she waits? | 馒头
+Q: What happened to the meat? | 烤得太久了
+A | [我们][在家][烤肉吧]！ | wǒmen / zài jiā / kǎo ròu ba
+B | [好啊]！[肉][我买]，[你准备][西红柿][和面包]。 | hǎo a / ròu / wǒ mǎi / nǐ zhǔnbèi / xīhóngshì / hé miànbāo
+A | [这片肉][熟了吗]？ | zhè piàn ròu / shú le ma
+B | [还没熟]，[还是生的]。[再等一会儿]。 | hái méi shú / hái shì shēng de / zài děng yíhuìr
+A | [我太饿了]……[先吃一个馒头]。 | wǒ tài è le / xiān chī yí ge mántou
+B | [别吃太多]，[还有很多食物]！ | bié chī tài duō / hái yǒu hěn duō shíwù
+A | [哎呀]，[你看]！[肉][烤得太久了]！ | āiyā / nǐ kàn / ròu / kǎo de tài jiǔ le
+B | [是你][说][还没熟的]！ | shì nǐ / shuō / hái méi shú de
+A | [我]？[是你说的]！[哈哈]，[那][我们][吃馒头吧]。 | wǒ / shì nǐ shuō de / hāha / nà / wǒmen / chī mántou ba
+
+## 4-19c | Her parents come to dinner tomorrow; her father only eats Chinese food, and he will learn it online
+Q: Who is coming tomorrow? | 她爸爸妈妈
+Q: What does her father eat? | 只吃中餐
+Q: Where will he learn to cook it? | 在网上
+Q: What will he buy tomorrow? | 一把新刀
+A | [我爸爸妈妈][明天][来吃饭]。[你做什么]？ | wǒ bàba māma / míngtiān / lái chī fàn / nǐ zuò shénme
+B | [我想][烤鱼]，[再做一个][西红柿鸡蛋]。 | wǒ xiǎng / kǎo yú / zài zuò yí ge / xīhóngshì jīdàn
+A | [我爸爸][只吃中餐]。[他不喜欢][烤的东西]。 | wǒ bàba / zhǐ chī zhōngcān / tā bù xǐhuan / kǎo de dōngxi
+B | [那][包饺子]？[我包得][不好]…… | nà / bāo jiǎozi / wǒ bāo de / bù hǎo
+A | [要不][我们][请一个厨师][来家里]？ | yàobù / wǒmen / qǐng yí ge chúshī / lái jiā li
+B | [太贵了]！[我自己做]，[我在网上学]。 | tài guì le / wǒ zìjǐ zuò / wǒ zài wǎng shang xué
+A | [哈哈]，[你真厉害]……[你能行吗]？ | hāha / nǐ zhēn lìhai / nǐ néng xíng ma
+B | [放心]！[不过][厨房里的刀][太小了]，[我明天][买一把新的]。 | fàngxīn / búguò / chúfáng li de dāo / tài xiǎo le / wǒ míngtiān / mǎi yì bǎ xīn de
+
+## 4-20a | They fight over the check, cash or phone; someone has already paid: her father, at another table
+Q: Who paid last time? | 他
+Q: How can they pay? | 现金或者手机支付
+Q: Who paid in the end? | 她爸爸
+A | [服务员]，[结账]！ | fúwùyuán / jiézhàng
+B | [我来付]！[今天][我请你]。 | wǒ lái fù / jīntiān / wǒ qǐng nǐ
+A | [不行]，[上次][你请了]。[这顿][我来]。 | bù xíng / shàng cì / nǐ qǐng le / zhè dùn / wǒ lái
+B | [你上个月][也请了我][一顿]。 | nǐ shàng ge yuè / yě qǐng le wǒ / yí dùn
+A | [服务员说][可以用现金][或者][手机支付]。 | fúwùyuán shuō / kěyǐ yòng xiànjīn / huòzhě / shǒujī zhīfù
+B | [我用现金]！ | wǒ yòng xiànjīn
+A | [等等]……[服务员说][已经][有人][付了]！ | děngdeng / fúwùyuán shuō / yǐjīng / yǒu rén / fù le
+B | [谁]？ | shéi
+A | [那边][那位先生]……[是我爸爸]！ | nàbiān / nà wèi xiānsheng / shì wǒ bàba
+
+## 4-20b | She wants fast food instead of the canteen; the canteen wins on price, and today the food is suddenly good
+Q: Why doesn't she want the canteen at first? | 菜太一般了
+Q: How much is one portion? | 十块
+Q: Why is the food good today? | 食堂换人了
+B | [午餐][去哪儿吃]？[食堂]？ | wǔcān / qù nǎr chī / shítáng
+A | [食堂的菜][太一般了]。[我们][去外面][吃快餐吧]。 | shítáng de cài / tài yìbān le / wǒmen / qù wàimiàn / chī kuàicān ba
+B | [快餐][不健康]。[而且][食堂][很便宜]，[一份][才十块]。 | kuàicān / bú jiànkāng / érqiě / shítáng / hěn piányi / yí fèn / cái shí kuài
+A | [好吧]，[那就][食堂]。 | hǎo ba / nà jiù / shítáng
+B | [你好]，[来两份][鱼]。 | nǐ hǎo / lái liǎng fèn / yú
+A | [今天的鱼][怎么这么好吃]？ | jīntiān de yú / zěnme zhème hǎochī
+B | [听说][食堂][换人了]。 | tīngshuō / shítáng / huàn rén le
+A | [那以后][每天][都来]！ | nà yǐhòu / měi tiān / dōu lái
+
+## 4-20c | A business dinner with baijiu: he can't drink, so she pours him water, and the manager thinks he drank the most
+Q: Where is the dinner? | 一家很好的餐厅
+Q: Why doesn't he drink baijiu? | 第二天早餐吃不下
+Q: What does she pour for him? | 水
+Q: What does the manager think? | 他喝得最多
+A | [今天的晚餐][在一家][很好的餐厅]，[经理][请客]。 | jīntiān de wǎncān / zài yì jiā / hěn hǎo de cāntīng / jīnglǐ / qǐng kè
+B | [我知道]。[听说][要喝白酒]。 | wǒ zhīdào / tīngshuō / yào hē báijiǔ
+A | [你能喝吗]？ | nǐ néng hē ma
+B | [我不能喝]。[每次][喝白酒]，[第二天][早餐][都吃不下]。 | wǒ bù néng hē / měi cì / hē báijiǔ / dì èr tiān / zǎocān / dōu chī bu xià
+A | [那][我给你][倒水]，[别人][看不出来]。 | nà / wǒ gěi nǐ / dào shuǐ / biérén / kàn bu chūlai
+B | [好办法]！ | hǎo bànfǎ
+A | [经理][在看你]……[他说][你喝得][最多]！ | jīnglǐ / zài kàn nǐ / tā shuō / nǐ hē de / zuì duō
+B | [哈哈]，[都是水]！ | hāha / dōu shì shuǐ
+A | [他说][下次][还让你][来]！ | tā shuō / xiàcì / hái ràng nǐ / lái
+
+## 4-21a | She buys snacks for movie night; he eats all the chocolate and cookies before the movie starts
+Q: What snacks did she buy? | 饼干、巧克力和汽水
+Q: What is left of the chocolate? | 袋子
+Q: What will she do next time? | 买两个
+A | [我们][看电影吧]，[我买了][很多零食]！ | wǒmen / kàn diànyǐng ba / wǒ mǎi le / hěn duō língshí
+B | [有什么]？ | yǒu shénme
+A | [饼干]、[巧克力]，[还有][汽水]。 | bǐnggān / qiǎokèlì / hái yǒu / qìshuǐ
+B | [哇]！[巧克力][给我]！ | wā / qiǎokèlì / gěi wǒ
+A | [少吃一点儿]，[那是我的]！ | shǎo chī yìdiǎnr / nà shì wǒ de
+A | [我的巧克力呢]？ | wǒ de qiǎokèlì ne
+B | [嗯]……[只剩][袋子了]。 | ǹg / zhǐ shèng / dàizi le
+A | [什么]？[你都吃光了]？[饼干呢]？ | shénme / nǐ dōu chī guāng le / bǐnggān ne
+B | [盒子][在这儿]……[里面][没有了]。 | hézi / zài zhèr / lǐmiàn / méi yǒu le
+A | [哎呀]！[下次][我买两个]！ | āiyā / xiàcì / wǒ mǎi liǎng ge
+
+## 4-21b | Buying grapes by the kilo; the tea sounds cheap until she learns a liang is fifty grams
+Q: How much is a kilo of grapes? | 十二块
+Q: How many kilos does she buy? | 两千克
+Q: How many grams is one liang? | 五十克
+Q: Does the stall sell wine? | 不卖
+A | [葡萄][怎么卖]？ | pútao / zěnme mài
+B | [十二块][一千克]。 | shí'èr kuài / yì qiānkè
+A | [很甜吗]？ | hěn tián ma
+B | [很甜]！[你先尝一个]。 | hěn tián / nǐ xiān cháng yí ge
+A | [嗯]，[真甜]！[给我][两千克]。[有袋子吗]？ | ǹg / zhēn tián / gěi wǒ / liǎng qiānkè / yǒu dàizi ma
+B | [有]。[这儿][还有茶叶]，[一两][二十块]。 | yǒu / zhèr / hái yǒu cháyè / yì liǎng / èrshí kuài
+A | [一两][是多少克]？ | yì liǎng / shì duōshao kè
+B | [五十克]。 | wǔshí kè
+A | [太贵了]！[不要了]。[对了]，[你们][有葡萄酒吗]？ | tài guì le / bú yào le / duì le / nǐmen / yǒu pútaojiǔ ma
+B | [哈哈]，[我们][只卖水果]，[不卖别的食品]！ | hāha / wǒmen / zhǐ mài shuǐguǒ / bú mài bié de shípǐn
+
+## 4-21c | He turns down every drink she offers, then wants the juice after all, and eyes the wine she bought for her father
+Q: What does she offer him first? | 果汁
+Q: Why is there no yogurt? | 喝光了
+Q: Whose is the wine? | 她爸爸的
+A | [冰箱里][还剩][一些果汁]，[你喝吗]？ | bīngxiāng li / hái shèng / yìxiē guǒzhī / nǐ hē ma
+B | [不喝]。[我想喝汽水]。 | bù hē / wǒ xiǎng hē qìshuǐ
+A | [汽水][不健康]。[喝酸奶吧]。 | qìshuǐ / bú jiànkāng / hē suānnǎi ba
+B | [酸奶][也喝光了]。 | suānnǎi / yě hē guāng le
+A | [那][喝茶吧]。[我买了][新茶叶]。 | nà / hē chá ba / wǒ mǎi le / xīn cháyè
+B | [茶]？[我还是][喝果汁吧]。 | chá / wǒ háishi / hē guǒzhī ba
+A | [哈哈]，[你刚才][说不喝]！ | hāha / nǐ gāngcái / shuō bù hē
+B | [现在][想喝了]。[对了]，[那些葡萄酒][是谁的]？ | xiànzài / xiǎng hē le / duì le / nàxiē pútaojiǔ / shì shéi de
+A | [别动]！[那是][我给爸爸买的]。 | bié dòng / nà shì / wǒ gěi bàba mǎi de
+
+## 4-22a | She haggles a bag down at the market, then learns she paid much more for the same bag at the mall
+Q: What was the first price? | 三百
+Q: What does she pay in the end? | 两百
+Q: Where did she buy the same bag before? | 在商场
+A | [这个包][多少钱]？ | zhège bāo / duōshao qián
+B | [三百]。[这是][好牌子]，[质量][很好]。 | sānbǎi / zhè shì / hǎo páizi / zhìliàng / hěn hǎo
+A | [这个价格][太贵了]。[能打折吗]？ | zhège jiàgé / tài guì le / néng dǎzhé ma
+B | [今天][降价]，[两百五]。 | jīntiān / jiàngjià / liǎngbǎi wǔ
+A | [两百]，[行吗]？[我是][老顾客了]。 | liǎngbǎi / xíng ma / wǒ shì / lǎo gùkè le
+B | [好吧]，[两百]。[有零钱吗]？ | hǎo ba / liǎngbǎi / yǒu língqián ma
+A | [有]。[这个牌子][在商场][多少钱]？ | yǒu / zhège páizi / zài shāngchǎng / duōshao qián
+B | [在商场][要五百]！ | zài shāngchǎng / yào wǔbǎi
+A | [真的]？[我上次][在商场][高价][买了一个]，[一样的]！ | zhēn de / wǒ shàng cì / zài shāngchǎng / gāojià / mǎi le yí ge / yíyàng de
+B | [哈哈]，[那][下次][来我这儿]！ | hāha / nà / xiàcì / lái wǒ zhèr
+
+## 4-22b | The boy's pocket money has run out; he spent it on a game, a "bargain"
+Q: How much pocket money did he get this month? | 一百块
+Q: What did he buy? | 一个游戏
+Q: How much did it cost? | 八十
+Q: What will his mother do next month? | 少给他
+B | [妈妈]，[我的零花钱][不够了]。 | māma / wǒ de línghuāqián / bú gòu le
+A | [不够]？[这个月][我给了你][一百块]！ | bú gòu / zhège yuè / wǒ gěi le nǐ / yìbǎi kuài
+B | [我买了][一些][学习用的东西]…… | wǒ mǎi le / yìxiē / xuéxí yòng de dōngxi
+A | [什么东西]？ | shénme dōngxi
+B | [嗯]……[一个游戏]。[打折的]，[很值]！ | ǹg / yí ge yóuxì / dǎzhé de / hěn zhí
+A | [游戏][也是学习]？ | yóuxì / yě shì xuéxí
+B | [低价][买的]！[以前][两百]，[现在][只要八十]！ | dījià / mǎi de / yǐqián / liǎngbǎi / xiànzài / zhǐ yào bāshí
+A | [不管][多便宜]，[钱][都不够了]。[下个月][少给你]！ | bùguǎn / duō piányi / qián / dōu bú gòu le / xià ge yuè / shǎo gěi nǐ
+
+## 4-22c | He hates shopping and agrees to come only to look; he comes home with three shirts
+Q: Why doesn't he like shopping? | 太累了
+Q: What is good about the new market? | 商品很多，价钱也不高
+Q: How many did he buy? | 三件
+A | [周末][去逛街吧]？ | zhōumò / qù guàng jiē ba
+B | [我不喜欢购物]，[太累了]。 | wǒ bù xǐhuan gòuwù / tài lèi le
+A | [新开了][一个市场]，[商品][很多]，[价钱][也不高]。 | xīn kāi le / yí ge shìchǎng / shāngpǐn / hěn duō / jiàqián / yě bù gāo
+B | [低价的东西][质量][不好]。 | dījià de dōngxi / zhìliàng / bù hǎo
+A | [不一定]。[我上次][买的衣服][就很好]。[值得][去看看]。 | bù yídìng / wǒ shàng cì / mǎi de yīfu / jiù hěn hǎo / zhídé / qù kànkan
+B | [好吧]。[不过][我只看]，[不购买]。 | hǎo ba / búguò / wǒ zhǐ kàn / bú gòumǎi
+A | [你说][只看的]！[你手里][是什么]？ | nǐ shuō / zhǐ kàn de / nǐ shǒu li / shì shénme
+B | [嗯]……[这些货][太好了]，[我买了][三件]。 | ǹg / zhèxiē huò / tài hǎo le / wǒ mǎi le / sān jiàn
+A | [哈哈]，[这叫][不购物]？ | hāha / zhè jiào / bú gòuwù
+
+## 4-23a | Her package went to her old address; home delivery costs more than what she bought
+Q: How long has she been waiting? | 三天
+Q: Where did the package go? | 她以前的地址
+Q: How much does home delivery cost? | 二十块
+Q: How much did the thing she bought cost? | 十五块
+A | [我的快递][怎么还没到]？[三天了]。 | wǒ de kuàidì / zěnme hái méi dào / sān tiān le
+B | [你看看][地址][写对了吗]？ | nǐ kànkan / dìzhǐ / xiě duì le ma
+A | [哎呀]！[是我以前的地址]！[寄到][老房子][去了]。 | āiyā / shì wǒ yǐqián de dìzhǐ / jì dào / lǎo fángzi / qù le
+B | [那][打电话]，[让他们][上门][送过来]。 | nà / dǎ diànhuà / ràng tāmen / shàngmén / sòng guòlai
+A | [他们说][可以]，[不过][要收费]，[二十块]。 | tāmen shuō / kěyǐ / búguò / yào shōufèi / èrshí kuài
+B | [二十块]？[你买的东西][多少钱]？ | èrshí kuài / nǐ mǎi de dōngxi / duōshao qián
+A | [十五块]…… | shíwǔ kuài
+B | [哈哈]，[网购][真便宜]！ | hāha / wǎnggòu / zhēn piányi
+
+## 4-23b | He picks up her package from the locker; the code fails, the scan works, and the box is his birthday present
+Q: What is the code? | 三八六二
+Q: How does he open the locker? | 扫码
+Q: What is in the package? | 他的生日礼物
+B | [我去][取快递]。[密码][是多少]？ | wǒ qù / qǔ kuàidì / mìmǎ / shì duōshao
+A | [我发给你了]：[三八六二]。 | wǒ fā gěi nǐ le / sān bā liù èr
+B | [不对]，[打不开]。 | bú duì / dǎ bu kāi
+A | [你扫码][试试]。 | nǐ sǎomǎ / shìshi
+B | [哦]，[开了]！[哇]，[这么大的东西]！[你买了什么]？ | ò / kāi le / wā / zhème dà de dōngxi / nǐ mǎi le shénme
+A | [别打开]！[那是][给你的][生日礼物]！ | bié dǎkāi / nà shì / gěi nǐ de / shēngrì lǐwù
+B | [哈哈]，[那我][先存在门口]，[我什么][都没看见]！ | hāha / nà wǒ / xiān cún zài ménkǒu / wǒ shénme / dōu méi kànjiàn
+
+## 4-23c | She wants to pay for a membership for free delivery; he does the math and it doesn't pay off
+Q: How much is the membership a year? | 两百
+Q: How many times a year does she shop online? | 三四次
+Q: How much would delivery cost her in a year? | 四十
+A | [是会员][就可以][免费][送到家]！ | shì huìyuán / jiù kěyǐ / miǎnfèi / sòng dào jiā
+B | [会员][要多少钱]？ | huìyuán / yào duōshao qián
+A | [一年][两百]。 | yì nián / liǎngbǎi
+B | [你一年][网购][几次]？ | nǐ yì nián / wǎnggòu / jǐ cì
+A | [嗯]……[三四次]。 | ǹg / sān sì cì
+B | [每次][寄][收费][多少]？ | měi cì / jì / shōufèi / duōshao
+A | [十块]。 | shí kuài
+B | [那][你一年][才花四十]，[会员][要两百]！[把钱][存起来吧]！ | nà / nǐ yì nián / cái huā sìshí / huìyuán / yào liǎngbǎi / bǎ qián / cún qǐlai ba
+A | [好吧]，[你说得对]。 | hǎo ba / nǐ shuō de duì
+
+## 4-24a | She complains to the manager about a waiter who ignored her; he's new, and dinner is on the house
+Q: How long did she wait? | 半个小时
+Q: Why does the manager say the waiter acted like that? | 他是新来的，还不熟悉
+Q: What does the manager offer? | 今天的菜他们请客
+A | [你们的服务员][态度][太不好了]！ | nǐmen de fúwùyuán / tàidù / tài bù hǎo le
+B | [对不起]，[怎么了]？ | duìbuqǐ / zěnme le
+A | [我等了][半个小时]，[他][故意][不过来]。 | wǒ děng le / bàn ge xiǎoshí / tā / gùyì / bú guòlai
+B | [对不起]，[给您][带来不便]。[他是新来的]，[对这儿][还不熟悉]。 | duìbuqǐ / gěi nín / dài lái búbiàn / tā shì xīn lái de / duì zhèr / hái bù shúxi
+A | [新来的][也不能][这样]。[我很不满]。 | xīn lái de / yě bù néng / zhèyàng / wǒ hěn bùmǎn
+B | [我们会][好好][跟他说]。[今天的菜][我们请客]。 | wǒmen huì / hǎohǎo / gēn tā shuō / jīntiān de cài / wǒmen qǐng kè
+A | [哦]……[那][好吧]。[麻烦你了]。 | ò / nà / hǎo ba / máfan nǐ le
+
+## 4-24b | She asks him to pick up fruit on his way; "anything is fine", until she wants apples, and he comes over just for that
+Q: What does she ask him to buy? | 水果
+Q: What does he ask her to do? | 提醒他
+Q: What fruit does she want in the end? | 苹果
+Q: What did she do all day? | 在家待了一天
+A | [你明天][去超市吗]？ | nǐ míngtiān / qù chāoshì ma
+B | [去]。[怎么了]？ | qù / zěnme le
+A | [顺便][帮我][买一点儿水果]，[行吗]？[不麻烦吧]？ | shùnbiàn / bāng wǒ / mǎi yìdiǎnr shuǐguǒ / xíng ma / bù máfan ba
+B | [不麻烦]。[到时候][你提醒我]。 | bù máfan / dào shíhou / nǐ tíxǐng wǒ
+A | [好]。[你随便买][什么][都行]。 | hǎo / nǐ suíbiàn mǎi / shénme / dōu xíng
+B | [你别][等到][最后][再说]……[到底][要什么]？ | nǐ bié / děngdào / zuìhòu / zài shuō / dàodǐ / yào shénme
+A | [哈哈]，[苹果]！ | hāha / píngguǒ
+B | [给你]！[我是][专门][来送苹果的]！[你在家][待了一天]？ | gěi nǐ / wǒ shì / zhuānmén / lái sòng píngguǒ de / nǐ zài jiā / dāi le yì tiān
+A | [对]，[谢谢]！[你人真好]！ | duì / xièxie / nǐ rén zhēn hǎo
+
+## 4-24c | The teacher praises a boy who always helps his classmates; at home he never helps his mother
+Q: Why did the teacher praise him? | 他很有爱心，常常帮同学
+Q: Does he help at home? | 从来不帮
+Q: What does he want to be? | 老师
+A | [老师]，[我儿子][最近][表现][怎么样]？ | lǎoshī / wǒ érzi / zuìjìn / biǎoxiàn / zěnmeyàng
+B | [很好]！[今天][我表扬了他]。[他很有爱心]，[常常][帮同学]。 | hěn hǎo / jīntiān / wǒ biǎoyáng le tā / tā hěn yǒu àixīn / chángcháng / bāng tóngxué
+A | [真的吗]？[在家][他从来][不帮我]！ | zhēn de ma / zài jiā / tā cónglái / bù bāng wǒ
+B | [哈哈]，[我们班][大家][相互帮助]。 | hāha / wǒmen bān / dàjiā / xiānghù bāngzhù
+A | [他说][以后][想做老师]。[你觉得][适合他吗]？ | tā shuō / yǐhòu / xiǎng zuò lǎoshī / nǐ juéde / shìhé tā ma
+B | [很适合]！[让他][好好][学习]。 | hěn shìhé / ràng tā / hǎohǎo / xuéxí
+A | [好]，[我回家][也让他][帮我做饭]！ | hǎo / wǒ huí jiā / yě ràng tā / bāng wǒ zuò fàn

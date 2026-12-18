@@ -386,3 +386,109 @@ Not yet read by a native speaker.
 4-18.4 | [我们][去找美食吧]。 | wǒmen / qù zhǎo měishí ba | let's / go find good food
 4-18.4 | [鱼][很鲜]。 | yú / hěn xiān | the fish / is very fresh
 
+## 19
+4-19.1 | [我在厨房][做饭]。 | wǒ zài chúfáng / zuò fàn | I'm in the kitchen / cooking
+4-19.1 | [肉][熟了吗]？ | ròu / shú le ma | the meat / is it done
+4-19.1 | [我们][烤鱼吧]。 | wǒmen / kǎo yú ba | let's / grill some fish
+4-19.2 | [小心][刀]！ | xiǎoxīn / dāo | careful / with the knife!
+4-19.2 | [这个肉][还是生的]。 | zhège ròu / hái shì shēng de | this meat / is still raw
+4-19.2 | [给我][一片面包]。 | gěi wǒ / yí piàn miànbāo | give me / a slice of bread
+4-19.2 | [我爱吃][西红柿鸡蛋]。 | wǒ ài chī / xīhóngshì jīdàn | I love / tomato and egg
+4-19.3 | [少放油]。 | shǎo fàng yóu | use less oil
+4-19.3 | [早上][吃馒头]。 | zǎoshang / chī mántou | in the morning / I eat steamed buns
+4-19.3 | [冰箱里][没有食物了]。 | bīngxiāng li / méi yǒu shíwù le | in the fridge / there's no food left
+4-19.4 | [你真厉害]！ | nǐ zhēn lìhai | you're amazing!
+4-19.4 | [我想吃中餐]。 | wǒ xiǎng chī zhōngcān | I want Chinese food
+4-19.4 | [他爸爸][是厨师]。 | tā bàba / shì chúshī | his dad / is a chef
+
+## 20
+4-20.1 | [我请你][吃顿饭]。 | wǒ qǐng nǐ / chī dùn fàn | let me treat you / to a meal
+4-20.1 | [这家餐厅][怎么样]？ | zhè jiā cāntīng / zěnmeyàng | this restaurant / how is it
+4-20.1 | [晚餐][几点]？ | wǎncān / jǐ diǎn | dinner / what time
+4-20.2 | [中午][去食堂吃吧]。 | zhōngwǔ / qù shítáng chī ba | at noon / let's eat at the canteen
+4-20.2 | [来一份][米饭]。 | lái yí fèn / mǐfàn | one portion / of rice
+4-20.2 | [午餐][吃什么]？ | wǔcān / chī shénme | for lunch / what are we having
+4-20.3 | [服务员]，[结账]！ | fúwùyuán / jiézhàng | waiter / the check, please!
+4-20.3 | [我来付]。 | wǒ lái fù | I'll pay
+4-20.3 | [早餐][吃了吗]？ | zǎocān / chī le ma | breakfast / have you had it
+4-20.4 | [手机][支付][就行]。 | shǒujī / zhīfù / jiù xíng | phone / payment / is fine
+4-20.4 | [可以][用现金吗]？ | kěyǐ / yòng xiànjīn ma | can I / pay cash
+4-20.4 | [少吃快餐]。 | shǎo chī kuàicān | eat less fast food
+4-20.5 | [我给你][倒水]。 | wǒ gěi nǐ / dào shuǐ | I'll / pour you some water
+4-20.5 | [我不喝白酒]。 | wǒ bù hē báijiǔ | I don't drink baijiu
+
+## 21
+4-21.1 | [少吃零食]！ | shǎo chī língshí | fewer snacks!
+4-21.1 | [饼干][在盒子里]。 | bǐnggān / zài hézi li | the cookies / are in the box
+4-21.1 | [你要][饼干吗]？ | nǐ yào / bǐnggān ma | do you want / a cookie
+4-21.2 | [我想吃][巧克力]。 | wǒ xiǎng chī / qiǎokèlì | I feel like / chocolate
+4-21.2 | [给我][一个袋子]。 | gěi wǒ / yí ge dàizi | give me / a bag
+4-21.2 | [一百克][多少钱]？ | yìbǎi kè / duōshao qián | a hundred grams / how much
+4-21.3 | [葡萄][一千克][多少钱]？ | pútao / yì qiānkè / duōshao qián | grapes / one kilo / how much
+4-21.3 | [我要][果汁]。 | wǒ yào / guǒzhī | I'll have / juice
+4-21.3 | [这些葡萄][很甜]。 | zhèxiē pútao / hěn tián | these grapes / are sweet
+4-21.4 | [都吃光了]！ | dōu chī guāng le | it's all gone!
+4-21.4 | [只剩][一个了]。 | zhǐ shèng / yí ge le | there's only / one left
+4-21.4 | [早上][喝酸奶]。 | zǎoshang / hē suānnǎi | in the morning / I have yogurt
+4-21.4 | [别喝][汽水]。 | bié hē / qìshuǐ | don't drink / soda
+4-21.5 | [买二两茶叶]。 | mǎi èr liǎng cháyè | buy two liang (100 g) of tea
+4-21.5 | [这些食品][很健康]。 | zhèxiē shípǐn / hěn jiànkāng | these foods / are healthy
+4-21.5 | [你喝][葡萄酒吗]？ | nǐ hē / pútaojiǔ ma | do you drink / wine
+
+## 22
+4-22.1 | [我们][去逛逛吧]。 | wǒmen / qù guàngguang ba | let's / go have a look around
+4-22.1 | [去市场][买菜]。 | qù shìchǎng / mǎi cài | go to the market / to buy groceries
+4-22.1 | [今天][顾客很多]。 | jīntiān / gùkè hěn duō | today / there are lots of customers
+4-22.2 | [能打折吗]？ | néng dǎzhé ma | can you give a discount
+4-22.2 | [价格][太高了]。 | jiàgé / tài gāo le | the price / is too high
+4-22.2 | [这个][不值]。 | zhège / bù zhí | this / isn't worth it
+4-22.3 | [这个][降价了]！ | zhège / jiàngjià le | this / is on sale now!
+4-22.3 | [这些商品][都降价了]。 | zhèxiē shāngpǐn / dōu jiàngjià le | these goods / are all cheaper now
+4-22.3 | [在网上][购买]。 | zài wǎng shang / gòumǎi | online / buy it
+4-22.4 | [这是][什么牌的]？ | zhè shì / shénme pái de | this is / what brand
+4-22.4 | [价钱][怎么样]？ | jiàqián / zěnmeyàng | the price / how is it
+4-22.4 | [新货][到了]！ | xīn huò / dào le | new stock / has arrived!
+4-22.5 | [值得][买]。 | zhídé / mǎi | worth / buying
+4-22.5 | [这个牌子][质量很好]。 | zhège páizi / zhìliàng hěn hǎo | this brand / has great quality
+4-22.5 | [你喜欢][什么牌子]？ | nǐ xǐhuan / shénme páizi | you like / which brand
+4-22.6 | [钱][够吗]？ | qián / gòu ma | the money / is it enough
+4-22.6 | [有零钱吗]？ | yǒu língqián ma | do you have change
+4-22.6 | [我喜欢购物]。 | wǒ xǐhuan gòuwù | I love shopping
+4-22.7 | [钱不够]。 | qián bú gòu | not enough money
+4-22.7 | [妈妈][给我][零花钱]。 | māma / gěi wǒ / línghuāqián | mom / gives me / pocket money
+
+## 23
+4-23.1 | [快递][到了]！ | kuàidì / dào le | the delivery / is here!
+4-23.1 | [我喜欢网购]。 | wǒ xǐhuan wǎnggòu | I love online shopping
+4-23.1 | [我给你][寄过去]。 | wǒ gěi nǐ / jì guòqu | I'll / mail it to you
+4-23.2 | [先扫码]。 | xiān sǎomǎ | scan the code first
+4-23.2 | [这个][免费吗]？ | zhège / miǎnfèi ma | is this / free
+4-23.2 | [会员][免费]。 | huìyuán / miǎnfèi | for members / it's free
+4-23.3 | [我去][取快递]。 | wǒ qù / qǔ kuàidì | I'm going / to pick up a package
+4-23.3 | [密码][是多少]？ | mìmǎ / shì duōshao | the password / what is it
+4-23.3 | [可以][上门][取吗]？ | kěyǐ / shàngmén / qǔ ma | can you / come to the door / to pick it up
+4-23.4 | [你的地址][是什么]？ | nǐ de dìzhǐ / shì shénme | your address / what is it
+4-23.4 | [要收费吗]？ | yào shōufèi ma | is there a charge
+4-23.4 | [把钱][存起来]。 | bǎ qián / cún qǐlai | the money / put it away
+
+## 24
+4-24.1 | [麻烦你了]！ | máfan nǐ le | sorry for the trouble, thanks!
+4-24.1 | [他的态度][很不好]。 | tā de tàidù / hěn bù hǎo | his attitude / is really bad
+4-24.1 | [我对这个][很不满]。 | wǒ duì zhège / hěn bùmǎn | I'm / not happy with this
+4-24.1 | [太麻烦了]。 | tài máfan le | it's too much hassle
+4-24.2 | [提醒我一下]。 | tíxǐng wǒ yíxià | remind me
+4-24.2 | [顺便][帮我][买一下]。 | shùnbiàn / bāng wǒ / mǎi yíxià | while you're at it / for me / buy it
+4-24.2 | [等到][明天][再说]。 | děngdào / míngtiān / zài shuō | wait until / tomorrow / then we'll see
+4-24.3 | [我是][专门][来看你的]。 | wǒ shì / zhuānmén / lái kàn nǐ de | I came / especially / to see you
+4-24.3 | [我在家][待了一天]。 | wǒ zài jiā / dāi le yì tiān | I stayed home / all day
+4-24.3 | [对不起]，[给您][带来不便]。 | duìbuqǐ / gěi nín / dài lái búbiàn | sorry / to you / for the inconvenience
+4-24.4 | [你好好][休息]。 | nǐ hǎohǎo / xiūxi | get / a good rest
+4-24.4 | [老师][表扬了我]！ | lǎoshī / biǎoyáng le wǒ | the teacher / praised me!
+4-24.4 | [他很有爱心]。 | tā hěn yǒu àixīn | he's very caring
+4-24.5 | [我不是][故意的]！ | wǒ bú shì / gùyì de | I didn't / do it on purpose!
+4-24.5 | [随便][坐]。 | suíbiàn / zuò | sit / anywhere
+4-24.5 | [你今天][表现][很好]。 | nǐ jīntiān / biǎoxiàn / hěn hǎo | today you / did / great
+4-24.6 | [我对这儿][不熟悉]。 | wǒ duì zhèr / bù shúxi | I don't / know this place well
+4-24.6 | [这个工作][适合你]。 | zhège gōngzuò / shìhé nǐ | this job / suits you
+4-24.6 | [大家][相互][帮助]。 | dàjiā / xiānghù / bāngzhù | everyone / mutually / helps
+
