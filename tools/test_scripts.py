@@ -34,7 +34,6 @@ COURSE = [
     ('a part gives at most 4 chunks, the first of each block before a second', course('Lesson 01, part 1 of 1', pace=7), ['part'], 0, '![对不起]！— [没事]。'),
     ('a part whose blocks make no chunk says to show none',
      course('Lesson 06, part 3 of 4', '1-06.1 | 岁 几 一 十\n1-06.2 | 二 三 四 五', route='06', pace=3), ['part'], 0, 'CHUNKS: none'),
-    ('a lesson the chunks file does not cover leaves the chunks to the tutor', course('Lesson 01, part 1 of 2', level=2, route='01–19'), ['part'], 0, '!CHUNKS'),
     ('the example recording is tied to no lesson',
      course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!AUDIO'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
@@ -161,15 +160,22 @@ def main():
         if got != code or want not in out:
             failed += 1
             print(f'FAIL check_plan.py: {name}\n  wanted exit {code} and "{want}"\n  got exit {got}:\n    ' + out.strip().replace('\n', '\n    '))
-    # a lesson with a recording gets the player in its last part only (in a copy of the skill whose lesson 1 has one)
+    # in a copy of the skill whose lesson 1 has a recording and whose HSK 4 chunks stop before lesson 56:
+    # a recorded lesson gets the player in its last part only, and a lesson with no chunks leaves them to the tutor
     with tempfile.TemporaryDirectory() as tmp:
         copy = os.path.join(tmp, 'skill')
         shutil.copytree(SKILL, copy, ignore=shutil.ignore_patterns('*.mp3', '*.woff', 'web'))
         heard = os.path.join(copy, 'listening', 'hsk-1.md')
         open(heard, 'a', encoding='utf-8').write('\n## 1-1 | hsk-1/1-1.mp3 | 0.0 2.0 | 4.0\nA | [你好]！ | nǐ hǎo\nB | [再见]！ | zàijiàn\n')
+        ready = os.path.join(copy, 'chunks', 'hsk-4.md')
+        if os.path.exists(ready):
+            text = open(ready, encoding='utf-8').read()
+            open(ready, 'w', encoding='utf-8').write(text.split('\n## 56')[0] + '\n')
         for name, text, want in (('a recorded lesson gives no audio before its last part', course(), '!AUDIO'),
                                  ('the last part of a recorded lesson gives the player',
-                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), '<div data-mmx="audio" data-id="1-1"')):
+                                  course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), '<div data-mmx="audio" data-id="1-1"'),
+                                 ('a lesson the chunks file does not cover leaves the chunks to the tutor',
+                                  course('Lesson 56, part 1 of 2', level=4, route='01–56'), '!CHUNKS')):
             with tempfile.NamedTemporaryFile('w', suffix='.md', delete=False, encoding='utf-8') as f:
                 f.write(text)
             out = subprocess.run([sys.executable, os.path.join(copy, 'course.py'), 'part', f.name], capture_output=True, text=True).stdout
@@ -223,7 +229,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 48 + 4 + 5 + 1
+    total = len(COURSE) + len(PLAN) + 48 + 4 + 6 + 1
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
