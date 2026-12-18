@@ -54,7 +54,7 @@ Not yet read by a native speaker.
 3-3.3 | [需要我帮忙吗]？ | xūyào wǒ bāngmáng ma | do you need my help
 3-3.3 | [你需要什么]？ | nǐ xūyào shénme | what do you need
 3-3.3 | [我只有一个小时]。 | wǒ zhǐ yǒu yí ge xiǎoshí | I only have an hour
-3-3.3 | [喝茶或咖啡]？ | hē chá huò kāfēi | tea or coffee
+3-3.3 | [茶或咖啡][都行]。 | chá huò kāfēi / dōu xíng | tea or coffee / either is fine
 3-3.4 | [我得走了]。 | wǒ děi zǒu le | I have to go
 3-3.4 | [可以用一下你的手机吗]？ | kěyǐ yòng yíxià nǐ de shǒujī ma | can I use your phone for a sec
 3-3.4 | [为了学汉语]，[我去了中国]。 | wèile xué Hànyǔ / wǒ qùle Zhōngguó | to learn Chinese / I went to China
@@ -176,7 +176,7 @@ Not yet read by a native speaker.
 3-10.1 | [新年快乐]！ | xīnnián kuàilè | happy New Year
 3-10.1 | [这是给你的礼物]。 | zhè shì gěi nǐ de lǐwù | this is a present for you
 3-10.1 | [谢谢你的礼物]！ | xièxie nǐ de lǐwù | thanks for the present
-3-10.2 | [欢迎][来我家做客]！ | huānyíng / lái wǒ jiā zuòkè | you're welcome / to come visit us
+3-10.2 | [欢迎][来我家做客]！ | huānyíng / lái wǒ jiā zuòkè | welcome / come visit us
 3-10.2 | [欢迎欢迎]！ | huānyíng huānyíng | welcome, welcome
 3-10.2 | [假期][你打算做什么]？ | jiàqī / nǐ dǎsuàn zuò shénme | over the holidays / what are you planning
 3-10.3 | [周末][一块儿去吧]！ | zhōumò / yíkuàir qù ba | at the weekend / let's go together

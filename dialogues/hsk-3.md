@@ -42,7 +42,7 @@ Q: What's wrong with him? | 头疼
 Q: Since when? | 昨天
 Q: Why doesn't he want to go to the hospital? | 医院比较远
 Q: How will he get there? | 她开车送他去
-A | [你怎么了]？[看来][不太舒服]。 | nǐ zěnme le / kànlái / bú tài shūfu
+A | [你怎么了]？[看来][你不太舒服]。 | nǐ zěnme le / kànlái / nǐ bú tài shūfu
 B | [头有点儿疼]。[没事]。 | tóu yǒudiǎnr téng / méishì
 A | [你昨天也说头疼]！ | nǐ zuótiān yě shuō tóu téng
 B | [其实][不太疼]。[我相信][休息一下就好了]。 | qíshí / bú tài téng / wǒ xiāngxìn / xiūxi yíxià jiù hǎo le
@@ -103,7 +103,7 @@ Q: What time must she be at the station? | 早上七点
 Q: What does he tell her to do today? | 早一点儿睡觉
 A | [这个星期六][你打算做什么]？ | zhège xīngqīliù / nǐ dǎsuàn zuò shénme
 B | [我打算去上海][看我姐姐]。 | wǒ dǎsuàn qù Shànghǎi / kàn wǒ jiějie
-A | [上海]？[坐飞机或火车]？ | Shànghǎi / zuò fēijī huò huǒchē
+A | [上海]？[坐飞机还是火车]？ | Shànghǎi / zuò fēijī háishi huǒchē
 B | [坐火车]。[飞机票太贵了]。 | zuò huǒchē / fēijīpiào tài guì le
 A | [我也想去]！[可以吗]？ | wǒ yě xiǎng qù / kěyǐ ma
 B | [当然可以]！[如果你愿意的话]，[我们一起去]。 | dāngrán kěyǐ / rúguǒ nǐ yuànyì dehuà / wǒmen yìqǐ qù
@@ -122,7 +122,7 @@ Q: How long can she use it? | 半个小时
 A | [我可以用一下你的电脑吗]？ | wǒ kěyǐ yòng yíxià nǐ de diànnǎo ma
 B | [现在]？[不行]，[我得工作]。[我只有一个电脑]。 | xiànzài / bùxíng / wǒ děi gōngzuò / wǒ zhǐ yǒu yí ge diànnǎo
 A | [我只需要半个小时]！[为了明天的考试]！ | wǒ zhǐ xūyào bàn ge xiǎoshí / wèile míngtiān de kǎoshì
-B | [明天上午或者下午]，[你都可以用]。 | míngtiān shàngwǔ huòzhě xiàwǔ / nǐ dōu kěyǐ yòng
+B | [明天上午或下午]，[你都可以用]。 | míngtiān shàngwǔ huò xiàwǔ / nǐ dōu kěyǐ yòng
 A | [可是][考试是明天上午]！[我今天就得用]！ | kěshì / kǎoshì shì míngtiān shàngwǔ / wǒ jīntiān jiù děi yòng
 B | [好吧]……[只能半个小时]！ | hǎo ba / zhǐ néng bàn ge xiǎoshí
 A | [谢谢]！[你最好了]！ | xièxie / nǐ zuì hǎo le
@@ -135,7 +135,7 @@ Q: What does mom want? | 大家都回家
 Q: When does everyone have to go home? | 星期六
 Q: Why didn't he want to go at first? | 他得工作
 A | [妈妈的生日][你打算怎么过]？ | māma de shēngrì / nǐ dǎsuàn zěnme guò
-B | [去饭馆或者在家做饭]？ | qù fànguǎn huòzhě zài jiā zuò fàn
+B | [去饭馆或者在家做饭][都行]，[你说呢]？ | qù fànguǎn huòzhě zài jiā zuò fàn / dōu xíng / nǐ shuō ne
 A | [饭馆比较贵]。[如果在家做的话]，[谁做]？ | fànguǎn bǐjiào guì / rúguǒ zài jiā zuò dehuà / shéi zuò
 B | [我愿意做]！ | wǒ yuànyì zuò
 A | [你]？[哈哈]……[我们还是问问妈妈吧]。 | nǐ / hāha / wǒmen háishi wènwen māma ba
@@ -592,7 +592,7 @@ A | [难看]？[我去试试]。 | nánkàn / wǒ qù shìshi
 B | [好的]。 | hǎo de
 A | [怎么样]？ | zěnmeyàng
 B | [哦]！[你穿很漂亮]！[可是][有点儿大]。 | ò / nǐ chuān hěn piàoliang / kěshì / yǒudiǎnr dà
-A | [大小不合适]？[我去换一件小的]。 | dàxiǎo bù héshì / wǒ qù huàn yí jiàn xiǎo de
+A | [大小不合适]？[我去换一条小的]。 | dàxiǎo bù héshì / wǒ qù huàn yì tiáo xiǎo de
 B | [还有别的颜色]，[黄色的]……[你选吧]。 | hái yǒu biéde yánsè / huángsè de / nǐ xuǎn ba
 A | [我就要蓝的]！[你说难看的那种]！ | wǒ jiù yào lán de / nǐ shuō nánkàn de nà zhǒng
 B | [哈哈]，[好吧]！ | hāha / hǎo ba
@@ -1331,12 +1331,12 @@ A | [谢谢经理]！ | xièxie jīnglǐ
 
 ## 3-33b | He calls her mid-meeting thinking it's over; it's running long, mainly because the manager talks too much
 Q: What is she doing? | 在开会
-Q: What did he think? | 会结束了
+Q: Did he know she was in a meeting? | 不知道
 Q: Why is the meeting so long? | 经理说得太多
 Q: Is she coming to the office today? | 来，开会以后就来
 Q: Who is looking for her this afternoon? | 经理
 A | [喂]？[我在开会]……[有什么事]？ | wéi / wǒ zài kāihuì / yǒu shénme shì
-B | [对不起]！[我觉得会已经结束了]。 | duìbuqǐ / wǒ juéde huì yǐjīng jiéshù le
+B | [对不起]！[我不知道你在开会]。[会还没结束吗]？ | duìbuqǐ / wǒ bù zhīdào nǐ zài kāihuì / huì hái méi jiéshù ma
 A | [还没有]。[主要是经理说得太多]……[哈哈]。 | hái méiyǒu / zhǔyào shì jīnglǐ shuō de tài duō / hāha
 B | [哈哈]。[就一个问题]：[你今天还来办公室吗]？ | hāha / jiù yí ge wèntí / nǐ jīntiān hái lái bàngōngshì ma
 A | [来]。[开会以后就来]。 | lái / kāihuì yǐhòu jiù lái
