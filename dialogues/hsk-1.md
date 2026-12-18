@@ -747,7 +747,7 @@ B | [我喝了很多热茶]！ | wǒ hē le hěn duō rè chá
 A | [哈哈]，[好]！[我也要热茶]！ | hāha / hǎo / wǒ yě yào rè chá
 
 ## 1-19a | He asks how to write a character; she writes it, but he wanted a different one
-Q: What does he want to know? | 这个字她会写吗
+Q: What does he want to know? | 她会写这个字吗
 Q: Which character does she write? | 你的你
 Q: Which one did he mean? | 您
 Q: Does she know how to write it? | 知道
@@ -768,7 +768,8 @@ A | [好]。 | hǎo
 B | [我]……[喜欢]……[学习]……[汉语]！ | wǒ / xǐhuan / xuéxí / Hànyǔ
 A | [哈哈]，[不对]！[汉字]！[你再读一下]。 | hāha / bú duì / Hànzì / nǐ zài dú yíxià
 B | [我喜欢学习汉字]！ | wǒ xǐhuan xuéxí Hànzì
-A | [对了]！[很好]！[这本书你读一下]，[再读一下]！ | duì le / hěn hǎo / zhè běn shū nǐ dú yíxià / zài dú yíxià
+A | [对了]！[很好]！ | duì le / hěn hǎo
+B | [哈哈]，[我再读一下]！ | hāha / wǒ zài dú yíxià
 
 ## 1-19c | His brother studies at Peking University; he has to ask what he studies, and it's Chinese
 Q: Where does his brother study? | 北京大学
