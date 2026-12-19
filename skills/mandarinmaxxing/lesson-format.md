@@ -26,7 +26,7 @@ Draw the table with the chat's inline HTML or widget tool, in the conversation, 
 <h2>HSK 1 · Lesson 13 · Shopping and paying · part 1 of 3</h2>
 <p>买 = to buy</p>
 </div>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.11.0/skills/mandarinmaxxing/web/mmx.js"></script>
 ```
 
 Under the table, add a one-line usage note only for a word whose use the meaning can't show: two words that translate the same way (帮 and 帮忙), a word that needs a pattern (让 + person + verb), a word used in a role the meaning doesn't show (不 alone as a reply: "no"), a word whose tone changes in the chunks (不 is said *bú* before a fourth tone), or a word that lives in writing. Give a polite form a meaning that says who it is for, such as 您 = "you (to sir or madam)".

@@ -4,6 +4,8 @@ Estado em 18/12/2026. Este arquivo diz só o que vale hoje. Como cada coisa cheg
 
 ## Onde está cada coisa
 
+- **Versão 0.11.0 (19/12/2026), com o ok do Eduardo:** tudo o que estava na `main` (áudios gravados, diálogos um por vez, alto-falantes na tabela e nas frases, áudio sempre ligado, setup Pa4 e índice). O `setup.md` e o `lesson-format.md` carregam o `mmx.js` pela tag `v0.11.0`; a release sai pelo workflow ao juntar na `main`. Notas em `release-notes.md`.
+
 - **Foco agora (18/12/2026, decisão do Eduardo): a estrutura das aulas.** "Progresso primeiro, depois a gente verifica tudo." Ficam para depois: estudar o conteúdo do HSK 3.0, a revisão por nativo (só quando o projeto estiver pronto), as aulas piloto e a instalação.
 
 - **Na `main` desde 18/12/2026 (PR 8), sem versão nova (segue 0.10.0):** tudo o que estava na branch de teste `claude/project-thread-b5la4l` (setup Pa4 com ritmo de 1 a 10, hanzi em peso normal, contador em código inline, abrir e fechar deslizando, índice com a aula aberta em peso regular), menos o commit que ligava a gravação de teste à aula 1 (`d2757a1`, revertido: a gravação volta a ser `1-example`, fora de qualquer aula). 123 de 123 testes. O setup Pa4 e a animação foram testados no chat do Claude só pelo ZIP de teste `28c8d3d`, que é o mesmo código com a gravação na aula 1.
