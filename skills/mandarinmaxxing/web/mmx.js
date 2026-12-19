@@ -946,6 +946,7 @@
   var HOT = darkTheme ? '#FFA97A' : '#D2581F', NEARBAR = darkTheme ? '#B85E36' : '#F2B391', NEARNUM = darkTheme ? '#C2693F' : '#D86F3E';
   var mix = function (p) { return 'color-mix(in srgb,var(--ink,currentColor) ' + p + '%,transparent)'; };
   var strong = 'var(--text-primary,var(--ink,currentColor))';
+  var framed = !!getComputedStyle(root).getPropertyValue('--surface-1').trim();
   var css =
     S + '{display:block;container:mmsetup/inline-size;padding:4px 0 20px;font-family:system-ui,-apple-system,"Segoe UI",Inter,sans-serif;font-size:15px;line-height:23px}' +
     S + ' .mm-w{margin:4px 0 0}' +
@@ -953,7 +954,8 @@
     S + ' .mm-w span{display:block;margin-top:6px;font-size:12px;line-height:16px;color:' + mix(55) + '}' +
     S + '>p{' + imp('margin:20px 0 0;padding:0;font-size:15px;line-height:23px;color:' + mix(84)) + '}' +
     S + '>p:last-of-type{' + imp('margin-top:20px;font-size:13px;line-height:16px;color:' + mix(55)) + '}' +
-    S + '>div:not(.mm-w){margin-top:16px;background:' + mix(4) + ';border-radius:12px;padding:20px 24px 8px}' +
+    // inside a framed widget (a project's show_widget, which defines --surface-1) the frame is the card: no second panel
+    (framed ? S + '>div:not(.mm-w){margin-top:16px;padding:8px 0 0}' : S + '>div:not(.mm-w){margin-top:16px;background:' + mix(4) + ';border-radius:12px;padding:20px 24px 8px}') +
     S + '>p+div{margin-top:24px}' +
     S + ' h3{' + imp('display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:0;padding:0 0 10px;font-size:15px;font-weight:600;line-height:18px;letter-spacing:0;text-transform:none;color:' + strong) + '}' +
     S + ' h3 small{' + imp('font-size:12px;font-weight:400;line-height:16px;color:' + mix(48)) + '}' +
@@ -1196,6 +1198,8 @@
       return;
     }
     sendPrompt(words);
+    // some apps only put the line in the message box: say so, in the card's language
+    if (live().getAttribute('data-sent')) say(live().getAttribute('data-sent'));
   }
   function changed() { return groups.some(function (g, i) { return line(g) !== initial[i]; }); }
   function showSave() {

@@ -29,7 +29,7 @@ You need a Claude account where you can add skills and create projects. It takes
 3. **Create a project** for your course, for example "Mandarin". In the project's instructions, paste this:
 
    ```text
-   Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread. My course is saved in mandarinmaxxing/course.md in the project files.
+   Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread, with no progress checklist. My course is saved in mandarinmaxxing/course.md in the project files.
    ```
 
 4. **In the project's conversation**, write:

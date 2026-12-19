@@ -11,7 +11,7 @@ If it can't, for example a chat outside any project, send the message below in t
 > Before we start, let's give your course a place to live. It takes a minute:
 >
 > 1. In Claude, create a new project, for example "Mandarin".
-> 2. In the project's instructions, paste: `Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread. My course is saved in mandarinmaxxing/course.md in the project files.`
+> 2. In the project's instructions, paste: `Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread, with no progress checklist. My course is saved in mandarinmaxxing/course.md in the project files.`
 > 3. In the project's conversation, write "start mandarinmaxxing".
 >
 > The project keeps your progress and lists your lessons in order, one per thread, on any device. If you'd like to try it first, I can give you a trial lesson right here, without saving.
@@ -22,10 +22,10 @@ For the trial lesson, teach HSK 1, Lesson 1, part 1, without saving: its words a
 
 Write to the learner in the language they ask for, or the one they are writing in. "start mandarinmaxxing" and the pasted project instructions say nothing about their language. With too little text to tell, use the language of the interface, of the project's name, or of what you know about the learner, and ask in one short line only if none of these tells. Don't offer to switch.
 
-Send the card below as the whole setup message, drawn with the chat's inline HTML or widget tool, in the conversation, never as an artifact or a file. Copy it character for character, including the `<script>` line, and change only the text: translate every visible text into the learner's language, and the `data-ends`, `data-note`, `data-total` and `data-manual` texts with it (keep `{lessons}`, `{parts}` and `{date}` as they are). Set `lang` to the learner's language code. Keep `for Claude`, the name mandarinmaxxing, and every tag and attribute as they are. Add no `<style>` and no other script: the script line loads the card's look, the name in pixel letters, and what the buttons do. If the rendering tool has its own design guidance, this template still wins.
+Send the card below as the whole setup message, drawn with the chat's inline HTML or widget tool, in the conversation, never as an artifact or a file. Copy it character for character, including the `<script>` line, and change only the text: translate every visible text into the learner's language, and the `data-ends`, `data-note`, `data-total`, `data-manual` and `data-sent` texts with it (keep `{lessons}`, `{parts}` and `{date}` as they are). Set `lang` to the learner's language code. Keep `for Claude`, the name mandarinmaxxing, and every tag and attribute as they are. Add no `<style>` and no other script: the script line loads the card's look, the name in pixel letters, and what the buttons do. If the rendering tool has its own design guidance, this template still wins.
 
 ```html
-<section id="mandarinmaxxing-setup" lang="en" data-manual="Send this line in the chat:">
+<section id="mandarinmaxxing-setup" lang="en" data-manual="Send this line in the chat:" data-sent="If the line is waiting in the message box, just send it.">
   <div data-wordmark>for Claude</div>
   <p>The same HSK words, reorganized around everyday conversations. You learn one situation at a time (saying hello, ordering food, shopping), you answer in Mandarin from the first lesson, and your progress is saved from one chat to the next.</p>
   <div>
@@ -97,7 +97,7 @@ Start the first part once the learner agrees.
 When a learner with a saved course writes "setup" or "/setup", send this card, filled from `course.md`. The same rules as the welcome card: copy it exactly, translate only the text.
 
 ```html
-<section id="mandarinmaxxing-setup" lang="en" data-home data-manual="Send this line in the chat:">
+<section id="mandarinmaxxing-setup" lang="en" data-home data-manual="Send this line in the chat:" data-sent="If the line is waiting in the message box, just send it.">
   <div data-wordmark>for Claude</div>
   <div>
   <h3>Your course</h3>

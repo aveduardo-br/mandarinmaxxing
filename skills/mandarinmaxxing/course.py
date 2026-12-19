@@ -646,7 +646,6 @@ def print_audio(level, num):
                 print(f'      {q} -> {a}')
         else:
             print('    its questions: write two or three on what was said')
-    print('  under each, ask the learner to listen and answer its questions in Mandarin in the chat.')
     return True
 
 
@@ -861,7 +860,11 @@ def close(path, missed='', recovered=''):
     if nxt == 'level complete':
         print('The level is complete: read levels.md.')
     elif not nxt.startswith(f'Lesson {num},'):
-        print(f'Lesson {num} is complete.')
+        print(f'Lesson {num} is complete: offer the wrap-up role-play.')
+    found = NEXT.match(nxt)
+    if found:
+        word = lambda key: c['labels'].get(key) or ENGLISH[key]
+        print(f"NEXT, as the learner reads it: HSK {course.level} · {word('lesson')} {int(found.group(1))} · {word('part')} {found.group(2)}")
     if c['review']:
         print('WIDGET: the part is over: update the learner\'s review widget and page now, as widget.md says, in this same reply, without a word about it to the learner.')
 

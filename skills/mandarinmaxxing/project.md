@@ -13,11 +13,11 @@ Do these here yourself, never in a thread: the setup (welcome card, index, `cour
 For anything that teaches (the next part, practising a lesson, a role-play, an extra reading), open a thread:
 
 - Title it with the course's labels, in the learner's language: `HSK 1 · Aula 3 · parte 1`, or for practice `HSK 1 · Aula 3 · Revisão`.
-- Its task, in one line: teach that part of the learner's mandarinmaxxing course, in the course language, with the course at `mandarinmaxxing/course.md` in the project files.
-- Tell the learner in one line that the part is in that thread, with its link, and that they answer there.
+- Its task, in two lines: teach that part of the learner's mandarinmaxxing course, in the course language, with the course at `mandarinmaxxing/course.md` in the project files; post no progress checklist in this thread, since the lesson's counters are its progress.
+- Answer the learner with the thread's link alone, under its title: no other line.
 
 ## A thread
 
-Teach the part as `SKILL.md` says, and write to the learner in the thread. The inline HTML tool is the widget tool that shows HTML (in a project thread, `post_widget` with `show_widget`): draw the table and each recording with it, and put one plain line in its text field, such as the part's title. One exercise per message, as always.
+Teach the part as `SKILL.md` says, and write to the learner in the thread. Post no progress checklist: the counters of the lesson show where the learner is, and a checklist above the lesson is noise. The inline HTML tool is the widget tool that shows HTML (in a project thread, `post_widget` with `show_widget`): draw the table and each recording with it, and put one plain line in its text field, such as the part's title. One exercise per message, as always.
 
-At the close: run `course.py close`, save, update the review if it prints `WIDGET:`, and send the closing message. Its offer of the next part is answered with a new thread: when the learner says yes, ask the project conversation to open it, and say so in one line. Then mark the thread done.
+At the close: run `course.py close`, save, update the review if it prints `WIDGET:`, and send the closing message as `lesson-format.md` says. With the review on, attach the review page (the artifact titled **Revisão mandarim**, not the widget) to that message, so the learner can go through the cards right there; add no line about it. The next part goes in a new thread: when the learner says yes to the offer, ask the project conversation to open it, with no line of your own. Then mark the thread done.

@@ -4,7 +4,7 @@ How each message of a lesson looks. Take the words for lesson, part, review, rou
 
 ## Titles and exercises
 
-- **Title.** Each part opens with one bold line in the learner's language: `HSK 1 · Lesson 20 · At school · part 1 of 2`. Level first, no leading zero, and no "part 1 of 1". The vocabulary table carries the same line as its heading; when a part starts with the table, no line goes above it.
+- **Names.** Name a part to the learner with the Labels, level first, no leading zero: `HSK 1 · Lesson 2 · part 1`, everywhere (thread titles, what comes next, offers). Only the vocabulary table's heading adds the lesson name and count (`HSK 1 · Lesson 20 · At school · part 1 of 2`, never "part 1 of 1"). No title line above the first message: the thread or the table already names the part.
 - **Counter.** Inline code alone on its line, the exercise in plain text under it after a blank line, never in a blockquote. The review counts the whole review (`Review 2 of 7`); a round names itself and counts to its total (`Round 2 · 3 of 4`). A follow-up question and the later turns of a conversation take no counter.
 - **What to do**, in one short line, once each: "Translate into Mandarin" before the first prompt of the review and again before the first of round 1, "Answer in Mandarin" before the first question, "Say it in Mandarin" before the first situation. A conversation opens with one line that sets the scene. A prompt that is a written text says what it is in a few words ("On a sign:").
 - **Your own lines**, in rounds 2 and 3, go on two lines, **Hanzi** and *pinyin*, with no translation; under a question, what to add, in plain text ("Answer, and say how many times").
@@ -49,9 +49,7 @@ Never offer the chat app's read aloud button in place of audio: it isn't made fo
 
 ## Close a part
 
-One short message after the last exercise; it can share a message with the feedback on it.
+Two short lines after the last exercise, in the message with its feedback. No summary, no list of words, nothing on saving or on what was skipped.
 
-- What comes next: "Next time: HSK 1, Lesson 11, part 3."
-- One offer, as a single question, after the close has run. After the last part of a lesson with two or more parts: one line saying the lesson is complete, and the wrap-up role-play (it is described in `requests.md`). After any other part: starting the next part now.
-
-No summary of the part.
+- What comes next, as the close prints it: "Next: **HSK 1 · Lesson 11 · part 3**."
+- One offer, as a single question. After the last part of a lesson with two or more parts: "Lesson 1 complete!" and the wrap-up role-play (`requests.md`). After any other part: starting the next part now.
