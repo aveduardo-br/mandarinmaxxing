@@ -31,6 +31,11 @@ Writing (each rewrites COURSE.md and prints what changed; save the file after it
     python3 course.py pace COURSE.md PACE     1 to 10, from the next lesson on
     python3 course.py level COURSE.md LEVEL   move the course to another level
     python3 course.py audio COURSE.md         the current lesson's recorded dialogues, in any part
+    python3 course.py review COURSE.md on|off turn the review widget and page on or off
+    python3 course.py widget COURSE.md OUT.json [--keep OLD.json] [--meanings "我=eu=*Eu* quero chá."]
+        The review data (widget.md): without --meanings, the words that still need a meaning
+        and a translation; with them, OUT.json, ready to publish. --keep takes them from the
+        data published before. Writes only OUT.json, never COURSE.md.
     python3 course.py migrate COURSE.md       bring an older file to the current format
 
 COURSE.md is the learner's course file. If the chat holds it as a project document and
@@ -41,9 +46,11 @@ It stops with a message, and exit code 1, when the file contradicts itself: a le
 twice on the route, the same part twice in Done, a Done line with no words, a `Next`
 it can't read or that points to a lesson marked (known).
 """
+import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORMAT = 2
@@ -345,7 +352,7 @@ def read_labels(text, notes):
 
 def read_course(path):
     c = {'format': 1, 'level': 1, 'pace': 5, 'language': '', 'labels': {}, 'audio': 'none',
-         'next': None, 'route': '', 'reinforce': [], 'lessons': {}, 'order': [], 'done': [], 'extra': [],
+         'next': None, 'route': '', 'review': False, 'reinforce': [], 'lessons': {}, 'order': [], 'done': [], 'extra': [],
          'old_known': False, 'notes': []}
     section = None
     for raw in open(path, encoding='utf-8'):
@@ -379,6 +386,8 @@ def read_course(path):
                 c['audio'] = value or 'none'
             elif key == 'route':
                 c['route'] = value
+            elif key == 'review':
+                c['review'] = value.lower().startswith(('on', 'yes'))
             elif key == 'next':
                 c['next'] = value
             elif key == 'to reinforce':
@@ -589,6 +598,8 @@ class Course:
                  f'- Route: {route_text(self.route)}',
                  f'- Next: {next_line}',
                  '- To reinforce: ' + (', '.join(c['reinforce']) if c['reinforce'] else 'none')]
+        if c['review']:
+            lines.append('- Review: on (the widget and the review page)')
         lines += c['extra'] + ['', '## Lessons']
         for l in self.lessons:
             lines.append(f"{l['num']} {self.name(l['num'])}" + (' (known)' if l['num'] in self.known else ''))
@@ -851,6 +862,8 @@ def close(path, missed='', recovered=''):
         print('The level is complete: read levels.md.')
     elif not nxt.startswith(f'Lesson {num},'):
         print(f'Lesson {num} is complete.')
+    if c['review']:
+        print('WIDGET: the part is over: update the learner\'s review widget and page now, as widget.md says, in this same reply, without a word about it to the learner.')
 
 
 def jump(path, lesson):
@@ -942,6 +955,104 @@ def audio(path):
         print(f'AUDIO: lesson {num} has no recorded dialogues yet. Say so in one line and go on with the part; generate no audio.')
 
 
+WIDGET_BYTES = 16000  # the Android widget takes a data.json of 16 KB at most
+WIDGET_ROOM = 70      # bytes kept for each meaning and translation before the tutor writes them
+
+
+def widget_queue(order, i):
+    """The lessons to review from position i of the finished lessons: i, then back 1, 2, 4, 8…"""
+    out, k = [i], 1
+    while i - k >= 0:
+        out.append(i - k)
+        k *= 2
+    return [order[j] for j in out]
+
+
+def widget_sentence(word, num, chunks):
+    """The shortest ready chunk that holds the word, from its own lesson first: (Hanzi, English gloss)."""
+    for pool in ([c for b in chunks.get(num, {}).values() for c in b],
+                 [c for n in sorted(chunks) if n <= num for b in chunks[n].values() for c in b]):
+        found = [(re.sub(r'[\[\]]', '', zh), gloss) for zh, _, gloss in pool if word in re.sub(r'[\[\]]', '', zh)]
+        if found:
+            return min(found, key=lambda f: len(f[0]))
+    return ('', '')
+
+
+def set_review(path, on):
+    course = Course(path)
+    course.c['review'] = on
+    course.write(course.keep_next())
+    print('REVIEW ON: make the widget and the review page now, as widget.md says.' if on else
+          'REVIEW OFF: the parts no longer update the widget and the page. Tell the learner they can remove them.')
+
+
+def widget(path, out_path, meanings=None, keep=None):
+    course = Course(path)
+    level = course.level
+    done = [d for d in course.c['done'] if d['level'] == level]
+    if not done:
+        sys.exit('WIDGET: no lesson of this level is done yet: nothing to review. Skip it this time.')
+    order = list(dict.fromkeys(d['lesson'] for d in done))
+    current = done[-1]['lesson']
+    queue = widget_queue(order, order.index(current))
+    pins, chunks = level_pinyin(level), read_chunks(level)
+    lessons = {}
+    for num in queue:
+        words = list(dict.fromkeys(w for d in done if d['lesson'] == num for w in d['words']))
+        reading = course.by_num[num]['reading']
+        lessons[num] = []
+        for w in words:
+            hz = bare(w)
+            py = reading.get(hz) or (pins.get(w) or pins.get(hz) or [''])[0].split('/')[0].strip()
+            lessons[num].append((hz, py) + widget_sentence(hz, num, chunks))
+    # the farthest lessons go first when the data would pass 16 KB
+    while len(queue) > 1 and len(json.dumps({n: lessons[n] for n in queue}, ensure_ascii=False).encode()) + WIDGET_ROOM * sum(len(lessons[n]) for n in queue) > WIDGET_BYTES:
+        queue.pop()
+    given = {}
+    if keep and os.path.exists(keep):
+        try:
+            old = json.load(open(keep, encoding='utf-8'))
+            for a in old.get('aulas', {}).values():
+                for row in a.get('palavras', []):
+                    if len(row) >= 5 and row[2] and (row[4] or not row[3]):
+                        given[row[0]] = (row[2], row[4], row[3])
+        except (ValueError, AttributeError, TypeError):
+            pass  # unreadable: every word is asked again
+    for item in (meanings or '').split(';'):
+        parts = [x.strip() for x in item.split('=')]
+        if len(parts) >= 2 and parts[0] and parts[1]:
+            given[parts[0]] = (parts[1], '='.join(parts[2:]).strip(), None)
+    # a kept translation counts only if it was made for the same sentence
+    missing = [(n, row) for n in queue for row in lessons[n]
+               if row[0] not in given or (row[2] and not given[row[0]][1])
+               or (given[row[0]][2] is not None and given[row[0]][2] != row[2])]
+    if missing:
+        if meanings is not None:
+            sys.exit('WIDGET: these words still need a meaning (and a translation of their sentence): '
+                     + ' '.join(dict.fromkeys(row[0] for _, row in missing)) + '. Run the command again with all of them.')
+        language = course.c['language'] or "the learner's language"
+        print(f'WIDGET DATA, HSK {level}: lesson {int(current)}' + (', then ' + ', '.join(str(int(n)) for n in queue[1:]) if len(queue) > 1 else ''))
+        print(f'  {len(missing)} words need, in {language}: a short meaning (one to four words) and, where a sentence is shown,')
+        print('  a natural translation of it with the meaning between asterisks. No semicolon or `=` inside them. Then run:')
+        print(f'  python3 course.py widget {path} {out_path}' + (f' --keep {keep}' if keep else '') + ' --meanings "word=meaning=translation; …"')
+        print('  (a word with no sentence: word=meaning)')
+        for num, row in missing:
+            hz, py, zh, gloss = row
+            print(f'  {hz} {py}' + (f' | {zh} | {gloss}' if zh else ''))
+        return
+    data = {'at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'nivel': level, 'aula': int(current),
+            'fila': [int(n) for n in queue],
+            'aulas': {str(int(n)): {'titulo': course.name(n), 'palavras': [[hz, py, given[hz][0], zh, given[hz][1] if zh else '']
+                                                                          for hz, py, zh, _ in lessons[n]]} for n in queue}}
+    text = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    while len(text.encode()) > WIDGET_BYTES and len(data['fila']) > 1:
+        gone = data['fila'].pop()
+        del data['aulas'][str(gone)]
+        text = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    open(out_path, 'w', encoding='utf-8').write(text)
+    print(f'WIDGET: wrote {out_path} ({len(text.encode())} bytes): lessons ' + ', '.join(map(str, data['fila'])) + '. Publish it as widget.md says.')
+
+
 def migrate(path):
     course = Course(path)
     course.write(course.keep_next())
@@ -991,6 +1102,10 @@ def main(argv):
             return set_level(rest[0], int(rest[1]))
         if cmd == 'audio' and rest:
             return audio(rest[0])
+        if cmd == 'review' and len(rest) == 2 and rest[1] in ('on', 'off'):
+            return set_review(rest[0], rest[1] == 'on')
+        if cmd == 'widget' and len(rest) >= 2:
+            return widget(rest[0], rest[1], option(rest, '--meanings'), option(rest, '--keep'))
         if cmd == 'migrate' and len(rest) == 1:
             return migrate(rest[0])
     except ValueError:

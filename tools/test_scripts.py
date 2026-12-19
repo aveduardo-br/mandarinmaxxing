@@ -37,6 +37,17 @@ COURSE = [
     ('the example recording is tied to no lesson',
      course('Lesson 01, part 2 of 2', '1-01.1 | 你好 再见 谢谢 不客气 对不起 没关系', route='01–22'), ['part'], 0, '!1-example'),
     ('closing the first part', course(), ['close'], 0, 'Next is `Lesson 01, part 2 of 2`'),
+    ('with the review on, every close asks for the widget, inside a lesson too', course('Lesson 01, part 1 of 2\n- Review: on'), ['close'], 0, 'WIDGET: the part is over'),
+    ('with the review off, a close says nothing of the widget', course(), ['close'], 0, '!WIDGET'),
+    ('the setup turns the review on', course(), ['review', 'on'], 0, 'REVIEW ON: make the widget and the review page'),
+    ('the widget holds the parts done of the lesson in progress',
+     course('Lesson 02, part 2 of 2', L1P1 + '\n1-01.2 | 您 好 没事\n1-02.1 | 我 要 水 茶 你 吗 不', route='01–22'),
+     ['widget', os.path.join(tempfile.gettempdir(), 'mmx-widget-test.json')], 0, '  我 wǒ | 我要茶。 | I want / tea (can be swapped)\n'),
+    ('the widget reviews the last lesson, then back 1, 2, 4',
+     course('Lesson 06, part 1 of 2', L1P1 + '\n1-01.2 | 您 好 没事\n1-02.1 | 我 要 水 茶 你 吗 不\n1-02.2 | 喝 吃 饭 请 想 喜欢 做\n1-03.1 | 叫 什么 名字 请问 是 他 她 谁 也\n1-04.1 | 中国 人 在 哪 国 去 哪儿 今天 说 明天 会1 中文 昨天 汉语\n1-05.1 | 这 那 朋友 的 认识 很 高兴 先生 女士 呢 我们 你们 们 他们 她们 都', pace=10),
+     ['widget', os.path.join(tempfile.gettempdir(), 'mmx-widget-test.json')], 0, 'WIDGET DATA, HSK 1: lesson 5, then 4, 3, 1'),
+    ('the widget wants a meaning for every word', course('Lesson 02, part 1 of 2', L1P1 + '\n1-01.2 | 您 好 没事'),
+     ['widget', os.path.join(tempfile.gettempdir(), 'mmx-widget-test.json'), '--meanings', '你好=olá'], 1, 'still need a meaning (and a translation of their sentence): 再见'),
     ('the brief gives each new word its pinyin', course(), ['part'], 0, 'their pinyin in the official list: 你好 nǐ hǎo'),
     ('a word the list holds with two readings says which one the lesson teaches',
      course('Lesson 35, part 1 of 2', level=3, route='01–37'), ['part'], 0, '得 dé (here, not de or děi)'),
@@ -186,6 +197,19 @@ def main():
             if (want[1:] in out) if want.startswith('!') else (want not in out):
                 failed += 1
                 print(f'FAIL course.py: {name}\n  wanted "{want}"')
+    # the widget's data stays under the 16 KB an Android widget takes, also with the long lessons of HSK 4
+    lessons4 = re.findall(r'^## (\d\d) .*\n(?:[A-Z][a-z]+:.*\n)*((?:- .*\n)+)', open(os.path.join(SKILL, 'maps', 'hsk-4.md'), encoding='utf-8').read() + '\n', re.M)
+    done4 = '\n'.join(f"4-{n}.1 | {' '.join(blocks.replace('- ', '').split())}" for n, blocks in lessons4[:40])
+    with tempfile.TemporaryDirectory() as tmp:
+        path, out_json = os.path.join(tmp, 'c.md'), os.path.join(tmp, 'w.json')
+        open(path, 'w', encoding='utf-8').write(course('Lesson 41, part 1 of 2', done4, level=4, route='01–56'))
+        listed = subprocess.run([sys.executable, os.path.join(SKILL, 'course.py'), 'widget', path, out_json], capture_output=True, text=True).stdout
+        words = re.findall(r'^  (\S+) \S', listed, re.M)
+        subprocess.run([sys.executable, os.path.join(SKILL, 'course.py'), 'widget', path, out_json, '--meanings', '; '.join(f'{w}=significado longo=Uma frase de exemplo com o *significado longo* traduzida.' for w in words)], capture_output=True, text=True)
+        data = open(out_json, encoding='utf-8').read() if os.path.exists(out_json) else ''
+        if not data or len(data.encode()) > 16000 or '"fila":[40,' not in data:
+            failed += 1
+            print(f'FAIL course.py widget: HSK 4 data of {len(data.encode())} bytes, wanted at most 16000 and lesson 40 first')
     # the course index: every lesson of every level is there, with its parts and something to say
     for level, pace, lessons, parts in ((1, 7, 22, 41), (2, 5, 19, 38), (3, 3, 37, 168), (4, 5, 56, 173)):
         out = subprocess.run([sys.executable, os.path.join(SKILL, 'course.py'), 'index', str(level), str(pace)], capture_output=True, text=True).stdout
@@ -232,7 +256,7 @@ def main():
     if words > WORDS:
         failed += 1
         print(f'FAIL SKILL.md and lesson-format.md: {words} words, more than the {WORDS} of 13/12/2026')
-    total = len(COURSE) + len(PLAN) + 48 + 4 + 6 + 1
+    total = len(COURSE) + len(PLAN) + 48 + 4 + 6 + 1 + 1
     print(f'{total - failed} of {total} tests passed')
     return 1 if failed else 0
 
