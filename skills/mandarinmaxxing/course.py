@@ -856,8 +856,7 @@ def close(path, missed='', recovered=''):
         print('The level is complete: read levels.md.')
     elif not nxt.startswith(f'Lesson {num},'):
         print(f'Lesson {num} is complete.')
-    if not nxt.startswith(f'Lesson {num},'):
-        print('WIDGET: the lesson is over: update the learner\'s review widget now, as widget.md says, in this same reply.')
+    print('WIDGET: the part is over: update the learner\'s review widget now, as widget.md says, in this same reply.')
 
 
 def jump(path, lesson):

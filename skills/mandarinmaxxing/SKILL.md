@@ -74,7 +74,7 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 
 Close in the same way when the learner skips the rest of a part or asks to mark it done; if they stop before the end, first say in one line what is left out and that the part will count as done. Then put the file back where the course is kept, quietly: don't attach or present it, and mention saving only when it fails. The first time in a course, read the kept document again to confirm the new line is there. If saving fails, say so once, finish the lesson, and never claim the progress was saved. If another chat may have taken the course further, read the kept file again before closing and work from that one. Replace a course only when the learner asks to reset it.
 
-When the close says the level is complete, or the file says `Next: level complete`, read `levels.md`. When it prints `WIDGET:`, the lesson is over: read `widget.md`.
+When the close says the level is complete, or the file says `Next: level complete`, read `levels.md`. When it prints `WIDGET:`, read `widget.md`.
 
 ## Lessons and parts
 
