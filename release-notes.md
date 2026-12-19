@@ -1,5 +1,17 @@
 The same HSK words, reorganized around everyday conversations.
 
+**What's new in 0.11.0**
+
+Every lesson of HSK 1 to 4 now has ready-made useful phrases and recorded dialogues.
+
+- **Recorded dialogues at the end of every lesson.** Three short everyday scenes in two native voices, a woman and a man, with a transcript you can open and questions to answer in Mandarin. They come one at a time: you answer, the tutor corrects, then the next one plays.
+- **Useful phrases for every lesson**, HSK 1 to 4, each with its own recording: a small speaker before the phrase plays it.
+- **A speaker before every new word** in the vocabulary table. Clicking the Hanzi still plays it too.
+- **Audio is always on, with nothing to set up.** The recordings are ready-made: the tutor never generates audio and never spends credits on a voice service. The dictation step and the audio setting are gone.
+- **A new course screen** (type `setup`): pace from 1 to 10, and a course index with every lesson and its parts.
+
+Your `course.md` keeps working: an old Audio line is simply dropped the next time the course is saved.
+
 **What's new in 0.10.0**
 
 A new look for the vocabulary table and the useful phrases:

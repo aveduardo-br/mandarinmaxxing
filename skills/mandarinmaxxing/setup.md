@@ -50,7 +50,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
   </div>
   <p>Prefer typing? Write, for example: HSK 1, about 5 words per part.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.11.0/skills/mandarinmaxxing/web/mmx.js"></script>
 ```
 
 - `data-on` marks the choice that starts selected: HSK 1 and pace 5. If the learner already named a level or a pace, move `data-on` to what they said.
@@ -67,7 +67,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
 Run `python3 course.py index <level> <pace>`: it prints the course index as ready HTML, the level's lessons in two groups (the jump start, taught first and in order, and the situations, in any order after it), each with its parts at that pace, its number of new words and two or three things it teaches to say. Send it drawn with the chat's inline HTML or widget tool, followed by this script line and nothing else:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.11.0/skills/mandarinmaxxing/web/mmx.js"></script>
 ```
 
 Copy the HTML as printed and change only the text: translate every visible text into the learner's language (the title, the labels, the lesson names, the date) and write each phrase's meaning as one natural sentence in that language, replacing the English after the Hanzi, or `MEANING` where the command gives none. Keep the Hanzi, the numbers and every tag and attribute. Add no `<style>`. This list is the source of truth for the whole course: never renumber it.
@@ -109,7 +109,7 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
   </div>
   <p>Or just type what you want, such as: continue, or change my pace to 7.</p>
 </section>
-<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.10.0/skills/mandarinmaxxing/web/mmx.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing@v0.11.0/skills/mandarinmaxxing/web/mmx.js"></script>
 ```
 
 - `data-progress` is the parts done and the parts in the level, as two numbers: the first line that `python3 course.py progress <course.md>` prints. Lessons marked `(known)` are out of both: when there are any, say how many in the progress line ("3 lessons you already knew are left out"). The card's script writes the percentage; don't write one yourself.
