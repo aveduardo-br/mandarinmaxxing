@@ -31,7 +31,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
   <div>
   <h3>Before you start</h3>
   <details><summary>What does a lesson look like?</summary>
-    <p>A review of last time, new words inside ready-to-use phrases, and three rounds of exercises with feedback right away. The very first lessons are short, ten or fifteen minutes, and warm you up: what a phrase means, how you reply, how you say it. After that you translate into Mandarin, then answer questions about yourself, then handle a situation and a short conversation, and a lesson takes from half an hour to an hour.</p>
+    <p>A review of last time, new words inside ready-to-use phrases, and three rounds of exercises with feedback right away. The very first lessons are short, ten or fifteen minutes, and warm you up: what a phrase means, how you reply, how you say it. After that you translate into Mandarin, then answer questions about yourself, then handle a situation and a short conversation. Each lesson ends with three recorded dialogues to listen to and answer. A lesson takes from half an hour to an hour.</p>
   </details>
   <details><summary>How do I type Chinese?</summary>
     <p>You answer in Mandarin from the first lesson. You can start in pinyin and, when you want, turn on the Chinese keyboard (Pinyin, Simplified): you type the sound and pick the character.</p>
@@ -58,7 +58,7 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
 - The button sends the two choices as a message, such as `Level: HSK 1. Pace: 5 new words per part.` A learner can also just type them: take either, and go on once level and pace are clear, with pace 5 for a pace they leave open.
 - Save the pace as a **Pace** from 1 to 10. A block of words is never cut, so paces 1, 2 and 3 give the same parts (one block each, two to four words): if the learner picks 1 or 2, say so in one line. Light is 3, intense is 7 or more. A number above 10 is saved as 10.
 - HSK 5 and 6 aren't mapped yet. If the learner asks for one, say so and offer HSK 4.
-- The card doesn't ask about audio. If the learner asks for it, follow "Change the audio" in `requests.md`.
+- The card doesn't ask about audio: it is always on, as the recorded dialogues at the end of each lesson ("The audio" in `requests.md`).
 
 **Where the chat can't show HTML**, send the same content as plain text, in this order: the opening paragraph, the two questions and their answers, then two numbered questions (level, from HSK 1 to 4, and pace, from 1 to 10 new words per part) and the line on typing.
 

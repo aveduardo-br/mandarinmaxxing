@@ -6,7 +6,8 @@
      After the word lines, an <h3> (the useful-phrases label) and one <p> per chunk, "Hanzi = meaning": each is
      drawn as a block under the table, with the chunk's pinyin from the data when it is one of the ready-made ones.
      Without this file, or without the data, the block still reads: the title and one line per word.
-   - The lesson's audio (prototype, not yet in the lessons): <div data-mmx="audio" data-id="1-1">, see audio() below.
+   - The lesson's recorded dialogues, in its last part: <div data-mmx="audio" data-id="1-1a">, see audio() below.
+   - A small speaker plays each word of the table and each ready-made useful phrase.
    - The course index: <section data-mmx="index">, printed by course.py index, see courseIndex() below.
    - The setup card: <section id="mandarinmaxxing-setup"> in setup.md, drawn as the Paper design's Pa4. */
 (function () {
@@ -116,10 +117,13 @@
     var said = lines(block, true);
     if (!said.length) return;
     var bare = function (t) { return t.replace(/[\s，。？！、,.?!—\-\[\]|]/g, ''); };
-    var ready = {};
+    var ready = {}, sound = {};
     ids.forEach(function (id) {
-      ((data.chunks || {})[id] || []).forEach(function (parts) {
-        ready[bare(parts.map(function (p) { return typeof p === 'string' ? '' : p[0]; }).join(''))] = parts;
+      ((data.chunks || {})[id] || []).forEach(function (parts, k) {
+        var key = bare(parts.map(function (p) { return typeof p === 'string' ? '' : p[0]; }).join(''));
+        ready[key] = parts;
+        // its recording: frases/<block>-<k>.mp3, k counted from 1 in the order of chunks/hsk-N.md
+        if (PHRASES[id.split('-')[0]]) sound[key] = PHRASES[id.split('-')[0]] + 'frases/' + id + '-' + (k + 1) + '.mp3';
       });
     });
     // the hidden line: the meaning of the other words in the chunks, "你 = you · 在 = at"
@@ -147,6 +151,8 @@
         left.map(function (x) { return [x, '', [], 1]; });
       var row = document.createElement('div');
       row.className = 'mm-kr';
+      var src = sound[bare(left.join(''))];
+      if (src) row.appendChild(phraseButton(src));
       var k = 0, count = parts.filter(function (x) { return typeof x !== 'string'; }).length;
       parts.forEach(function (part) {
         if (typeof part === 'string') {
@@ -165,6 +171,42 @@
     root.appendChild(box);
     var off = function (e) { if (!e.target.closest || !e.target.closest('.mm-b')) clear(box); };
     document.addEventListener('click', off);
+  }
+
+  // The useful phrases' recordings (Evan Zhao's voice), one orphan branch per level of the mandarinmaxxing-audio
+  // repository, pinned to its commit (tools/audio/README.md). When a level is recorded again, update it here.
+  var PHRASES = {
+    1: 'https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing-audio@d22006567b0f298bd279b6e2d83dacf2cc21be6c/',
+    2: 'https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing-audio@d7170e474ac4ffc196ffa7a882f7cbde053d55f6/',
+    3: 'https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing-audio@e9feaeffc20930a6f517a534abd145b2078f1c8a/',
+    4: 'https://cdn.jsdelivr.net/gh/aveduardo-br/mandarinmaxxing-audio@09eea6e25c5bec763dc097446c5c96a6574732b7/'
+  };
+  var phraseSound = null, phraseOn = null;
+  var SPEAKER = '<svg width="14" height="12" viewBox="0 0 14 12" aria-hidden="true"><path d="M1 4h2.5L7 1v10L3.5 8H1z" fill="currentColor"/><path d="M9.5 3.5a3.5 3.5 0 0 1 0 5M11.5 1.5a6.3 6.3 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>';
+  // a small speaker before the phrase: a click plays it (and pauses any other sound of the page), a second stops it
+  function phraseButton(src) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mm-kplay';
+    b.setAttribute('aria-label', 'Play');
+    b.innerHTML = SPEAKER;
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (typeof Audio === 'undefined') return;
+      if (phraseOn === b && phraseSound && !phraseSound.paused) { phraseSound.pause(); return; }
+      if (phraseSound) phraseSound.pause();
+      players.forEach(function (other) { if (!other.paused) other.pause(); });
+      phraseSound = new Audio(src);
+      phraseOn = b;
+      var done = function () { b.classList.remove('mm-on'); };
+      phraseSound.addEventListener('pause', done);
+      phraseSound.addEventListener('ended', done);
+      phraseSound.addEventListener('error', function () { done(); b.disabled = true; });
+      b.classList.add('mm-on');
+      var started = phraseSound.play();
+      if (started && started.catch) started.catch(done);
+    });
+    return b;
   }
 
   function clear(box) {
@@ -314,6 +356,15 @@
       '#mandarinmaxxing-vocab .mm-kr{display:flex;flex-wrap:wrap;align-items:flex-start;row-gap:4px;padding:10px 0}' +
       '#mandarinmaxxing-vocab .mm-b{position:relative;display:inline-flex;flex-direction:column;align-items:center;border-radius:6px;padding:0 4px;opacity:.5;outline:0;cursor:default}' +
       '#mandarinmaxxing-vocab .mm-b.mm-lit{opacity:1}' +
+      // the phrase's speaker, forced back from the chat's own button look like the player's
+      '#mandarinmaxxing-vocab .mm-kplay{all:unset;' + ['width:26px', 'height:26px', 'margin:2px 10px 0 0', 'display:flex', 'align-items:center', 'justify-content:center', 'flex-shrink:0', 'border-radius:50%', 'cursor:pointer', 'color:var(--soft)', 'background:color-mix(in srgb,currentColor 10%,transparent)', 'border:0', 'padding:0', 'box-shadow:none'].map(function (x) { return x + ' !important'; }).join(';') + '}' +
+      '#mandarinmaxxing-vocab .mm-wplay{display:inline-flex !important;vertical-align:middle !important;margin:0 12px 0 0 !important}' + '#mandarinmaxxing-vocab .mm-wplay + span[lang]{vertical-align:middle}' +
+      '#mandarinmaxxing-vocab .mm-kplay:hover,' + '#mandarinmaxxing-vocab .mm-kplay.mm-on{color:var(--strong) !important}' +
+      '#mandarinmaxxing-vocab .mm-kplay:focus-visible{outline:1px solid var(--soft) !important;outline-offset:2px}' +
+      '#mandarinmaxxing-vocab .mm-kplay:disabled{opacity:.35 !important;cursor:default !important}' +
+      '#mandarinmaxxing-vocab .mm-kplay svg{display:block !important;width:auto !important;height:auto !important;flex-shrink:0}' +
+      '#mandarinmaxxing-vocab .mm-kplay svg path[fill="currentColor"]{fill:currentColor !important;stroke:none !important}' +
+      '#mandarinmaxxing-vocab .mm-kplay svg path[fill="none"]{fill:none !important;stroke:currentColor !important}' +
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b{opacity:.5}' +
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hot{opacity:1;background:var(--hov)}' +
       '#mandarinmaxxing-vocab .mm-kr.mm-on .mm-b.mm-hz{background:var(--hov2)}' +
@@ -379,9 +430,19 @@
     function speak(word) {
       if (!word.sound || typeof Audio === 'undefined') return;
       if (player) { player.pause(); }
+      // one sound at a time on the page: a phrase or a dialogue that is playing stops
+      if (phraseSound && !phraseSound.paused) phraseSound.pause();
+      players.forEach(function (other) { if (!other.paused) other.pause(); });
       player = new Audio(AUDIO + encodeURIComponent(word.sound) + '.mp3');
+      var button = word.button, done = function () { if (button) button.classList.remove('mm-on'); };
+      if (button) {
+        button.classList.add('mm-on');
+        player.addEventListener('ended', done);
+        player.addEventListener('pause', done);
+        player.addEventListener('error', done);
+      }
       var started = player.play();
-      if (started && started.catch) started.catch(function () {});
+      if (started && started.catch) started.catch(done);
     }
 
     var HAN = /[㐀-鿿]/;
@@ -406,6 +467,17 @@
       if (SILENT[text] && SILENT[text].indexOf(said) > -1) sound = '';
       var word = { el: w, cells: cells, busy: false, sound: HAN.test(text) ? sound : '' };
       words.push(word);
+      // a small speaker before the word plays it too (18/12/2026): clicking the Hanzi isn't obvious to everyone
+      if (word.sound && w.parentNode) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'mm-kplay mm-wplay';
+        b.setAttribute('aria-label', 'Play ' + text);
+        b.innerHTML = SPEAKER;
+        b.addEventListener('click', function (e) { e.stopPropagation(); speak(word); });
+        w.parentNode.insertBefore(b, w);
+        word.button = b;
+      }
       w.addEventListener('click', function () { speak(word); });
       w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') speak(word); });
     });
@@ -672,6 +744,7 @@
       players.push(sound);
       sound.addEventListener('play', function () {
         players.forEach(function (other) { if (other !== sound && !other.paused) other.pause(); });
+        if (phraseSound && !phraseSound.paused) phraseSound.pause();
         icon();
         if (!ticking) { ticking = true; tick(); }
       });

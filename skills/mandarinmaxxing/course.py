@@ -30,7 +30,7 @@ Writing (each rewrites COURSE.md and prints what changed; save the file after it
     python3 course.py study COURSE.md N       undo that: lesson N goes back on the route, first
     python3 course.py pace COURSE.md PACE     1 to 10, from the next lesson on
     python3 course.py level COURSE.md LEVEL   move the course to another level
-    python3 course.py audio COURSE.md TEXT    `none`, or the provider and voice
+    python3 course.py audio COURSE.md         the current lesson's recorded dialogues, in any part
     python3 course.py migrate COURSE.md       bring an older file to the current format
 
 COURSE.md is the learner's course file. If the chat holds it as a project document and
@@ -50,8 +50,8 @@ FORMAT = 2
 PACES = tuple(range(1, 11))  # new words a part; a block is never cut, so 1 and 2 give the parts of 3
 BACK = (3, 7, 14, 30, 60)  # lines back in the Done log that give a word to reuse
 NEXT = re.compile(r'^lesson\s+(\d+)\s*,?\s*part\s+(\d+)(?:\s+of\s+(\d+))?$', re.I)
-LABELS = ('lesson', 'part', 'review', 'round', 'dictation', 'audio', 'reading', 'phrases', 'jump start')
-ENGLISH = {'lesson': 'Lesson', 'part': 'part', 'review': 'Review', 'round': 'Round', 'dictation': 'Dictation',
+LABELS = ('lesson', 'part', 'review', 'round', 'audio', 'reading', 'phrases', 'jump start')
+ENGLISH = {'lesson': 'Lesson', 'part': 'part', 'review': 'Review', 'round': 'Round',
            'audio': 'Audio', 'reading': 'Reading', 'phrases': 'Useful phrases', 'jump start': 'Jump start'}
 # labels by position in files written before format 2 (eleven, or nine before dictation and audio existed)
 OLD_11 = ('lesson', 'part', 'review', 'round', None, None, 'dictation', 'audio', 'reading', 'phrases', 'jump start')
@@ -121,15 +121,22 @@ def chunk_words(text, level):
 
 
 def read_listening(level):
-    """listening/hsk-N.md: {lesson number: (recording id, [(speaker, Hanzi with brackets)])}, the lessons that have one."""
+    """listening/hsk-N.md: {lesson number: [(recording id, [(speaker, Hanzi with brackets)], [(question, answer)])]},
+    the lessons that have recordings, in file order. A recording's id is level-lesson (1-7) or that plus a letter
+    (1-7a, 1-7b, 1-7c: the lesson's dialogues); any other id (1-example) belongs to no lesson."""
     path = os.path.join(HERE, 'listening', f'hsk-{level}.md')
     out, cur = {}, None
     if not os.path.exists(path):
         return out
     for line in open(path, encoding='utf-8'):
-        m = re.match(r'## (\d+)-(\d+) \|', line)
+        m = re.match(r'## (\d+)-(\d+)([a-z]?) \|', line)
+        if line.startswith('## '):
+            cur = None
         if m:
-            cur = out[m[2].zfill(2)] = (f'{m[1]}-{m[2]}', [])
+            cur = (f'{m[1]}-{m[2]}{m[3]}', [], [])
+            out.setdefault(m[2].zfill(2), []).append(cur)
+        elif cur and line.startswith('Q:') and line.count('|') == 1:
+            cur[2].append(tuple(x.strip() for x in line[2:].split('|')))
         elif cur and line.count('|') == 2:
             cur[1].append(tuple(x.strip() for x in line.split('|')[:2]))
     return out
@@ -579,7 +586,6 @@ class Course:
                  f"- Pace: about {c['pace']} words per part",
                  f"- Language: {c['language'] or 'English'}",
                  '- Labels: ' + ', '.join(f'{k}={labels[k]}' for k in LABELS),
-                 f"- Audio: {c['audio']}",
                  f'- Route: {route_text(self.route)}',
                  f'- Next: {next_line}',
                  '- To reinforce: ' + (', '.join(c['reinforce']) if c['reinforce'] else 'none')]
@@ -603,6 +609,35 @@ class Course:
 
 
 # ---------------------------------------------------------------- reading commands
+
+def print_audio(level, num):
+    """The lesson's recorded dialogues (at most 3), as the tutor draws them."""
+    heard = read_listening(level).get(num, [])[:3]
+    if not heard:
+        return False
+    n_rec = len(heard)
+    print(f'AUDIO, {n_rec} ready recording{"s" if n_rec > 1 else ""} of this lesson, the last step of this part, after the last round. Generate no audio with any tool: these are the lesson\'s audio.')
+    print(f'  ONE AT A TIME: send recording 1 with its questions and wait; when the learner answers, correct the answers as in round 2, then send the next recording, in the same message as the corrections. The close comes after the last one is corrected.')
+    print(f'  draw each with the inline HTML tool like the table, in its own block: <div data-mmx="audio" data-id="…" data-head="Audio 1 of {n_rec}|Listen and answer in Chinese|Transcript">, the three names in the learner\'s language; inside, one hidden line per spoken line, its blocks joined by " | ", "=", and each block\'s meaning in the same order (<p hidden>对不起 | 我来晚了 = sorry | I\'m late</p>), then one hidden line with the meaning of each word, shown on hover, then its questions in an <ol>, in the learner\'s language; close with </div> and the table\'s <script> line, copied the same.')
+    for i, (rid, lines, asks) in enumerate(heard, 1):
+        print(f'  recording {i} of {n_rec}: data-id="{rid}"')
+        for who, zh in lines:
+            print(f'    {who}: {zh}')
+        others = []
+        for _, zh in lines:
+            for w in chunk_words(zh.replace('[', '').replace(']', ''), level):
+                if re.match(r'[㐀-鿿]', w) and w not in others:
+                    others.append(w)
+        print('    its words: <p hidden>' + ' · '.join(f'{w} = …' for w in others) + '</p>')
+        if asks:
+            print('    its questions (translate them; the expected answer, for you only, after the arrow):')
+            for q, a in asks:
+                print(f'      {q} -> {a}')
+        else:
+            print('    its questions: write two or three on what was said')
+    print('  under each, ask the learner to listen and answer its questions in Mandarin in the chat.')
+    return True
+
 
 def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     course = Course(course_path)
@@ -689,21 +724,9 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
         talks = 'one or two of them conversations' if last >= 4 else 'one of them a conversation'
         more = '' if first == 7 else ' (round 1 can go up to 7 when the words have that many different sentences)' if per == 5 else ' (round 1 can go up to 7, and round 2 up to 5, when the words have that many different sentences)'
         print(f'ROUNDS, at most, and fewer when exercises would repeat a move: round 1, {first} translation{"s" if first != 1 else ""}, with every new word in one of them; round 2, {per} question{"s" if per != 1 else ""} and situation{"s" if per != 1 else ""}; round 3, {last} exercise{"s" if last != 1 else ""}, {talks}{more}; every new word in at least ' + ('two round lines of the plan, three where it stays natural' if n >= 8 else 'three round lines of the plan'))
-        print('LAST STEP: with audio, the dictation, and the narration when the met words carry it (audio.md); without audio, the part ends after round 3, whose last conversation is the long one')
-    heard = read_listening(level).get(num)
-    if heard and k == len(parts):
-        rid, lines = heard
-        print(f'AUDIO, a ready recording of this lesson ({len(lines)} lines). It is the last step of this part, after the last round, in place of any dictation or narration: generate no audio with any tool, whatever the Audio line of the course says.')
-        for who, zh in lines:
-            print(f'  {who}: {zh}')
-        print(f'  draw it with the inline HTML tool like the table, in its own block: <div data-mmx="audio" data-id="{rid}" data-head="Audio|Listen and answer in Chinese|Transcript"> with the three names in the learner\'s language; one hidden line per spoken line, its blocks joined by " | ", "=", and each block\'s meaning in the same order: <p hidden>对不起 | 我来晚了 = sorry | I\'m late</p>')
-        others = []
-        for _, zh in lines:
-            for w in chunk_words(zh.replace('[', '').replace(']', ''), level):
-                if re.match(r'[㐀-鿿]', w) and w not in others:
-                    others.append(w)
-        print('  then one hidden line with the meaning of each word, shown on hover: <p hidden>' + ' · '.join(f'{w} = …' for w in others) + '</p>')
-        print('  then two or three questions on what was said, in an <ol>, in the learner\'s language, that the learner answers in Mandarin; close the block with </div> and the table\'s <script> line, copied the same. Then ask the learner to answer the questions in the chat, and correct the answers as in round 2.')
+        print('LAST STEP: the recorded dialogues under AUDIO when this part has them; otherwise the part ends after round 3, whose last conversation is the long one. Never generate audio with any tool')
+    if k == len(parts):
+        print_audio(level, num)
     if practice:
         print('AT THE CLOSE: nothing to save')
     else:
@@ -789,7 +812,6 @@ def new(path, level, pace, language):
     lines = ['# mandarinmaxxing course', f'- Format: {FORMAT}', f'- Syllabus: HSK 3.0 (2025-11), level {level}',
              f'- Pace: about {pace} words per part', f'- Language: {language}',
              '- Labels: ' + ', '.join(f'{k}={ENGLISH[k]}' for k in LABELS),
-             '- Audio: none',
              f"- Route: {route_text([l['num'] for l in lessons])}", f'- Next: Lesson 01, part 1 of {first}',
              '- To reinforce: none', '', '## Lessons']
     lines += [f"{l['num']} {l['name']}" for l in lessons] + ['', '## Done']
@@ -910,10 +932,14 @@ def set_level(path, level):
     print(f'LEVEL: the course is now at HSK {level}. Translate the lesson names in the file into {c["language"] or "the course language"}, then save it. Lessons marked (known) in the old level are not carried over.')
 
 
-def set_audio(path, text):
+def audio(path):
+    """The current lesson's dialogues, for a learner who asks for the audio before the lesson's last part."""
     course = Course(path)
-    course.c['audio'] = text.strip() or 'none'
-    course.write(course.keep_next())
+    num = course.current()[0]
+    if print_audio(course.level, num):
+        print('  the <script> line is the one in lesson-format.md. After the last one is corrected, go back to where the part was: the lesson still ends with these dialogues.')
+    else:
+        print(f'AUDIO: lesson {num} has no recorded dialogues yet. Say so in one line and go on with the part; generate no audio.')
 
 
 def migrate(path):
@@ -963,8 +989,8 @@ def main(argv):
             return set_pace(rest[0], int(rest[1]))
         if cmd == 'level' and len(rest) == 2:
             return set_level(rest[0], int(rest[1]))
-        if cmd == 'audio' and len(rest) >= 2:
-            return set_audio(rest[0], ' '.join(rest[1:]))
+        if cmd == 'audio' and rest:
+            return audio(rest[0])
         if cmd == 'migrate' and len(rest) == 1:
             return migrate(rest[0])
     except ValueError:

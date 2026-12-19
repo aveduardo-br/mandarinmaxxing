@@ -15,7 +15,7 @@ Each lesson is one situation, such as **Shopping and paying**. You study it in p
 1. **Review.** One sentence to translate for each word of your last part, and anything you got wrong last time. Older words turn up again inside the exercises now and then. That keeps them in view; to memorize them, use flashcards alongside.
 2. **New words.** A table with Hanzi, pinyin, and the meaning in your language, plus a few ready-to-use phrases.
 3. **Three rounds of exercises**, all answered in Mandarin. First you translate sentences that grow longer. Then you decide what to say: the tutor asks you questions about yourself, in Mandarin, and gives you situations with a goal, such as helping a friend pick a restaurant. Last, you put it together in situations with more to tell and a short conversation where the tutor plays the other person. There is no multiple choice anywhere: you always write the Mandarin yourself. If something is off, you see what to change and the corrected sentence.
-4. **Listening**, if you turn audio on: a short dictation and a short story in a natural voice. Without audio, the part ends after the exercises.
+4. **Listening**, at the end of each lesson: three recorded dialogues in two native voices, with questions to answer in Mandarin. Each useful phrase has its own recording too.
 5. **Wrap-up.** When you finish a lesson, you can play out its situation in a short role-play.
 
 Your progress is saved, so you can open a new chat on any device and say "next lesson".
@@ -44,11 +44,10 @@ If you start the skill outside a project, it shows you these same steps and offe
 
 ## Set up your course
 
-The first message is a short card with three choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
+The first message is a short card with two choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
 
 - **Level.** New to Mandarin? Start with HSK 1, lesson 1. If you've studied before, name the level or the lesson you want to pick up from, and tell the skill which earlier lessons you already know: it counts their words as known and reminds you of them when they come up.
 - **Pace.** How many new words each part brings, from 1 to 10: light is about 3, 5 is the default, intense is 7 or more. Parts are built from whole groups of two to four words, so some come out a word or two shorter or longer, and paces 1 and 2 give the same parts as 3. When a part ends early, as in the first lessons, the skill offers the next part right away.
-- **Audio.** Optional. See below.
 
 Then the skill shows you the full list of lessons for your level and how long it should take. You can move lessons around before you start, for example to study food before phone calls.
 
@@ -58,19 +57,9 @@ The skill writes in the language you write in. Ask if you want another one.
 
 **Keyboard.** You answer in Mandarin from the first lesson. You can start by typing pinyin. When you want the next step, turn on your device's Chinese keyboard (Pinyin, Simplified): you type the sound and pick the character.
 
-## Audio (optional)
+## Audio
 
-With audio, every part closes with listening practice: you hear a short dictation and write it down, then a short story in a natural voice and answer questions about it.
-
-Most people use ElevenLabs, which has a free account:
-
-1. Create an account at [elevenlabs.io](https://elevenlabs.io).
-2. In Claude, open **Customize → Connectors**, find **ElevenLabs**, and connect it.
-3. Tell the skill you want audio.
-
-Each part generates up to two short clips in one voice. The skill uses a native Mandarin voice called Yun by default, the same one you hear when you click a word in the table, and you can ask for another. You can also bring a different voice provider.
-
-Without audio there is nothing to set up, and the part ends after the exercises.
+Always on, nothing to set up. Every lesson ends with three recorded dialogues (two native voices, a woman and a man) with a transcript and questions, and every useful phrase has a play button. The recordings are ready-made and served from the repository: the skill never generates audio or spends credits on a voice service.
 
 ## What it covers
 
@@ -122,7 +111,7 @@ Use `-a codex` for Codex. The installer needs Node.js 22.20.0 or newer.
 | Path | What it is |
 |---|---|
 | `skills/mandarinmaxxing/SKILL.md` | How a lesson works: parts, review, exercises, saving |
-| `skills/mandarinmaxxing/setup.md`, `first-parts.md`, `audio.md`, `levels.md`, `requests.md` | Starting a course, the very first parts, listening with audio, changing level, and what you can ask for. Read only when needed |
+| `skills/mandarinmaxxing/setup.md`, `first-parts.md`, `levels.md`, `requests.md` | Starting a course, the very first parts, changing level, and what you can ask for. Read only when needed |
 | `skills/mandarinmaxxing/course.py` | The course's bookkeeping, done by script: it says what each part brings (words, review, older words, how many exercises) and writes every change to your course file, so progress never depends on the tutor editing a file by hand |
 | `skills/mandarinmaxxing/lesson-format.md` | How each message of a lesson looks |
 | `skills/mandarinmaxxing/check_plan.py` | A script the skill runs on each planned part: only words you've met, every new word practised three times |
