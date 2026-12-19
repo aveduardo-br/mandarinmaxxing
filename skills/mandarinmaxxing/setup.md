@@ -4,23 +4,23 @@ Read this when there is no `course.md` yet, or when the learner writes "setup" (
 
 ## Is there a place to save?
 
-If this chat can save a document where later chats will find it (a Claude project, or a working folder in a coding agent), go to the welcome card. After the first save of a new course, read the saved document again: if the course isn't there, say plainly that this chat can't keep the course, and offer the trial lesson.
+If this chat can save a file where later chats will find it, go to the welcome card. That is the project conversation of a Claude project with threads (`project.md` says where the course goes and what runs where), a project that keeps documents, or a working folder in a coding agent. In a thread of a project, the setup belongs to the project conversation: say so in one line and stop. After the first save of a new course, read the saved file again: if the course isn't there, say plainly that this chat can't keep the course, and offer the trial lesson.
 
 If it can't, for example a chat outside any project, send the message below in the learner's language and wait. Describe the steps without naming menus or buttons, since the app changes.
 
 > Before we start, let's give your course a place to live. It takes a minute:
 >
 > 1. In Claude, create a new project, for example "Mandarin".
-> 2. In the project's instructions, paste: `Use the mandarinmaxxing skill. My course is saved in course.md.`
-> 3. Open a chat inside the project and write "start mandarinmaxxing".
+> 2. In the project's instructions, paste: `Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread. My course is saved in mandarinmaxxing/course.md in the project files.`
+> 3. In the project's conversation, write "start mandarinmaxxing".
 >
-> From then on I keep your progress myself, on any device. If you'd like to try it first, I can give you a trial lesson right here, without saving.
+> The project keeps your progress and lists your lessons in order, one per thread, on any device. If you'd like to try it first, I can give you a trial lesson right here, without saving.
 
 For the trial lesson, teach HSK 1, Lesson 1, part 1, without saving: its words are 你好 再见 谢谢 | 不客气 对不起 没关系, and `first-parts.md` says how. Say at the end that the course starts once the project is set up.
 
 ## The welcome card
 
-Write to the learner in the language they ask for, or the one they are writing in. "start mandarinmaxxing" and the pasted project line say nothing about their language. With too little text to tell, use the language of the interface, of the project's name, or of what you know about the learner, and ask in one short line only if none of these tells. Don't offer to switch.
+Write to the learner in the language they ask for, or the one they are writing in. "start mandarinmaxxing" and the pasted project instructions say nothing about their language. With too little text to tell, use the language of the interface, of the project's name, or of what you know about the learner, and ask in one short line only if none of these tells. Don't offer to switch.
 
 Send the card below as the whole setup message, drawn with the chat's inline HTML or widget tool, in the conversation, never as an artifact or a file. Copy it character for character, including the `<script>` line, and change only the text: translate every visible text into the learner's language, and the `data-ends`, `data-note`, `data-total` and `data-manual` texts with it (keep `{lessons}`, `{parts}` and `{date}` as they are). Set `lang` to the learner's language code. Keep `for Claude`, the name mandarinmaxxing, and every tag and attribute as they are. Add no `<style>` and no other script: the script line loads the card's look, the name in pixel letters, and what the buttons do. If the rendering tool has its own design guidance, this template still wins.
 

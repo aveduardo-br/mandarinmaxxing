@@ -18,7 +18,7 @@ Each lesson is one situation, such as **Shopping and paying**. You study it in p
 4. **Listening**, at the end of each lesson: three recorded dialogues in two native voices, with questions to answer in Mandarin. Each useful phrase has its own recording too.
 5. **Wrap-up.** When you finish a lesson, you can play out its situation in a short role-play.
 
-Your progress is saved, so you can open a new chat on any device and say "next lesson".
+Your progress is saved in your Claude project, so on any device you can say "next lesson" in it.
 
 ## Install
 
@@ -26,25 +26,25 @@ You need a Claude account where you can add skills and create projects. It takes
 
 1. **Download the skill.** [mandarinmaxxing-claude.zip](https://github.com/aveduardo-br/mandarinmaxxing/releases/latest/download/mandarinmaxxing-claude.zip)
 2. **Add it to Claude.** Open **Customize → Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick the ZIP. Don't see Skills? Turn on code execution in **Settings → Capabilities** first. [Claude's guide to skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-3. **Create a project** for your course, for example "Mandarin". In the project's instructions, paste this line:
+3. **Create a project** for your course, for example "Mandarin". In the project's instructions, paste this:
 
    ```text
-   Use the mandarinmaxxing skill. My course is saved in course.md.
+   Use the mandarinmaxxing skill. Do the setup and the course screen here in the project conversation, and teach each part in its own thread. My course is saved in mandarinmaxxing/course.md in the project files.
    ```
 
-4. **Open a chat inside the project** and write:
+4. **In the project's conversation**, write:
 
    ```text
    start mandarinmaxxing
    ```
 
-The project is where your course is saved. Keep all your lessons in it.
+The project is your course's home. The setup, your course screen and the review page live in the project conversation, and each part of a lesson opens in its own thread, so your lessons stay listed in order. Your progress is saved in the project's files. Say "next lesson" in the project conversation to open the next one.
 
 If you start the skill outside a project, it shows you these same steps and offers a trial lesson that isn't saved.
 
 ## Set up your course
 
-The first message is a short card with two choices. They are suggestions, and you can change any of them later: type `setup` in any chat of the course to see where you are and change them.
+The first message is a short card with two choices. They are suggestions, and you can change any of them later: type `setup` in the project conversation to see where you are and change them.
 
 - **Level.** New to Mandarin? Start with HSK 1, lesson 1. If you've studied before, name the level or the lesson you want to pick up from, and tell the skill which earlier lessons you already know: it counts their words as known and reminds you of them when they come up.
 - **Pace.** How many new words each part brings, from 1 to 10: light is about 3, 5 is the default, intense is 7 or more. Parts are built from whole groups of two to four words, so some come out a word or two shorter or longer, and paces 1 and 2 give the same parts as 3. When a part ends early, as in the first lessons, the skill offers the next part right away.

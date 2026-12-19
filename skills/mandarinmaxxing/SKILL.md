@@ -33,7 +33,7 @@ Read only when the moment comes:
 
 ## Find the course
 
-The course lives in one `course.md`, kept where every chat of the course can reach it: the documents of the learner's Claude project, or the working folder in a coding agent. Before anything else, look for a document named `course.md` at any path (a project may file it as `claude/course.md`), and keep saving to the one you find.
+The course lives in one `course.md`, kept where every chat of the course can reach it. In a Claude project with a project conversation and threads, read `project.md` first: the course is `mandarinmaxxing/course.md` in the project's shared files. Elsewhere, look for a document named `course.md` at any path of a project's documents (it may be filed as `claude/course.md`) or of a coding agent's working folder. Keep saving to the one you find.
 
 - **Found.** Read it, then teach the part in **Next**. "Next lesson", "continue" and the like all ask for that part. If the learner says they stopped it halfway in another chat, ask whether to start it again or go on from the step they name: nothing is saved before a part closes.
 - **Not found.** Read `setup.md` and follow it.
