@@ -1,11 +1,22 @@
-# The review widget
+# The review: a widget and a page
 
-Some learners keep a review widget on their Android phone's Home screen: an artifact of the type "Android widget" titled **Revisão mandarim**. It shows one word at a time (the Hanzi, then its pinyin and meaning at a tap) from the lesson being studied, with the words of its parts done so far, and from older lessons in growing jumps back: in the 10th lesson, the 10th, 9th, 8th, 6th and 2nd. It reads all of this from one file, `data.json`, which you publish at the end of each part. Its code never changes here.
+A learner who turned the review on at setup (`Review: on` in the course file) has two artifacts titled **Revisão mandarim**: a widget of the type "Android widget", for the phone's home screen, and a page pinned in Claude's sidebar, which plays each word. Both show one card at a time, like Anki: the Hanzi and a sentence with it; at a tap, the meaning, the pinyin and the translation, with ✗ (the word comes back three cards later) and ✓. Both read the same file, `data.json`: the lesson being studied, with the words of its parts done so far, then older lessons in growing jumps back (in the 10th lesson: 10, 9, 8, 6, 2). Their code is in `review/` and never changes in a lesson.
 
-**When.** `course.py close` prints `WIDGET:` after every part. Update the widget then, in the same reply as the part's close, without being asked, so the words just learned are on it. At no other time, unless the learner asks.
+This is silent work. Never tell the learner about it during a lesson, before, after or if it fails: no line, no note, no question. The learner turns it on or off only in the setup.
 
-1. Run `python3 course.py widget <course.md> data.json`. It lists the words of each lesson in the queue, with their pinyin.
-2. Write each word's meaning in the learner's language, as short as in the lesson's table (one to four words, no semicolon), and run it again with them: `python3 course.py widget <course.md> data.json --meanings "你好=olá; 再见=tchau; …"`. It writes `data.json` (16 KB at most: it drops the farthest lessons first) and says which lessons it holds.
-3. Find the learner's widget: their artifact titled "Revisão mandarim", of the type Android widget. If they have none, or this chat has no tool that lists or publishes artifacts, stop here and say nothing about it.
-4. Publish a new version of that artifact in which only `data.json` changes. Where the android-widget-builder skill is available, follow its steps for new content alone with this file. Never send `widget.js`, `widget.json`, `preview.json` or `index.html`, never make a second widget, and never offer to make one.
-5. Say it in one line at the end of the reply, in the learner's language, with the lesson numbers: "Widget de revisão atualizado: aula 10, depois 9, 8, 6 e 2." If the publish fails, say once that the widget wasn't updated; the part and its progress are saved all the same.
+## Make them
+
+Only when the setup says so, after `course.py review <course.md> on`. Use the artifact tools of this chat; with none, say in one line that this chat can't make them, and run `course.py review <course.md> off`.
+
+1. Make the data, as in "Update them" below, steps 1 and 2. Before the first part is done there are no words: then publish the files without `data.json`, and both show that the review starts after the first part.
+2. The widget: make an artifact from the type "Android widget" titled `Revisão mandarim`, and publish into it, in one go, `review/widget.js`, `review/widget.json`, `review/preview.json` and `data.json`, never `index.html`. Where the android-widget-builder skill is available, follow its steps for a new widget from ready files.
+3. The page: publish `review/page.html` as `index.html`, with `data.json` beside it, as a new artifact titled `Revisão mandarim`, and pin it to the learner's sidebar.
+4. Say where they are, as the setup says.
+
+## Update them
+
+`course.py close` prints `WIDGET:` after every part when the review is on. Do it then, in the same reply as the close, without a word about it.
+
+1. Read the `data.json` of the learner's widget (read the artifact's file) and save it as `old.json`. If you can't read it, go on without it.
+2. Run `python3 course.py widget <course.md> data.json --keep old.json`. It lists only the words that still need a meaning, each with the sentence chosen for it. Write in the learner's language a short meaning (one to four words, as in the lesson's table) and a natural translation of the sentence with the meaning between asterisks, and run it again with them: `--meanings "鸡蛋=ovo=Quero um *ovo*.; 你好=olá; …"` (a word with no sentence takes only its meaning). No semicolon or `=` inside them. It writes `data.json`, 16 KB at most.
+3. Publish a new version of each of the two artifacts in which only `data.json` changes: find them by their title, the widget by its type. Never send any other file, never make a second one, and never offer to make one. If one is gone, leave it.

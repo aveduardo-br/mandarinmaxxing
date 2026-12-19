@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão mandarim</title>
+<meta name="claude:search" content="Cartão de revisão de vocabulário de mandarim, um por vez, como um flashcard do Anki: na frente o hanzi grande, uma frase com a palavra e um botão de som; um toque vira o cartão e mostra significado, pinyin e a tradução da frase, com os botões errei e acertei. A palavra errada volta três cartões depois.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F3EE,#14110F);--ink:light-dark(#1F1A17,#F2ECE6);--soft:light-dark(#6B6159,#ABA199);--line:light-dark(#E2D6CA,#3A302A);--no:light-dark(#E4D5C6,#3A302A);--yes:light-dark(#C2410C,#F28A4B);--onyes:light-dark(#FFFFFF,#14110F);--page:light-dark(#E9E3DC,#0b0908)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.4 Roboto,system-ui,sans-serif;display:grid;place-items:center;padding:16px}
+.zh{font-family:"Noto Sans SC","PingFang SC",sans-serif}
+.card{width:min(100%,400px);min-height:min(400px,calc(100vh - 32px));background:var(--bg);border-radius:24px;padding:22px;display:flex;flex-direction:column;cursor:pointer;-webkit-user-select:none;user-select:none}
+.tag{font-size:12px;letter-spacing:.04em;color:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:32px}
+.front,.back{flex:1;flex-direction:column;justify-content:space-between;gap:12px}
+.front{display:flex}.back{display:none}
+.card.open .front{display:none}.card.open .back{display:flex}
+.front .hz{font-size:clamp(56px,24vmin,112px);font-weight:500;text-align:center;line-height:1.15;flex:1;display:grid;place-items:center}
+.rule{height:1px;background:var(--line)}
+.sent{color:var(--soft);font-size:15px;text-align:center;padding:10px 0 2px}
+.sent b{color:var(--ink);font-weight:700}
+.say{border:0;background:none;color:var(--soft);cursor:pointer;width:36px;height:36px;border-radius:99px;display:grid;place-items:center}
+.say:hover{color:var(--ink)}.say[hidden]{display:none}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.row .hz{font-size:40px;font-weight:500}
+.mean{text-align:end}.mean b{display:block;font-size:18px}.mean span{color:var(--soft);font-size:14px}
+.back .sent{text-align:start;padding:10px 0}
+.btns{display:flex;justify-content:space-between;gap:12px}
+.btns button{flex:1;max-width:120px;height:44px;border-radius:99px;border:0;cursor:pointer;display:grid;place-items:center}
+.no{background:var(--no);color:var(--ink)}.yes{background:var(--yes);color:var(--onyes)}
+button:focus-visible{outline:2px solid var(--yes);outline-offset:2px}
+.empty{margin:auto;text-align:center;color:var(--soft);max-width:28ch}
+@media (prefers-reduced-motion:no-preference){.card{transition:transform .12s}.card:active{transform:scale(.99)}}
+</style>
+</head>
+<body>
+<section class="card" id="card" aria-live="polite">
+  <p class="empty" id="empty">A revisão começa depois da primeira parte do curso.</p>
+  <div class="front" id="front" hidden>
+    <div class="tag"><span id="tag"></span><button class="say" id="say" type="button" aria-label="Ouvir" hidden><svg width="18" height="16" viewBox="0 0 14 12" aria-hidden="true"><path d="M1 4h2.5L7 1v10L3.5 8H1z" fill="currentColor"/><path d="M9.5 3.5a3.5 3.5 0 0 1 0 5M11.5 1.5a6.3 6.3 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></button></div>
+    <div class="hz zh" id="hz"></div>
+    <div><div class="rule"></div><div class="sent zh" id="zh"></div></div>
+  </div>
+  <div class="back" id="back">
+    <div>
+      <div class="row"><span class="hz zh" id="hz2"></span><span class="mean"><b id="mean"></b><span id="py"></span></span></div>
+      <div class="rule"></div><div class="sent zh" id="zh2"></div>
+      <div class="rule"></div><div class="sent" id="tr"></div>
+    </div>
+    <div class="btns">
+      <button class="no" id="no" type="button" aria-label="Errei"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+      <button class="yes" id="yes" type="button" aria-label="Acertei"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5L8.2 14.5L16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</section>
+<script>
+{
+  // The words come from data.json, which the course publishes at the end of every part (the same file the
+  // Android widget gets). The sound of each word is a small script of the npm package mandarinmaxxing-audio.
+  const AUDIO = 'https://cdn.jsdelivr.net/npm/mandarinmaxxing-audio@1/w/';
+  const $ = id => document.getElementById(id);
+  let D = null, st = null, player = null;
+  const urls = {};
+  const file = w => [...w].map(c => c.codePointAt(0).toString(16)).join('-') + '.js';
+  const sound = w => new Promise(done => {
+    if (urls[w] !== undefined) return done(urls[w]);
+    const s = document.createElement('script');
+    s.src = AUDIO + file(w);
+    s.onload = () => {
+      const b64 = (self.MMXA || {})[w];
+      if (!b64) return done(urls[w] = null);
+      const bin = atob(b64), b = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i);
+      done(urls[w] = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })));
+    };
+    s.onerror = () => done(urls[w] = null);
+    document.head.append(s);
+  });
+  const play = async () => {
+    const u = await sound(card()[0]);
+    if (!u) { $('say').hidden = true; return; }
+    if (player) player.pause();
+    player = new Audio(u); player.play().catch(() => {});
+  };
+  // the lessons to review: "fila" (the current lesson, then back in growing jumps)
+  const queue = () => (Array.isArray(D.fila) && D.fila.length ? D.fila : [D.aula]).filter(n => D.aulas?.[n]?.palavras?.length);
+  const shuffle = n => { const a = D.aulas[n].palavras.map((_, i) => i); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const begin = li => { const q = queue(); st = { at: D.at, li, deck: shuffle(q[li]), open: false }; };
+  const card = () => { const q = queue(), n = q[Math.min(st.li, q.length - 1)], ws = D.aulas[n].palavras; return ws[Math.min(st.deck[0] ?? 0, ws.length - 1)]; };
+  const keep = () => { try { localStorage.setItem('mmx-review', JSON.stringify(st)); } catch (e) {} };
+  // a text with one part in bold, built from text nodes only
+  const bold = (el, t, part) => {
+    el.replaceChildren();
+    const i = part ? t.indexOf(part) : -1;
+    if (i < 0) { el.textContent = t; return; }
+    const b = document.createElement('b'); b.textContent = part;
+    el.append(t.slice(0, i), b, t.slice(i + part.length));
+  };
+  const stars = (el, t) => { const m = /^(.*?)\*(.+?)\*(.*)$/.exec(t || ''); if (!m) { el.textContent = (t || '').replace(/\*/g, ''); return; } bold(el, m[1] + m[2] + m[3], m[2]); };
+  const draw = () => {
+    const q = queue(), n = q[st.li], ws = D.aulas[n].palavras, [hz, py, pt, zh = '', tr = ''] = card();
+    $('tag').textContent = 'HSK ' + D.nivel + ' · AULA ' + n + ' · ' + (ws.length - st.deck.length + 1) + ' DE ' + ws.length;
+    $('hz').textContent = hz; $('hz2').textContent = hz;
+    $('mean').textContent = pt; $('py').textContent = py;
+    bold($('zh'), zh, hz); bold($('zh2'), zh, hz); stars($('tr'), tr);
+    for (const id of ['zh', 'zh2', 'tr']) $(id).previousElementSibling.hidden = $(id).hidden = !zh;
+    $('card').classList.toggle('open', st.open);
+  };
+  // ✓ takes the card out of this round; ✗ puts it back 3 cards later, in the same lesson
+  const answer = right => {
+    const top = st.deck.shift();
+    if (!right) st.deck.splice(Math.min(3, st.deck.length), 0, top);
+    if (!st.deck.length) begin((st.li + 1) % queue().length);
+    st.open = false; keep(); draw(); play();
+  };
+  const turn = () => { if (!st.open) { st.open = true; keep(); draw(); } };
+  $('card').addEventListener('click', e => { if (D && !e.target.closest('button')) turn(); });
+  $('say').addEventListener('click', play);
+  $('no').addEventListener('click', () => answer(false));
+  $('yes').addEventListener('click', () => answer(true));
+  addEventListener('keydown', e => {
+    if (!D) return;
+    if (e.key === ' ' || e.key === 'Enter') { if (!e.target.closest('button')) { e.preventDefault(); turn(); } }
+    else if (st.open && e.key === 'ArrowLeft') answer(false);
+    else if (st.open && e.key === 'ArrowRight') answer(true);
+  });
+  fetch('data.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d || !d.aulas) return;
+    D = d;
+    if (!queue().length) { D = null; return; }
+    try { const old = JSON.parse(localStorage.getItem('mmx-review')); if (old && old.at === D.at && queue()[old.li] && old.deck?.length) st = old; } catch (e) {}
+    if (!st) begin(0);
+    $('empty').hidden = true; $('front').hidden = false; $('say').hidden = false;
+    draw();
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>

@@ -38,6 +38,15 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
   </details>
   </div>
   <div>
+  <h3>Review between lessons <small>Optional</small></h3>
+  <details><summary>How does it work?</summary>
+    <p>Flashcards, like Anki, with the words you have already learned: the Hanzi and a sentence on the front; tap it to see the meaning, the pinyin and the translation, then mark ✗ or ✓. A word you miss comes back three cards later. You get a widget for your Android phone's home screen (without sound) and a page with sound, pinned in Claude's sidebar. Both update by themselves at the end of every part: the newest lesson first, then older ones every so often.</p>
+  </details>
+  <fieldset><legend>Review<small>widget and page</small></legend>
+    <button data-value="on">Yes, I want it</button><button data-on data-value="off">Not now</button>
+  </fieldset>
+  </div>
+  <div>
   <h3>Your course <small>You can change it anytime with /setup</small></h3>
   <fieldset><legend>Level</legend>
     <button data-on>HSK 1</button><button>HSK 2</button><button>HSK 3</button><button>HSK 4</button><button data-off data-note="HSK 5 isn't ready yet: levels 1 to 4 are.">HSK 5</button><button data-off data-note="HSK 6 isn't ready yet: levels 1 to 4 are.">HSK 6</button>
@@ -55,12 +64,13 @@ Send the card below as the whole setup message, drawn with the chat's inline HTM
 
 - `data-on` marks the choice that starts selected: HSK 1 and pace 5. If the learner already named a level or a pace, move `data-on` to what they said.
 - The script counts the lessons, the parts and the finish date for the level and pace chosen, and fills `data-total` with them.
-- The button sends the two choices as a message, such as `Level: HSK 1. Pace: 5 new words per part.` A learner can also just type them: take either, and go on once level and pace are clear, with pace 5 for a pace they leave open.
+- The button sends the choices as a message, such as `Review: on. Level: HSK 1. Pace: 5 new words per part.` A learner can also just type them: take either, and go on once level and pace are clear, with pace 5 for a pace they leave open and the review off unless they ask for it.
+- With `Review: on`, set it up once the course file is saved: "The review" below.
 - Save the pace as a **Pace** from 1 to 10. A block of words is never cut, so paces 1, 2 and 3 give the same parts (one block each, two to four words): if the learner picks 1 or 2, say so in one line. Light is 3, intense is 7 or more. A number above 10 is saved as 10.
 - HSK 5 and 6 aren't mapped yet. If the learner asks for one, say so and offer HSK 4.
 - The card doesn't ask about audio: it is always on, as the recorded dialogues at the end of each lesson ("The audio" in `requests.md`).
 
-**Where the chat can't show HTML**, send the same content as plain text, in this order: the opening paragraph, the two questions and their answers, then two numbered questions (level, from HSK 1 to 4, and pace, from 1 to 10 new words per part) and the line on typing.
+**Where the chat can't show HTML**, send the same content as plain text, in this order: the opening paragraph, the two questions and their answers, the review in two lines and whether they want it, then two numbered questions (level, from HSK 1 to 4, and pace, from 1 to 10 new words per part) and the line on typing.
 
 ## Show the level and agree on the route
 
@@ -105,6 +115,9 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
   <fieldset data-ends="Light|Intense"><legend>Pace<small>new words per part</small></legend>
     <button>1</button><button>2</button><button>3</button><button>4</button><button data-on>5</button><button>6</button><button>7</button><button>8</button><button>9</button><button>10</button>
   </fieldset>
+  <fieldset><legend>Review<small>widget and page</small></legend>
+    <button data-value="on">On</button><button data-on data-value="off">Off</button>
+  </fieldset>
   <button data-start data-lead="Change my course." data-same="Nothing changed yet.">Save changes</button>
   </div>
   <p>Or just type what you want, such as: continue, or change my pace to 7.</p>
@@ -116,7 +129,15 @@ When a learner with a saved course writes "setup" or "/setup", send this card, f
 - The lesson line comes from the `NEXT` line the same command prints and the **Lessons** list. With `level complete`, say so in that line and make the first button offer the next level.
 - Put `data-on` on the level and the pace the file holds.
 - The three buttons at the top send their `data-send` text, translated: answer each as the request it is. "Continue" asks for the part in **Next**.
-- "Save changes" appears once the learner changes something, and sends only that, after the line `Change my course.` Apply each change as `requests.md` says under "Change the pace" and "Change the level".
+- Put `data-on` on `On` when the file has the line `Review: on`.
+- "Save changes" appears once the learner changes something, and sends only that, after the line `Change my course.` Apply each change as `requests.md` says under "Change the pace" and "Change the level". `Review: on` or `Review: off`: as "The review" below says.
 - Under the card, in the same HTML and before the script line, put the course index that `python3 course.py index <course.md>` prints, written as "Show the level and agree on the route" says. It takes the lesson names from the file and counts the finish date from the parts left.
 
 Where the chat can't show HTML, send the same content as a short plain-text summary and ask what they want to change.
+
+## The review
+
+The widget and the review page are asked for only here: on the welcome card and on the course screen. Never offer them, ask about them or mention them during a lesson.
+
+- **On:** run `python3 course.py review <course.md> on`, then make them as `widget.md` says, under "Make them". In one short message, say where they are: the page is pinned in Claude's sidebar, and on an Android phone, open the widget in the Claude app and add it to the home screen. Say that both fill in after the first part.
+- **Off:** run `python3 course.py review <course.md> off`, and say in one line that they stop updating and can be removed (the widget from the home screen, the page from the sidebar).
