@@ -31,6 +31,9 @@ Writing (each rewrites COURSE.md and prints what changed; save the file after it
     python3 course.py pace COURSE.md PACE     1 to 10, from the next lesson on
     python3 course.py level COURSE.md LEVEL   move the course to another level
     python3 course.py audio COURSE.md         the current lesson's recorded dialogues, in any part
+    python3 course.py widget COURSE.md OUT.json [--meanings "你好=olá; 再见=tchau"]
+        The review widget's data (widget.md): without --meanings, the words that need one;
+        with them, OUT.json, ready to publish. Writes only OUT.json, never COURSE.md.
     python3 course.py migrate COURSE.md       bring an older file to the current format
 
 COURSE.md is the learner's course file. If the chat holds it as a project document and
@@ -41,9 +44,11 @@ It stops with a message, and exit code 1, when the file contradicts itself: a le
 twice on the route, the same part twice in Done, a Done line with no words, a `Next`
 it can't read or that points to a lesson marked (known).
 """
+import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORMAT = 2
@@ -851,6 +856,8 @@ def close(path, missed='', recovered=''):
         print('The level is complete: read levels.md.')
     elif not nxt.startswith(f'Lesson {num},'):
         print(f'Lesson {num} is complete.')
+    if not nxt.startswith(f'Lesson {num},'):
+        print('WIDGET: the lesson is over: update the learner\'s review widget now, as widget.md says, in this same reply.')
 
 
 def jump(path, lesson):
@@ -942,6 +949,65 @@ def audio(path):
         print(f'AUDIO: lesson {num} has no recorded dialogues yet. Say so in one line and go on with the part; generate no audio.')
 
 
+WIDGET_BYTES = 16000  # the Android widget takes a data.json of 16 KB at most
+WIDGET_ROOM = 40      # bytes kept for each meaning before the tutor writes it
+
+
+def widget_queue(order, i):
+    """The lessons to review from position i of the finished lessons: i, then back 1, 2, 4, 8…"""
+    out, k = [i], 1
+    while i - k >= 0:
+        out.append(i - k)
+        k *= 2
+    return [order[j] for j in out]
+
+
+def widget(path, out_path, meanings=None):
+    course = Course(path)
+    level = course.level
+    done = [d for d in course.c['done'] if d['level'] == level]
+    if not done:
+        sys.exit('WIDGET: no lesson of this level is done yet: nothing to review. Skip the widget.')
+    order = list(dict.fromkeys(d['lesson'] for d in done))
+    current = done[-1]['lesson']
+    queue = widget_queue(order, order.index(current))
+    pins = level_pinyin(level)
+    lessons = {}
+    for num in queue:
+        words = list(dict.fromkeys(w for d in done if d['lesson'] == num for w in d['words']))
+        reading = course.by_num[num]['reading']
+        lessons[num] = [(bare(w), reading.get(bare(w)) or (pins.get(w) or pins.get(bare(w)) or [''])[0].split('/')[0].strip()) for w in words]
+    # the farthest lessons go first when the data would pass 16 KB
+    while len(queue) > 1 and len(json.dumps({n: lessons[n] for n in queue}, ensure_ascii=False).encode()) + WIDGET_ROOM * sum(len(lessons[n]) for n in queue) > WIDGET_BYTES:
+        queue.pop()
+    if meanings is None:
+        print(f'WIDGET DATA, HSK {level}: lesson {int(current)}, then ' + ', '.join(str(int(n)) for n in queue[1:]) if len(queue) > 1 else f'WIDGET DATA, HSK {level}: lesson {int(current)}')
+        language = course.c['language'] or "the learner's language"
+        print(f'  write the meaning of each word in {language}, short (one to four words, no semicolon), and run:')
+        print(f'  python3 course.py widget {path} {out_path} --meanings "word=meaning; word=meaning; …"')
+        for num in queue:
+            print(f'  lesson {int(num)} ({course.name(num)}): ' + ' · '.join(f'{w} {p}' for w, p in lessons[num]))
+        return
+    given = {}
+    for item in meanings.split(';'):
+        word, _, meaning = item.partition('=')
+        if word.strip() and meaning.strip():
+            given[word.strip()] = meaning.strip()
+    missing = [w for n in queue for w, _ in lessons[n] if w not in given]
+    if missing:
+        sys.exit('WIDGET: these words have no meaning yet: ' + ' '.join(dict.fromkeys(missing)) + '. Run the command again with all of them.')
+    data = {'at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'nivel': level, 'aula': int(current),
+            'fila': [int(n) for n in queue],
+            'aulas': {str(int(n)): {'titulo': course.name(n), 'palavras': [[w, p, given[w]] for w, p in lessons[n]]} for n in queue}}
+    text = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    while len(text.encode()) > WIDGET_BYTES and len(data['fila']) > 1:
+        gone = data['fila'].pop()
+        del data['aulas'][str(gone)]
+        text = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    open(out_path, 'w', encoding='utf-8').write(text)
+    print(f'WIDGET: wrote {out_path} ({len(text.encode())} bytes): lessons ' + ', '.join(map(str, data['fila'])) + '. Publish it as widget.md says.')
+
+
 def migrate(path):
     course = Course(path)
     course.write(course.keep_next())
@@ -991,6 +1057,9 @@ def main(argv):
             return set_level(rest[0], int(rest[1]))
         if cmd == 'audio' and rest:
             return audio(rest[0])
+        if cmd == 'widget' and len(rest) >= 2:
+            meanings = option(rest, '--meanings')
+            return widget(rest[0], rest[1], meanings)
         if cmd == 'migrate' and len(rest) == 1:
             return migrate(rest[0])
     except ValueError:
