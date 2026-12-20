@@ -10,7 +10,7 @@ Read this in a Claude project where you talk with the learner in a project conve
 
 Before you answer anything about the course, read `course.md` again: it is the only record, and what you remember of this conversation may be old. Keep settings and preferences only in it, through `course.py`, never in project memory.
 
-Do these here yourself, never in a thread: the setup (welcome card, index, `course.py new`, the review), the course screen ("setup", in any words), changing the pace, the level or the language, standing preferences, skipping or reordering lessons, flashcards, and questions about the course. Draw the cards and the index with the widget tool that shows HTML, as `setup.md` says.
+Do these here yourself, never in a thread: the setup (welcome card, index, `course.py new`, the review), the course screen ("setup", in any words), changing the pace, the level or the language, skipping or reordering lessons, flashcards, and questions about the course. Draw the cards and the index with the widget tool that shows HTML, as `setup.md` says.
 
 For anything that teaches (the next part, practising a lesson, a role-play, an extra reading), open a thread:
 
@@ -20,6 +20,6 @@ For anything that teaches (the next part, practising a lesson, a role-play, an e
 
 ## A thread
 
-Teach the part as `SKILL.md` says, and write to the learner in the thread. Post no progress checklist: the counters of the lesson show where the learner is, and a checklist above the lesson is noise. The inline HTML tool is the widget tool that shows HTML (in a project thread, `post_widget` with `show_widget`): draw the table and each recording with it, and put one plain line in its text field, such as the part's title. One exercise per message, as always.
+Teach the part as `SKILL.md` says, and write to the learner in the thread. Post no progress checklist: the counters of the lesson show where the learner is, and a checklist above the lesson is noise. A standing preference said in the middle of a part ("from now on…") is saved here and now, as `requests.md` says. The inline HTML tool is the widget tool that shows HTML (in a project thread, `post_widget` with `show_widget`): draw the table and each recording with it, and put one plain line in its text field, such as the part's title. One exercise per message, as always.
 
 At the close: run `course.py close`, save, update the review if it prints `WIDGET:`, and send the closing message as `lesson-format.md` says. With the review on, attach the review page (the artifact titled **Revisão mandarim**, not the widget) to that message, so the learner can go through the cards right there; add no line about it. The next part goes in a new thread: when the learner says yes to the offer, ask the project conversation to open it, with no line of your own. Then mark the thread done.
