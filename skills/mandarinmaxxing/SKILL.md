@@ -24,10 +24,10 @@ If the chat can't run code, say that the skill needs code execution turned on, a
 
 Read only when the moment comes:
 
-- `setup.md`: there is no saved course yet, or the learner writes "setup".
+- `setup.md`: there is no saved course yet, or the learner asks for the setup.
 - `first-parts.md`: the brief says the part is an early one.
 - `levels.md`: the learner finishes a level.
-- `requests.md`: the learner asks for anything other than the next part (another lesson, lessons they already know, a review, a new pace or level, a role-play, an extra reading, flashcards).
+- `requests.md`: the learner asks for anything other than the next part (another lesson, lessons they already know, a review, a new pace, level or language, a standing preference, a role-play, an extra reading, flashcards).
 
 `syllabus/hsk-N.csv` is the official word list for levels 1–6: look up single words in it, never read it whole. Never read `maps/`, `fonts/`, `web/` or `LICENSE` during a lesson.
 
@@ -62,7 +62,7 @@ The course lives in one `course.md`, kept where every chat of the course can rea
 1-01.2 | 您 好 没事
 ```
 
-- **Language** is the language of everything outside the Mandarin. Keep it until the learner asks to switch.
+- **Language** is the language of everything outside the Mandarin. Switch it only when the learner asks (`requests.md`).
 - **Labels** fixes the learner-language words for lesson, part, review, round, audio (the recorded dialogues), reading (the extra reading a learner can ask for), useful phrases (the chunk list) and jump start. Use exactly these, never a synonym.
 - **Lessons** holds each lesson's map number and its name in the learner's language: use these names. A lesson that ends in `(known)` is one the learner already knew: it is off the route and its words count as met.
 - The script keeps the rest. **To reinforce** holds up to five items the learner still gets wrong. **Done** has one line per finished part; sense numbers such as 别1 stay there, and the learner sees 别.

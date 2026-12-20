@@ -32,6 +32,9 @@ Writing (each rewrites COURSE.md and prints what changed; save the file after it
     python3 course.py level COURSE.md LEVEL   move the course to another level
     python3 course.py audio COURSE.md         the current lesson's recorded dialogues, in any part
     python3 course.py review COURSE.md on|off turn the review widget and page on or off
+    python3 course.py prefer COURSE.md "TEXT" [--drop]
+        keep a standing preference of the learner for every later part (five at most), or drop one
+    python3 course.py language COURSE.md LANGUAGE  switch the course language
     python3 course.py widget COURSE.md OUT.json [--keep OLD.json] [--meanings "我=eu=*Eu* quero chá."]
         The review data (widget.md): without --meanings, the words that still need a meaning
         and a translation; with them, OUT.json, ready to publish. --keep takes them from the
@@ -353,7 +356,7 @@ def read_labels(text, notes):
 def read_course(path):
     c = {'format': 1, 'level': 1, 'pace': 5, 'language': '', 'labels': {}, 'audio': 'none',
          'next': None, 'route': '', 'review': False, 'reinforce': [], 'lessons': {}, 'order': [], 'done': [], 'extra': [],
-         'old_known': False, 'notes': []}
+         'old_known': False, 'notes': [], 'prefers': []}
     section = None
     for raw in open(path, encoding='utf-8'):
         line = raw.strip()
@@ -388,6 +391,8 @@ def read_course(path):
                 c['route'] = value
             elif key == 'review':
                 c['review'] = value.lower().startswith(('on', 'yes'))
+            elif key == 'learner prefers':
+                c['prefers'] = [] if value.lower() in ('', 'none') else [x.strip() for x in value.split(';') if x.strip()]
             elif key == 'next':
                 c['next'] = value
             elif key == 'to reinforce':
@@ -600,6 +605,8 @@ class Course:
                  '- To reinforce: ' + (', '.join(c['reinforce']) if c['reinforce'] else 'none')]
         if c['review']:
             lines.append('- Review: on (the widget and the review page)')
+        if c['prefers']:
+            lines.append('- Learner prefers: ' + '; '.join(c['prefers']))
         lines += c['extra'] + ['', '## Lessons']
         for l in self.lessons:
             lines.append(f"{l['num']} {self.name(l['num'])}" + (' (known)' if l['num'] in self.known else ''))
@@ -677,6 +684,8 @@ def part(course_path, plan_path=None, want_lesson=None, want_part=None):
     if c['language'].strip().lower() not in ('', 'english', 'en') and course.name(num) == course.by_num[num]['name']:
         print(f"NOTE: the lesson names in the file are still in English. Translate them into {c['language']} in the Lessons list (the names only), put the file back, and use the translated name.")
     print(f"PART: HSK {level} · Lesson {int(num)} · {course.name(num)}" + (f' · part {k} of {len(parts)}' if len(parts) > 1 else ''))
+    if c['prefers']:
+        print('LEARNER PREFERS, keep to it in this part: ' + '; '.join(c['prefers']))
     if practice:
         print('PRACTICE: this part is already in Done. Teach it as practice; there is nothing to close.')
     print('NEW WORDS, in blocks that work together: ' + ' | '.join(' '.join(b) for b in blocks))
@@ -981,6 +990,40 @@ def widget_sentence(word, num, chunks):
     return ('', '')
 
 
+def prefer(path, text, drop=False):
+    """A standing preference of the learner, kept for every later part (five at most), or one taken away."""
+    text = ' '.join(text.replace(';', ',').split())
+    if not text:
+        sys.exit('Give the preference in a few words, in quotes.')
+    course = Course(path)
+    c = course.c
+    if drop:
+        kept = [x for x in c['prefers'] if x.lower() != text.lower()]
+        if len(kept) == len(c['prefers']):
+            sys.exit('No such preference. The file has: ' + ('; '.join(c['prefers']) or 'none'))
+        c['prefers'] = kept
+    else:
+        c['prefers'] = [x for x in c['prefers'] if x.lower() != text.lower()] + [text]
+        c['prefers'] = c['prefers'][-5:]
+    course.write(course.keep_next())
+    print('LEARNER PREFERS: ' + ('; '.join(c['prefers']) or 'none') + '. Every later part shows it in its brief.')
+
+
+def set_language(path, language):
+    language = ' '.join(language.split())
+    if not language:
+        sys.exit('Give the language, such as Português.')
+    course = Course(path)
+    c = course.c
+    c['language'] = language
+    c['labels'] = {}
+    for lesson in c['lessons'].values():
+        lesson.pop('name', None)
+    course.write(course.keep_next())
+    english = language.lower() in ('english', 'en')
+    print(f'LANGUAGE: {language}.' + ('' if english else f' The labels and the lesson names are back in English: translate them in the file into {language}, then save it.') + f' Write to the learner in {language} from now on.')
+
+
 def set_review(path, on):
     course = Course(path)
     course.c['review'] = on
@@ -1109,6 +1152,11 @@ def main(argv):
             return set_review(rest[0], rest[1] == 'on')
         if cmd == 'widget' and len(rest) >= 2:
             return widget(rest[0], rest[1], option(rest, '--meanings'), option(rest, '--keep'))
+        if cmd == 'prefer' and len(rest) >= 2:
+            drop = '--drop' in rest
+            return prefer(rest[0], ' '.join(x for x in rest[1:] if x != '--drop'), drop)
+        if cmd == 'language' and len(rest) >= 2:
+            return set_language(rest[0], ' '.join(rest[1:]))
         if cmd == 'migrate' and len(rest) == 1:
             return migrate(rest[0])
     except ValueError:

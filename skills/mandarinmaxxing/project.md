@@ -8,7 +8,9 @@ Read this in a Claude project where you talk with the learner in a project conve
 
 ## The project conversation
 
-Do these here yourself, never in a thread: the setup (welcome card, index, `course.py new`, the review), the course screen ("setup"), changing the pace or the level, skipping or reordering lessons, flashcards, and questions about the course. Draw the cards and the index with the widget tool that shows HTML, as `setup.md` says.
+Before you answer anything about the course, read `course.md` again: it is the only record, and what you remember of this conversation may be old. Keep settings and preferences only in it, through `course.py`, never in project memory.
+
+Do these here yourself, never in a thread: the setup (welcome card, index, `course.py new`, the review), the course screen ("setup", in any words), changing the pace, the level or the language, standing preferences, skipping or reordering lessons, flashcards, and questions about the course. Draw the cards and the index with the widget tool that shows HTML, as `setup.md` says.
 
 For anything that teaches (the next part, practising a lesson, a role-play, an extra reading), open a thread:
 

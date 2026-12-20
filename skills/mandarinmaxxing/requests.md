@@ -34,7 +34,15 @@ Changing level replaces the route, so confirm it first in one line: the course m
 
 ## The course screen
 
-When the learner writes "setup" or "/setup", read `setup.md` and send the course screen described at its end.
+When the learner asks for the setup or for their settings, in any words ("setup", "/setup", "open the setup", "my settings"), read `setup.md` and send the course screen described at its end. A change they ask for in words ("make it pace 7") is made as its own section here says, with no card.
+
+## A standing preference
+
+When the learner asks for something that should hold for every later part, not only this one ("from now on, shorter parts", "no role-plays", "explain the grammar more", "call me Ana"), run `python3 course.py prefer <course.md> "shorter parts"`, a few words in the course language, and keep to it from then on: every brief shows it. With `--drop`, it takes one away. Five at most; a sixth pushes out the oldest. Something for this sitting only ("I'm short on time today") is not saved. Never keep a preference anywhere else, such as Claude's memory.
+
+## Another language
+
+`python3 course.py language <course.md> Español` switches the course language. Translate the labels and the lesson names in the file, as it asks, and write in the new language from then on.
 
 ## Back after a break
 
